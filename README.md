@@ -6,7 +6,8 @@ for WebAssembly, translated into Go by
 `github.com/goccy/linuxwasm2go`.
 
 Every file of the module but this repository's own (`Makefile`, `README.md`,
-`LICENSE`, `.gitignore`, `.github/workflows/ci.yml`) comes from a release of
+`SECURITY.md`, `LICENSE`, `.gitignore`, `.github/workflows/ci.yml`) comes from
+a release of
 [linux-wasm](https://github.com/goccy/linux-wasm), which builds it in CI and
 attests it. `linux_wasm2go.sha256` is the release's manifest of those files.
 

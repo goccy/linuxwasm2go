@@ -10,7 +10,7 @@ RELEASE_URL      = https://github.com/$(LINUX_WASM_REPO)/releases/download/$(LIN
 ATTESTATION_API  = https://api.github.com/repos/$(LINUX_WASM_REPO)/attestations
 
 # The files of this repository that are not the bundle's.
-OWN_FILES := .gitignore .github/workflows/ci.yml LICENSE Makefile README.md $(SHA256SUMS)
+OWN_FILES := .gitignore .github/workflows/ci.yml LICENSE Makefile README.md SECURITY.md $(SHA256SUMS)
 
 .PHONY: bundle download verify verify-release verify-complete verify-attestation build
 
