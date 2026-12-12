@@ -3731,7 +3731,11 @@ func Fn1531(m *base.Module, l0 int32, l1 int64) (r0 int32)
 func Fn15311(m *base.Module, l0 int64, l1 int64, l2 int64)
 func Fn15312(m *base.Module, l0 int64, l1 int64, l2 int32) (r0 int32)
 func Fn15315(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64)
+func Fn15317(m *base.Module, l0 int64, l1 int64, l2 int64)
+func Fn15318(m *base.Module)
+func Fn15319(m *base.Module, l0 int64)
 func Fn1532(m *base.Module, l0 int32, l1 int64) (r0 int32)
+func Fn15320(m *base.Module, l0 int64, l1 int64) (r0 int32)
 func Fn15321(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64) (r0 int64)
 func Fn15322(m *base.Module, l0 int64, l1 int64) (r0 int32)
 func Fn15326(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64) (r0 int32)
@@ -9383,16 +9387,16 @@ var gcasmType29 = gcasmTypePtr((func(*base.Module, int64, int32, int32))(nil))
 var gcasmType30 = gcasmTypePtr((func(*base.Module, int32, int64, int64) int32)(nil))
 var gcasmType31 = gcasmTypePtr((func(*base.Module) int64)(nil))
 var gcasmType32 = gcasmTypePtr((func(*base.Module, int32, int64) int32)(nil))
-var gcasmType33 = gcasmTypePtr((func(*base.Module, int64, int32, int64, int64) int64)(nil))
-var gcasmType34 = gcasmTypePtr((func(*base.Module, int64, int32, int64) int64)(nil))
-var gcasmType35 = gcasmTypePtr((func(*base.Module, int64, int64, int32) int64)(nil))
-var gcasmType36 = gcasmTypePtr((func(*base.Module, int64, int32, int64, int64) int32)(nil))
-var gcasmType37 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int32) int64)(nil))
-var gcasmType38 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int32, int32) int32)(nil))
-var gcasmType39 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int64, int64) int64)(nil))
-var gcasmType40 = gcasmTypePtr((func(*base.Module, int32, int64) int64)(nil))
-var gcasmType41 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int32, int32, int64) int32)(nil))
-var gcasmType42 = gcasmTypePtr((func(*base.Module))(nil))
+var gcasmType33 = gcasmTypePtr((func(*base.Module))(nil))
+var gcasmType34 = gcasmTypePtr((func(*base.Module, int64, int32, int64, int64) int64)(nil))
+var gcasmType35 = gcasmTypePtr((func(*base.Module, int64, int32, int64) int64)(nil))
+var gcasmType36 = gcasmTypePtr((func(*base.Module, int64, int64, int32) int64)(nil))
+var gcasmType37 = gcasmTypePtr((func(*base.Module, int64, int32, int64, int64) int32)(nil))
+var gcasmType38 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int32) int64)(nil))
+var gcasmType39 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int32, int32) int32)(nil))
+var gcasmType40 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int64, int64) int64)(nil))
+var gcasmType41 = gcasmTypePtr((func(*base.Module, int32, int64) int64)(nil))
+var gcasmType42 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int32, int32, int64) int32)(nil))
 var gcasmType43 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int32, int64) int64)(nil))
 var gcasmType44 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64))(nil))
 var gcasmType45 = gcasmTypePtr((func(*base.Module, int64, int32, int32) int32)(nil))
@@ -9598,7 +9602,7 @@ L2:
 	v106 = int32(1638512)
 	v107 = *(*int64)(unsafe.Add(mBase, _consts[29]))
 	*(*int64)(unsafe.Add(mBase, _consts[29])) = v100
-	v112 = *(*int64)(unsafe.Add(mBase, _consts[1314]))
+	v112 = *(*int64)(unsafe.Add(mBase, _consts[1310]))
 	v116 = int64(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v97+int64(476))))))
 	v123 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v112+v116*int64(224)+int64(152)))))
 	if v123 == v100 {
@@ -10215,7 +10219,7 @@ func Fn11353(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l
 	_ = v88
 	if l8 == int32(0) {
 		v17 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-		v19 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1384])))
+		v19 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1380])))
 		v24 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v17+v19<<(uint(int64(3))%64)))))
 		v26 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24))))
 		m.StepsLeft = __steps - 1
@@ -10269,7 +10273,7 @@ func Fn11353(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l
 						}
 					}
 					v73 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-					v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1384])))
+					v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1380])))
 					v80 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v73+v75<<(uint(int64(3))%64)))))
 					v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v80))))
 					m.StepsLeft = __steps - 1
@@ -10280,7 +10284,7 @@ func Fn11353(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l
 				}
 			} else {
 				v73 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-				v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1384])))
+				v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1380])))
 				v80 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v73+v75<<(uint(int64(3))%64)))))
 				v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v80))))
 				m.StepsLeft = __steps - 1
@@ -10335,7 +10339,7 @@ func Fn11353(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l
 					}
 				}
 				v73 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-				v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1384])))
+				v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1380])))
 				v80 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v73+v75<<(uint(int64(3))%64)))))
 				v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v80))))
 				m.StepsLeft = __steps - 1
@@ -10346,7 +10350,7 @@ func Fn11353(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l
 			}
 		} else {
 			v73 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-			v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1384])))
+			v75 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1380])))
 			v80 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v73+v75<<(uint(int64(3))%64)))))
 			v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v80))))
 			m.StepsLeft = __steps - 1

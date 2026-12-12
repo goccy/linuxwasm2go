@@ -1492,7 +1492,7 @@ L5:
 	goto L2
 L6:
 	;
-	v40 = int32(*(*uint8)(unsafe.Add(mBase, _consts[923])))
+	v40 = int32(*(*uint8)(unsafe.Add(mBase, _consts[921])))
 	if v40 != 0 {
 		goto L1
 	} else {
@@ -1501,7 +1501,7 @@ L6:
 L7:
 	;
 	v42 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[923])) = uint8(v42)
+	*(*uint8)(unsafe.Add(mBase, _consts[921])) = uint8(v42)
 	v44 = base.I32_wrap_i64(v24)
 	v45 = int64(751216)
 	*(*int64)(unsafe.Add(mBase, uint32(v44))) = v45
@@ -1935,7 +1935,7 @@ L64:
 	}
 L65:
 	;
-	v389 = int32(*(*uint8)(unsafe.Add(mBase, _consts[924])))
+	v389 = int32(*(*uint8)(unsafe.Add(mBase, _consts[922])))
 	if v389 != 0 {
 		goto L64
 	} else {
@@ -1944,7 +1944,7 @@ L65:
 L66:
 	;
 	v391 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[924])) = uint8(v391)
+	*(*uint8)(unsafe.Add(mBase, _consts[922])) = uint8(v391)
 	v393 = base.I32_wrap_i64(v384)
 	v394 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v393))) = v394
@@ -2566,7 +2566,7 @@ L147:
 	goto L146
 L148:
 	;
-	v820 = int32(*(*uint8)(unsafe.Add(mBase, _consts[914])))
+	v820 = int32(*(*uint8)(unsafe.Add(mBase, _consts[912])))
 	if v820 != 0 {
 		goto L147
 	} else {
@@ -2575,7 +2575,7 @@ L148:
 L149:
 	;
 	v822 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[914])) = uint8(v822)
+	*(*uint8)(unsafe.Add(mBase, _consts[912])) = uint8(v822)
 	v824 = base.I32_wrap_i64(v815)
 	v825 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v824))) = v825
@@ -3142,7 +3142,7 @@ L239:
 	goto L238
 L240:
 	;
-	v1255 = int32(*(*uint8)(unsafe.Add(mBase, _consts[914])))
+	v1255 = int32(*(*uint8)(unsafe.Add(mBase, _consts[912])))
 	if v1255 != 0 {
 		goto L239
 	} else {
@@ -3151,7 +3151,7 @@ L240:
 L241:
 	;
 	v1257 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[914])) = uint8(v1257)
+	*(*uint8)(unsafe.Add(mBase, _consts[912])) = uint8(v1257)
 	v1259 = base.I32_wrap_i64(v1250)
 	v1260 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v1259))) = v1260
@@ -3198,7 +3198,7 @@ L246:
 	goto L245
 L247:
 	;
-	v1317 = int32(*(*uint8)(unsafe.Add(mBase, _consts[914])))
+	v1317 = int32(*(*uint8)(unsafe.Add(mBase, _consts[912])))
 	if v1317 != 0 {
 		goto L246
 	} else {
@@ -3207,7 +3207,7 @@ L247:
 L248:
 	;
 	v1319 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[914])) = uint8(v1319)
+	*(*uint8)(unsafe.Add(mBase, _consts[912])) = uint8(v1319)
 	v1321 = base.I32_wrap_i64(v1312)
 	v1322 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v1321))) = v1322
@@ -3347,7 +3347,7 @@ L266:
 	goto L265
 L267:
 	;
-	v1454 = int32(*(*uint8)(unsafe.Add(mBase, _consts[914])))
+	v1454 = int32(*(*uint8)(unsafe.Add(mBase, _consts[912])))
 	if v1454 != 0 {
 		goto L266
 	} else {
@@ -3356,7 +3356,7 @@ L267:
 L268:
 	;
 	v1456 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[914])) = uint8(v1456)
+	*(*uint8)(unsafe.Add(mBase, _consts[912])) = uint8(v1456)
 	v1458 = base.I32_wrap_i64(v1449)
 	v1459 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v1458))) = v1459
@@ -3577,7 +3577,7 @@ L301:
 	}
 L302:
 	;
-	v1722 = *(*int64)(unsafe.Add(mBase, _consts[925]))
+	v1722 = *(*int64)(unsafe.Add(mBase, _consts[923]))
 	if v1722 != int64(1595872) {
 		goto L303
 	} else {
@@ -6087,7 +6087,7 @@ L154:
 	}
 L155:
 	;
-	v910 = int32(*(*uint8)(unsafe.Add(mBase, _consts[984])))
+	v910 = int32(*(*uint8)(unsafe.Add(mBase, _consts[982])))
 	if v910 != 0 {
 		v1891 = v733
 		v1899 = v741
@@ -6116,7 +6116,7 @@ L157:
 L158:
 	;
 	v912 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[984])) = uint8(v912)
+	*(*uint8)(unsafe.Add(mBase, _consts[982])) = uint8(v912)
 	v916 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831221), int32(1233), v916, v916)
@@ -6326,7 +6326,7 @@ L183:
 	goto L184
 L184:
 	;
-	v1040 = int32(*(*uint8)(unsafe.Add(mBase, _consts[881])))
+	v1040 = int32(*(*uint8)(unsafe.Add(mBase, _consts[879])))
 	if v1040 != 0 {
 		goto L176
 	} else {
@@ -6334,7 +6334,7 @@ L184:
 	}
 L185:
 	;
-	v1030 = int32(*(*uint8)(unsafe.Add(mBase, _consts[882])))
+	v1030 = int32(*(*uint8)(unsafe.Add(mBase, _consts[880])))
 	if v1030 != 0 {
 		goto L176
 	} else {
@@ -6343,7 +6343,7 @@ L185:
 L186:
 	;
 	v1032 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[882])) = uint8(v1032)
+	*(*uint8)(unsafe.Add(mBase, _consts[880])) = uint8(v1032)
 	v1036 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(737990), int32(2179), v1036, v1036)
@@ -6353,7 +6353,7 @@ L186:
 L187:
 	;
 	v1042 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[881])) = uint8(v1042)
+	*(*uint8)(unsafe.Add(mBase, _consts[879])) = uint8(v1042)
 	v1046 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(737990), int32(2177), v1046, v1046)
@@ -6384,7 +6384,7 @@ L192:
 	;
 	v1253 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v719))))
 	v1256 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l4))))
-	v1258 = *(*int64)(unsafe.Add(mBase, _consts[201]))
+	v1258 = *(*int64)(unsafe.Add(mBase, _consts[199]))
 	v1261 = base.I64_div_s(v1256-v1258, int64(56))
 	v1262 = int64(12)
 	v1268 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l4+v1262))))
@@ -6537,7 +6537,7 @@ L212:
 	goto L213
 L213:
 	;
-	v1230 = int32(*(*uint8)(unsafe.Add(mBase, _consts[985])))
+	v1230 = int32(*(*uint8)(unsafe.Add(mBase, _consts[983])))
 	if v1230 != 0 {
 		v1247 = v1194
 		goto L192
@@ -6546,7 +6546,7 @@ L213:
 	}
 L214:
 	;
-	v1220 = int32(*(*uint8)(unsafe.Add(mBase, _consts[986])))
+	v1220 = int32(*(*uint8)(unsafe.Add(mBase, _consts[984])))
 	if v1220 != 0 {
 		v1247 = v1194
 		goto L192
@@ -6556,7 +6556,7 @@ L214:
 L215:
 	;
 	v1222 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[986])) = uint8(v1222)
+	*(*uint8)(unsafe.Add(mBase, _consts[984])) = uint8(v1222)
 	v1226 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831383), int32(2179), v1226, v1226)
@@ -6567,7 +6567,7 @@ L215:
 L216:
 	;
 	v1232 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[985])) = uint8(v1232)
+	*(*uint8)(unsafe.Add(mBase, _consts[983])) = uint8(v1232)
 	v1236 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831383), int32(2177), v1236, v1236)
@@ -17251,7 +17251,7 @@ L2:
 	}
 L3:
 	;
-	v58 = *(*int64)(unsafe.Add(mBase, _consts[611]))
+	v58 = *(*int64)(unsafe.Add(mBase, _consts[609]))
 	m.StepsLeft = __steps - 1
 	v61 = Fn2677(m, v58, int32(3072), int64(8192))
 	mBase = m.M
@@ -17310,7 +17310,7 @@ L12:
 	goto L9
 L13:
 	;
-	v91 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v84)<<(uint(int64(3))%64)))+uint32(_consts[828])))
+	v91 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v84)<<(uint(int64(3))%64)))+uint32(_consts[826])))
 	v92 = v91
 	goto L15
 L14:
@@ -17470,7 +17470,7 @@ L29:
 	goto L33
 L30:
 	;
-	v232 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v221)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[829])))
+	v232 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v221)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[827])))
 	v233 = v232
 	goto L32
 L31:
@@ -17852,7 +17852,7 @@ L76:
 	goto L80
 L77:
 	;
-	v660 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v649)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[829])))
+	v660 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v649)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[827])))
 	v661 = v660
 	goto L79
 L78:
@@ -18041,7 +18041,7 @@ L103:
 	goto L107
 L104:
 	;
-	v900 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v889)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[829])))
+	v900 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v889)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[827])))
 	v901 = v900
 	goto L106
 L105:
@@ -18447,7 +18447,7 @@ L163:
 	}
 L164:
 	;
-	v1440 = int32(*(*uint8)(unsafe.Add(mBase, _consts[830])))
+	v1440 = int32(*(*uint8)(unsafe.Add(mBase, _consts[828])))
 	if v1440 != 0 {
 		goto L160
 	} else {
@@ -18468,7 +18468,7 @@ L166:
 L167:
 	;
 	v1442 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[830])) = uint8(v1442)
+	*(*uint8)(unsafe.Add(mBase, _consts[828])) = uint8(v1442)
 	v1446 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(608611), int32(57), v1446, v1446)

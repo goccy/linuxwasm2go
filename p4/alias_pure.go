@@ -3438,8 +3438,10 @@ func Fn15291(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 func Fn15299(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int64) int32
 //go:linkname Fn15300 github.com/goccy/linuxwasm2go/p5.Fn15300
 func Fn15300(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int64) int64
-//go:linkname Fn15317 github.com/goccy/linuxwasm2go/p3.Fn15317
+//go:linkname Fn15317 github.com/goccy/linuxwasm2go/p6.Fn15317
 func Fn15317(m *base.Module, l0 int64, l1 int64, l2 int64)
+//go:linkname Fn15318 github.com/goccy/linuxwasm2go/p6.Fn15318
+func Fn15318(m *base.Module)
 //go:linkname Fn15342 github.com/goccy/linuxwasm2go/p1.Fn15342
 func Fn15342(m *base.Module, l0 int64, l1 int32)
 //go:linkname Fn15344 github.com/goccy/linuxwasm2go/p2.Fn15344

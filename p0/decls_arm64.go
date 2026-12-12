@@ -248,11 +248,11 @@ func Fn1520(m *base.Module, l0 int64)
 func Fn1521(m *base.Module, l0 int64)
 func Fn1522(m *base.Module, l0 int64)
 func Fn15226(m *base.Module, l0 int64, l1 int64, l2 int32)
-func Fn15320(m *base.Module, l0 int64, l1 int64) (r0 int32)
 func Fn15341(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64)
 func Fn15352(m *base.Module, l0 int64, l1 int64)
 func Fn15354(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64, l5 int32)
 func Fn15441(m *base.Module, l0 int64, l1 int64, l2 int64)
+func Fn15478(m *base.Module, l0 int64, l1 int64) (r0 int32)
 func Fn1557(m *base.Module, l0 int64)
 func Fn1590(m *base.Module, l0 int64, l1 int32)
 func Fn1591(m *base.Module, l0 int64, l1 int64, l2 int32) (r0 int32)
@@ -2615,7 +2615,7 @@ L15:
 	goto L9
 L16:
 	;
-	v132 = *(*int64)(unsafe.Add(mBase, _consts[1393]))
+	v132 = *(*int64)(unsafe.Add(mBase, _consts[1389]))
 	if v132 == int64(0) {
 		goto L17
 	} else {
@@ -2695,7 +2695,7 @@ L23:
 	}
 L24:
 	;
-	v247 = *(*int32)(unsafe.Add(mBase, _consts[1394]))
+	v247 = *(*int32)(unsafe.Add(mBase, _consts[1390]))
 	if int32(0) < v247 {
 		goto L29
 	} else {
@@ -2712,9 +2712,9 @@ L26:
 L27:
 	;
 	v237 = int32(1044008)
-	v239 = *(*int32)(unsafe.Add(mBase, _consts[1395]))
+	v239 = *(*int32)(unsafe.Add(mBase, _consts[1391]))
 	v240 = int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[1395])) = v239 + v240
+	*(*int32)(unsafe.Add(mBase, _consts[1391])) = v239 + v240
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v230)))) = uint16(v240)
 	goto L24
 L28:
@@ -2821,8 +2821,8 @@ L39:
 	v335 = int32(0)
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v228+int64(824))))) = uint16(v335)
 	v337 = int32(1044008)
-	v339 = *(*int32)(unsafe.Add(mBase, _consts[1395]))
-	*(*int32)(unsafe.Add(mBase, _consts[1395])) = v339 - int32(1)
+	v339 = *(*int32)(unsafe.Add(mBase, _consts[1391]))
+	*(*int32)(unsafe.Add(mBase, _consts[1391])) = v339 - int32(1)
 	goto L33
 L40:
 	;
@@ -9672,7 +9672,7 @@ L174:
 	}
 L175:
 	;
-	v915 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1038])))
+	v915 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1034])))
 	if v915 != 0 {
 		goto L178
 	} else {
@@ -9697,7 +9697,7 @@ L179:
 L180:
 	;
 	v917 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1038])) = uint8(v917)
+	*(*uint8)(unsafe.Add(mBase, _consts[1034])) = uint8(v917)
 	v923 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(216502), int32(2815), v923, v923)
@@ -9774,19 +9774,19 @@ L190:
 L191:
 	;
 	v963 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v948+int64(8)))))
-	v965 = *(*int64)(unsafe.Add(mBase, _consts[1039]))
+	v965 = *(*int64)(unsafe.Add(mBase, _consts[1035]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v965, v948)
 	mBase = m.M
 	__steps = m.StepsLeft
 	v967 = int32(1552472)
-	v969 = *(*int32)(unsafe.Add(mBase, _consts[1040]))
+	v969 = *(*int32)(unsafe.Add(mBase, _consts[1036]))
 	v970 = int32(1)
 	v971 = v969 - v970
-	*(*int32)(unsafe.Add(mBase, _consts[1040])) = v971
+	*(*int32)(unsafe.Add(mBase, _consts[1036])) = v971
 	v973 = int32(1552476)
-	v975 = *(*int32)(unsafe.Add(mBase, _consts[1041]))
-	*(*int32)(unsafe.Add(mBase, _consts[1041])) = v975 + v970
+	v975 = *(*int32)(unsafe.Add(mBase, _consts[1037]))
+	*(*int32)(unsafe.Add(mBase, _consts[1037])) = v975 + v970
 	if int32(4096) <= v975 {
 		goto L192
 	} else {
@@ -9794,9 +9794,9 @@ L191:
 	}
 L192:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1041])) = int32(0)
-	v986 = *(*int64)(unsafe.Add(mBase, _consts[1042]))
-	*(*int32)(unsafe.Add(mBase, _consts[1043])) = base.B2i32(base.Ui64(v986) < base.Ui64(base.I64_extend_i32_s(v971)))
+	*(*int32)(unsafe.Add(mBase, _consts[1037])) = int32(0)
+	v986 = *(*int64)(unsafe.Add(mBase, _consts[1038]))
+	*(*int32)(unsafe.Add(mBase, _consts[1039])) = base.B2i32(base.Ui64(v986) < base.Ui64(base.I64_extend_i32_s(v971)))
 	goto L194
 L193:
 	;
@@ -9868,7 +9868,7 @@ L202:
 	goto L161
 L203:
 	;
-	v1083 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1221])))
+	v1083 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1217])))
 	if v1083 != 0 {
 		goto L202
 	} else {
@@ -9888,7 +9888,7 @@ L205:
 L206:
 	;
 	v1085 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1221])) = uint8(v1085)
+	*(*uint8)(unsafe.Add(mBase, _consts[1217])) = uint8(v1085)
 	v1089 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(187496), int32(2814), v1089, v1089)
@@ -10949,8 +10949,8 @@ L347:
 	}
 L348:
 	;
-	v2151 = *(*int64)(unsafe.Add(mBase, _consts[1116]))
-	v2153 = *(*int64)(unsafe.Add(mBase, _consts[1117]))
+	v2151 = *(*int64)(unsafe.Add(mBase, _consts[1112]))
+	v2153 = *(*int64)(unsafe.Add(mBase, _consts[1113]))
 	if v2142 == int32(-167772160) {
 		goto L349
 	} else {
@@ -11144,7 +11144,7 @@ L378:
 	}
 L379:
 	;
-	v2259 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1222])))
+	v2259 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1218])))
 	if v2259 != 0 {
 		goto L378
 	} else {
@@ -11153,7 +11153,7 @@ L379:
 L380:
 	;
 	v2261 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1222])) = uint8(v2261)
+	*(*uint8)(unsafe.Add(mBase, _consts[1218])) = uint8(v2261)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1914))+64)) = v2243
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(196140), int32(1100), int64(196220), v1914-int64(-64))
@@ -11223,9 +11223,9 @@ L390:
 	v2313 = int32(1)
 	*(*int32)(unsafe.Add(mBase, uint32(v2310))) = v2312 + v2313
 	v2316 = int32(1545272)
-	v2318 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1019])))
+	v2318 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1015])))
 	v2320 = v2318 + v2313
-	*(*uint8)(unsafe.Add(mBase, _consts[1019])) = uint8(v2320)
+	*(*uint8)(unsafe.Add(mBase, _consts[1015])) = uint8(v2320)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v2318)&int64(255)<<(uint(int64(3))%64)+int64(1545280))))) = v2060
 	if v2320&int32(255) == int32(31) {
 		goto L393
@@ -11259,7 +11259,7 @@ L394:
 	}
 L395:
 	;
-	v2342 = *(*int32)(unsafe.Add(mBase, _consts[1023]))
+	v2342 = *(*int32)(unsafe.Add(mBase, _consts[1019]))
 	if v2342 == int32(0) {
 		goto L392
 	} else {
@@ -16249,7 +16249,7 @@ L104:
 	v542 = m.G0
 	v544 = v542 - int64(16)
 	m.G0 = v544
-	v548 = *(*int32)(unsafe.Add(mBase, _consts[1312]))
+	v548 = *(*int32)(unsafe.Add(mBase, _consts[1308]))
 	if base.Ui32(v548) <= base.Ui32(int32(5)) {
 		goto L111
 	} else {
@@ -16308,7 +16308,7 @@ L113:
 	*(*int32)(unsafe.Add(mBase, uint32(v564)+12)) = int32(1)
 	*(*int32)(unsafe.Add(mBase, uint32(v564)+4)) = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint32(v564)+8)) = v536
-	v575 = *(*int64)(unsafe.Add(mBase, _consts[1313]))
+	v575 = *(*int64)(unsafe.Add(mBase, _consts[1309]))
 	m.StepsLeft = __steps - 1
 	v579 = Fn7047(m, v544+int64(4), v575, base.I64_extend_i32_u(v548), int64(12), int64(1081))
 	mBase = m.M
@@ -16325,7 +16325,7 @@ L115:
 L116:
 	;
 	v554 = int32(-1)
-	v556 = *(*int32)(unsafe.Add(mBase, _consts[1313]))
+	v556 = *(*int32)(unsafe.Add(mBase, _consts[1309]))
 	if base.Ui32(v536) < base.Ui32(v556) {
 		goto L110
 	} else {
@@ -16333,7 +16333,7 @@ L116:
 	}
 L117:
 	;
-	v559 = *(*int32)(unsafe.Add(mBase, _consts[1314]))
+	v559 = *(*int32)(unsafe.Add(mBase, _consts[1310]))
 	if base.Ui32(v556+v559-int32(1)) < base.Ui32(v536) {
 		goto L110
 	} else {
@@ -16345,7 +16345,7 @@ L118:
 	goto L109
 L119:
 	;
-	v584 = *(*int32)(unsafe.Add(mBase, _consts[1315]))
+	v584 = *(*int32)(unsafe.Add(mBase, _consts[1311]))
 	if base.Ui32(v584) <= base.Ui32(v536) {
 		goto L120
 	} else {
@@ -16353,7 +16353,7 @@ L119:
 	}
 L120:
 	;
-	v587 = *(*int32)(unsafe.Add(mBase, _consts[1316]))
+	v587 = *(*int32)(unsafe.Add(mBase, _consts[1312]))
 	if base.Ui32(v536) <= base.Ui32(v584+v587-int32(1)) {
 		v628 = int64(1026092)
 		goto L109
@@ -16376,7 +16376,7 @@ L123:
 	goto L122
 L124:
 	;
-	v596 = *(*int32)(unsafe.Add(mBase, _consts[1317]))
+	v596 = *(*int32)(unsafe.Add(mBase, _consts[1313]))
 	if base.Ui32(v596) <= base.Ui32(v536) {
 		goto L125
 	} else {
@@ -16384,7 +16384,7 @@ L124:
 	}
 L125:
 	;
-	v599 = *(*int32)(unsafe.Add(mBase, _consts[1318]))
+	v599 = *(*int32)(unsafe.Add(mBase, _consts[1314]))
 	if base.Ui32(v536) <= base.Ui32(v596+v599-int32(1)) {
 		v628 = int64(1026104)
 		goto L109
@@ -16407,7 +16407,7 @@ L128:
 	goto L127
 L129:
 	;
-	v608 = *(*int32)(unsafe.Add(mBase, _consts[1319]))
+	v608 = *(*int32)(unsafe.Add(mBase, _consts[1315]))
 	if base.Ui32(v608) <= base.Ui32(v536) {
 		goto L130
 	} else {
@@ -16415,7 +16415,7 @@ L129:
 	}
 L130:
 	;
-	v611 = *(*int32)(unsafe.Add(mBase, _consts[1320]))
+	v611 = *(*int32)(unsafe.Add(mBase, _consts[1316]))
 	if base.Ui32(v536) <= base.Ui32(v608+v611-int32(1)) {
 		v628 = int64(1026116)
 		goto L109
@@ -16438,7 +16438,7 @@ L133:
 	goto L132
 L134:
 	;
-	v620 = *(*int32)(unsafe.Add(mBase, _consts[1321]))
+	v620 = *(*int32)(unsafe.Add(mBase, _consts[1317]))
 	if base.Ui32(v536) < base.Ui32(v620) {
 		v646 = v554
 		goto L108
@@ -16447,7 +16447,7 @@ L134:
 	}
 L135:
 	;
-	v623 = *(*int32)(unsafe.Add(mBase, _consts[1322]))
+	v623 = *(*int32)(unsafe.Add(mBase, _consts[1318]))
 	if base.Ui32(v620+v623-int32(1)) < base.Ui32(v536) {
 		v646 = v554
 		goto L108
@@ -18171,7 +18171,7 @@ L391:
 	goto L377
 L392:
 	;
-	v2289 = *(*int64)(unsafe.Add(mBase, _consts[711]))
+	v2289 = *(*int64)(unsafe.Add(mBase, _consts[707]))
 	v2291 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2279))))
 	v2295 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2279+int64(40)))))
 	v2297 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2189))))
@@ -18548,7 +18548,7 @@ L443:
 	goto L444
 L444:
 	;
-	v2679 = *(*int64)(unsafe.Add(mBase, _consts[1323]))
+	v2679 = *(*int64)(unsafe.Add(mBase, _consts[1319]))
 	m.StepsLeft = __steps - 1
 	v2681 = Fn2659(m, v2679, int32(3392))
 	mBase = m.M
@@ -19406,7 +19406,7 @@ L567:
 	goto L553
 L568:
 	;
-	v3328 = *(*int64)(unsafe.Add(mBase, _consts[711]))
+	v3328 = *(*int64)(unsafe.Add(mBase, _consts[707]))
 	v3330 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v3318))))
 	v3334 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v3318+int64(40)))))
 	v3336 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v3228))))
@@ -20815,7 +20815,7 @@ L786:
 	}
 L787:
 	;
-	v4539 = int32(*(*uint8)(unsafe.Add(mBase, _consts[662])))
+	v4539 = int32(*(*uint8)(unsafe.Add(mBase, _consts[658])))
 	if v4539 == int32(0) {
 		goto L788
 	} else {
@@ -20824,7 +20824,7 @@ L787:
 L788:
 	;
 	v4543 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[662])) = uint8(v4543)
+	*(*uint8)(unsafe.Add(mBase, _consts[658])) = uint8(v4543)
 	v4547 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(124399), int32(253), v4547, v4547)
@@ -21748,12 +21748,12 @@ L923:
 L924:
 	;
 	v5504 = *(*int64)(unsafe.Add(mBase, _consts[131]))
-	v5506 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1324])))
+	v5506 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1320])))
 	v5510 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v78+int64(56)))))
 	v5511 = int64(7046029254386353131)
 	v5518 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v78+int64(40)))))
 	v5520 = int64(base.Ui64(v5510+v5511)>>(uint(int64(6))%64)) ^ v5510*v5518
-	v5524 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1325])))
+	v5524 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1321])))
 	v5530 = v5504 + v5506&(int64(base.Ui64(v5520^v5511)>>(uint(v5524)%64))^v5520)<<(uint(int64(3))%64)
 	goto L935
 L925:
@@ -24062,10 +24062,6 @@ var Fn15226_jt90976 [8]uint64
 var Fn15226_jt93844 [8]uint64
 var Fn15226_jt96656 [8]uint64
 var Fn15226_jt99472 [8]uint64
-func Fn15320_jtpc() unsafe.Pointer
-
-var Fn15320_jt7344 [89]uint64
-var Fn15320_jt78164 [15]uint64
 func Fn15341_jtpc() unsafe.Pointer
 
 var Fn15341_jt21152 [28]uint64
@@ -24077,6 +24073,10 @@ var Fn15354_jt28024 [90]uint64
 var Fn15354_jt81256 [24]uint64
 var Fn15354_jt88520 [32]uint64
 var Fn15354_jt145824 [12]uint64
+func Fn15478_jtpc() unsafe.Pointer
+
+var Fn15478_jt7344 [89]uint64
+var Fn15478_jt78164 [15]uint64
 func Fn1653_jtpc() unsafe.Pointer
 
 var Fn1653_jt252 [14]uint64
@@ -24102,10 +24102,6 @@ func init() {
 		{tab: Fn15226_jt96656[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0x348ee6f39498, 0x288ee6ce4549, 0x308ee6ce52e1, 0xa88ee6cb35f2, 0x58ee1a0d1fe, 0x918ee19ba134, 0x958ee19dddd7, 0x8d8ee1957bba}},
 		{tab: Fn15226_jt99472[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xfadabc2f4fb, 0x9badabbffa08, 0xe0ada667dddc, 0xe0ada66a13b3, 0x74ada67363b4, 0xe8ada678947e, 0xf0ada67ec0c4, 0x71adb634d2dd}},
 	})
-	gcasmJTInit(Fn15320_jtpc(), []gcasmJTSpec{
-		{tab: Fn15320_jt7344[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x28, 0x29, 0x2a, 0x2b, 0x2c, 0x2d, 0x2e, 0x2f, 0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x58}, sigs: []uint64{0x43a93dd9a365, 0x1ea9565c432a, 0x6a956623910, 0x3da95ba6960f, 0xc0a94bd3a45c, 0x1ea91ac63249, 0x55a9200a8f48, 0xb23b0b137a5f, 0xd83b00734125, 0xce3b1e5d1369, 0x883b1418f48b, 0xf23b318c097c, 0x4b3b2c8cf855, 0xe93491164b75, 0xbb349a2a3208, 0xde349f6c3734, 0xea349f57b9b7, 0x2c34a997e8f2, 0xd334ad5f3265, 0xfe34b2be2b8f, 0xb134b7f953bd, 0x6a917aa02843, 0xa1917e6cd214, 0x4c91836bea07, 0xd1919328219a, 0x749196ef6441, 0x8f914e91fdb7, 0xbb9a683793e0, 0x149a633882b9, 0x639a7bd4e529, 0x839a41aa807a, 0xfa3480fa4d2, 0xf0a342d9e3ce, 0xe1abbafc2931, 0x5babd8eb476f, 0x5bb49194ec5f, 0x2b4d0f47c8a, 0xacbb0b7851d2, 0x26c41c31a88a, 0x68c426a11a35, 0x96cd0f5ba70b, 0xf4ccde5453a6, 0x124f78d390cd, 0x14584f54c05b, 0x79585d990e60, 0x5ffb5a87a26f, 0xecfb68e0c64d, 0xb5f4e5f1acd0, 0x84f4fe7c8cb6, 0x490d501b1633, 0x2f0d1f001805, 0xeb043f6a4394, 0x5f1cb7f5b416, 0x101c9f67c4d9, 0xef1638dc8d9f, 0x1d163004a9af, 0x802dfc78d459, 0x7125058db8ab, 0x223fd9848526, 0xfe370d19344e, 0x7dd2c29bf522, 0xbcd90cde5304, 0xb6c9b740cbac, 0x2caf71946d8f, 0xaaa01bba10e0, 0x39971aa78d26, 0xfe67af71c528, 0xd35ef2e6f8ea, 0x3456496079de, 0x89449839ff6f, 0x7c3df7afa8bb, 0x672c28c584d7, 0x42a0e502ec3d, 0x823988568e93, 0x66397529dbef, 0xb041e8029a55, 0x4441e80e202d, 0xf342008a5680, 0xaf421421ab17, 0xf420098f947, 0x9f4214193b62, 0xc642191b5be0, 0xd74ae082785f, 0x534ae070ef09, 0xcb4ae06b9c43, 0xa44adb3e222c, 0x344adb43828a, 0xb44adb381eae, 0xb24205d1d06e}},
-		{tab: Fn15320_jt78164[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x1, 0x2, 0x1, 0x3, 0x4, 0x4, 0x5, 0x5, 0x1, 0x2, 0x1}, sigs: []uint64{0xc117dd8d69ed, 0xfa5b0db9d27f, 0x4d40c2b4a77e, 0x3c17cf48e588, 0xc417cf4c0277, 0x7a49633eaacf}},
-	})
 	gcasmJTInit(Fn15341_jtpc(), []gcasmJTSpec{
 		{tab: Fn15341_jt21152[:], entries: []uint16{0x0, 0x1, 0x0, 0x1, 0x0, 0x1, 0x0, 0x1, 0x0, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x2, 0x3, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x4}, sigs: []uint64{0x8eb04c5209b, 0x4aeafa3bdead, 0x97eaf4fa97d1, 0x94eb04c225a8, 0x98eb04b3b941}},
 	})
@@ -24116,6 +24112,10 @@ func init() {
 		{tab: Fn15354_jt81256[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x8, 0x9, 0x9, 0xa, 0xb, 0xc, 0xd, 0x9, 0x9, 0x9, 0x9, 0xd, 0xe, 0x9, 0xf}, sigs: []uint64{0xe4a6163f845a, 0x4aa633fd0855, 0x1ba62ec10d73, 0x4a629cb4581, 0x70b8110bcf45, 0x4ab81a11503d, 0x5ab7dff30dba, 0xc5c0feeb81ad, 0x68c10432cc07, 0xc59b6b0789ca, 0x57c774f901b2, 0xbbc7605b940e, 0x14c75c85d768, 0x53cfddcb4945, 0xcad8c29f553b, 0xd8b9a243f8}},
 		{tab: Fn15354_jt88520[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x7, 0x8, 0x9, 0xa, 0x9, 0xb, 0xb, 0xb, 0xb, 0xb, 0xb, 0xb, 0xb, 0xc, 0xd, 0xb, 0xb, 0xb, 0xb, 0xb, 0xb, 0xb, 0xe}, sigs: []uint64{0x160e93a9f713, 0x770e8fe2bb38, 0x66083cc87966, 0x85490c7251de, 0x348eeb6d426, 0x9372671c923, 0xba3748085647, 0x35402cd41484, 0xd469cd348390, 0x4657f03fbc77, 0x6672a2aea561, 0x1a046a9aea8b, 0x4560d510c6ae, 0x1460b2035fdc, 0xa6046a97ef98}},
 		{tab: Fn15354_jt145824[:], entries: []uint16{0x0, 0x1, 0x0, 0x2, 0x3, 0x3, 0x4, 0x4, 0x0, 0x1, 0x0, 0x2}, sigs: []uint64{0x1de7793f4728, 0x11e779478749, 0x8de77952e459, 0x8de779447126, 0x95e779447ebe}},
+	})
+	gcasmJTInit(Fn15478_jtpc(), []gcasmJTSpec{
+		{tab: Fn15478_jt7344[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x28, 0x29, 0x2a, 0x2b, 0x2c, 0x2d, 0x2e, 0x2f, 0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x58}, sigs: []uint64{0xccc299670c0d, 0x7c2b1e89bf2, 0xfc2b1eec838, 0x36c2b5c17587, 0xb9c2a7bcea34, 0xb7c2c58c1981, 0xcec2ca736e40, 0xcbdb039fa027, 0x81daf95b7a7d, 0xf7db1716e3d1, 0x91db0ca4ff23, 0xbdadb97bca4, 0x64dad7dcb08d, 0x2d2148d7f9d, 0x44d21eb6e720, 0xf7d223f82dfc, 0x73d22411fe3f, 0x55d22d0f384a, 0xfcd23248163d, 0x97d1e86db757, 0xbad1eda99dd5, 0x48a80a1b041b, 0x6fa80f59273c, 0x1aa814b5110f, 0x8fa822a2c712, 0x32a827db9e39, 0x5da82d17924f, 0x19b0f80e6818, 0x72b0f4535c01, 0x41b10cc15581, 0xd1b12001ac22, 0x6db9d7b8e99a, 0xaeb9d3c61dc6, 0xcfc0745f09a9, 0x39c0434338c7, 0x59c94b257777, 0xd0c93ba92492, 0x2ad23908326a, 0xe4daac091fe2, 0xc6dab677ee6d, 0xd4e3a048ba83, 0x52e3bcab9a7e, 0xea32bf68c5, 0xf2f3082bba83, 0xf7f317b36a78, 0x5f1c14170ce7, 0xcc1c2384bd05, 0x35159f803dc8, 0x415b80b1dae, 0x982d6d63c71b, 0x9e2d89b2fc4d, 0xca24f8f977ac, 0x3e3f48e103ce, 0xef3f30531491, 0x4e3655f61747, 0x7c364cf0a3e7, 0x7f4eb71d0171, 0xd045beee83d3, 0x70d9f5b82a3e, 0xbcd129a8b696, 0xdbe6dfe5e1da, 0x8aefeb63e79c, 0xb4de707484e4, 0xfac6010f2e37, 0x8b6acd4ea28, 0xb831d322c54e, 0x5d886a71b440, 0x227f5eae6972, 0x9376b41342f6, 0xe86729814787, 0x5b5eb13edcd3, 0x464ce3c64d6f, 0x813d75643495, 0x6159a59e812b, 0xc5599215d627, 0xaf62a19204cd, 0x2362a19d5445, 0xf262ba19c0f8, 0x7e627fe9f51f, 0xee62ba282d5f, 0x8e62800f4b3a, 0x3562853fd4a8, 0xc66b99b4f5c7, 0x426b99a36c71, 0xca6b99cbc44b, 0xa36b95e24f44, 0x936b95e852c2, 0x936b95dc1566, 0x9162bf610486}},
+		{tab: Fn15478_jt78164[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x1, 0x2, 0x1, 0x3, 0x4, 0x4, 0x5, 0x5, 0x1, 0x2, 0x1}, sigs: []uint64{0x32ca5cd0ab85, 0x3c000d14e7c7, 0xdee5721e3d96, 0x2dca4eba9010, 0x35ca4ebcd37f, 0x2bee124ba567}},
 	})
 	gcasmJTInit(Fn1653_jtpc(), []gcasmJTSpec{
 		{tab: Fn1653_jt252[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd}, sigs: []uint64{0x9ee934a3118a, 0x394480b891ae, 0x3d4480beb728, 0x22e934a627ad, 0xbde9386d5cbc, 0x48e92a775234, 0x6ae91fdd30dc, 0xb94480b58257, 0x6ae91fdf66b3, 0x21e92543b96f, 0xe24467fd0569, 0x535cdca173e7, 0x96447b8e2dba, 0x414480cd3127}},

@@ -1,5 +1,5 @@
 LINUX_WASM_REPO     ?= goccy/linux-wasm
-LINUX_WASM_VERSION  ?= v0.1.0
+LINUX_WASM_VERSION  ?= v0.2.0
 # linux-wasm attests its release assets from release.yml (the v* tag
 # workflow), never from build.yml.
 LINUX_WASM_WORKFLOW ?= goccy/linux-wasm/.github/workflows/release.yml

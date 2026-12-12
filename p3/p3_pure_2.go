@@ -349605,346 +349605,6 @@ func Fn15304(m *base.Module, l0 int64, l1 int32, l2 int32) int32 {
 	m.StepsLeft = __steps
 	return v419
 }
-func Fn15317(m *base.Module, l0 int64, l1 int64, l2 int64) {
-	__steps := m.StepsLeft
-	_ = __steps
-	mBase := m.M
-	_ = mBase
-	var v16 int64
-	_ = v16
-	var v17 int64
-	_ = v17
-	var v19 int64
-	_ = v19
-	var v24 int64
-	_ = v24
-	var v36 int64
-	_ = v36
-	var v46 int64
-	_ = v46
-	var v48 int64
-	_ = v48
-	var v49 int64
-	_ = v49
-	var v51 int64
-	_ = v51
-	var v56 int64
-	_ = v56
-	var v58 int64
-	_ = v58
-	var v63 int64
-	_ = v63
-	var v71 int64
-	_ = v71
-	var v73 int32
-	_ = v73
-	var v78 int64
-	_ = v78
-	var v81 int64
-	_ = v81
-	var v94 int64
-	_ = v94
-	var v96 int32
-	_ = v96
-	var v101 int64
-	_ = v101
-	var v103 int64
-	_ = v103
-	var v123 int32
-	_ = v123
-	var v141 int64
-	_ = v141
-	var v143 int64
-	_ = v143
-	var v145 int32
-	_ = v145
-	var v152 int64
-	_ = v152
-	var v154 int32
-	_ = v154
-	var v166 int64
-	_ = v166
-	var v172 int64
-	_ = v172
-	var v182 int64
-	_ = v182
-	var v186 int64
-	_ = v186
-	var v224 int64
-	_ = v224
-	var v230 int64
-	_ = v230
-	var v240 int64
-	_ = v240
-	var v244 int64
-	_ = v244
-	var v282 int64
-	_ = v282
-	var v288 int64
-	_ = v288
-	var v298 int64
-	_ = v298
-	var v302 int32
-	_ = v302
-	var v340 int64
-	_ = v340
-	var v354 int64
-	_ = v354
-	var v355 int64
-	_ = v355
-	var v366 int32
-	_ = v366
-	var v369 int64
-	_ = v369
-	var v374 int64
-	_ = v374
-	var v376 int64
-	_ = v376
-	var v388 int32
-	_ = v388
-	var v389 int64
-	_ = v389
-	var v399 int32
-	_ = v399
-	var v409 int64
-	_ = v409
-	var v430 int64
-	_ = v430
-	var v440 int64
-	_ = v440
-	var v444 int64
-	_ = v444
-	var v449 int64
-	_ = v449
-	var v482 int64
-	_ = v482
-	if base.Ui64(l2) <= base.Ui64(l1) {
-	} else {
-		v16 = int64(12)
-		v17 = int64(base.Ui64(l2-int64(1)) >> (uint(v16) % 64))
-		v19 = int64(base.Ui64(l1) >> (uint(v16) % 64))
-		if base.Ui64(v17-v19) <= base.Ui64(int64(255)) {
-			v24 = l0 + int64(559376)
-			v36 = v19
-			for {
-				__steps--
-				if __steps < 0 {
-					__steps = base.StepsOut(m, __steps)
-				}
-				v46 = v36 & int64(16383)
-				v48 = v46 << (uint(int64(4)) % 64)
-				v49 = l0 + int64(1800) + v48
-				v51 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49))))
-				if v36 == v51 {
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49)))) = int64(-1)
-				} else {
-				}
-				v56 = v48 + (l0 + int64(263944))
-				v58 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56))))
-				if v36 == v58&int64(9223372036854775807) {
-					v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56))+8))
-					v71 = l0 + int64(526608) + (int64(base.Ui64(v63)>>(uint(int64(12))%64))+v58)&int64(16383)<<(uint(int64(1))%64)
-					v73 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v71)))))
-					v78 = base.I64_extend_i32_u(v73-int32(1)) & int64(65535)
-					if v78 != v46 {
-						v81 = v78
-						for {
-							__steps--
-							if __steps < 0 {
-								__steps = base.StepsOut(m, __steps)
-							}
-							v94 = v24 + v81<<(uint(int64(1))%64)
-							v96 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v94)))))
-							v101 = base.I64_extend_i32_u(v96-int32(1)) & int64(65535)
-							if v46 != v101 {
-								v81 = v101
-								continue
-							} else {
-								break
-							}
-							break
-						}
-						v103 = v94
-					} else {
-						v103 = v71
-					}
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56)))) = int64(-1)
-					v123 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24+v46<<(uint(int64(1))%64))))))
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v103)))) = uint16(v123)
-				} else {
-				}
-				v141 = l0 + int64(592144) + v36<<(uint(int64(6))%64)&int64(16320)
-				v143 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v141))))
-				if v36 == v143 {
-					v145 = base.I32_wrap_i64(v141)
-					*(*int64)(unsafe.Add(mBase, uint32(v145)+16)) = int64(0)
-					*(*int64)(unsafe.Add(mBase, uint32(v145))) = int64(-1)
-				} else {
-				}
-				v152 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v141))+32))
-				if v36 == v152 {
-					v154 = base.I32_wrap_i64(v141)
-					*(*int64)(unsafe.Add(mBase, uint32(v154)+48)) = int64(0)
-					*(*int64)(unsafe.Add(mBase, uint32(v154)+32)) = int64(-1)
-				} else {
-				}
-				if base.B2i32(v36 == v17) == int32(0) {
-					v36 = v36 + int64(1)
-					continue
-				} else {
-					break
-				}
-				break
-			}
-		} else {
-			v166 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1503])))
-			if base.Ui64(int64(257)) <= base.Ui64(v166) {
-				v172 = int64(-262144)
-				for {
-					__steps--
-					if __steps < 0 {
-						__steps = base.StepsOut(m, __steps)
-					}
-					v182 = l0 + v172
-					v186 = int64(-1)
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263944))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263960))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263976))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263992))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264008))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264024))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264040))))) = v186
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264056))))) = v186
-					v224 = v172 + int64(128)
-					if v224 != int64(0) {
-						v172 = v224
-						continue
-					} else {
-						break
-					}
-					break
-				}
-				v230 = int64(-262144)
-				for {
-					__steps--
-					if __steps < 0 {
-						__steps = base.StepsOut(m, __steps)
-					}
-					v240 = l0 + v230
-					v244 = int64(-1)
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526088))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526104))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526120))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526136))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526152))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526168))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526184))))) = v244
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526200))))) = v244
-					v282 = v230 + int64(128)
-					if v282 != int64(0) {
-						v230 = v282
-						continue
-					} else {
-						break
-					}
-					break
-				}
-				v288 = int64(-32768)
-				for {
-					__steps--
-					if __steps < 0 {
-						__steps = base.StepsOut(m, __steps)
-					}
-					v298 = l0 + v288
-					v302 = int32(0)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559376))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559378))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559380))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559382))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559384))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559386))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559388))))) = uint16(v302)
-					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559390))))) = uint16(v302)
-					v340 = v288 + int64(16)
-					if v340 != int64(0) {
-						v288 = v340
-						continue
-					} else {
-						break
-					}
-					break
-				}
-			} else {
-				if v166 == int64(0) {
-				} else {
-					v354 = l0 + int64(526096)
-					v355 = v166
-					for {
-						__steps--
-						if __steps < 0 {
-							__steps = base.StepsOut(m, __steps)
-						}
-						v366 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v354)))))
-						v369 = base.I64_extend_i32_u(v366 & int32(32767))
-						if v366 < int32(0) {
-							v374 = l0 + int64(263944) + v369<<(uint(int64(4))%64)
-							v376 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374))))
-							if v376 != int64(-1) {
-								v388 = base.I32_wrap_i64(v374)
-								v389 = *(*int64)(unsafe.Add(mBase, uint32(v388)+8))
-								v399 = int32(0)
-								*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(526608)+(int64(base.Ui64(v389)>>(uint(int64(12))%64))+v376)&int64(16383)<<(uint(int64(1))%64))))) = uint16(v399)
-								*(*int64)(unsafe.Add(mBase, uint32(v388))) = int64(-1)
-							} else {
-								*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374)))) = int64(-1)
-							}
-						} else {
-							*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1800)+v369<<(uint(int64(4))%64))))) = int64(-1)
-						}
-						v409 = v355 - int64(1)
-						if v409 != int64(0) {
-							v354 = v354 + int64(2)
-							v355 = v409
-							continue
-						} else {
-							break
-						}
-						break
-					}
-				}
-			}
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1503]))) = int64(0)
-			v430 = int64(-16384)
-			for {
-				__steps--
-				if __steps < 0 {
-					__steps = base.StepsOut(m, __steps)
-				}
-				v440 = l0 + v430
-				v444 = int64(-1)
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608528))))) = v444
-				v449 = int64(0)
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608544))))) = v449
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608560))))) = v444
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608576))))) = v449
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608592))))) = v444
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608608))))) = v449
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608624))))) = v444
-				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608640))))) = v449
-				v482 = v430 + int64(128)
-				if v482 != v449 {
-					v430 = v482
-					continue
-				} else {
-					break
-				}
-				break
-			}
-		}
-	}
-	m.StepsLeft = __steps
-	return
-}
 func Fn15323(m *base.Module, l0 int64, l1 int64) {
 	__steps := m.StepsLeft
 	_ = __steps
@@ -381754,4 +381414,344 @@ func Fn15476(m *base.Module, l0 int64, l1 int64) {
 		*(*int32)(unsafe.Add(mBase, uint32(v234)+4)) = v250
 		return
 	}
+}
+func Fn15481(m *base.Module, l0 int64, l1 int64, l2 int64) {
+	__steps := m.StepsLeft
+	_ = __steps
+	mBase := m.M
+	_ = mBase
+	var v16 int64
+	_ = v16
+	var v17 int64
+	_ = v17
+	var v19 int64
+	_ = v19
+	var v24 int64
+	_ = v24
+	var v36 int64
+	_ = v36
+	var v46 int64
+	_ = v46
+	var v48 int64
+	_ = v48
+	var v49 int64
+	_ = v49
+	var v51 int64
+	_ = v51
+	var v56 int64
+	_ = v56
+	var v58 int64
+	_ = v58
+	var v63 int64
+	_ = v63
+	var v71 int64
+	_ = v71
+	var v73 int32
+	_ = v73
+	var v78 int64
+	_ = v78
+	var v81 int64
+	_ = v81
+	var v94 int64
+	_ = v94
+	var v96 int32
+	_ = v96
+	var v101 int64
+	_ = v101
+	var v103 int64
+	_ = v103
+	var v123 int32
+	_ = v123
+	var v141 int64
+	_ = v141
+	var v143 int64
+	_ = v143
+	var v145 int32
+	_ = v145
+	var v152 int64
+	_ = v152
+	var v154 int32
+	_ = v154
+	var v166 int64
+	_ = v166
+	var v172 int64
+	_ = v172
+	var v182 int64
+	_ = v182
+	var v186 int64
+	_ = v186
+	var v224 int64
+	_ = v224
+	var v230 int64
+	_ = v230
+	var v240 int64
+	_ = v240
+	var v244 int64
+	_ = v244
+	var v282 int64
+	_ = v282
+	var v288 int64
+	_ = v288
+	var v298 int64
+	_ = v298
+	var v302 int32
+	_ = v302
+	var v340 int64
+	_ = v340
+	var v354 int64
+	_ = v354
+	var v355 int64
+	_ = v355
+	var v366 int32
+	_ = v366
+	var v369 int64
+	_ = v369
+	var v374 int64
+	_ = v374
+	var v376 int64
+	_ = v376
+	var v388 int32
+	_ = v388
+	var v389 int64
+	_ = v389
+	var v399 int32
+	_ = v399
+	var v409 int64
+	_ = v409
+	var v430 int64
+	_ = v430
+	var v440 int64
+	_ = v440
+	var v444 int64
+	_ = v444
+	var v449 int64
+	_ = v449
+	var v482 int64
+	_ = v482
+	if base.Ui64(l2) <= base.Ui64(l1) {
+	} else {
+		v16 = int64(12)
+		v17 = int64(base.Ui64(l2-int64(1)) >> (uint(v16) % 64))
+		v19 = int64(base.Ui64(l1) >> (uint(v16) % 64))
+		if base.Ui64(v17-v19) <= base.Ui64(int64(255)) {
+			v24 = l0 + int64(559376)
+			v36 = v19
+			for {
+				__steps--
+				if __steps < 0 {
+					__steps = base.StepsOut(m, __steps)
+				}
+				v46 = v36 & int64(16383)
+				v48 = v46 << (uint(int64(4)) % 64)
+				v49 = l0 + int64(1800) + v48
+				v51 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49))))
+				if v36 == v51 {
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49)))) = int64(-1)
+				} else {
+				}
+				v56 = v48 + (l0 + int64(263944))
+				v58 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56))))
+				if v36 == v58&int64(9223372036854775807) {
+					v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56))+8))
+					v71 = l0 + int64(526608) + (int64(base.Ui64(v63)>>(uint(int64(12))%64))+v58)&int64(16383)<<(uint(int64(1))%64)
+					v73 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v71)))))
+					v78 = base.I64_extend_i32_u(v73-int32(1)) & int64(65535)
+					if v78 != v46 {
+						v81 = v78
+						for {
+							__steps--
+							if __steps < 0 {
+								__steps = base.StepsOut(m, __steps)
+							}
+							v94 = v24 + v81<<(uint(int64(1))%64)
+							v96 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v94)))))
+							v101 = base.I64_extend_i32_u(v96-int32(1)) & int64(65535)
+							if v46 != v101 {
+								v81 = v101
+								continue
+							} else {
+								break
+							}
+							break
+						}
+						v103 = v94
+					} else {
+						v103 = v71
+					}
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v56)))) = int64(-1)
+					v123 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24+v46<<(uint(int64(1))%64))))))
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v103)))) = uint16(v123)
+				} else {
+				}
+				v141 = l0 + int64(592144) + v36<<(uint(int64(6))%64)&int64(16320)
+				v143 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v141))))
+				if v36 == v143 {
+					v145 = base.I32_wrap_i64(v141)
+					*(*int64)(unsafe.Add(mBase, uint32(v145)+16)) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint32(v145))) = int64(-1)
+				} else {
+				}
+				v152 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v141))+32))
+				if v36 == v152 {
+					v154 = base.I32_wrap_i64(v141)
+					*(*int64)(unsafe.Add(mBase, uint32(v154)+48)) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint32(v154)+32)) = int64(-1)
+				} else {
+				}
+				if base.B2i32(v36 == v17) == int32(0) {
+					v36 = v36 + int64(1)
+					continue
+				} else {
+					break
+				}
+				break
+			}
+		} else {
+			v166 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1503])))
+			if base.Ui64(int64(257)) <= base.Ui64(v166) {
+				v172 = int64(-262144)
+				for {
+					__steps--
+					if __steps < 0 {
+						__steps = base.StepsOut(m, __steps)
+					}
+					v182 = l0 + v172
+					v186 = int64(-1)
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263944))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263960))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263976))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(263992))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264008))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264024))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264040))))) = v186
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v182+int64(264056))))) = v186
+					v224 = v172 + int64(128)
+					if v224 != int64(0) {
+						v172 = v224
+						continue
+					} else {
+						break
+					}
+					break
+				}
+				v230 = int64(-262144)
+				for {
+					__steps--
+					if __steps < 0 {
+						__steps = base.StepsOut(m, __steps)
+					}
+					v240 = l0 + v230
+					v244 = int64(-1)
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526088))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526104))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526120))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526136))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526152))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526168))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526184))))) = v244
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v240+int64(526200))))) = v244
+					v282 = v230 + int64(128)
+					if v282 != int64(0) {
+						v230 = v282
+						continue
+					} else {
+						break
+					}
+					break
+				}
+				v288 = int64(-32768)
+				for {
+					__steps--
+					if __steps < 0 {
+						__steps = base.StepsOut(m, __steps)
+					}
+					v298 = l0 + v288
+					v302 = int32(0)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559376))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559378))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559380))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559382))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559384))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559386))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559388))))) = uint16(v302)
+					*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298+int64(559390))))) = uint16(v302)
+					v340 = v288 + int64(16)
+					if v340 != int64(0) {
+						v288 = v340
+						continue
+					} else {
+						break
+					}
+					break
+				}
+			} else {
+				if v166 == int64(0) {
+				} else {
+					v354 = l0 + int64(526096)
+					v355 = v166
+					for {
+						__steps--
+						if __steps < 0 {
+							__steps = base.StepsOut(m, __steps)
+						}
+						v366 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v354)))))
+						v369 = base.I64_extend_i32_u(v366 & int32(32767))
+						if v366 < int32(0) {
+							v374 = l0 + int64(263944) + v369<<(uint(int64(4))%64)
+							v376 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374))))
+							if v376 != int64(-1) {
+								v388 = base.I32_wrap_i64(v374)
+								v389 = *(*int64)(unsafe.Add(mBase, uint32(v388)+8))
+								v399 = int32(0)
+								*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(526608)+(int64(base.Ui64(v389)>>(uint(int64(12))%64))+v376)&int64(16383)<<(uint(int64(1))%64))))) = uint16(v399)
+								*(*int64)(unsafe.Add(mBase, uint32(v388))) = int64(-1)
+							} else {
+								*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374)))) = int64(-1)
+							}
+						} else {
+							*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1800)+v369<<(uint(int64(4))%64))))) = int64(-1)
+						}
+						v409 = v355 - int64(1)
+						if v409 != int64(0) {
+							v354 = v354 + int64(2)
+							v355 = v409
+							continue
+						} else {
+							break
+						}
+						break
+					}
+				}
+			}
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1503]))) = int64(0)
+			v430 = int64(-16384)
+			for {
+				__steps--
+				if __steps < 0 {
+					__steps = base.StepsOut(m, __steps)
+				}
+				v440 = l0 + v430
+				v444 = int64(-1)
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608528))))) = v444
+				v449 = int64(0)
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608544))))) = v449
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608560))))) = v444
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608576))))) = v449
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608592))))) = v444
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608608))))) = v449
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608624))))) = v444
+				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440+int64(608640))))) = v449
+				v482 = v430 + int64(128)
+				if v482 != v449 {
+					v430 = v482
+					continue
+				} else {
+					break
+				}
+				break
+			}
+		}
+	}
+	m.StepsLeft = __steps
+	return
 }
