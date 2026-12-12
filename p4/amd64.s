@@ -898,7 +898,7 @@ pc1212:
 	MOVBLZX	(R8)(R10*1), R10
 	CMPQ	R10, $11
 	JLS	pc1344
-	MOVQ	·_consts+8272(SB), R10
+	MOVQ	·_consts+8256(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1328
@@ -935,7 +935,7 @@ pc1360:
 	LEAL	-2(R10), R11
 	CMPL	R11, $8
 	JHI	pc1472
-	MOVQ	·_consts+8272(SB), R10
+	MOVQ	·_consts+8256(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1460
@@ -1212,12 +1212,12 @@ TEXT ·Fn10025(SB), $0-28
 	LEAQ	504(CX), DX
 	MOVL	DX, DX
 	MOVL	$3264, (AX)(DX*1)
-	MOVQ	·_consts+8280(SB), DX
+	MOVQ	·_consts+8264(SB), DX
 	MOVL	(DX)(AX*1), DX
 	LEAQ	212(CX), SI
 	MOVL	SI, SI
 	MOVL	DX, (AX)(SI*1)
-	MOVQ	·_consts+8288(SB), DX
+	MOVQ	·_consts+8272(SB), DX
 	MOVL	(DX)(AX*1), DX
 	LEAQ	18(CX), SI
 	MOVL	SI, SI
@@ -1328,7 +1328,7 @@ pc460:
 	LEAQ	204(CX), DX
 	MOVL	DX, DX
 	MOVL	$0, (AX)(DX*1)
-	MOVQ	·_consts+8296(SB), DX
+	MOVQ	·_consts+8280(SB), DX
 	MOVL	(DX)(AX*1), DX
 	LEAQ	448(CX), BX
 	MOVL	BX, BX
@@ -2734,7 +2734,7 @@ pc95:
 	NOP
 	BTL	$2, SI
 	JCC	pc295
-	MOVQ	·_consts+8304(SB), R10
+	MOVQ	·_consts+8288(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc273
@@ -3371,7 +3371,7 @@ pc1102:
 	MOVQ	192(SP), CX
 	JMP	pc3257
 pc1139:
-	MOVQ	·_consts+8312(SB), R8
+	MOVQ	·_consts+8296(SB), R8
 	MOVBLZX	(R12)(R8*1), R9
 	NOP
 	TESTL	R9, R9
@@ -4264,7 +4264,7 @@ pc1098:
 	INCL	(R12)(R11*1)
 	JMP	pc1426
 pc1166:
-	MOVQ	·_consts+8328(SB), R11
+	MOVQ	·_consts+8312(SB), R11
 	MOVBLZX	(R12)(R11*1), BX
 	NOP
 	TESTL	BX, BX
@@ -4295,7 +4295,7 @@ pc1166:
 	MOVL	100(SP), R15
 	JMP	pc1426
 pc1302:
-	MOVQ	·_consts+8320(SB), R11
+	MOVQ	·_consts+8304(SB), R11
 	MOVBLZX	(R12)(R11*1), BX
 	TESTL	BX, BX
 	JNE	pc1426
@@ -5768,7 +5768,7 @@ pc368:
 	MOVL	$60, BX
 	JMP	pc1246
 pc479:
-	MOVQ	·_consts+8336(SB), R10
+	MOVQ	·_consts+8320(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc500
@@ -6671,7 +6671,7 @@ pc147:
 	JNE	pc459
 	CMPL	432(R8), $1
 	JEQ	pc367
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -6736,7 +6736,7 @@ pc367:
 	TESTQ	BX, BX
 	JMP	pc2753
 pc459:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -6802,7 +6802,7 @@ pc624:
 	MOVL	(R8)(SI*1), DI
 	CMPL	DI, $1
 	JEQ	pc885
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -6870,7 +6870,7 @@ pc885:
 	TESTQ	BX, BX
 	JMP	pc2753
 pc983:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -6933,7 +6933,7 @@ pc1157:
 	NOP
 	CMPL	DI, $1
 	JEQ	pc1396
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -7001,7 +7001,7 @@ pc1396:
 	TESTQ	BX, BX
 	JMP	pc2753
 pc1494:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -7061,7 +7061,7 @@ pc1669:
 	MOVL	(R8)(SI*1), DI
 	CMPL	DI, $1
 	JEQ	pc1898
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -7129,7 +7129,7 @@ pc1898:
 	TESTQ	BX, BX
 	JMP	pc2753
 pc1996:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -7201,7 +7201,7 @@ pc2167:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc2461
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -7273,7 +7273,7 @@ pc2461:
 	TESTQ	BX, BX
 	JMP	pc2753
 pc2568:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -8891,7 +8891,7 @@ pc1158:
 	MOVQ	160(SP), SI
 	JMP	pc1278
 pc1176:
-	MOVQ	·_consts+8352(SB), R10
+	MOVQ	·_consts+8336(SB), R10
 	MOVBLZX	(R10)(R8*1), R12
 	TESTL	R12, R12
 	JEQ	pc1200
@@ -9055,7 +9055,7 @@ pc1605:
 pc1812:
 	MOVQ	216(SP), R10
 pc1820:
-	MOVQ	·_consts+8360(SB), R11
+	MOVQ	·_consts+8344(SB), R11
 	MOVBLZX	(R8)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc1953
@@ -9848,7 +9848,7 @@ pc120:
 	MOVQ	64(AX), R9
 	LEAQ	-80(R9), R11
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+8368(SB), R12
+	MOVQ	·_consts+8352(SB), R12
 	ADDQ	R10, R12
 	LEAQ	24(CX), R13
 	MOVL	R13, R13
@@ -10173,7 +10173,7 @@ pc1520:
 	INCL	(R10)(R15*1)
 	JMP	pc1884
 pc1574:
-	MOVQ	·_consts+8328(SB), R15
+	MOVQ	·_consts+8312(SB), R15
 	MOVBLZX	(R10)(R15*1), CX
 	TESTL	CX, CX
 	JNE	pc1884
@@ -10206,7 +10206,7 @@ pc1574:
 	NOP
 	JMP	pc1884
 pc1733:
-	MOVQ	·_consts+8320(SB), R15
+	MOVQ	·_consts+8304(SB), R15
 	MOVBLZX	(R10)(R15*1), CX
 	TESTL	CX, CX
 	JNE	pc1884
@@ -10453,7 +10453,7 @@ pc2725:
 	MOVQ	$-90, SI
 	JMP	pc393
 pc2742:
-	MOVQ	·_consts+8376(SB), R8
+	MOVQ	·_consts+8360(SB), R8
 	MOVBLZX	(R10)(R8*1), R9
 	TESTL	R9, R9
 	JEQ	pc2796
@@ -10733,7 +10733,7 @@ pc3861:
 	INCL	(R10)(R12*1)
 	JMP	pc4220
 pc3912:
-	MOVQ	·_consts+8328(SB), R12
+	MOVQ	·_consts+8312(SB), R12
 	MOVBLZX	(R10)(R12*1), CX
 	TESTL	CX, CX
 	JNE	pc4220
@@ -10766,7 +10766,7 @@ pc3912:
 	NOP
 	JMP	pc4220
 pc4069:
-	MOVQ	·_consts+8320(SB), R12
+	MOVQ	·_consts+8304(SB), R12
 	MOVBLZX	(R10)(R12*1), CX
 	TESTL	CX, CX
 	JNE	pc4220
@@ -12097,9 +12097,9 @@ pc65:
 	MOVL	R11, 128(SP)
 	MOVQ	R9, (DX)(R11*1)
 	MOVQ	72(AX), R12
-	MOVQ	·_consts+7776(SB), R13
+	MOVQ	·_consts+7760(SB), R13
 	MOVQ	R12, (DX)(R13*1)
-	MOVQ	·_consts+4728(SB), R12
+	MOVQ	·_consts+4712(SB), R12
 	MOVQ	(R12)(DX*1), R13
 	MOVQ	R13, 424(SP)
 	MOVQ	$0, (DX)(R12*1)
@@ -12307,7 +12307,7 @@ pc888:
 	MOVQ	R13, BX
 	MOVQ	424(SP), R13
 pc1086:
-	MOVQ	·_consts+8384(SB), R15
+	MOVQ	·_consts+8368(SB), R15
 	MOVQ	(DX)(R15*1), R15
 	MOVQ	R15, 472(SP)
 	MOVQ	$0, 11362560(DX)
@@ -12636,7 +12636,7 @@ pc2606:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn1292(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	MOVQ	·_consts+8392(SB), DX
+	MOVQ	·_consts+8376(SB), DX
 	MOVQ	(CX)(DX*1), BX
 	MOVQ	240(AX), SI
 	MOVQ	$0, (CX)(DX*1)
@@ -12651,7 +12651,7 @@ pc2674:
 	CMPQ	DX, DI
 	JNE	pc2748
 pc2695:
-	ADDQ	·_consts+7776(SB), CX
+	ADDQ	·_consts+7760(SB), CX
 	MOVQ	$0, (CX)
 	MOVQ	512(SP), CX
 	MOVQ	CX, 64(AX)
@@ -12811,7 +12811,7 @@ pc3293:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
 	MOVQ	CX, 552(SP)
-	MOVQ	·_consts+8392(SB), DX
+	MOVQ	·_consts+8376(SB), DX
 	MOVQ	240(AX), SI
 	MOVQ	176(SP), DI
 	ADDQ	$16, DI
@@ -12837,7 +12837,7 @@ pc3382:
 pc3430:
 	MOVL	DI, SI
 	MOVQ	DX, (CX)(SI*1)
-	MOVQ	·_consts+8392(SB), SI
+	MOVQ	·_consts+8376(SB), SI
 	MOVQ	(CX)(SI*1), R8
 	CMPQ	DX, R8
 	MOVQ	R8, DX
@@ -12910,7 +12910,7 @@ pc3671:
 	JNE	pc3597
 	JMP	pc3797
 pc3707:
-	MOVQ	·_consts+5136(SB), R9
+	MOVQ	·_consts+5120(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc3797
@@ -12972,7 +12972,7 @@ pc3933:
 	MOVL	BX, DI
 	MOVQ	(CX)(DI*1), DI
 	MOVQ	DI, 192(SP)
-	MOVQ	·_consts+8400(SB), DI
+	MOVQ	·_consts+8384(SB), DI
 	MOVQ	(CX)(DI*1), BX
 	DECQ	SI
 	MOVQ	SI, 240(AX)
@@ -13142,7 +13142,7 @@ pc4618:
 	MOVL	R11, 112(SP)
 	CMPQ	SI, R13
 	JEQ	pc4764
-	MOVQ	·_consts+7232(SB), SI
+	MOVQ	·_consts+7216(SB), SI
 	MOVBLZX	(DX)(SI*1), R9
 	TESTL	R9, R9
 	JNE	pc4764
@@ -14098,7 +14098,7 @@ pc1960:
 	CMPL	R12, $1
 	JNE	pc2080
 	MOVQ	SI, 336(SP)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	LEAQ	64(BX), R11
 	MOVQ	R11, 200(SP)
 	MOVQ	(SI)(R9*1), R9
@@ -14569,7 +14569,7 @@ pc3836:
 	CMPL	R12, $1
 	JNE	pc3952
 	MOVQ	SI, 336(SP)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	LEAQ	64(BX), R11
 	MOVQ	R11, 200(SP)
 	MOVQ	(SI)(R9*1), R9
@@ -14664,7 +14664,7 @@ pc4192:
 pc4251:
 	MOVL	R11, R8
 	MOVQ	R9, (SI)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(SI)(R8*1), R12
 	CMPQ	R9, R12
 	MOVQ	R12, R13
@@ -14674,7 +14674,7 @@ pc4251:
 	NOP
 	TESTQ	R9, R9
 	JNE	pc4650
-	MOVQ	·_consts+4736(SB), R8
+	MOVQ	·_consts+4720(SB), R8
 	MOVQ	64(DX), R9
 	LEAQ	-16(R9), R11
 	MOVQ	(SI)(R8*1), CX
@@ -14799,7 +14799,7 @@ pc4682:
 pc4746:
 	MOVL	R11, R8
 	MOVQ	R9, (SI)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(SI)(R8*1), R12
 	CMPQ	R9, R12
 	MOVQ	R12, R13
@@ -14808,7 +14808,7 @@ pc4746:
 	JNE	pc4676
 	TESTQ	R9, R9
 	JNE	pc5138
-	MOVQ	·_consts+4736(SB), R8
+	MOVQ	·_consts+4720(SB), R8
 	MOVQ	64(DX), R9
 	LEAQ	-16(R9), R11
 	MOVQ	(SI)(R8*1), CX
@@ -15209,7 +15209,7 @@ pc1219:
 	CMPL	R10, $1
 	JNE	pc1326
 	MOVQ	SI, 304(SP)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	LEAQ	64(BX), R9
 	MOVQ	R9, 216(SP)
 	MOVQ	(SI)(R8*1), R8
@@ -15272,7 +15272,7 @@ pc1382:
 	CMPL	R10, $1
 	JNE	pc1589
 	MOVQ	DX, 304(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(BX), R9
 	MOVQ	R9, 216(SP)
 	MOVQ	(SI)(DX*1), SI
@@ -15353,7 +15353,7 @@ pc1701:
 	CMPL	R10, $1
 	JNE	pc1931
 	MOVQ	DX, 304(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(BX), R9
 	MOVQ	R9, 216(SP)
 	MOVQ	(SI)(DX*1), SI
@@ -15438,7 +15438,7 @@ pc2057:
 	CMPL	R10, $1
 	JNE	pc2282
 	MOVQ	DX, 304(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(BX), R9
 	MOVQ	R9, 216(SP)
 	MOVQ	(SI)(DX*1), SI
@@ -15561,7 +15561,7 @@ pc2557:
 	CMPL	R10, $1
 	JNE	pc2741
 	MOVQ	DX, 304(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(BX), R9
 	MOVQ	R9, 216(SP)
 	MOVQ	(SI)(DX*1), SI
@@ -15610,7 +15610,7 @@ pc2826:
 pc2888:
 	MOVL	R9, R8
 	MOVQ	SI, (DX)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(R8)(DX*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -15619,7 +15619,7 @@ pc2888:
 	JNE	pc2820
 	TESTQ	SI, SI
 	JNE	pc3276
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	64(AX), R8
 	LEAQ	-16(R8), R9
 	MOVQ	(SI)(DX*1), CX
@@ -15743,7 +15743,7 @@ pc3324:
 pc3381:
 	MOVL	R9, R8
 	MOVQ	SI, (DX)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(R8)(DX*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -15753,7 +15753,7 @@ pc3381:
 	NOP
 	TESTQ	SI, SI
 	JNE	pc3787
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	64(AX), R8
 	LEAQ	-16(R8), R9
 	MOVQ	(SI)(DX*1), CX
@@ -15873,7 +15873,7 @@ pc3823:
 pc3880:
 	MOVL	R9, R8
 	MOVQ	SI, (DX)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(R8)(DX*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -15882,7 +15882,7 @@ pc3880:
 	JNE	pc3817
 	TESTQ	SI, SI
 	JNE	pc4268
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	64(AX), R8
 	LEAQ	-16(R8), R9
 	MOVQ	(SI)(DX*1), CX
@@ -16002,7 +16002,7 @@ pc4299:
 pc4360:
 	MOVL	R9, R8
 	MOVQ	SI, (DX)(R8*1)
-	MOVQ	·_consts+4728(SB), R8
+	MOVQ	·_consts+4712(SB), R8
 	MOVQ	(R8)(DX*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -16011,7 +16011,7 @@ pc4360:
 	JNE	pc4293
 	TESTQ	SI, SI
 	JNE	pc4748
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	64(AX), R8
 	LEAQ	-16(R8), R9
 	MOVQ	(SI)(DX*1), CX
@@ -16130,7 +16130,7 @@ pc4779:
 pc4840:
 	MOVL	R9, R10
 	MOVQ	R8, (SI)(R10*1)
-	MOVQ	·_consts+4728(SB), R10
+	MOVQ	·_consts+4712(SB), R10
 	MOVQ	(SI)(R10*1), R11
 	CMPQ	R8, R11
 	MOVQ	R11, R12
@@ -16139,7 +16139,7 @@ pc4840:
 	JNE	pc4773
 	TESTQ	R8, R8
 	JNE	pc5232
-	MOVQ	·_consts+4736(SB), R8
+	MOVQ	·_consts+4720(SB), R8
 	MOVQ	64(DX), R9
 	LEAQ	-16(R9), R10
 	MOVQ	(SI)(R8*1), CX
@@ -18201,7 +18201,7 @@ pc81:
 	MOVQ	R9, 64(AX)
 	CMPQ	11367488(R8), $7
 	JHI	pc234
-	MOVQ	·_consts+8408(SB), R10
+	MOVQ	·_consts+8392(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc234
@@ -18293,7 +18293,7 @@ pc425:
 	JNE	pc639
 	CMPQ	11367488(DX), $7
 	JHI	pc639
-	MOVQ	·_consts+7832(SB), R11
+	MOVQ	·_consts+7816(SB), R11
 	MOVBLZX	(DX)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc639
@@ -18577,7 +18577,7 @@ pc1559:
 	MOVQ	(R8)(R12*1), R12
 	CMPQ	11367488(R8), $7
 	JHI	pc1752
-	MOVQ	·_consts+7824(SB), R13
+	MOVQ	·_consts+7808(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc1752
@@ -18722,7 +18722,7 @@ pc154:
 	CMPQ	11367488(R9), $7
 	NOP
 	JHI	pc443
-	MOVQ	·_consts+7832(SB), R12
+	MOVQ	·_consts+7816(SB), R12
 	MOVBLZX	(R12)(R9*1), R15
 	TESTL	R15, R15
 	JNE	pc443
@@ -19655,7 +19655,7 @@ pc363:
 	MOVQ	m+0(FP), AX
 pc460:
 	MOVL	R10, R12
-	MOVQ	·_consts+8432(SB), R13
+	MOVQ	·_consts+8416(SB), R13
 	MOVL	(SI)(R13*1), R13
 	MOVQ	(SI)(R12*1), R12
 	NOP
@@ -19787,7 +19787,7 @@ pc861:
 	MOVQ	m+0(FP), AX
 pc950:
 	MOVL	R10, R13
-	MOVQ	·_consts+8416(SB), R15
+	MOVQ	·_consts+8400(SB), R15
 	MOVL	(SI)(R15*1), R15
 	MOVQ	(SI)(R13*1), CX
 	TESTL	R15, R15
@@ -19795,7 +19795,7 @@ pc950:
 	MOVQ	CX, R15
 	JMP	pc1156
 pc981:
-	MOVQ	·_consts+8424(SB), R15
+	MOVQ	·_consts+8408(SB), R15
 	MOVL	(SI)(R15*1), R15
 	TESTL	R15, R15
 	JNE	pc1005
@@ -20183,7 +20183,7 @@ pc1285:
 	MOVL	l3+32(FP), R11
 pc1414:
 	MOVQ	CX, 224(SP)
-	MOVQ	·_consts+8440(SB), DX
+	MOVQ	·_consts+8424(SB), DX
 	MOVQ	(DX)(R8*1), DX
 	MOVL	DX, SI
 	MOVQ	(SI)(R8*1), R13
@@ -21004,7 +21004,7 @@ pc2198:
 	MOVBLZX	(R13)(DX*1), DX
 	BTL	$5, DX
 	JCC	pc2350
-	MOVQ	·_consts+8448(SB), DX
+	MOVQ	·_consts+8432(SB), DX
 	MOVBLZX	(R13)(DX*1), R12
 	NOP
 	TESTL	R12, R12
@@ -22391,7 +22391,7 @@ pc273:
 	XORL	CX, CX
 	JMP	pc3374
 pc339:
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(SI)(R10*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -23201,7 +23201,7 @@ pc126:
 	MOVQ	R10, 64(AX)
 	CMPQ	11367488(R8), $7
 	JHI	pc310
-	MOVQ	·_consts+8456(SB), R11
+	MOVQ	·_consts+8440(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc310
@@ -23251,7 +23251,7 @@ pc310:
 	MOVQ	R15, (R8)(R13*1)
 	CMPQ	11367488(R8), $7
 	JHI	pc542
-	MOVQ	·_consts+8464(SB), R13
+	MOVQ	·_consts+8448(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc542
@@ -23314,7 +23314,7 @@ pc642:
 	MOVQ	(R8)(R12*1), BX
 	CMPQ	11367488(R8), $7
 	JHI	pc787
-	MOVQ	·_consts+7824(SB), R12
+	MOVQ	·_consts+7808(SB), R12
 	MOVBLZX	(R8)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc787
@@ -23431,7 +23431,7 @@ pc949:
 	MOVQ	144(SP), AX
 	JMP	pc1260
 pc1115:
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1139
@@ -23669,7 +23669,7 @@ pc136:
 	JNE	pc412
 	CMPQ	11367488(R12), $7
 	JHI	pc412
-	MOVQ	·_consts+7832(SB), R10
+	MOVQ	·_consts+7816(SB), R10
 	MOVBLZX	(R10)(R12*1), SI
 	TESTL	SI, SI
 	JNE	pc405
@@ -23806,7 +23806,7 @@ pc701:
 	MOVQ	(R12)(R8*1), R8
 	CMPQ	11367488(R12), $7
 	JHI	pc908
-	MOVQ	·_consts+7824(SB), R10
+	MOVQ	·_consts+7808(SB), R10
 	MOVBLZX	(R12)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc908
@@ -23881,7 +23881,7 @@ pc1034:
 	MOVQ	(R12)(R8*1), R8
 	CMPQ	11367488(R12), $7
 	JHI	pc1215
-	MOVQ	·_consts+7824(SB), R10
+	MOVQ	·_consts+7808(SB), R10
 	MOVBLZX	(R12)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1215
@@ -23975,7 +23975,7 @@ pc1375:
 	MOVQ	(R12)(R8*1), BX
 	CMPQ	11367488(R12), $7
 	JHI	pc1576
-	MOVQ	·_consts+7824(SB), R8
+	MOVQ	·_consts+7808(SB), R8
 	MOVBLZX	(R12)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1576
@@ -24085,7 +24085,7 @@ pc111:
 	CMPQ	11367488(R8), $7
 	NOP
 	JHI	pc335
-	MOVQ	·_consts+7832(SB), R10
+	MOVQ	·_consts+7816(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc335
@@ -24158,7 +24158,7 @@ pc456:
 	CMPQ	11367488(R8), $7
 	NOP
 	JHI	pc657
-	MOVQ	·_consts+7824(SB), R13
+	MOVQ	·_consts+7808(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc657
@@ -24306,7 +24306,7 @@ pc823:
 	TESTL	AX, AX
 	JNE	pc1230
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1230
@@ -24459,7 +24459,7 @@ pc1579:
 	TESTL	AX, AX
 	JNE	pc1825
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1825
@@ -24558,7 +24558,7 @@ pc1973:
 	TESTL	AX, AX
 	JNE	pc2210
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2210
@@ -24706,7 +24706,7 @@ pc2547:
 	TESTL	AX, AX
 	JNE	pc2789
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2789
@@ -24799,7 +24799,7 @@ pc2990:
 	MOVQ	(R8)(R11*1), R12
 	CMPQ	11367488(R8), $7
 	JHI	pc3185
-	MOVQ	·_consts+7824(SB), R13
+	MOVQ	·_consts+7808(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc3185
@@ -24947,7 +24947,7 @@ pc3351:
 	TESTL	AX, AX
 	JNE	pc3758
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc3758
@@ -25100,7 +25100,7 @@ pc4107:
 	TESTL	AX, AX
 	JNE	pc4353
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc4353
@@ -25199,7 +25199,7 @@ pc4501:
 	TESTL	AX, AX
 	JNE	pc4738
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc4738
@@ -25347,7 +25347,7 @@ pc5075:
 	TESTL	AX, AX
 	JNE	pc5317
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc5317
@@ -25513,7 +25513,7 @@ pc88:
 	MOVQ	R10, 280(SP)
 	CMPQ	11367488(R8), $7
 	JHI	pc272
-	MOVQ	·_consts+8472(SB), R11
+	MOVQ	·_consts+8456(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc272
@@ -25863,7 +25863,7 @@ pc1574:
 	MOVQ	R8, 192(SP)
 	JMP	pc1918
 pc1640:
-	MOVQ	·_consts+6720(SB), R9
+	MOVQ	·_consts+6704(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1666
@@ -26451,7 +26451,7 @@ pc249:
 pc453:
 	CMPQ	11367488(R8), $7
 	JHI	pc587
-	MOVQ	·_consts+8480(SB), R10
+	MOVQ	·_consts+8464(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -26618,7 +26618,7 @@ pc1172:
 	MOVBLZX	(DX)(R8*1), R10
 	CMPL	R10, $6
 	JCS	pc1337
-	MOVQ	·_consts+8488(SB), R11
+	MOVQ	·_consts+8472(SB), R11
 	MOVBLZX	(DX)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc1329
@@ -26652,7 +26652,7 @@ pc1329:
 	MOVL	$747668, R10
 	JMP	pc1358
 pc1337:
-	MOVQ	·_consts+8496(SB), R11
+	MOVQ	·_consts+8480(SB), R11
 	MOVL	R10, R10
 	SHLQ	$3, R10
 	ADDL	R11, R10
@@ -27520,7 +27520,7 @@ pc59:
 	ADDL	$512, (DX)(R13*1)
 	MOVQ	·_consts+368(SB), R13
 	MOVQ	$0, (DX)(R13*1)
-	MOVQ	·_consts+8504(SB), R13
+	MOVQ	·_consts+8488(SB), R13
 	MOVQ	(R13)(DX*1), R13
 	NOP
 	CMPQ	R13, $1631512
@@ -27528,7 +27528,7 @@ pc59:
 pc205:
 	MOVQ	·_consts+368(SB), R13
 	MOVQ	$1, (DX)(R13*1)
-	MOVQ	·_consts+8520(SB), R13
+	MOVQ	·_consts+8504(SB), R13
 	MOVQ	(R13)(DX*1), R13
 	CMPQ	R13, $1631440
 	JNE	pc922
@@ -27736,7 +27736,7 @@ pc989:
 	NOP
 	CMPL	CX, $2
 	JNE	pc1124
-	MOVQ	·_consts+8528(SB), CX
+	MOVQ	·_consts+8512(SB), CX
 	DECL	(DX)(CX*1)
 	LEAQ	8(R13), CX
 	MOVL	CX, CX
@@ -27795,7 +27795,7 @@ pc1213:
 	NOP
 	CMPL	CX, $2
 	JNE	pc1348
-	MOVQ	·_consts+8512(SB), CX
+	MOVQ	·_consts+8496(SB), CX
 	DECL	(DX)(CX*1)
 	LEAQ	8(R13), CX
 	MOVL	CX, CX
@@ -27970,7 +27970,7 @@ pc558:
 	MOVQ	(R9)(CX*1), BX
 	CMPQ	11367488(CX), $7
 	JHI	pc781
-	MOVQ	·_consts+7824(SB), DX
+	MOVQ	·_consts+7808(SB), DX
 	MOVBLZX	(CX)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc781
@@ -28192,7 +28192,7 @@ pc65:
 	MOVQ	64(AX), CX
 	LEAQ	-112(CX), SI
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+8536(SB), DI
+	MOVQ	·_consts+8520(SB), DI
 	MOVBLZX	(DI)(DX*1), DI
 	NOP
 	TESTL	DI, DI
@@ -28207,7 +28207,7 @@ pc65:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1128(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+8552(SB), CX
+	ADDQ	·_consts+8536(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVL	$1598360, CX
@@ -28239,7 +28239,7 @@ pc235:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1128(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+8552(SB), CX
+	ADDQ	·_consts+8536(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVL	$1598432, CX
@@ -28264,11 +28264,11 @@ pc235:
 pc352:
 	TESTL	DX, DX
 	JNE	pc4339
-	MOVQ	·_consts+8560(SB), DX
+	MOVQ	·_consts+8544(SB), DX
 	MOVL	(R8)(DX*1), DX
 	CMPL	DX, $1
 	JNE	pc400
-	MOVQ	·_consts+8568(SB), DX
+	MOVQ	·_consts+8552(SB), DX
 	MOVQ	(R8)(DX*1), SI
 	TESTQ	SI, SI
 	JNE	pc400
@@ -28310,7 +28310,7 @@ pc549:
 	TESTQ	R9, R9
 	JNE	pc1258
 pc558:
-	MOVQ	·_consts+4456(SB), DX
+	MOVQ	·_consts+4440(SB), DX
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(CX), DX
 	MOVQ	DX, 240(AX)
@@ -28413,7 +28413,7 @@ pc792:
 	LEAQ	56(BX), DI
 	MOVL	DI, DI
 	MOVQ	$567024, (SI)(DI*1)
-	MOVQ	·_consts+6880(SB), DI
+	MOVQ	·_consts+6864(SB), DI
 	MOVQ	(DI)(SI*1), DI
 	LEAQ	48(BX), R8
 	MOVL	R8, R8
@@ -28591,7 +28591,7 @@ pc1584:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1128(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+8552(SB), CX
+	ADDQ	·_consts+8536(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVL	$1594288, CX
@@ -28617,7 +28617,7 @@ pc1584:
 	MOVQ	DX, CX
 	JMP	pc4339
 pc1748:
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -28631,7 +28631,7 @@ pc1748:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
-	MOVQ	·_consts+8576(SB), R8
+	MOVQ	·_consts+8560(SB), R8
 	MOVQ	240(DX), R9
 	MOVQ	AX, (SI)(R8*1)
 	TESTQ	AX, AX
@@ -28643,31 +28643,31 @@ pc1748:
 pc1833:
 	MOVQ	SI, 368(SP)
 	MOVQ	R9, 328(SP)
-	MOVQ	·_consts+8584(SB), R8
+	MOVQ	·_consts+8568(SB), R8
 	MOVQ	$1631424, (SI)(R8*1)
+	MOVQ	·_consts+8496(SB), R8
+	MOVL	$0, (SI)(R8*1)
+	MOVQ	·_consts+8576(SB), R8
+	MOVQ	$1631512, (SI)(R8*1)
+	MOVQ	·_consts+8488(SB), R8
+	MOVQ	$1631512, (SI)(R8*1)
 	MOVQ	·_consts+8512(SB), R8
 	MOVL	$0, (SI)(R8*1)
-	MOVQ	·_consts+8592(SB), R8
-	MOVQ	$1631512, (SI)(R8*1)
+	MOVQ	·_consts+8584(SB), R8
+	MOVQ	$1631440, (SI)(R8*1)
 	MOVQ	·_consts+8504(SB), R8
-	MOVQ	$1631512, (SI)(R8*1)
-	MOVQ	·_consts+8528(SB), R8
-	MOVL	$0, (SI)(R8*1)
-	MOVQ	·_consts+8600(SB), R8
 	MOVQ	$1631440, (SI)(R8*1)
-	MOVQ	·_consts+8520(SB), R8
-	MOVQ	$1631440, (SI)(R8*1)
-	MOVQ	·_consts+8608(SB), R8
+	MOVQ	·_consts+8592(SB), R8
 	MOVQ	$1631480, (SI)(R8*1)
-	MOVQ	·_consts+8616(SB), R8
+	MOVQ	·_consts+8600(SB), R8
 	MOVQ	$1631424, (SI)(R8*1)
-	MOVQ	·_consts+8624(SB), R8
+	MOVQ	·_consts+8608(SB), R8
 	MOVQ	$5289, (SI)(R8*1)
-	MOVQ	·_consts+7792(SB), R8
+	MOVQ	·_consts+7776(SB), R8
 	MOVQ	$1631424, (SI)(R8*1)
-	MOVQ	·_consts+8632(SB), R8
+	MOVQ	·_consts+8616(SB), R8
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+8640(SB), R8
+	MOVQ	·_consts+8624(SB), R8
 	MOVQ	$0, (SI)(R8*1)
 	MOVQ	$1631608, 1631608(SI)
 	MOVQ	$1631608, 1631616(SI)
@@ -28698,15 +28698,15 @@ pc1833:
 	MOVL	$0, 1631820(SI)
 	MOVQ	$0, 1631600(SI)
 	MOVL	$0, 1631816(SI)
-	MOVQ	·_consts+8648(SB), R8
+	MOVQ	·_consts+8632(SB), R8
 	MOVQ	$1631544, (SI)(R8*1)
-	MOVQ	·_consts+8656(SB), R8
+	MOVQ	·_consts+8640(SB), R8
 	MOVQ	$5290, (SI)(R8*1)
-	MOVQ	·_consts+8664(SB), R8
+	MOVQ	·_consts+8648(SB), R8
 	MOVL	(R8)(SI*1), R8
-	MOVQ	·_consts+8672(SB), R9
+	MOVQ	·_consts+8656(SB), R9
 	MOVL	R8, (SI)(R9*1)
-	MOVQ	·_consts+8680(SB), R8
+	MOVQ	·_consts+8664(SB), R8
 	MOVQ	$1631544, (SI)(R8*1)
 	MOVQ	240(SP), BX
 	ADDQ	$-80, BX
@@ -29068,7 +29068,7 @@ pc3826:
 	NOP
 	JMP	pc4339
 pc3845:
-	MOVQ	·_consts+8544(SB), R9
+	MOVQ	·_consts+8528(SB), R9
 	MOVQ	288(SP), R10
 	MOVQ	R10, (SI)(R9*1)
 	LEAQ	-1(R8), SI
@@ -29085,7 +29085,7 @@ pc3845:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
-	MOVQ	·_consts+8440(SB), R8
+	MOVQ	·_consts+8424(SB), R8
 	MOVQ	240(DX), R9
 	MOVQ	AX, (SI)(R8*1)
 	TESTQ	AX, AX
@@ -29095,7 +29095,7 @@ pc3845:
 	MOVQ	R9, CX
 	JMP	pc4339
 pc3947:
-	MOVQ	·_consts+7808(SB), CX
+	MOVQ	·_consts+7792(SB), CX
 	MOVL	(CX)(SI*1), CX
 	TESTL	CX, CX
 	JLE	pc4007
@@ -29112,7 +29112,7 @@ pc3947:
 	MOVQ	240(AX), R9
 	MOVQ	AX, DX
 pc4007:
-	ADDQ	·_consts+8536(SB), SI
+	ADDQ	·_consts+8520(SB), SI
 	MOVB	$1, (SI)
 	LEAQ	-1(R9), CX
 	MOVQ	CX, 240(DX)
@@ -29136,7 +29136,7 @@ pc4007:
 	TESTL	AX, AX
 	JNE	pc4121
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+8552(SB), SI
+	ADDQ	·_consts+8536(SB), SI
 	CMPQ	(SI), $1592840
 	JNE	pc4121
 	MOVQ	$1580384, (SI)
@@ -29179,7 +29179,7 @@ pc4176:
 	TESTL	AX, AX
 	JNE	pc4279
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+8552(SB), SI
+	ADDQ	·_consts+8536(SB), SI
 	CMPQ	(SI), $1592840
 	JNE	pc4279
 	MOVQ	$1594360, (SI)
@@ -29200,7 +29200,7 @@ pc4279:
 	MOVQ	CX, R8
 	MOVQ	DX, CX
 pc4339:
-	MOVQ	·_consts+8544(SB), DX
+	MOVQ	·_consts+8528(SB), DX
 	MOVQ	(R8)(DX*1), BX
 	NOP
 	TESTQ	BX, BX
@@ -29230,7 +29230,7 @@ pc4339:
 	JNE	pc4693
 	MOVQ	DX, 216(SP)
 	MOVL	R10, 120(SP)
-	MOVQ	·_consts+8688(SB), SI
+	MOVQ	·_consts+8672(SB), SI
 	MOVQ	(SI)(R8*1), SI
 	MOVQ	SI, 208(SP)
 	MOVL	SI, DI
@@ -29565,7 +29565,7 @@ pc5741:
 	MOVQ	R8, SI
 	MOVQ	CX, DI
 pc5750:
-	ADDQ	·_consts+8544(SB), SI
+	ADDQ	·_consts+8528(SB), SI
 	MOVQ	$0, (SI)
 	MOVQ	DI, R10
 	MOVL	$-12, AX
@@ -29767,7 +29767,7 @@ pc62:
 	MOVQ	R8, 152(SP)
 	MOVQ	R8, 64(AX)
 	MOVQ	·_consts+640(SB), R9
-	MOVQ	·_consts+8696(SB), R10
+	MOVQ	·_consts+8680(SB), R10
 	MOVL	(R10)(DX*1), R10
 	MOVQ	(DX)(R9*1), R9
 	MOVQ	R9, 128(SP)
@@ -29795,7 +29795,7 @@ pc175:
 	MOVL CX, 12(SP)
 	MOVL DI, 16(SP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVQ	·_consts+8704(SB), DX
+	MOVQ	·_consts+8688(SB), DX
 	MOVQ	168(SP), CX
 	LEAQ	-136(CX), SI
 	MOVQ	152(SP), R8
@@ -29864,16 +29864,16 @@ pc423:
 	MOVQ	AX, R9
 	MOVQ	m+0(FP), AX
 pc536:
-	MOVQ	·_consts+7800(SB), BX
+	MOVQ	·_consts+7784(SB), BX
 	MOVB	$1, (R15)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	$0, (R15)(BX*1)
-	MOVQ	·_consts+8584(SB), BX
+	MOVQ	·_consts+8568(SB), BX
 	MOVQ	(R15)(BX*1), BX
 	NOP
 	CMPQ	BX, $1631424
 	JEQ	pc682
-	MOVQ	·_consts+7792(SB), DI
+	MOVQ	·_consts+7776(SB), DI
 	MOVQ	(R15)(DI*1), DI
 	MOVQ	(R15)(R10*1), R12
 	LEAQ	8(BX), R11
@@ -29885,9 +29885,9 @@ pc536:
 	LEAQ	8(R12), R11
 	MOVL	R11, R11
 	MOVQ	DI, (R15)(R11*1)
-	MOVQ	·_consts+8584(SB), DI
+	MOVQ	·_consts+8568(SB), DI
 	MOVQ	$1631424, (R15)(DI*1)
-	MOVQ	·_consts+7792(SB), DI
+	MOVQ	·_consts+7776(SB), DI
 	MOVQ	$1631424, (R15)(DI*1)
 	MOVQ	200(SP), DI
 	MOVQ	96(SP), R11
@@ -29933,7 +29933,7 @@ pc755:
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
 pc855:
-	MOVQ	·_consts+8440(SB), R9
+	MOVQ	·_consts+8424(SB), R9
 	MOVQ	(R15)(R9*1), R9
 	MOVQ	R9, 160(SP)
 	MOVL	R9, R9
@@ -30077,16 +30077,16 @@ pc1428:
 	MOVQ	(R15)(R13*1), DI
 	CMPQ	DI, R11
 	JNE	pc1554
-	MOVQ	·_consts+7800(SB), DI
+	MOVQ	·_consts+7784(SB), DI
 	MOVB	$0, (R15)(DI*1)
-	MOVQ	·_consts+8584(SB), DI
+	MOVQ	·_consts+8568(SB), DI
 	MOVQ	(R15)(DI*1), DI
 	NOP
 	CMPQ	DI, $1631424
 	JNE	pc394
 	JMP	pc1538
 pc1487:
-	MOVQ	·_consts+8712(SB), AX
+	MOVQ	·_consts+8696(SB), AX
 	INCL	(SI)(AX*1)
 	MOVQ	DX, AX
 	MOVQ	168(SP), CX
@@ -30106,11 +30106,11 @@ pc1538:
 pc1554:
 	MOVQ	·_consts+368(SB), DX
 	MOVQ	$0, (R15)(DX*1)
-	MOVQ	·_consts+8584(SB), DX
+	MOVQ	·_consts+8568(SB), DX
 	MOVQ	(R15)(DX*1), DX
 	CMPQ	DX, $1631424
 	JEQ	pc1668
-	MOVQ	·_consts+7792(SB), DI
+	MOVQ	·_consts+7776(SB), DI
 	MOVQ	(R15)(DI*1), DI
 	MOVL	84(SP), R8
 	MOVQ	(R15)(R8*1), R9
@@ -30121,9 +30121,9 @@ pc1554:
 	MOVQ	DX, (R15)(AX*1)
 	MOVL	DI, AX
 	MOVQ	SI, (R15)(AX*1)
-	MOVQ	·_consts+8584(SB), AX
+	MOVQ	·_consts+8568(SB), AX
 	MOVQ	$1631424, (R15)(AX*1)
-	MOVQ	·_consts+7792(SB), AX
+	MOVQ	·_consts+7776(SB), AX
 	MOVQ	$1631424, (R15)(AX*1)
 	MOVQ	DI, (R15)(R8*1)
 	JMP	pc1673
@@ -30147,13 +30147,13 @@ pc1717:
 	MOVQ	(R15)(R10*1), AX
 	CMPQ	AX, SI
 	JEQ	pc1782
-	MOVQ	·_consts+8584(SB), DX
+	MOVQ	·_consts+8568(SB), DX
 	MOVQ	(R15)(DX*1), DX
 	MOVQ	(R15)(R8*1), SI
 	LEAQ	8(AX), DI
 	MOVL	DI, DI
 	MOVQ	$1631424, (R15)(DI*1)
-	MOVQ	·_consts+8584(SB), DI
+	MOVQ	·_consts+8568(SB), DI
 	MOVQ	AX, (R15)(DI*1)
 	MOVL	SI, AX
 	MOVQ	DX, (R15)(AX*1)
@@ -30161,7 +30161,7 @@ pc1717:
 	MOVL	AX, AX
 	MOVQ	SI, (R15)(AX*1)
 pc1782:
-	MOVQ	·_consts+8584(SB), AX
+	MOVQ	·_consts+8568(SB), AX
 	MOVQ	(R15)(AX*1), AX
 	CMPQ	AX, $1631424
 	JEQ	pc1826
@@ -30171,7 +30171,7 @@ pc1782:
 	TESTQ	AX, AX
 	JMP	pc1849
 pc1826:
-	MOVQ	·_consts+7800(SB), AX
+	MOVQ	·_consts+7784(SB), AX
 	MOVB	$0, (R15)(AX*1)
 	MOVQ	200(SP), AX
 	TESTQ	AX, AX
@@ -30231,24 +30231,24 @@ pc149:
 	NOP
 	TESTQ	R8, R8
 	JNE	pc98
-	MOVQ	·_consts+7784(SB), R8
+	MOVQ	·_consts+7768(SB), R8
 	MOVQ	(R8)(DX*1), R8
 	MOVQ	R8, (DX)(SI*1)
-	MOVQ	·_consts+7784(SB), SI
+	MOVQ	·_consts+7768(SB), SI
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8720(SB), SI
+	MOVQ	·_consts+8704(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	TESTQ	SI, SI
 	JEQ	pc256
-	MOVQ	·_consts+8608(SB), R8
+	MOVQ	·_consts+8592(SB), R8
 	MOVL	(DX)(R8*1), R8
 	MOVQ	SI, (DX)(R8*1)
-	MOVQ	·_consts+8608(SB), SI
+	MOVQ	·_consts+8592(SB), SI
 	MOVQ	$1631480, (DX)(SI*1)
-	MOVQ	·_consts+8720(SB), SI
+	MOVQ	·_consts+8704(SB), SI
 	MOVQ	$0, (DX)(SI*1)
 pc256:
-	MOVQ	·_consts+8584(SB), SI
+	MOVQ	·_consts+8568(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	CMPQ	SI, $1631424
 	JNE	pc2198
@@ -30277,7 +30277,7 @@ pc280:
 pc366:
 	MOVQ	·_consts+368(SB), SI
 	MOVQ	$1, (DX)(SI*1)
-	MOVQ	·_consts+8520(SB), SI
+	MOVQ	·_consts+8504(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	CMPQ	SI, $1631440
 	JEQ	pc996
@@ -30304,7 +30304,7 @@ pc427:
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
 pc483:
-	MOVQ	·_consts+8528(SB), CX
+	MOVQ	·_consts+8512(SB), CX
 	DECL	(DX)(CX*1)
 	LEAQ	8(SI), CX
 	MOVL	CX, CX
@@ -30424,7 +30424,7 @@ pc939:
 pc950:
 	DECL	(CX)(DX*1)
 pc953:
-	MOVQ	·_consts+8520(SB), DX
+	MOVQ	·_consts+8504(SB), DX
 	MOVQ	(CX)(DX*1), DX
 	CMPQ	DX, $1631440
 	JEQ	pc990
@@ -30471,7 +30471,7 @@ pc1101:
 	MOVQ	CX, 152(SP)
 	JMP	pc1602
 pc1132:
-	MOVQ	·_consts+8440(SB), SI
+	MOVQ	·_consts+8424(SB), SI
 	MOVQ	(SI)(DX*1), SI
 	MOVL	SI, DI
 	MOVQ	(DX)(DI*1), R8
@@ -30487,7 +30487,7 @@ pc1177:
 	MOVBLZX	(SI)(DX*1), SI
 	BTL	$0, SI
 	JCS	pc1238
-	MOVQ	·_consts+8440(SB), SI
+	MOVQ	·_consts+8424(SB), SI
 	MOVQ	(SI)(DX*1), SI
 	MOVL	SI, DI
 	MOVQ	(DX)(DI*1), R8
@@ -30797,17 +30797,17 @@ pc2332:
 	MOVQ	(DX)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc2409
-	MOVQ	·_consts+7808(SB), R13
+	MOVQ	·_consts+7792(SB), R13
 	MOVL	(DX)(R13*1), R13
 	TESTL	R13, R13
 	JLE	pc2563
-	MOVQ	·_consts+7816(SB), R13
+	MOVQ	·_consts+7800(SB), R13
 	MOVQ	(DX)(R13*1), R13
 	NOP
 	CMPQ	R13, R12
 	JNE	pc2563
 pc2409:
-	MOVQ	·_consts+7792(SB), R10
+	MOVQ	·_consts+7776(SB), R10
 	MOVQ	(DX)(R10*1), R11
 	MOVQ	SI, (DX)(R10*1)
 	MOVQ	R11, (DX)(R8*1)
@@ -30817,7 +30817,7 @@ pc2409:
 	ADDQ	$32, SI
 	MOVL	SI, SI
 	MOVL	$0, (DX)(SI*1)
-	MOVQ	·_consts+7800(SB), SI
+	MOVQ	·_consts+7784(SB), SI
 	MOVBLZX	(DX)(SI*1), SI
 	TESTL	SI, SI
 	JNE	pc2619
@@ -30861,7 +30861,7 @@ pc2563:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), BX
 pc2619:
-	MOVQ	·_consts+8584(SB), SI
+	MOVQ	·_consts+8568(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	CMPQ	SI, $1631424
 	JNE	pc2198
@@ -30944,7 +30944,7 @@ pc324:
 	MOVL	DX, 100(SP)
 	CMPL	DX, R12
 	JLE	pc569
-	MOVQ	·_consts+8728(SB), R15
+	MOVQ	·_consts+8712(SB), R15
 	MOVBLZX	(R9)(R15*1), SI
 	NOP
 	TESTL	SI, SI
@@ -31303,7 +31303,7 @@ pc1835:
 	MOVQ	(R9)(DI*1), DI
 	CMPQ	DI, SI
 	JEQ	pc2000
-	MOVQ	·_consts+8744(SB), SI
+	MOVQ	·_consts+8728(SB), SI
 	MOVBLZX	(R9)(SI*1), DI
 	TESTL	DI, DI
 	JNE	pc1653
@@ -31614,16 +31614,16 @@ pc2940:
 	NOP
 	TESTQ	R12, R12
 	JEQ	pc3053
-	MOVQ	·_consts+7808(SB), R15
+	MOVQ	·_consts+7792(SB), R15
 	MOVL	(R9)(R15*1), R15
 	TESTL	R15, R15
 	JLE	pc3266
-	MOVQ	·_consts+7816(SB), R15
+	MOVQ	·_consts+7800(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	CMPQ	R15, R12
 	JNE	pc3266
 pc3053:
-	MOVQ	·_consts+7792(SB), CX
+	MOVQ	·_consts+7776(SB), CX
 	MOVQ	(R9)(CX*1), SI
 	LEAQ	8(BX), DI
 	MOVQ	DI, (R9)(CX*1)
@@ -31637,7 +31637,7 @@ pc3053:
 	LEAQ	40(BX), CX
 	MOVL	CX, CX
 	MOVL	$0, (R9)(CX*1)
-	MOVQ	·_consts+7800(SB), CX
+	MOVQ	·_consts+7784(SB), CX
 	MOVBLZX	(R9)(CX*1), CX
 	TESTL	CX, CX
 	JNE	pc3342
@@ -31720,7 +31720,7 @@ pc3360:
 pc3462:
 	BTL	$0, R15
 	JCS	pc3590
-	MOVQ	·_consts+8736(SB), CX
+	MOVQ	·_consts+8720(SB), CX
 	MOVBLZX	(R9)(CX*1), SI
 	TESTL	SI, SI
 	JNE	pc3590
@@ -31835,7 +31835,7 @@ pc3819:
 pc3911:
 	BTL	$0, R12
 	JCS	pc4033
-	MOVQ	·_consts+8736(SB), R15
+	MOVQ	·_consts+8720(SB), R15
 	MOVBLZX	(R9)(R15*1), CX
 	TESTL	CX, CX
 	JNE	pc4033
@@ -32364,7 +32364,7 @@ pc1861:
 pc1902:
 	CMPQ	11367488(R9), $7
 	JHI	pc2078
-	MOVQ	·_consts+8760(SB), DX
+	MOVQ	·_consts+8744(SB), DX
 	MOVBLZX	(R9)(DX*1), DI
 	TESTL	DI, DI
 	JNE	pc2078
@@ -32696,7 +32696,7 @@ pc3337:
 	MOVQ	R9, R11
 	MOVQ	352(SP), R9
 pc3348:
-	MOVQ	·_consts+8752(SB), R12
+	MOVQ	·_consts+8736(SB), R12
 	SUBQ	R9, R11
 	ADDQ	$64, R11
 	MOVQ	(R12)(DX*1), R12
@@ -35222,7 +35222,7 @@ pc1240:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc1509
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35287,7 +35287,7 @@ pc1509:
 	MOVQ	240(DX), DI
 	JMP	pc3188
 pc1597:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35348,7 +35348,7 @@ pc1750:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc1989
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35413,7 +35413,7 @@ pc1989:
 	MOVQ	240(DX), DI
 	JMP	pc3188
 pc2077:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35470,7 +35470,7 @@ pc2230:
 	MOVL	(SI)(DI*1), R10
 	CMPL	R10, $1
 	JEQ	pc2447
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35533,7 +35533,7 @@ pc2447:
 	MOVQ	240(DX), DI
 	JMP	pc3188
 pc2533:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35603,7 +35603,7 @@ pc2686:
 	MOVL	(SI)(R8*1), R9
 	CMPL	R9, $1
 	JEQ	pc2949
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -35669,7 +35669,7 @@ pc2949:
 	NOP
 	JMP	pc3188
 pc3045:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -35909,7 +35909,7 @@ pc3832:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc4101
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -35974,7 +35974,7 @@ pc4101:
 	MOVQ	240(DX), DI
 	JMP	pc5780
 pc4189:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36035,7 +36035,7 @@ pc4342:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc4581
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36100,7 +36100,7 @@ pc4581:
 	MOVQ	240(DX), DI
 	JMP	pc5780
 pc4669:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36157,7 +36157,7 @@ pc4822:
 	MOVL	(SI)(DI*1), R10
 	CMPL	R10, $1
 	JEQ	pc5039
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36220,7 +36220,7 @@ pc5039:
 	MOVQ	240(DX), DI
 	JMP	pc5780
 pc5125:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36290,7 +36290,7 @@ pc5278:
 	MOVL	(SI)(R8*1), R9
 	CMPL	R9, $1
 	JEQ	pc5541
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -36356,7 +36356,7 @@ pc5541:
 	NOP
 	JMP	pc5780
 pc5637:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -36861,7 +36861,7 @@ pc7384:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc7653
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36926,7 +36926,7 @@ pc7653:
 	MOVQ	240(DX), DI
 	JMP	pc9332
 pc7741:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -36987,7 +36987,7 @@ pc7894:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc8133
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37052,7 +37052,7 @@ pc8133:
 	MOVQ	240(DX), DI
 	JMP	pc9332
 pc8221:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37109,7 +37109,7 @@ pc8374:
 	MOVL	(SI)(DI*1), R10
 	CMPL	R10, $1
 	JEQ	pc8591
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37172,7 +37172,7 @@ pc8591:
 	MOVQ	240(DX), DI
 	JMP	pc9332
 pc8677:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37242,7 +37242,7 @@ pc8830:
 	MOVL	(SI)(R8*1), R9
 	CMPL	R9, $1
 	JEQ	pc9093
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -37308,7 +37308,7 @@ pc9093:
 	NOP
 	JMP	pc9332
 pc9189:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -37774,7 +37774,7 @@ pc10854:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc11109
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37839,7 +37839,7 @@ pc11109:
 	MOVQ	240(DX), DI
 	JMP	pc12788
 pc11197:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37900,7 +37900,7 @@ pc11350:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc11589
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -37965,7 +37965,7 @@ pc11589:
 	MOVQ	240(DX), DI
 	JMP	pc12788
 pc11677:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38022,7 +38022,7 @@ pc11830:
 	MOVL	(SI)(DI*1), R10
 	CMPL	R10, $1
 	JEQ	pc12047
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38085,7 +38085,7 @@ pc12047:
 	MOVQ	240(DX), DI
 	JMP	pc12788
 pc12133:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38155,7 +38155,7 @@ pc12286:
 	MOVL	(SI)(R8*1), R9
 	CMPL	R9, $1
 	JEQ	pc12549
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -38221,7 +38221,7 @@ pc12549:
 	NOP
 	JMP	pc12788
 pc12645:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -38459,7 +38459,7 @@ pc13446:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc13701
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38524,7 +38524,7 @@ pc13701:
 	MOVQ	240(DX), DI
 	JMP	pc15380
 pc13789:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38585,7 +38585,7 @@ pc13942:
 	NOP
 	CMPL	R10, $1
 	JEQ	pc14181
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38650,7 +38650,7 @@ pc14181:
 	MOVQ	240(DX), DI
 	JMP	pc15380
 pc14269:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38707,7 +38707,7 @@ pc14422:
 	MOVL	(SI)(DI*1), R10
 	CMPL	R10, $1
 	JEQ	pc14639
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38770,7 +38770,7 @@ pc14639:
 	MOVQ	240(DX), DI
 	JMP	pc15380
 pc14725:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -38840,7 +38840,7 @@ pc14878:
 	MOVL	(SI)(R8*1), R9
 	CMPL	R9, $1
 	JEQ	pc15141
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -38906,7 +38906,7 @@ pc15141:
 	NOP
 	JMP	pc15380
 pc15237:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -39490,7 +39490,7 @@ pc17260:
 	MOVL	(CX)(DI*1), R9
 	CMPL	R9, $1
 	JEQ	pc17509
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39554,7 +39554,7 @@ pc17509:
 	MOVQ	240(DX), DI
 	JMP	pc19180
 pc17597:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39615,7 +39615,7 @@ pc17750:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc17983
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39677,7 +39677,7 @@ pc17983:
 	MOVQ	240(DX), DI
 	JMP	pc19180
 pc18068:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39735,7 +39735,7 @@ pc18223:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc18431
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39797,7 +39797,7 @@ pc18431:
 	MOVQ	240(DX), DI
 	JMP	pc19180
 pc18516:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -39869,7 +39869,7 @@ pc18671:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc18941
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -39934,7 +39934,7 @@ pc18941:
 	MOVQ	240(DX), DI
 	JMP	pc19180
 pc19037:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -40334,7 +40334,7 @@ pc20421:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc20671
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40396,7 +40396,7 @@ pc20671:
 	MOVQ	240(DX), DI
 	JMP	pc22348
 pc20756:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40459,7 +40459,7 @@ pc20911:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc21151
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40521,7 +40521,7 @@ pc21151:
 	MOVQ	240(DX), DI
 	JMP	pc22348
 pc21236:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40579,7 +40579,7 @@ pc21391:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc21599
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40641,7 +40641,7 @@ pc21599:
 	MOVQ	240(DX), DI
 	JMP	pc22348
 pc21684:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -40713,7 +40713,7 @@ pc21839:
 	NOP
 	CMPL	R9, $1
 	JEQ	pc22109
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -40778,7 +40778,7 @@ pc22109:
 	MOVQ	240(DX), DI
 	JMP	pc22348
 pc22205:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -41211,7 +41211,7 @@ pc719:
 	XORL	CX, CX
 	JMP	pc1455
 pc756:
-	MOVQ	·_consts+8768(SB), R9
+	MOVQ	·_consts+8752(SB), R9
 	LEAQ	-84(BX), R10
 	MOVL	R10, R10
 	MOVQ	64(AX), R11
@@ -50679,7 +50679,7 @@ pc729:
 	NOP
 	TESTQ	R15, R15
 	JNE	pc838
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -52164,7 +52164,7 @@ pc1226:
 	RET
 pc1246:
 	MOVQ	R9, 136(SP)
-	MOVQ	·_consts+8776(SB), R10
+	MOVQ	·_consts+8760(SB), R10
 	MOVQ	(R10)(DI*1), R10
 	CMPQ	R10, $1595872
 	JNE	pc1285
@@ -52770,7 +52770,7 @@ pc268:
 	NOP
 	TESTQ	R11, R11
 	JNE	pc305
-	MOVQ	·_consts+8784(SB), R13
+	MOVQ	·_consts+8768(SB), R13
 	MOVQ	(R9)(R13*1), R11
 pc305:
 	MOVLQSX	DX, DX
@@ -52786,7 +52786,7 @@ pc305:
 	TESTQ	R13, R13
 	JNE	pc399
 pc342:
-	MOVQ	·_consts+8784(SB), R11
+	MOVQ	·_consts+8768(SB), R11
 	MOVQ	(R9)(R11*1), R11
 	LEAQ	(R11)(DX*8), DX
 	MOVL	DX, DX
@@ -52949,7 +52949,7 @@ pc884:
 	NOP
 	TESTQ	R10, R10
 	JNE	pc921
-	MOVQ	·_consts+8784(SB), R12
+	MOVQ	·_consts+8768(SB), R12
 	MOVQ	(R9)(R12*1), R10
 pc921:
 	MOVLQSX	DX, R12
@@ -52964,7 +52964,7 @@ pc921:
 	TESTQ	R13, R13
 	JNE	pc1014
 pc953:
-	MOVQ	·_consts+8784(SB), R10
+	MOVQ	·_consts+8768(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	LEAQ	(R10)(R12*8), R10
 	MOVL	R10, R10
@@ -53063,7 +53063,7 @@ pc1307:
 	NOP
 	TESTQ	R10, R10
 	JNE	pc1344
-	MOVQ	·_consts+8784(SB), R11
+	MOVQ	·_consts+8768(SB), R11
 	MOVQ	(R9)(R11*1), R10
 pc1344:
 	LEAQ	(R10)(R12*8), R10
@@ -53620,7 +53620,7 @@ pc961:
 	CMPL	R11, $1
 	JNE	pc1066
 	MOVQ	R8, 440(SP)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	LEAQ	64(BX), R10
 	MOVQ	R10, 336(SP)
 	MOVQ	(R8)(R9*1), R9
@@ -54124,7 +54124,7 @@ pc2882:
 	CMPL	R9, $1
 	JNE	pc3050
 	MOVQ	DX, 424(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(BX), R8
 	MOVQ	R8, 208(SP)
 	MOVQ	(DX)(SI*1), SI
@@ -54186,7 +54186,7 @@ pc3199:
 pc3256:
 	MOVL	R8, R9
 	MOVQ	SI, (DX)(R9*1)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	MOVQ	(DX)(R9*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -54195,7 +54195,7 @@ pc3256:
 	JNE	pc3193
 	TESTQ	SI, SI
 	JNE	pc3351
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	(DX)(SI*1), CX
 	LEAQ	-1(BX), DX
 	MOVQ	DX, 240(AX)
@@ -54455,7 +54455,7 @@ pc4251:
 pc4312:
 	MOVL	R10, SI
 	MOVQ	R9, (R8)(SI*1)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	MOVQ	(R8)(SI*1), R11
 	CMPQ	R9, R11
 	MOVQ	R11, R12
@@ -54464,7 +54464,7 @@ pc4312:
 	JNE	pc4245
 	TESTQ	R9, R9
 	JNE	pc4406
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	(R8)(SI*1), CX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(DX)
@@ -55485,7 +55485,7 @@ pc3593:
 	NOP
 	JMP	pc3916
 pc3685:
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	ADDQ	$64, R11
 	MOVQ	R11, 176(SP)
 	MOVQ	(CX)(SI*1), SI
@@ -55515,7 +55515,7 @@ pc3710:
 pc3787:
 	MOVL	R11, R12
 	MOVQ	SI, (CX)(R12*1)
-	MOVQ	·_consts+4728(SB), R12
+	MOVQ	·_consts+4712(SB), R12
 	MOVQ	(CX)(R12*1), R13
 	CMPQ	SI, R13
 	MOVQ	R13, R15
@@ -55524,7 +55524,7 @@ pc3787:
 	JNE	pc3707
 	TESTQ	SI, SI
 	JNE	pc3908
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	(CX)(SI*1), CX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -56458,7 +56458,7 @@ pc1272:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1485
-	MOVQ	·_consts+8792(SB), R10
+	MOVQ	·_consts+8776(SB), R10
 	MOVBLZX	(R10)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc1485
@@ -57030,7 +57030,7 @@ pc925:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1132
-	MOVQ	·_consts+8792(SB), R12
+	MOVQ	·_consts+8776(SB), R12
 	MOVBLZX	(R12)(DX*1), R13
 	TESTL	R13, R13
 	JNE	pc1132
@@ -58724,7 +58724,7 @@ pc1161:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1357
-	MOVQ	·_consts+8792(SB), R11
+	MOVQ	·_consts+8776(SB), R11
 	MOVBLZX	(R11)(DX*1), R12
 	TESTL	R12, R12
 	JNE	pc1357
@@ -60101,7 +60101,7 @@ pc2742:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc2931
-	MOVQ	·_consts+8792(SB), R8
+	MOVQ	·_consts+8776(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc2931
@@ -60805,7 +60805,7 @@ pc2083:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc2293
-	MOVQ	·_consts+8792(SB), R12
+	MOVQ	·_consts+8776(SB), R12
 	MOVBLZX	(R12)(DX*1), R13
 	TESTL	R13, R13
 	JNE	pc2293
@@ -60890,7 +60890,7 @@ pc2422:
 	NOP
 	TESTL	AX, AX
 	JNE	pc2612
-	MOVQ	·_consts+8792(SB), R12
+	MOVQ	·_consts+8776(SB), R12
 	MOVBLZX	(R12)(DX*1), R13
 	TESTL	R13, R13
 	JNE	pc2612
@@ -61754,7 +61754,7 @@ pc87:
 	MOVQ	R10, (R8)(R13*1)
 	TESTL	BX, BX
 	JEQ	pc169
-	MOVQ	·_consts+8816(SB), R15
+	MOVQ	·_consts+8800(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	SUBQ	R15, R11
 	ADDQ	$100, R11
@@ -61766,19 +61766,19 @@ pc87:
 pc169:
 	ADDQ	$100, R11
 pc173:
-	MOVQ	·_consts+8816(SB), R15
+	MOVQ	·_consts+8800(SB), R15
 	MOVQ	R11, (R8)(R15*1)
 pc184:
-	MOVQ	·_consts+8800(SB), R11
+	MOVQ	·_consts+8784(SB), R11
 	ANDQ	$-2, (R8)(R11*1)
 	MOVQ	·_consts+368(SB), R11
 	MOVQ	$0, (R8)(R11*1)
-	MOVQ	·_consts+8808(SB), R11
+	MOVQ	·_consts+8792(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	NOP
 	CMPQ	R11, $1596016
 	JEQ	pc311
-	MOVQ	·_consts+8824(SB), R15
+	MOVQ	·_consts+8808(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	MOVQ	(R13)(R8*1), CX
 	LEAQ	8(R11), SI
@@ -61790,9 +61790,9 @@ pc184:
 	LEAQ	8(CX), R11
 	MOVL	R11, R11
 	MOVQ	R15, (R8)(R11*1)
-	MOVQ	·_consts+8808(SB), R11
+	MOVQ	·_consts+8792(SB), R11
 	MOVQ	$1596016, (R8)(R11*1)
-	MOVQ	·_consts+8824(SB), R11
+	MOVQ	·_consts+8808(SB), R11
 	MOVQ	$1596016, (R8)(R11*1)
 pc311:
 	MOVQ	R9, 224(SP)
@@ -61813,13 +61813,13 @@ pc376:
 	NOP
 	CMPQ	R11, R10
 	JEQ	pc455
-	MOVQ	·_consts+8808(SB), R15
+	MOVQ	·_consts+8792(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	MOVQ	(R8)(R12*1), CX
 	LEAQ	8(R11), BX
 	MOVL	BX, BX
 	MOVQ	$1596016, (R8)(BX*1)
-	MOVQ	·_consts+8808(SB), BX
+	MOVQ	·_consts+8792(SB), BX
 	MOVQ	R11, (R8)(BX*1)
 	MOVL	CX, R11
 	MOVQ	R15, (R8)(R11*1)
@@ -61829,19 +61829,19 @@ pc376:
 	MOVQ	R10, (R8)(R13*1)
 	MOVQ	R10, (R8)(R12*1)
 pc455:
-	MOVQ	·_consts+8808(SB), R10
+	MOVQ	·_consts+8792(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	CMPQ	R10, $1596016
 	JEQ	pc1178
 	MOVQ	·_consts+640(SB), R10
-	MOVQ	·_consts+8800(SB), R11
+	MOVQ	·_consts+8784(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	MOVQ	(R8)(R10*1), R10
 	BTL	$0, R11
 	NOP
 	JCS	pc1178
-	MOVQ	·_consts+8816(SB), R12
-	MOVQ	·_consts+5792(SB), R13
+	MOVQ	·_consts+8800(SB), R12
+	MOVQ	·_consts+5776(SB), R13
 	ANDL	$1, R11
 	MOVQ	(R8)(R12*1), R12
 	MOVQ	(R8)(R13*1), CX
@@ -62264,7 +62264,7 @@ pc2223:
 	MOVQ	R12, DX
 	MOVQ	248(SP), R9
 pc2313:
-	MOVQ	·_consts+8824(SB), R12
+	MOVQ	·_consts+8808(SB), R12
 	MOVQ	(R8)(R12*1), CX
 	MOVQ	R11, (R8)(R12*1)
 	MOVQ	CX, (R8)(R9*1)
@@ -62396,7 +62396,7 @@ pc2839:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc3003
-	MOVQ	·_consts+8832(SB), R8
+	MOVQ	·_consts+8816(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc3003
@@ -62634,7 +62634,7 @@ pc3763:
 	NOP
 	JMP	pc4104
 pc3909:
-	MOVQ	·_consts+7832(SB), R8
+	MOVQ	·_consts+7816(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc3973
@@ -62704,7 +62704,7 @@ pc4104:
 	TESTL	AX, AX
 	JNE	pc4343
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc4343
@@ -63032,7 +63032,7 @@ pc521:
 	MOVQ	(R8)(R11*1), R9
 	CMPQ	R9, R10
 	JNE	pc746
-	MOVQ	·_consts+8824(SB), R9
+	MOVQ	·_consts+8808(SB), R9
 	MOVQ	(R8)(R9*1), R13
 	MOVQ	R10, (R8)(R9*1)
 	LEAQ	1216(BX), R9
@@ -63082,7 +63082,7 @@ pc759:
 	JEQ	pc1206
 pc767:
 	MOVQ	·_consts+640(SB), R9
-	MOVQ	·_consts+8800(SB), R10
+	MOVQ	·_consts+8784(SB), R10
 	MOVQ	(R8)(R10*1), R11
 	MOVQ	(R9)(R8*1), R9
 	BTL	$0, R11
@@ -63099,15 +63099,15 @@ pc767:
 	XORL	R9, R9
 	JMP	pc871
 pc843:
-	MOVQ	·_consts+8816(SB), R10
+	MOVQ	·_consts+8800(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	SUBQ	R9, R10
 	CMPQ	R10, $100
 	MOVL	$0, R9
 	CMOVQLS	R10, R9
 pc871:
-	MOVQ	·_consts+5792(SB), R10
-	MOVQ	·_consts+8800(SB), R11
+	MOVQ	·_consts+5776(SB), R10
+	MOVQ	·_consts+8784(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	ANDL	$1, R11
 	MOVQ	(R10)(R8*1), CX
@@ -63468,7 +63468,7 @@ pc466:
 	ADDQ	R9, R12
 	CMPQ	DX, R12
 	JEQ	pc805
-	MOVQ	·_consts+8360(SB), DX
+	MOVQ	·_consts+8344(SB), DX
 	MOVBLZX	(R8)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc743
@@ -63542,7 +63542,7 @@ pc805:
 	MOVQ	488(SP), R8
 	JMP	pc1136
 pc909:
-	MOVQ	·_consts+8360(SB), DX
+	MOVQ	·_consts+8344(SB), DX
 	MOVBLZX	(R8)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc1050
@@ -63847,7 +63847,7 @@ pc1967:
 	NOP
 	CMPQ	R15, SI
 	JEQ	pc2390
-	MOVQ	·_consts+8360(SB), R15
+	MOVQ	·_consts+8344(SB), R15
 	MOVBLZX	(R8)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc2331
@@ -63923,7 +63923,7 @@ pc2390:
 	MOVQ	488(SP), R8
 	JMP	pc2747
 pc2506:
-	MOVQ	·_consts+8360(SB), R11
+	MOVQ	·_consts+8344(SB), R11
 	MOVBLZX	(R8)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc2643
@@ -64369,7 +64369,7 @@ pc4218:
 	NOP
 	CMPQ	CX, AX
 	JEQ	pc4598
-	MOVQ	·_consts+8360(SB), R12
+	MOVQ	·_consts+8344(SB), R12
 	MOVBLZX	(SI)(R12*1), AX
 	TESTL	AX, AX
 	JNE	pc4539
@@ -64444,7 +64444,7 @@ pc4598:
 	MOVQ	488(SP), SI
 	JMP	pc4954
 pc4714:
-	MOVQ	·_consts+8360(SB), R11
+	MOVQ	·_consts+8344(SB), R11
 	MOVBLZX	(SI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc4851
@@ -64761,7 +64761,7 @@ pc5847:
 	NOP
 	CMPQ	R15, SI
 	JEQ	pc6262
-	MOVQ	·_consts+8360(SB), R15
+	MOVQ	·_consts+8344(SB), R15
 	MOVBLZX	(R8)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc6203
@@ -64837,7 +64837,7 @@ pc6262:
 	MOVQ	488(SP), R8
 	JMP	pc6619
 pc6378:
-	MOVQ	·_consts+8360(SB), R11
+	MOVQ	·_consts+8344(SB), R11
 	MOVBLZX	(R8)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc6515
@@ -65206,7 +65206,7 @@ pc7804:
 	MOVQ AX, r0+48(FP)
 	RET
 pc7939:
-	MOVQ	·_consts+8840(SB), R9
+	MOVQ	·_consts+8824(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc8071
@@ -67065,7 +67065,7 @@ pc1841:
 	MOVQ	208(SP), R12
 	JMP	pc2336
 pc2099:
-	MOVQ	·_consts+8848(SB), R10
+	MOVQ	·_consts+8832(SB), R10
 	MOVBLZX	(R10)(DX*1), R11
 	NOP
 	TESTL	R11, R11
@@ -67397,7 +67397,7 @@ pc3124:
 	MOVQ	328(SP), R10
 	JMP	pc3669
 pc3416:
-	MOVQ	·_consts+8848(SB), R9
+	MOVQ	·_consts+8832(SB), R9
 	MOVBLZX	(R9)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc3554
@@ -69327,7 +69327,7 @@ pc618:
 	SUBL	DX, R11
 	TESTL	R11, R11
 	JGE	pc783
-	MOVQ	·_consts+8856(SB), DX
+	MOVQ	·_consts+8840(SB), DX
 	MOVBLZX	(DX)(R8*1), AX
 	TESTL	AX, AX
 	JNE	pc783
@@ -71587,7 +71587,7 @@ pc129:
 pc165:
 	MOVQ	R8, 120(SP)
 	MOVQ	R9, 112(SP)
-	MOVQ	·_consts+8864(SB), R11
+	MOVQ	·_consts+8848(SB), R11
 	LEAL	40(R9), R12
 	LEAL	32(R9), R13
 	LEAL	24(R9), R15
@@ -74141,7 +74141,7 @@ pc81:
 	NOP
 	CMPL	R12, $3
 	JHI	pc357
-	MOVQ	·_consts+8872(SB), R11
+	MOVQ	·_consts+8856(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc338
@@ -74404,7 +74404,7 @@ pc1151:
 	ANDQ	R15, R9
 	JMP	pc1435
 pc1292:
-	MOVQ	·_consts+8872(SB), R11
+	MOVQ	·_consts+8856(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc1411
@@ -75742,7 +75742,7 @@ pc238:
 	MOVQ AX, r0+24(FP)
 	RET
 pc257:
-	MOVQ	·_consts+8864(SB), DX
+	MOVQ	·_consts+8848(SB), DX
 	MOVQ	(SI)(DX*1), DX
 	TESTQ	DX, DX
 	JEQ	pc280
@@ -75762,7 +75762,7 @@ pc280:
 	JMP	pc380
 pc316:
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+8864(SB), SI
+	ADDQ	·_consts+8848(SB), SI
 	MOVQ	(SI), DI
 	TESTQ	DI, DI
 	CMOVQEQ	AX, DI
@@ -75821,7 +75821,7 @@ pc499:
 	MOVQ AX, r0+24(FP)
 	RET
 pc517:
-	MOVQ	·_consts+8864(SB), DX
+	MOVQ	·_consts+8848(SB), DX
 	MOVQ	(SI)(DX*1), DX
 	TESTQ	DX, DX
 	JEQ	pc540
@@ -75842,7 +75842,7 @@ pc540:
 	JMP	pc642
 pc578:
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+8864(SB), SI
+	ADDQ	·_consts+8848(SB), SI
 	MOVQ	(SI), DI
 	TESTQ	DI, DI
 	CMOVQEQ	AX, DI
@@ -77596,7 +77596,7 @@ TEXT ·Fn10737(SB), $32-28
 	MOVL	R8, R13
 	SHRL	$3, R8
 	SHLQ	$2, R8
-	MOVQ	·_consts+8880(SB), R15
+	MOVQ	·_consts+8864(SB), R15
 	ADDL	R15, R8
 	MOVL	(R8)(DX*1), R8
 	LEAL	-1(R8), R15
@@ -78384,7 +78384,7 @@ pc389:
 	MOVL AX, r0+40(FP)
 	RET
 pc403:
-	MOVQ	·_consts+7840(SB), SI
+	MOVQ	·_consts+7824(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -79176,7 +79176,7 @@ pc499:
 	CMPL	DX, $1
 	JEQ	pc702
 pc553:
-	MOVQ	·_consts+8344(SB), DX
+	MOVQ	·_consts+8328(SB), DX
 	MOVQ	(R11)(DX*1), DX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(AX)
@@ -79389,7 +79389,7 @@ pc1381:
 	MOVW	R15, (R11)(CX*1)
 	JMP	pc1432
 pc1414:
-	MOVQ	·_consts+8888(SB), R15
+	MOVQ	·_consts+8872(SB), R15
 	INCL	(R11)(R15*1)
 	MOVW	$1, (R11)(CX*1)
 pc1432:
@@ -79431,7 +79431,7 @@ pc1612:
 	MOVL	R8, 140(SP)
 	MOVQ	R13, 264(SP)
 	MOVQ	BX, 256(SP)
-	MOVQ	·_consts+8896(SB), SI
+	MOVQ	·_consts+8880(SB), SI
 	MOVL	(R11)(SI*1), SI
 	TESTL	SI, SI
 	JGT	pc1765
@@ -79592,7 +79592,7 @@ pc2109:
 	MOVQ	m+0(FP), SI
 pc2283:
 	MOVW	$0, (DI)(DX*1)
-	MOVQ	·_consts+8888(SB), DX
+	MOVQ	·_consts+8872(SB), DX
 	DECL	(DI)(DX*1)
 pc2299:
 	MOVQ	272(SP), DX
@@ -84551,7 +84551,7 @@ pc231:
 	NOP
 	JMP	pc411
 pc322:
-	MOVQ	·_consts+8904(SB), R13
+	MOVQ	·_consts+8888(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JEQ	pc343
@@ -84641,7 +84641,7 @@ pc661:
 	MOVQ	(R9)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc820
-	MOVQ	·_consts+8912(SB), R8
+	MOVQ	·_consts+8896(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc741
@@ -84903,7 +84903,7 @@ pc1654:
 	MOVL	$10272, R12
 	JMP	pc2478
 pc1688:
-	MOVQ	·_consts+4688(SB), R10
+	MOVQ	·_consts+4672(SB), R10
 	MOVQ	m+0(FP), R11
 	MOVQ	72(R11), R12
 	ADDQ	$44, R12
@@ -84920,7 +84920,7 @@ pc1744:
 	MOVL	R10, 96(SP)
 	MOVL	R10, R12
 	ANDL	$15, R10
-	MOVQ	·_consts+4696(SB), R13
+	MOVQ	·_consts+4680(SB), R13
 	MOVL	(R13)(DX*1), R13
 	CMPL	R10, $10
 	SETEQ	R10B
@@ -85217,7 +85217,7 @@ pc2873:
 	MOVQ	R15, 144(SP)
 	TESTL	R8, R8
 	JEQ	pc3002
-	MOVQ	·_consts+8904(SB), SI
+	MOVQ	·_consts+8888(SB), SI
 	MOVBLZX	(DX)(SI*1), DI
 	TESTL	DI, DI
 	JEQ	pc2925
@@ -85282,7 +85282,7 @@ pc3005:
 	MOVQ	(R9)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc3285
-	MOVQ	·_consts+8912(SB), R8
+	MOVQ	·_consts+8896(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc3206
@@ -85349,7 +85349,7 @@ pc3380:
 	MOVQ	160(SP), CX
 	JMP	pc3497
 pc3419:
-	MOVQ	·_consts+8904(SB), R8
+	MOVQ	·_consts+8888(SB), R8
 	MOVBLZX	(DX)(R8*1), R9
 	TESTL	R9, R9
 	JEQ	pc3440
@@ -91281,7 +91281,7 @@ pc229:
 	MOVQ	CX, DI
 	JMP	pc314
 pc285:
-	MOVQ	·_consts+8920(SB), SI
+	MOVQ	·_consts+8904(SB), SI
 	MOVQ	(DX)(SI*1), DI
 	XORL	CX, CX
 pc298:
@@ -91386,78 +91386,78 @@ pc575:
 	MOVQ	(BX)(DX*1), BX
 	CMPQ	BX, CX
 	JNE	pc1105
-	MOVQ	·_consts+8920(SB), CX
+	MOVQ	·_consts+8904(SB), CX
 	MOVQ	(DX)(CX*1), CX
 	CMPQ	CX, $11365104
 	JNE	pc1073
-	MOVQ	·_consts+8928(SB), CX
+	MOVQ	·_consts+8912(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365120
 	JNE	pc1073
-	MOVQ	·_consts+8936(SB), CX
+	MOVQ	·_consts+8920(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365136
 	JNE	pc1073
-	MOVQ	·_consts+8944(SB), CX
+	MOVQ	·_consts+8928(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365152
 	JNE	pc1073
-	MOVQ	·_consts+8952(SB), CX
+	MOVQ	·_consts+8936(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365168
 	JNE	pc1073
-	MOVQ	·_consts+8960(SB), CX
+	MOVQ	·_consts+8944(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365184
 	JNE	pc1073
-	MOVQ	·_consts+8968(SB), CX
+	MOVQ	·_consts+8952(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365200
 	JNE	pc1073
-	MOVQ	·_consts+8976(SB), CX
+	MOVQ	·_consts+8960(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365216
 	JNE	pc1073
-	MOVQ	·_consts+8984(SB), CX
+	MOVQ	·_consts+8968(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365232
 	JNE	pc1073
-	MOVQ	·_consts+8992(SB), CX
+	MOVQ	·_consts+8976(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365248
 	JNE	pc1073
-	MOVQ	·_consts+9000(SB), CX
+	MOVQ	·_consts+8984(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365264
 	JNE	pc1073
-	MOVQ	·_consts+9008(SB), CX
+	MOVQ	·_consts+8992(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	CMPQ	CX, $11365280
 	JNE	pc1073
-	MOVQ	·_consts+9016(SB), CX
+	MOVQ	·_consts+9000(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	CMPQ	CX, $11365296
 	JNE	pc1073
-	MOVQ	·_consts+9024(SB), CX
+	MOVQ	·_consts+9008(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	NOP
 	CMPQ	CX, $11365312
 	JNE	pc1073
-	MOVQ	·_consts+9032(SB), CX
+	MOVQ	·_consts+9016(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	CMPQ	CX, $11365328
 	JNE	pc1073
-	MOVQ	·_consts+9040(SB), CX
+	MOVQ	·_consts+9024(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	CMPQ	CX, $11365344
 	JEQ	pc1090
@@ -92904,7 +92904,7 @@ pc423:
 	CMPL	R13, $1
 	JEQ	pc647
 pc468:
-	MOVQ	·_consts+8344(SB), DX
+	MOVQ	·_consts+8328(SB), DX
 	MOVQ	(R9)(DX*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -93358,7 +93358,7 @@ pc2219:
 	MOVL	$1598600, CX
 	JMP	pc2728
 pc2301:
-	MOVQ	·_consts+9048(SB), SI
+	MOVQ	·_consts+9032(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	TESTQ	SI, SI
 	JEQ	pc2544
@@ -93726,7 +93726,7 @@ pc3654:
 	CMPL	DI, $1
 	JEQ	pc3835
 pc3697:
-	MOVQ	·_consts+8344(SB), DX
+	MOVQ	·_consts+8328(SB), DX
 	MOVQ	(R9)(DX*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -94192,11 +94192,11 @@ pc404:
 	MOVL	R8, (CX)(R15*1)
 pc421:
 	MOVL	R8, (CX)(R12*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	MOVL	R11, R9
 	MOVQ	R8, (CX)(R9*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	R11, (CX)(R8*1)
 	MOVL	(CX)(SI*1), R8
 	TESTL	R8, R8
@@ -94296,11 +94296,11 @@ pc839:
 	MOVL	R8, (CX)(R15*1)
 pc856:
 	MOVL	R8, (CX)(R12*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	MOVL	R11, R9
 	MOVQ	R8, (CX)(R9*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	R11, (CX)(R8*1)
 	MOVL	(CX)(SI*1), R8
 	NOP
@@ -94414,11 +94414,11 @@ pc1297:
 	MOVL	R8, (CX)(R15*1)
 pc1314:
 	MOVL	R8, (CX)(R12*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	MOVL	R11, R9
 	MOVQ	R8, (CX)(R9*1)
-	MOVQ	·_consts+9056(SB), R8
+	MOVQ	·_consts+9040(SB), R8
 	MOVQ	R11, (CX)(R8*1)
 	MOVL	(CX)(SI*1), R8
 	TESTL	R8, R8
@@ -95586,10 +95586,10 @@ pc1564:
 	LEAQ	152(R9), CX
 	MOVL	CX, DX
 	MOVQ	$0, (SI)(DX*1)
-	MOVQ	·_consts+8608(SB), DX
+	MOVQ	·_consts+8592(SB), DX
 	MOVL	(SI)(DX*1), DX
 	MOVQ	R9, (SI)(DX*1)
-	MOVQ	·_consts+8608(SB), DX
+	MOVQ	·_consts+8592(SB), DX
 	MOVQ	CX, (SI)(DX*1)
 	LEAQ	-1(R8), CX
 	MOVQ	CX, 240(AX)
@@ -96774,7 +96774,7 @@ pc1029:
 	MOVQ	(R8)(R15*1), R15
 	TESTL	$251658240, BX
 	JEQ	pc1220
-	MOVQ	·_consts+9064(SB), BX
+	MOVQ	·_consts+9048(SB), BX
 	MOVBLZX	(R8)(BX*1), CX
 	TESTL	CX, CX
 	JNE	pc1216
@@ -96922,7 +96922,7 @@ pc75:
 	MOVQ	32(AX), R8
 	LEAQ	192(DI), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+9072(SB), R10
+	MOVQ	·_consts+9056(SB), R10
 	LEAQ	126(DI), R11
 	MOVL	R11, R11
 	MOVBLZX	(R11)(R8*1), R11
@@ -96962,7 +96962,7 @@ pc186:
 	ORL	CX, R11
 	TESTL	R11, R11
 	JNE	pc1167
-	MOVQ	·_consts+9080(SB), R10
+	MOVQ	·_consts+9064(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	LEAQ	88(DI), R11
 	MOVL	R11, R11
@@ -97050,36 +97050,36 @@ pc518:
 	MOVQ	l2+24(FP), DI
 	MOVQ	144(SP), R13
 pc595:
-	MOVQ	·_consts+9088(SB), SI
+	MOVQ	·_consts+9072(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	64(DI), R9
 	MOVL	R9, R9
 	MOVQ	SI, (R8)(R9*1)
-	MOVQ	·_consts+9096(SB), SI
+	MOVQ	·_consts+9080(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	56(DI), R9
 	MOVL	R9, R9
 	MOVQ	SI, (R8)(R9*1)
-	MOVQ	·_consts+9104(SB), SI
+	MOVQ	·_consts+9088(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	48(DI), R9
 	MOVL	R9, R9
 	MOVQ	SI, (R8)(R9*1)
-	MOVQ	·_consts+9112(SB), SI
+	MOVQ	·_consts+9096(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	40(DI), R9
 	MOVL	R9, R9
 	MOVQ	SI, (R8)(R9*1)
-	MOVQ	·_consts+9120(SB), SI
+	MOVQ	·_consts+9104(SB), SI
 	MOVWLZX	(R8)(SI*1), SI
 	LEAQ	160(DI), R9
 	MOVL	R9, R9
 	MOVW	SI, (R8)(R9*1)
-	MOVQ	·_consts+9128(SB), SI
+	MOVQ	·_consts+9112(SB), SI
 	MOVWLZX	(R8)(SI*1), SI
 	BTL	$12, SI
 	JCC	pc777
-	MOVQ	·_consts+9136(SB), R9
+	MOVQ	·_consts+9120(SB), R9
 	MOVWLZX	(R8)(R9*1), R9
 	ANDL	$61439, SI
 	LEAQ	150(DI), R10
@@ -97094,7 +97094,7 @@ pc777:
 	MOVL	SI, SI
 	MOVL	$0, (R8)(SI*1)
 pc794:
-	MOVQ	·_consts+9072(SB), SI
+	MOVQ	·_consts+9056(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVQ	(R8)(R13*1), R9
 	LEAQ	112(DI), R10
@@ -97108,7 +97108,7 @@ pc794:
 	CMPQ	R10, R9
 	JHI	pc1126
 	MOVQ	R8, 160(SP)
-	MOVQ	·_consts+9072(SB), SI
+	MOVQ	·_consts+9056(SB), SI
 	MOVL	(R8)(SI*1), SI
 	NOP
 	TESTQ	SI, SI
@@ -97137,7 +97137,7 @@ pc926:
 	JNE	pc2740
 	LEAQ	132(DI), SI
 	MOVL	SI, SI
-	MOVQ	·_consts+9072(SB), R9
+	MOVQ	·_consts+9056(SB), R9
 	MOVL	(R8)(R9*1), R9
 	MOVL	(R8)(SI*1), R10
 	MOVQ	(R8)(R13*1), R11
@@ -97216,7 +97216,7 @@ pc1167:
 	MOVQ	240(DX), R9
 	TESTL	AX, AX
 	JLT	pc2159
-	MOVQ	·_consts+9080(SB), R10
+	MOVQ	·_consts+9064(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	l2+24(FP), BX
 	LEAQ	88(BX), R11
@@ -97305,36 +97305,36 @@ pc1504:
 	MOVQ	AX, DX
 	MOVQ	l2+24(FP), BX
 pc1577:
-	MOVQ	·_consts+9088(SB), SI
+	MOVQ	·_consts+9072(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	64(BX), R10
 	MOVL	R10, R10
 	MOVQ	SI, (R8)(R10*1)
-	MOVQ	·_consts+9096(SB), SI
+	MOVQ	·_consts+9080(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	56(BX), R10
 	MOVL	R10, R10
 	MOVQ	SI, (R8)(R10*1)
-	MOVQ	·_consts+9104(SB), SI
+	MOVQ	·_consts+9088(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	48(BX), R10
 	MOVL	R10, R10
 	MOVQ	SI, (R8)(R10*1)
-	MOVQ	·_consts+9112(SB), SI
+	MOVQ	·_consts+9096(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	40(BX), R10
 	MOVL	R10, R10
 	MOVQ	SI, (R8)(R10*1)
-	MOVQ	·_consts+9120(SB), SI
+	MOVQ	·_consts+9104(SB), SI
 	MOVWLZX	(R8)(SI*1), SI
 	LEAQ	160(BX), R10
 	MOVL	R10, R10
 	MOVW	SI, (R8)(R10*1)
-	MOVQ	·_consts+9128(SB), SI
+	MOVQ	·_consts+9112(SB), SI
 	MOVWLZX	(R8)(SI*1), SI
 	BTL	$12, SI
 	JCC	pc1759
-	MOVQ	·_consts+9136(SB), R10
+	MOVQ	·_consts+9120(SB), R10
 	MOVWLZX	(R8)(R10*1), R10
 	ANDL	$61439, SI
 	LEAQ	150(BX), R11
@@ -97349,7 +97349,7 @@ pc1759:
 	MOVL	SI, SI
 	MOVL	$0, (R8)(SI*1)
 pc1776:
-	MOVQ	·_consts+9072(SB), SI
+	MOVQ	·_consts+9056(SB), SI
 	MOVL	(R8)(SI*1), CX
 	MOVQ	144(SP), SI
 	MOVQ	(R8)(SI*1), R10
@@ -97365,7 +97365,7 @@ pc1776:
 	CMPQ	R12, R10
 	JHI	pc2124
 	MOVQ	R8, 160(SP)
-	MOVQ	·_consts+9072(SB), R10
+	MOVQ	·_consts+9056(SB), R10
 	MOVL	(R8)(R10*1), DI
 	NOP
 	TESTQ	DI, DI
@@ -97394,7 +97394,7 @@ pc1919:
 	JNE	pc2306
 	LEAQ	132(BX), DI
 	MOVL	DI, DI
-	MOVQ	·_consts+9072(SB), R10
+	MOVQ	·_consts+9056(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	(R8)(DI*1), R12
 	MOVQ	(R8)(SI*1), R13
@@ -97503,7 +97503,7 @@ pc2306:
 	LEAQ	174(BX), DI
 	MOVL	DI, DI
 	MOVW	SI, (R8)(DI*1)
-	MOVQ	·_consts+9144(SB), SI
+	MOVQ	·_consts+9128(SB), SI
 	ADDQ	R8, SI
 	MOVLQSX	(SI), SI
 	LEAQ	-1(R9), DI
@@ -97633,7 +97633,7 @@ pc2740:
 	LEAQ	174(DI), R9
 	MOVL	R9, R9
 	MOVW	SI, (R8)(R9*1)
-	MOVQ	·_consts+9144(SB), SI
+	MOVQ	·_consts+9128(SB), SI
 	ADDQ	R8, SI
 	MOVLQSX	(SI), SI
 	LEAQ	-1(BX), R8
@@ -97778,7 +97778,7 @@ pc111:
 	MOVQ	64(AX), R8
 	LEAQ	-80(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	TESTQ	R10, R10
 	JNE	pc288
@@ -97829,7 +97829,7 @@ pc300:
 	LEAL	32(R9), CX
 	MOVL	CX, 92(SP)
 	MOVQ	$0, (SI)(CX*1)
-	MOVQ	·_consts+9160(SB), CX
+	MOVQ	·_consts+9144(SB), CX
 	MOVQ	(CX)(SI*1), CX
 	ADDQ	$8, CX
 	MOVL	CX, CX
@@ -97851,7 +97851,7 @@ pc300:
 	MOVL	$-12, AX
 	JMP	pc580
 pc408:
-	MOVQ	·_consts+4480(SB), R9
+	MOVQ	·_consts+4464(SB), R9
 	MOVL	(R9)(DX*1), R10
 	LEAL	1(R10), R11
 	MOVL	AX, R12
@@ -98081,7 +98081,7 @@ pc1187:
 	ORQ	$1, (R8)(R10*1)
 	MOVQ	·_consts+368(SB), R10
 	MOVQ	$0, (R8)(R10*1)
-	MOVQ	·_consts+9168(SB), R10
+	MOVQ	·_consts+9152(SB), R10
 	MOVL	(R8)(R10*1), R10
 	TESTL	R10, R10
 	JEQ	pc1835
@@ -98119,7 +98119,7 @@ pc1187:
 	ADDQ	$24, R11
 	MOVL	R11, R11
 	MOVL	$2, (R8)(R11*1)
-	MOVQ	·_consts+9168(SB), R12
+	MOVQ	·_consts+9152(SB), R12
 	MOVL	(R8)(R12*1), R12
 	TESTL	R12, R12
 	JEQ	pc2366
@@ -98224,7 +98224,7 @@ pc1821:
 	MOVQ	BX, DX
 	JMP	pc1775
 pc1835:
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVL	l1+16(FP), R11
 	MOVL	R11, R11
@@ -98242,14 +98242,14 @@ pc1835:
 	MOVL	R10, R10
 	MOVL	88(SP), R12
 	MOVL	R12, (R8)(R10*1)
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	LEAQ	(R10)(R11*1), R10
 	LEAQ	160(R10), R10
 	MOVL	R10, R10
 	MOVQ	112(SP), R12
 	MOVQ	R12, (R8)(R10*1)
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	LEAQ	(R10)(R11*1), R10
 	LEAQ	184(R10), R10
@@ -98258,7 +98258,7 @@ pc1835:
 	MOVQ	l2+24(FP), R10
 	TESTQ	R10, R10
 	JEQ	pc2168
-	MOVQ	·_consts+9152(SB), R12
+	MOVQ	·_consts+9136(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	LEAQ	16(R10), R13
 	MOVL	R13, R13
@@ -98267,7 +98267,7 @@ pc1835:
 	LEAQ	192(R12), R12
 	MOVL	R12, R12
 	MOVQ	R13, (R8)(R12*1)
-	MOVQ	·_consts+9152(SB), R12
+	MOVQ	·_consts+9136(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	LEAQ	24(R10), R13
 	MOVL	R13, R13
@@ -98276,7 +98276,7 @@ pc1835:
 	LEAQ	200(R12), R12
 	MOVL	R12, R12
 	MOVQ	R13, (R8)(R12*1)
-	MOVQ	·_consts+9152(SB), R12
+	MOVQ	·_consts+9136(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	LEAQ	32(R10), R13
 	MOVL	R13, R13
@@ -98285,7 +98285,7 @@ pc1835:
 	LEAQ	208(R12), R12
 	MOVL	R12, R12
 	MOVQ	R13, (R8)(R12*1)
-	MOVQ	·_consts+9152(SB), R12
+	MOVQ	·_consts+9136(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	ADDQ	$4, R10
 	MOVL	R10, R10
@@ -98295,7 +98295,7 @@ pc1835:
 	MOVL	R12, R12
 	MOVL	R10, (R8)(R12*1)
 pc2168:
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	LEAQ	(R10)(R11*1), R10
 	LEAQ	216(R10), R10
@@ -98313,7 +98313,7 @@ pc2203:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R8
-	MOVQ	·_consts+9152(SB), CX
+	MOVQ	·_consts+9136(SB), CX
 	MOVQ	(R8)(CX*1), CX
 	MOVQ	104(SP), DX
 	LEAQ	(CX)(DX*1), CX
@@ -98398,7 +98398,7 @@ pc2537:
 	MOVQ	$0, (CX)(DX*1)
 	MOVQ	160(SP), DX
 	MOVL	$2, (CX)(DX*1)
-	MOVQ	·_consts+9168(SB), SI
+	MOVQ	·_consts+9152(SB), SI
 	MOVL	(CX)(SI*1), SI
 	TESTL	SI, SI
 	JNE	pc2451
@@ -98444,7 +98444,7 @@ pc95:
 	MOVQ	R8, 64(AX)
 	LEAQ	476(BX), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+9152(SB), R10
+	MOVQ	·_consts+9136(SB), R10
 	MOVQ	72(AX), R11
 	ADDQ	$8, R11
 	MOVL	R11, R11
@@ -99157,7 +99157,7 @@ pc195:
 	MOVQ	152(SP), R9
 	MOVQ	224(SP), R10
 pc280:
-	MOVQ	·_consts+9152(SB), R11
+	MOVQ	·_consts+9136(SB), R11
 	LEAQ	476(BX), R12
 	MOVL	R12, R12
 	MOVWLZX	(R8)(R12*1), R12
@@ -99970,7 +99970,7 @@ pc501:
 	MOVBLZX	R9B, R11
 	CMPL	R11, $20
 	JHI	pc610
-	MOVQ	·_consts+9176(SB), R11
+	MOVQ	·_consts+9160(SB), R11
 	MOVL	R9, R9
 	MOVBLZX	R9B, R9
 	SHLQ	$2, R9
@@ -102180,7 +102180,7 @@ pc204:
 	SUBL	(R10)(R13*1), R15
 	MOVQ	336(SP), R13
 pc240:
-	MOVQ	·_consts+9184(SB), R13
+	MOVQ	·_consts+9168(SB), R13
 	MOVL	(R13)(R10*1), R13
 	LEAL	23(R13), BX
 	ANDL	$-4, BX
@@ -102190,7 +102190,7 @@ pc240:
 	MOVQ	R12, 240(SP)
 	MOVL	R13, 96(SP)
 	MOVL	BX, 116(SP)
-	MOVQ	·_consts+9192(SB), SI
+	MOVQ	·_consts+9176(SB), SI
 	MOVL	(SI)(R10*1), SI
 	MOVL	SI, 92(SP)
 	DECQ	DX
@@ -102262,7 +102262,7 @@ pc557:
 	MOVL	R8, R8
 	MOVL	l5+40(FP), R10
 	MOVB	R10B, (SI)(R8*1)
-	MOVQ	·_consts+9200(SB), R8
+	MOVQ	·_consts+9184(SB), R8
 	MOVL	(R8)(SI*1), R8
 	LEAQ	18(AX), R10
 	MOVL	R10, R10
@@ -105021,7 +105021,7 @@ pc6247:
 	MOVL	$2147483648, R10
 	CMPQ	DX, R10
 	JCS	pc6378
-	MOVQ	·_consts+5576(SB), DX
+	MOVQ	·_consts+5560(SB), DX
 	MOVBLZX	(R8)(DX*1), R11
 	NOP
 	TESTL	R11, R11
@@ -105337,7 +105337,7 @@ pc7583:
 pc7617:
 	CMPQ	R15, R10
 	JCS	pc7723
-	MOVQ	·_consts+5576(SB), DX
+	MOVQ	·_consts+5560(SB), DX
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc7644
@@ -105859,7 +105859,7 @@ pc226:
 	SUBL	(R9)(DI*1), R15
 	MOVL	l2+24(FP), DI
 pc260:
-	MOVQ	·_consts+9184(SB), DI
+	MOVQ	·_consts+9168(SB), DI
 	MOVL	(DI)(R9*1), DI
 	LEAL	23(DI), R8
 	ANDL	$-4, R8
@@ -105885,7 +105885,7 @@ pc260:
 	MOVL	SI, SI
 	MOVL	(SI)(R9*1), SI
 	MOVL	SI, 84(SP)
-	MOVQ	·_consts+9192(SB), SI
+	MOVQ	·_consts+9176(SB), SI
 	MOVL	(SI)(R9*1), SI
 	MOVL	SI, 80(SP)
 	DECQ	DX
@@ -105954,7 +105954,7 @@ pc629:
 	LEAQ	16(AX), R8
 	MOVL	R8, R8
 	MOVB	$10, (SI)(R8*1)
-	MOVQ	·_consts+9200(SB), R8
+	MOVQ	·_consts+9184(SB), R8
 	MOVL	(R8)(SI*1), R8
 	LEAQ	18(AX), R10
 	MOVL	R10, R10
@@ -109839,7 +109839,7 @@ pc448:
 	LEAQ	1912(R15), DX
 	MOVL	DX, DX
 	MOVQ	(SI)(DX*1), DX
-	MOVQ	·_consts+9208(SB), R9
+	MOVQ	·_consts+9192(SB), R9
 	MOVL	(SI)(R9*1), R9
 	LEAQ	(DX)(R9*8), DX
 	MOVL	DX, DX
@@ -111258,14 +111258,14 @@ pc175:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc241:
-	MOVQ	·_consts+9216(SB), R8
+	MOVQ	·_consts+9200(SB), R8
 	MOVL	(SI)(R8*1), R8
 	BTL	$0, R8
 	JCS	pc2706
 pc263:
-	MOVQ	·_consts+9224(SB), R9
-	MOVQ	·_consts+9232(SB), R10
-	MOVQ	·_consts+9216(SB), R11
+	MOVQ	·_consts+9208(SB), R9
+	MOVQ	·_consts+9216(SB), R10
+	MOVQ	·_consts+9200(SB), R11
 	MOVL	(SI)(R11*1), R11
 	MOVQ	(SI)(R9*1), R9
 	MOVL	(SI)(R10*1), R10
@@ -111857,7 +111857,7 @@ pc2706:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc2767:
-	MOVQ	·_consts+9216(SB), R8
+	MOVQ	·_consts+9200(SB), R8
 	MOVL	(SI)(R8*1), R8
 	BTL	$0, R8
 	NOP
@@ -111926,15 +111926,15 @@ pc207:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc271:
-	MOVQ	·_consts+9216(SB), R9
+	MOVQ	·_consts+9200(SB), R9
 	MOVL	(SI)(R9*1), R9
 	BTL	$0, R9
 	NOP
 	JCS	pc2807
 pc294:
-	MOVQ	·_consts+9224(SB), R10
-	MOVQ	·_consts+9232(SB), R11
-	MOVQ	·_consts+9216(SB), R12
+	MOVQ	·_consts+9208(SB), R10
+	MOVQ	·_consts+9216(SB), R11
+	MOVQ	·_consts+9200(SB), R12
 	MOVL	(SI)(R12*1), R12
 	MOVQ	(SI)(R10*1), R10
 	MOVL	(SI)(R11*1), R11
@@ -111950,7 +111950,7 @@ pc294:
 	MOVQ	$0, (SI)(R12*1)
 	LEAL	16(R9), R13
 	MOVQ	$0, (SI)(R13*1)
-	MOVQ	·_consts+9240(SB), R15
+	MOVQ	·_consts+9224(SB), R15
 	MOVL	(SI)(R15*1), R15
 	TESTL	R15, R15
 	JLE	pc687
@@ -112019,10 +112019,10 @@ pc549:
 	MOVL	92(SP), R12
 	MOVL	88(SP), R13
 pc687:
-	MOVQ	·_consts+9248(SB), R9
+	MOVQ	·_consts+9232(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, (SI)(R13*1)
-	MOVQ	·_consts+9256(SB), R9
+	MOVQ	·_consts+9240(SB), R9
 	LEAQ	552(R8), R13
 	MOVL	R13, R13
 	MOVL	(SI)(R13*1), R13
@@ -112597,7 +112597,7 @@ pc2807:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc2863:
-	MOVQ	·_consts+9216(SB), R9
+	MOVQ	·_consts+9200(SB), R9
 	MOVL	(SI)(R9*1), R9
 	BTL	$0, R9
 	NOP
@@ -112639,7 +112639,7 @@ pc130:
 	LEAQ	1912(BX), R11
 	MOVL	R11, R11
 	MOVQ	(R11)(R8*1), R11
-	MOVQ	·_consts+9264(SB), R12
+	MOVQ	·_consts+9248(SB), R12
 	MOVL	(R8)(R12*1), R12
 	LEAQ	(R11)(R12*8), R11
 	MOVL	R11, R11
@@ -112648,7 +112648,7 @@ pc130:
 	MOVL	(R11)(R8*1), R12
 	INCL	R12
 	MOVL	R12, (R8)(R11*1)
-	MOVQ	·_consts+9272(SB), R13
+	MOVQ	·_consts+9256(SB), R13
 	MOVL	(R13)(R8*1), R13
 	NOP
 	CMPL	R13, R12
@@ -112658,7 +112658,7 @@ pc130:
 	XORL	R13, R13
 	JMP	pc1564
 pc248:
-	MOVQ	·_consts+9280(SB), R10
+	MOVQ	·_consts+9264(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	MOVQ	64(AX), R12
 	LEAQ	-32(R12), R13
@@ -113058,14 +113058,14 @@ pc1708:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc1808:
-	MOVQ	·_consts+9216(SB), R15
+	MOVQ	·_consts+9200(SB), R15
 	MOVL	(R8)(R15*1), R15
 	BTL	$0, R15
 	JCS	pc4837
 pc1830:
-	MOVQ	·_consts+9224(SB), R10
-	MOVQ	·_consts+9232(SB), DI
-	MOVQ	·_consts+9216(SB), CX
+	MOVQ	·_consts+9208(SB), R10
+	MOVQ	·_consts+9216(SB), DI
+	MOVQ	·_consts+9200(SB), CX
 	MOVL	(R8)(CX*1), CX
 	MOVQ	(R8)(R10*1), R10
 	MOVL	(R8)(DI*1), DI
@@ -113478,7 +113478,7 @@ pc3520:
 	MOVQ	R12, DX
 	JMP	pc248
 pc3551:
-	MOVQ	·_consts+9288(SB), DX
+	MOVQ	·_consts+9272(SB), DX
 	MOVBLZX	(R8)(DX*1), SI
 	TESTL	SI, SI
 	JNE	pc3572
@@ -113797,7 +113797,7 @@ pc4837:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc4937:
-	MOVQ	·_consts+9216(SB), R15
+	MOVQ	·_consts+9200(SB), R15
 	MOVL	(R8)(R15*1), R15
 	BTL	$0, R15
 	JCS	pc4837
@@ -115163,7 +115163,7 @@ pc369:
 	MOVQ	m+0(FP), DX
 	MOVL	108(SP), R12
 pc556:
-	MOVQ	·_consts+9232(SB), R9
+	MOVQ	·_consts+9216(SB), R9
 	MOVL	(R8)(R9*1), R9
 	MOVL	84(SP), R11
 	NOP
@@ -115174,7 +115174,7 @@ pc556:
 	ADDQ	$8, R9
 	MOVL	R9, R9
 	ADDL	$512, (R8)(R9*1)
-	MOVQ	·_consts+9296(SB), R9
+	MOVQ	·_consts+9280(SB), R9
 	MOVB	$1, (R8)(R9*1)
 	MOVL	$1024, CX
 	JMP	pc761
@@ -115232,10 +115232,10 @@ pc761:
 pc823:
 	CMPL	CX, $8
 	JNE	pc755
-	MOVQ	·_consts+9216(SB), R9
+	MOVQ	·_consts+9200(SB), R9
 	INCL	(R8)(R9*1)
-	MOVQ	·_consts+9224(SB), R9
-	MOVQ	·_consts+9232(SB), R10
+	MOVQ	·_consts+9208(SB), R9
+	MOVQ	·_consts+9216(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVQ	(R8)(R9*1), R9
 	NOP
@@ -115245,13 +115245,13 @@ pc823:
 	JMP	pc1422
 pc876:
 	MOVQ	R9, 144(SP)
-	MOVQ	·_consts+9232(SB), R10
-	MOVL	R11, (R8)(R10*1)
-	MOVQ	·_consts+9224(SB), R10
-	MOVQ	AX, (R8)(R10*1)
 	MOVQ	·_consts+9216(SB), R10
+	MOVL	R11, (R8)(R10*1)
+	MOVQ	·_consts+9208(SB), R10
+	MOVQ	AX, (R8)(R10*1)
+	MOVQ	·_consts+9200(SB), R10
 	INCL	(R8)(R10*1)
-	MOVQ	·_consts+9296(SB), R10
+	MOVQ	·_consts+9280(SB), R10
 	MOVB	$0, (R8)(R10*1)
 	MOVQ	72(DX), R10
 	ADDQ	$8, R10
@@ -115349,7 +115349,7 @@ pc1233:
 	MOVQ	144(SP), R9
 pc1317:
 	MOVQ	72(DX), CX
-	ADDQ	·_consts+7776(SB), R8
+	ADDQ	·_consts+7760(SB), R8
 	CMPQ	(R8), CX
 	JEQ	pc1375
 	LEAQ	-1(BX), CX
@@ -115470,7 +115470,7 @@ pc1717:
 	MOVQ	R10, 64(DX)
 	MOVQ	$0, (R8)(R11*1)
 	MOVQ	$0, (R8)(R13*1)
-	MOVQ	·_consts+9240(SB), R9
+	MOVQ	·_consts+9224(SB), R9
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JLE	pc2053
@@ -115531,10 +115531,10 @@ pc1998:
 	MOVQ	200(SP), DI
 pc2053:
 	LEAQ	16(R15), R9
-	MOVQ	·_consts+9248(SB), R10
+	MOVQ	·_consts+9232(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	R10, (R8)(R13*1)
-	MOVQ	·_consts+9256(SB), R10
+	MOVQ	·_consts+9240(SB), R10
 	ADDQ	$552, SI
 	MOVL	SI, SI
 	MOVL	(R8)(SI*1), SI
@@ -115603,7 +115603,7 @@ pc2211:
 	MOVL	R12, R12
 	MOVQ	R10, (SI)(R12*1)
 pc2324:
-	MOVQ	·_consts+9224(SB), R10
+	MOVQ	·_consts+9208(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	MOVQ	112(SP), R12
 	LEAQ	(R10)(R12*8), R13
@@ -115611,7 +115611,7 @@ pc2324:
 	MOVQ	(SI)(R13*1), R13
 	BTL	$0, R13
 	JCC	pc1549
-	MOVQ	·_consts+9232(SB), R12
+	MOVQ	·_consts+9216(SB), R12
 	MOVL	(SI)(R12*1), R12
 	MOVQ	R9, AX
 	MOVL	92(SP), CX
@@ -115841,7 +115841,7 @@ pc758:
 	MOVQ	R9, 64(DX)
 	MOVQ	$0, (SI)(R11*1)
 	MOVQ	$0, (SI)(R12*1)
-	MOVQ	·_consts+9240(SB), R13
+	MOVQ	·_consts+9224(SB), R13
 	MOVL	(SI)(R13*1), R13
 	TESTL	R13, R13
 	JLE	pc1048
@@ -115895,10 +115895,10 @@ pc1025:
 	MOVL	88(SP), R12
 	MOVQ	DI, R10
 pc1048:
-	MOVQ	·_consts+9248(SB), R9
+	MOVQ	·_consts+9232(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, (SI)(R12*1)
-	MOVQ	·_consts+9256(SB), R9
+	MOVQ	·_consts+9240(SB), R9
 	LEAQ	552(R8), R12
 	MOVL	R12, R12
 	MOVL	(SI)(R12*1), R12
@@ -116263,7 +116263,7 @@ pc2281:
 	MOVQ	R9, 64(DX)
 	MOVQ	$0, (SI)(R11*1)
 	MOVQ	$0, (SI)(R12*1)
-	MOVQ	·_consts+9240(SB), R13
+	MOVQ	·_consts+9224(SB), R13
 	MOVL	(SI)(R13*1), R13
 	TESTL	R13, R13
 	JLE	pc2571
@@ -116317,10 +116317,10 @@ pc2548:
 	MOVL	88(SP), R12
 	MOVQ	DI, R10
 pc2571:
-	MOVQ	·_consts+9248(SB), R9
+	MOVQ	·_consts+9232(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, (SI)(R12*1)
-	MOVQ	·_consts+9256(SB), R9
+	MOVQ	·_consts+9240(SB), R9
 	LEAQ	552(R8), R12
 	MOVL	R12, R12
 	MOVL	(SI)(R12*1), R12
@@ -116636,7 +116636,7 @@ pc88:
 	MOVL	DI, DI
 	MOVQ	DI, 328(SP)
 	MOVQ	(DI)(SI*1), DI
-	MOVQ	·_consts+9264(SB), R8
+	MOVQ	·_consts+9248(SB), R8
 	MOVL	(SI)(R8*1), R8
 	LEAQ	(DI)(R8*8), DI
 	MOVL	DI, DI
@@ -116844,7 +116844,7 @@ pc1068:
 pc1118:
 	MOVQ	328(SP), SI
 	MOVQ	(R8)(SI*1), SI
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R8)(R10*1), R10
 	LEAQ	(SI)(R10*8), SI
 	MOVL	SI, SI
@@ -116875,7 +116875,7 @@ pc1118:
 	NOP
 	JMP	pc1506
 pc1253:
-	MOVQ	·_consts+9304(SB), DI
+	MOVQ	·_consts+9288(SB), DI
 	MOVBLZX	(SI)(DI*1), DI
 	MOVQ	272(SP), R8
 	MOVL	R8, R8
@@ -116923,7 +116923,7 @@ pc1253:
 pc1506:
 	TESTL	AX, AX
 	JLT	pc1801
-	MOVQ	·_consts+9312(SB), DI
+	MOVQ	·_consts+9296(SB), DI
 	MOVBLZX	(DI)(SI*1), SI
 	CMPL	SI, $1
 	JEQ	pc1541
@@ -116996,7 +116996,7 @@ pc1791:
 pc1801:
 	MOVQ	328(SP), CX
 	MOVQ	(SI)(CX*1), CX
-	MOVQ	·_consts+9264(SB), DI
+	MOVQ	·_consts+9248(SB), DI
 	MOVL	(SI)(DI*1), DI
 	LEAQ	(CX)(DI*8), CX
 	MOVL	CX, CX
@@ -117128,7 +117128,7 @@ pc2226:
 	MOVQ	m+0(FP), AX
 pc2308:
 	LEAQ	1872(BX), R10
-	MOVQ	·_consts+9264(SB), R11
+	MOVQ	·_consts+9248(SB), R11
 	MOVL	(CX)(R11*1), R11
 	LEAL	8(R8), R12
 	LEAQ	-40(BX), R13
@@ -117139,7 +117139,7 @@ pc2308:
 	MOVL	(CX)(R11*1), R11
 	MOVQ	R13, (CX)(R12*1)
 	MOVQ	(CX)(R10*1), R10
-	MOVQ	·_consts+9264(SB), R12
+	MOVQ	·_consts+9248(SB), R12
 	MOVL	(CX)(R12*1), R12
 	LEAQ	(R10)(R12*8), R10
 	MOVL	R10, R10
@@ -117315,7 +117315,7 @@ pc83:
 	MOVQ	64(AX), R8
 	LEAQ	-16(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+9320(SB), R10
+	MOVQ	·_consts+9304(SB), R10
 	MOVL	(SI)(R10*1), R10
 	TESTL	R10, R10
 	JLE	pc912
@@ -117426,7 +117426,7 @@ pc186:
 	MOVQ	(R8)(DX*1), R8
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R8, (DX)(R9*1)
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -117507,7 +117507,7 @@ pc912:
 	LEAQ	28(CX), BX
 	MOVL	BX, BX
 	MOVQ	(SI)(BX*1), BX
-	MOVQ	·_consts+9328(SB), DI
+	MOVQ	·_consts+9312(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	ADDQ	$20, CX
 	MOVL	CX, CX
@@ -117516,7 +117516,7 @@ pc912:
 	XORQ	CX, DI
 	MOVQ	$8387220255154660723, R11
 	XORQ	DI, R11
-	MOVQ	·_consts+9336(SB), DI
+	MOVQ	·_consts+9320(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	MOVQ	$7816392313619706465, R12
 	XORQ	DI, R12
@@ -117526,7 +117526,7 @@ pc912:
 	MOVQ	$8317987319222330741, R9
 	XORQ	DI, R9
 	LEAQ	(R9)(R13*1), DI
-	MOVQ	·_consts+9344(SB), R9
+	MOVQ	·_consts+9328(SB), R9
 	MOVL	(SI)(R9*1), SI
 	ROLQ	$16, R11
 	XORQ	R12, R11
@@ -117825,7 +117825,7 @@ TEXT ·Fn11228(SB), $248-32
 	MOVQ	m+0(FP), AX
 pc110:
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+9352(SB), R8
+	MOVQ	·_consts+9336(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -117834,7 +117834,7 @@ pc110:
 	MOVQ	R8, 200(SP)
 	LEAQ	-16(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+9360(SB), R10
+	MOVQ	·_consts+9344(SB), R10
 	MOVL	(SI)(R10*1), R10
 	TESTL	R10, R10
 	JLE	pc997
@@ -117944,7 +117944,7 @@ pc244:
 	MOVQ	(R8)(DX*1), R8
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R8, (DX)(R9*1)
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -118005,7 +118005,7 @@ pc961:
 	MOVQ	200(SP), R8
 pc997:
 	MOVQ	SI, 232(SP)
-	MOVQ	·_consts+9368(SB), R9
+	MOVQ	·_consts+9352(SB), R9
 	MOVL	(R9)(SI*1), R9
 	MOVL	R9, 100(SP)
 	XORL	R10, R10
@@ -118380,10 +118380,10 @@ pc1726:
 	SUBL	R10, R9
 pc1822:
 	NOP
-	MOVQ	·_consts+9376(SB), R10
+	MOVQ	·_consts+9360(SB), R10
 	MOVL	(R10)(SI*1), R10
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+9352(SB), R8
+	MOVQ	·_consts+9336(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	XCHGL	AX, AX
 	XCHGL	AX, AX
@@ -123627,29 +123627,29 @@ pc116:
 	MOVQ	$0, (R10)(BX*1)
 	MOVQ	$0, (R10)(R8*1)
 	MOVL	$0, (R10)(R9*1)
-	MOVQ	·_consts+9384(SB), R12
+	MOVQ	·_consts+9368(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVQ	R12, (R10)(SI*1)
-	MOVQ	·_consts+9392(SB), R12
+	MOVQ	·_consts+9376(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVL	140(SP), R13
 	MOVQ	R12, (R10)(R13*1)
-	MOVQ	·_consts+9400(SB), R12
+	MOVQ	·_consts+9384(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVL	136(SP), R13
 	MOVQ	R12, (R10)(R13*1)
-	MOVQ	·_consts+9408(SB), R12
+	MOVQ	·_consts+9392(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVL	132(SP), R13
 	MOVQ	R12, (R10)(R13*1)
-	MOVQ	·_consts+9416(SB), R12
+	MOVQ	·_consts+9400(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVL	128(SP), R13
 	MOVQ	R12, (R10)(R13*1)
-	MOVQ	·_consts+9424(SB), R12
+	MOVQ	·_consts+9408(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVQ	R12, (R10)(DI*1)
-	MOVQ	·_consts+9432(SB), R12
+	MOVQ	·_consts+9416(SB), R12
 	MOVQ	(R12)(R10*1), R12
 	MOVQ	R12, (R10)(R11*1)
 	MOVQ	328(SP), R10
@@ -124060,31 +124060,31 @@ pc2202:
 	MOVQ	SI, R10
 	JMP	pc5382
 pc2214:
-	MOVQ	·_consts+9440(SB), R8
+	MOVQ	·_consts+9424(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	104(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9448(SB), R8
+	MOVQ	·_consts+9432(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	96(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9456(SB), R8
+	MOVQ	·_consts+9440(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	88(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9464(SB), R8
+	MOVQ	·_consts+9448(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	80(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9472(SB), R8
+	MOVQ	·_consts+9456(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	72(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9480(SB), R8
+	MOVQ	·_consts+9464(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	64(R11), R9
 	MOVQ	R8, (R10)(R9*1)
-	MOVQ	·_consts+9488(SB), R8
+	MOVQ	·_consts+9472(SB), R8
 	MOVQ	(R8)(R10*1), R8
 	LEAL	56(R11), R9
 	MOVQ	R8, (R10)(R9*1)
@@ -124200,7 +124200,7 @@ pc2696:
 	LEAQ	1912(BX), R10
 	MOVL	R10, R10
 	MOVQ	(R10)(R8*1), R10
-	MOVQ	·_consts+9264(SB), R11
+	MOVQ	·_consts+9248(SB), R11
 	MOVL	(R11)(R8*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -124225,7 +124225,7 @@ pc2809:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
-	MOVQ	·_consts+9496(SB), DI
+	MOVQ	·_consts+9480(SB), DI
 	MOVQ	(DI)(SI*1), DI
 	MOVL	AX, R8
 	LEAQ	(DI)(R8*8), DI
@@ -124384,7 +124384,7 @@ pc3440:
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, 112(SP)
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+9504(SB), R13
+	MOVQ	·_consts+9488(SB), R13
 	MOVL	(R8)(R13*1), R13
 	TESTL	R13, R13
 	JLE	pc3709
@@ -124680,7 +124680,7 @@ pc4660:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(R8)(R9*1), R9
-	MOVQ	·_consts+9208(SB), R10
+	MOVQ	·_consts+9192(SB), R10
 	MOVL	(R8)(R10*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -125698,7 +125698,7 @@ pc414:
 	ADDQ	$1912, SI
 	MOVL	SI, SI
 	MOVQ	(R10)(SI*1), SI
-	MOVQ	·_consts+9264(SB), DI
+	MOVQ	·_consts+9248(SB), DI
 	MOVL	(DI)(R10*1), DI
 	LEAQ	(SI)(DI*8), SI
 	MOVL	SI, SI
@@ -125763,7 +125763,7 @@ pc784:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -125830,7 +125830,7 @@ pc1040:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -125897,7 +125897,7 @@ pc1296:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -125962,7 +125962,7 @@ pc1542:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -126058,7 +126058,7 @@ pc1806:
 	ADDQ	$1912, SI
 	MOVL	SI, SI
 	MOVQ	(R10)(SI*1), SI
-	MOVQ	·_consts+9264(SB), DI
+	MOVQ	·_consts+9248(SB), DI
 	MOVL	(DI)(R10*1), DI
 	LEAQ	(SI)(DI*8), SI
 	MOVL	SI, SI
@@ -126123,7 +126123,7 @@ pc2160:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -126190,7 +126190,7 @@ pc2416:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -126257,7 +126257,7 @@ pc2672:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -126322,7 +126322,7 @@ pc2918:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -126446,7 +126446,7 @@ pc3319:
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, 104(SP)
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+9512(SB), R13
+	MOVQ	·_consts+9496(SB), R13
 	MOVL	(R13)(R8*1), R13
 	NOP
 	TESTL	R13, R13
@@ -127105,7 +127105,7 @@ pc5782:
 	ADDQ	$1912, SI
 	MOVL	SI, SI
 	MOVQ	(R10)(SI*1), SI
-	MOVQ	·_consts+9264(SB), DI
+	MOVQ	·_consts+9248(SB), DI
 	MOVL	(DI)(R10*1), DI
 	LEAQ	(SI)(DI*8), SI
 	MOVL	SI, SI
@@ -127170,7 +127170,7 @@ pc6135:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127237,7 +127237,7 @@ pc6387:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127303,7 +127303,7 @@ pc6640:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127368,7 +127368,7 @@ pc6886:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127459,7 +127459,7 @@ pc7128:
 	ADDQ	$1912, SI
 	MOVL	SI, SI
 	MOVQ	(R10)(SI*1), SI
-	MOVQ	·_consts+9264(SB), DI
+	MOVQ	·_consts+9248(SB), DI
 	MOVL	(DI)(R10*1), DI
 	LEAQ	(SI)(DI*8), SI
 	MOVL	SI, SI
@@ -127524,7 +127524,7 @@ pc7479:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127591,7 +127591,7 @@ pc7731:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127657,7 +127657,7 @@ pc7984:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127722,7 +127722,7 @@ pc8230:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(DI)(R9*1), R9
-	MOVQ	·_consts+9264(SB), R10
+	MOVQ	·_consts+9248(SB), R10
 	MOVL	(R10)(DI*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -127846,7 +127846,7 @@ pc8631:
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, 104(SP)
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+9512(SB), R13
+	MOVQ	·_consts+9496(SB), R13
 	MOVL	(R13)(R8*1), R13
 	NOP
 	TESTL	R13, R13
@@ -130979,7 +130979,7 @@ pc1463:
 	MOVL	$1, CX
 	JMP	pc1675
 pc1493:
-	MOVQ	·_consts+9520(SB), DX
+	MOVQ	·_consts+9504(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1658
@@ -131259,7 +131259,7 @@ pc111:
 	CMOVLNE	R13, DX
 	TESTL	R15, DX
 	JEQ	pc266
-	MOVQ	·_consts+9528(SB), DX
+	MOVQ	·_consts+9512(SB), DX
 	MOVBLZX	(R12)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc255
@@ -134289,11 +134289,11 @@ pc104:
 	LEAQ	1912(BX), R11
 	MOVL	R11, R11
 	MOVQ	(R11)(R9*1), R11
-	MOVQ	·_consts+9536(SB), R12
+	MOVQ	·_consts+9520(SB), R12
 	MOVL	(R9)(R12*1), R12
 	LEAQ	(R11)(R12*8), R11
 	MOVL	R11, R11
-	MOVQ	·_consts+9544(SB), R12
+	MOVQ	·_consts+9528(SB), R12
 	MOVQ	(R12)(R9*1), R12
 	MOVBLZX	(R10)(R9*1), R10
 	MOVQ	(R11)(R9*1), R11
@@ -134317,7 +134317,7 @@ pc104:
 	XORL	DI, DI
 	JMP	pc445
 pc250:
-	MOVQ	·_consts+9560(SB), R8
+	MOVQ	·_consts+9544(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc277
@@ -134342,7 +134342,7 @@ pc277:
 	MOVL	$-22, AX
 	JMP	pc413
 pc334:
-	MOVQ	·_consts+9552(SB), R8
+	MOVQ	·_consts+9536(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc358
@@ -134401,7 +134401,7 @@ pc445:
 	MOVQ	m+0(FP), AX
 pc540:
 	LEAL	(DI)(DI*8), R15
-	MOVQ	·_consts+9576(SB), R8
+	MOVQ	·_consts+9560(SB), R8
 	LEAL	(R8)(R15*8), R15
 	MOVL	R15, R15
 	MOVL	(R15)(R9*1), R15
@@ -134556,7 +134556,7 @@ pc1145:
 	MOVQ	R10, R8
 	JMP	pc413
 pc1158:
-	MOVQ	·_consts+9568(SB), R8
+	MOVQ	·_consts+9552(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1189
@@ -134589,7 +134589,7 @@ pc1253:
 	MOVQ	(R9)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc1392
-	MOVQ	·_consts+9584(SB), R8
+	MOVQ	·_consts+9568(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc1304
@@ -135498,7 +135498,7 @@ pc717:
 	ADDQ	$1912, DX
 	MOVL	DX, DX
 	MOVQ	(R8)(DX*1), DX
-	MOVQ	·_consts+9600(SB), DI
+	MOVQ	·_consts+9584(SB), DI
 	MOVL	(R8)(DI*1), DI
 	LEAQ	(DX)(DI*8), DX
 	MOVL	DX, DX
@@ -135639,7 +135639,7 @@ pc1233:
 	NOP
 	JMP	pc1506
 pc1349:
-	MOVQ	·_consts+9592(SB), R10
+	MOVQ	·_consts+9576(SB), R10
 	MOVBLZX	(SI)(R10*1), DI
 	TESTL	DI, DI
 	JNE	pc1812
@@ -135876,7 +135876,7 @@ pc116:
 	ADDQ	$1912, R10
 	MOVL	R10, R10
 	MOVQ	(R8)(R10*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R11)(R8*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -135945,7 +135945,7 @@ pc445:
 	MOVL	R11, (R8)(R9*1)
 	TESTL	R10, R10
 	JNE	pc540
-	MOVQ	·_consts+9608(SB), R9
+	MOVQ	·_consts+9592(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc499
@@ -136005,7 +136005,7 @@ pc670:
 	MOVL	R12, (R8)(R10*1)
 	TESTL	R11, R11
 	JNE	pc798
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc798
@@ -136084,7 +136084,7 @@ pc969:
 	LEAQ	1912(R9), R10
 	MOVL	R10, R10
 	MOVQ	(R8)(R10*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R8)(R11*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -136377,7 +136377,7 @@ pc1993:
 	LEAQ	1912(R9), R10
 	MOVL	R10, R10
 	MOVQ	(R8)(R10*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R11)(R8*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -136658,7 +136658,7 @@ pc2969:
 	MOVL	R11, (R8)(R9*1)
 	TESTL	R10, R10
 	JNE	pc3067
-	MOVQ	·_consts+9608(SB), R9
+	MOVQ	·_consts+9592(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -137266,7 +137266,7 @@ pc1370:
 	NOP
 	JMP	pc1524
 pc1381:
-	MOVQ	·_consts+9616(SB), DX
+	MOVQ	·_consts+9600(SB), DX
 	MOVBLZX	(DX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1464
@@ -137916,7 +137916,7 @@ pc869:
 	ADDQ	$1912, R8
 	MOVL	R8, R8
 	MOVQ	(R8)(SI*1), R8
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(SI)(R11*1), R11
 	LEAQ	(R8)(R11*8), R8
 	MOVL	R8, R8
@@ -139958,7 +139958,7 @@ pc471:
 	ADDQ	$1912, CX
 	MOVL	CX, CX
 	MOVQ	(CX)(BX*1), CX
-	MOVQ	·_consts+9600(SB), DX
+	MOVQ	·_consts+9584(SB), DX
 	MOVL	(BX)(DX*1), DX
 	LEAQ	(CX)(DX*8), CX
 	MOVL	CX, CX
@@ -140114,7 +140114,7 @@ pc120:
 	MOVL	CX, CX
 	MOVQ	CX, 368(SP)
 	MOVQ	(CX)(R8*1), CX
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R11)(R8*1), R11
 	LEAQ	(CX)(R11*8), R11
 	MOVL	R11, R11
@@ -140149,31 +140149,31 @@ pc421:
 	MOVQ	$-22, CX
 	JMP	pc648
 pc433:
-	MOVQ	·_consts+9624(SB), R10
+	MOVQ	·_consts+9608(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	56(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9632(SB), R10
+	MOVQ	·_consts+9616(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	48(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9640(SB), R10
+	MOVQ	·_consts+9624(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	40(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9648(SB), R10
+	MOVQ	·_consts+9632(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	32(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9656(SB), R10
+	MOVQ	·_consts+9640(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	24(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9664(SB), R10
+	MOVQ	·_consts+9648(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	16(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9672(SB), R10
+	MOVQ	·_consts+9656(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	ADDL	$8, R9
 	MOVQ	R10, (R8)(R9*1)
@@ -140564,7 +140564,7 @@ pc1972:
 	MOVL	(R12)(R8*1), DI
 	MOVQ	368(SP), R8
 	MOVQ	(R8)(R12*1), R8
-	MOVQ	·_consts+9208(SB), R9
+	MOVQ	·_consts+9192(SB), R9
 	MOVL	(R9)(R12*1), R9
 	LEAQ	(R8)(R9*8), R8
 	MOVL	R8, R8
@@ -140874,7 +140874,7 @@ TEXT ·Fn11413(SB), $80-40
 	MOVQ	m+0(FP), AX
 pc65:
 	MOVQ	32(AX), SI
-	ADDQ	·_consts+4192(SB), SI
+	ADDQ	·_consts+4176(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -140972,7 +140972,7 @@ pc371:
 	LEAQ	1912(R11), R10
 	MOVL	R10, R10
 	MOVQ	(R10)(CX*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(CX)(R11*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -141123,7 +141123,7 @@ pc116:
 	LEAQ	1912(R15), DI
 	MOVL	DI, DI
 	MOVQ	(R8)(DI*1), DI
-	MOVQ	·_consts+9600(SB), R12
+	MOVQ	·_consts+9584(SB), R12
 	MOVL	(R12)(R8*1), R12
 	LEAQ	(DI)(R12*8), R12
 	MOVL	R12, R12
@@ -141267,7 +141267,7 @@ pc912:
 	LEAQ	1912(R15), R9
 	MOVL	R9, R9
 	MOVQ	(R8)(R9*1), R9
-	MOVQ	·_consts+9208(SB), R10
+	MOVQ	·_consts+9192(SB), R10
 	MOVL	(R8)(R10*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -142187,7 +142187,7 @@ pc104:
 	LEAQ	1912(R9), R10
 	MOVL	R10, R10
 	MOVQ	(R10)(R12*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R12)(R11*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -143959,7 +143959,7 @@ pc885:
 	ADDQ	$1912, R11
 	MOVL	R11, R11
 	MOVQ	(R11)(BX*1), R11
-	MOVQ	·_consts+9600(SB), R13
+	MOVQ	·_consts+9584(SB), R13
 	MOVL	(BX)(R13*1), R13
 	LEAQ	(R11)(R13*8), R11
 	MOVL	R11, R11
@@ -144114,7 +144114,7 @@ pc281:
 	LEAQ	1912(R11), SI
 	MOVL	SI, SI
 	MOVQ	(R8)(SI*1), SI
-	MOVQ	·_consts+9600(SB), R13
+	MOVQ	·_consts+9584(SB), R13
 	MOVL	(R13)(R8*1), R13
 	LEAQ	(SI)(R13*8), SI
 	MOVL	SI, SI
@@ -144706,7 +144706,7 @@ pc2494:
 	ADDQ	$1912, R8
 	MOVL	R8, R8
 	MOVQ	(R8)(R9*1), R8
-	MOVQ	·_consts+9208(SB), R11
+	MOVQ	·_consts+9192(SB), R11
 	MOVL	(R11)(R9*1), R11
 	LEAQ	(R8)(R11*8), R8
 	MOVL	R8, R8
@@ -144794,7 +144794,7 @@ pc97:
 	LEAQ	1912(DI), R8
 	MOVL	R8, R8
 	MOVQ	(R8)(R9*1), R8
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R9)(R11*1), R11
 	LEAQ	(R8)(R11*8), R11
 	MOVL	R11, R11
@@ -145153,7 +145153,7 @@ pc120:
 	LEAQ	1912(R11), CX
 	MOVL	CX, CX
 	MOVQ	(CX)(SI*1), CX
-	MOVQ	·_consts+9600(SB), R10
+	MOVQ	·_consts+9584(SB), R10
 	MOVL	(SI)(R10*1), R10
 	LEAQ	(CX)(R10*8), CX
 	MOVL	CX, CX
@@ -145753,7 +145753,7 @@ pc2588:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc2790
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -146000,7 +146000,7 @@ pc97:
 	MOVL	R9, R9
 	MOVQ	R9, 168(SP)
 	MOVQ	(R9)(R8*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R8)(R11*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -146012,7 +146012,7 @@ pc97:
 	MOVQ	(R10)(R8*1), R10
 	CMPL	R12, $12
 	JEQ	pc274
-	MOVQ	·_consts+9680(SB), R12
+	MOVQ	·_consts+9664(SB), R12
 	MOVBLZX	(R12)(R8*1), R13
 	TESTL	R13, R13
 	JNE	pc274
@@ -146075,7 +146075,7 @@ pc384:
 	CMPQ	BX, R15
 	JNE	pc729
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146176,7 +146176,7 @@ pc729:
 	CMPL	DI, SI
 	JEQ	pc1088
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146282,7 +146282,7 @@ pc1102:
 	CMPQ	DI, SI
 	JEQ	pc1451
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146383,7 +146383,7 @@ pc1451:
 	CMPL	R15, SI
 	JEQ	pc1793
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146475,7 +146475,7 @@ pc1793:
 	CMPL	R15, $123
 	JLS	pc2128
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146570,7 +146570,7 @@ pc2128:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, $1
 	JEQ	pc2593
-	MOVQ	·_consts+9688(SB), R10
+	MOVQ	·_consts+9672(SB), R10
 	MOVBLZX	(R8)(R10*1), R15
 	TESTL	R15, R15
 	JNE	pc2274
@@ -146601,7 +146601,7 @@ pc2128:
 	MOVQ	168(SP), R9
 pc2274:
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -146741,7 +146741,7 @@ pc2593:
 	MOVQ	BX, (SI)(AX*1)
 	MOVQ	168(SP), AX
 	MOVQ	(SI)(AX*1), AX
-	MOVQ	·_consts+9600(SB), CX
+	MOVQ	·_consts+9584(SB), CX
 	MOVL	(SI)(CX*1), CX
 	LEAQ	(AX)(CX*8), AX
 	MOVL	AX, AX
@@ -146881,7 +146881,7 @@ pc3137:
 	RET
 pc3290:
 	MOVQ	(R8)(R9*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -147024,7 +147024,7 @@ pc145:
 	LEAQ	1912(R11), CX
 	MOVL	CX, CX
 	MOVQ	(CX)(R9*1), CX
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R9)(R11*1), R11
 	LEAQ	(CX)(R11*8), CX
 	MOVL	CX, CX
@@ -147567,7 +147567,7 @@ pc116:
 	LEAQ	1912(R15), SI
 	MOVL	SI, SI
 	MOVQ	(R8)(SI*1), SI
-	MOVQ	·_consts+9600(SB), DI
+	MOVQ	·_consts+9584(SB), DI
 	MOVL	(DI)(R8*1), DI
 	LEAQ	(SI)(DI*8), SI
 	MOVL	SI, SI
@@ -147711,7 +147711,7 @@ pc745:
 	ADDQ	$1912, SI
 	MOVL	SI, SI
 	MOVQ	(SI)(DX*1), SI
-	MOVQ	·_consts+9208(SB), R8
+	MOVQ	·_consts+9192(SB), R8
 	MOVL	(DX)(R8*1), R8
 	LEAQ	(SI)(R8*8), SI
 	MOVL	SI, SI
@@ -147747,7 +147747,7 @@ pc1070:
 	LEAQ	1912(R15), R9
 	MOVL	R9, R9
 	MOVQ	(R8)(R9*1), R9
-	MOVQ	·_consts+9208(SB), R10
+	MOVQ	·_consts+9192(SB), R10
 	MOVL	(R8)(R10*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -148491,7 +148491,7 @@ pc104:
 	LEAQ	1912(R8), R9
 	MOVL	R9, R9
 	MOVQ	(R9)(R12*1), R9
-	MOVQ	·_consts+9600(SB), R10
+	MOVQ	·_consts+9584(SB), R10
 	MOVL	(R12)(R10*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -151300,7 +151300,7 @@ pc116:
 	MOVL	CX, CX
 	MOVQ	CX, 312(SP)
 	MOVQ	(CX)(R8*1), CX
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R11)(R8*1), R11
 	LEAQ	(CX)(R11*8), R11
 	MOVL	R11, R11
@@ -151849,7 +151849,7 @@ pc2303:
 	MOVL	(R12)(R8*1), DI
 	MOVQ	312(SP), R8
 	MOVQ	(R8)(R12*1), R8
-	MOVQ	·_consts+9208(SB), R9
+	MOVQ	·_consts+9192(SB), R9
 	MOVL	(R9)(R12*1), R9
 	LEAQ	(R8)(R9*8), R8
 	MOVL	R8, R8
@@ -151989,7 +151989,7 @@ pc416:
 	MOVL	$1, R12
 pc432:
 	MOVL	R12, 72(SP)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -152118,7 +152118,7 @@ pc859:
 	MOVQ	232(SP), R11
 	JMP	pc1080
 pc940:
-	MOVQ	·_consts+4192(SB), R9
+	MOVQ	·_consts+4176(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -152663,7 +152663,7 @@ pc111:
 	ADDQ	$1912, R9
 	MOVL	R9, R9
 	MOVQ	(R9)(SI*1), R9
-	MOVQ	·_consts+9600(SB), R10
+	MOVQ	·_consts+9584(SB), R10
 	MOVL	(SI)(R10*1), R10
 	LEAQ	(R9)(R10*8), R9
 	MOVL	R9, R9
@@ -153079,7 +153079,7 @@ pc1779:
 	NOP
 	JMP	pc2715
 pc1797:
-	MOVQ	·_consts+4192(SB), DX
+	MOVQ	·_consts+4176(SB), DX
 	MOVQ	(SI)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -153426,7 +153426,7 @@ pc81:
 	MOVL	R9, R9
 	MOVQ	R9, 208(SP)
 	MOVQ	(R9)(R8*1), R10
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R8)(R11*1), R11
 	LEAQ	(R10)(R11*8), R10
 	MOVL	R10, R10
@@ -153469,7 +153469,7 @@ pc251:
 	MOVQ	(R8)(SI*1), SI
 	CMPQ	SI, CX
 	JEQ	pc423
-	MOVQ	·_consts+9696(SB), CX
+	MOVQ	·_consts+9680(SB), CX
 	MOVBLZX	(R8)(CX*1), SI
 	TESTL	SI, SI
 	JNE	pc423
@@ -153503,7 +153503,7 @@ pc423:
 	MOVQ	(R8)(SI*1), SI
 	CMPQ	SI, CX
 	JEQ	pc555
-	MOVQ	·_consts+9704(SB), CX
+	MOVQ	·_consts+9688(SB), CX
 	MOVBLZX	(R8)(CX*1), SI
 	TESTL	SI, SI
 	JNE	pc555
@@ -153539,7 +153539,7 @@ pc555:
 	CMPQ	DI, CX
 	JEQ	pc788
 	MOVQ	(R8)(R9*1), DI
-	MOVQ	·_consts+9600(SB), R11
+	MOVQ	·_consts+9584(SB), R11
 	MOVL	(R8)(R11*1), R11
 	LEAQ	(DI)(R11*8), R11
 	MOVL	R11, R11
@@ -153549,7 +153549,7 @@ pc555:
 	MOVQ	(R8)(CX*1), CX
 	CMPQ	CX, DI
 	JEQ	pc762
-	MOVQ	·_consts+9712(SB), CX
+	MOVQ	·_consts+9696(SB), CX
 	MOVBLZX	(R8)(CX*1), DI
 	TESTL	DI, DI
 	JNE	pc762
@@ -153660,7 +153660,7 @@ pc1017:
 	MOVQ	32(AX), CX
 	MOVQ	208(SP), DX
 	MOVQ	(CX)(DX*1), DX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(CX)(SI*1), SI
 	LEAQ	(DX)(SI*8), DX
 	MOVL	DX, DX
@@ -153700,7 +153700,7 @@ pc1197:
 	MOVQ	(CX)(R8*1), R8
 	CMPQ	R8, DX
 	JEQ	pc1291
-	MOVQ	·_consts+9728(SB), R8
+	MOVQ	·_consts+9712(SB), R8
 	MOVBLZX	(CX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1291
@@ -153728,7 +153728,7 @@ pc1291:
 	NOP
 	CMPQ	R8, R9
 	JEQ	pc1394
-	MOVQ	·_consts+9736(SB), R8
+	MOVQ	·_consts+9720(SB), R8
 	MOVBLZX	(CX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1394
@@ -153756,7 +153756,7 @@ pc1394:
 	NOP
 	CMPQ	R9, R8
 	JEQ	pc1490
-	MOVQ	·_consts+9744(SB), R8
+	MOVQ	·_consts+9728(SB), R8
 	MOVBLZX	(CX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1490
@@ -153784,7 +153784,7 @@ pc1490:
 	NOP
 	CMPQ	R9, R8
 	JEQ	pc1586
-	MOVQ	·_consts+9752(SB), R8
+	MOVQ	·_consts+9736(SB), R8
 	MOVBLZX	(CX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1586
@@ -153812,7 +153812,7 @@ pc1586:
 	NOP
 	CMPQ	R8, DX
 	JEQ	pc1673
-	MOVQ	·_consts+9760(SB), DX
+	MOVQ	·_consts+9744(SB), DX
 	MOVBLZX	(CX)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc1673
@@ -153934,7 +153934,7 @@ pc2088:
 	MOVQ	BX, 168(SP)
 	TESTL	SI, SI
 	JNE	pc2258
-	MOVQ	·_consts+9720(SB), SI
+	MOVQ	·_consts+9704(SB), SI
 	MOVBLZX	(R8)(SI*1), R13
 	TESTL	R13, R13
 	JEQ	pc2143
@@ -154024,11 +154024,11 @@ pc62:
 	MOVQ	R10, (R8)(R11*1)
 	MOVL	R10, R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+9768(SB), R12
+	MOVQ	·_consts+9752(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	CMPQ	R12, $1602096
 	JEQ	pc189
-	MOVQ	·_consts+9776(SB), R13
+	MOVQ	·_consts+9760(SB), R13
 	MOVQ	(R13)(R8*1), R13
 	LEAQ	8(R12), R15
 	MOVL	R15, R15
@@ -154039,9 +154039,9 @@ pc62:
 	LEAQ	-8(R9), R12
 	MOVL	R12, R12
 	MOVQ	R13, (R8)(R12*1)
-	MOVQ	·_consts+9768(SB), R12
+	MOVQ	·_consts+9752(SB), R12
 	MOVQ	$1602096, (R8)(R12*1)
-	MOVQ	·_consts+9776(SB), R12
+	MOVQ	·_consts+9760(SB), R12
 	MOVQ	$1602096, (R8)(R12*1)
 pc189:
 	MOVQ	(R11)(R8*1), R11
@@ -154097,7 +154097,7 @@ pc309:
 	ADDQ	$1912, R13
 	MOVL	R13, R13
 	MOVQ	(R8)(R13*1), R13
-	MOVQ	·_consts+9600(SB), R15
+	MOVQ	·_consts+9584(SB), R15
 	MOVL	(R8)(R15*1), R15
 	LEAQ	(R13)(R15*8), R13
 	MOVL	R13, R13
@@ -154446,7 +154446,7 @@ pc1699:
 	MOVQ	192(SP), SI
 	JMP	pc2136
 pc1894:
-	MOVQ	·_consts+9608(SB), R9
+	MOVQ	·_consts+9592(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1925
@@ -154525,7 +154525,7 @@ pc2163:
 	MOVQ	128(SP), R10
 	JMP	pc2338
 pc2207:
-	MOVQ	·_consts+9608(SB), R9
+	MOVQ	·_consts+9592(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc2231
@@ -154782,7 +154782,7 @@ pc111:
 	ADDQ	$1912, BX
 	MOVL	BX, BX
 	MOVQ	(BX)(R8*1), BX
-	MOVQ	·_consts+9600(SB), SI
+	MOVQ	·_consts+9584(SB), SI
 	MOVL	(R8)(SI*1), SI
 	LEAQ	(BX)(SI*8), BX
 	MOVL	BX, BX
@@ -154878,7 +154878,7 @@ pc613:
 	NOP
 	TESTL	R11, R11
 	JNE	pc723
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc723
@@ -154943,7 +154943,7 @@ pc743:
 	NOP
 	TESTL	R11, R11
 	JNE	pc723
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc723
@@ -155047,7 +155047,7 @@ pc1200:
 	MOVL	DI, (CX)(DX*1)
 	TESTL	SI, SI
 	JNE	pc1371
-	MOVQ	·_consts+9784(SB), DX
+	MOVQ	·_consts+9768(SB), DX
 	MOVBLZX	(DX)(CX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -155095,7 +155095,7 @@ pc1371:
 	MOVL	R10, (CX)(DX*1)
 	TESTL	R9, R9
 	JNE	pc1547
-	MOVQ	·_consts+9608(SB), DX
+	MOVQ	·_consts+9592(SB), DX
 	MOVBLZX	(CX)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc1547
@@ -155203,7 +155203,7 @@ pc1735:
 	MOVL	R11, (R8)(R9*1)
 	TESTL	R10, R10
 	JNE	pc1959
-	MOVQ	·_consts+9608(SB), R9
+	MOVQ	·_consts+9592(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1959
@@ -155489,7 +155489,7 @@ pc500:
 	MOVQ	168(SP), R11
 	JMP	pc1439
 pc837:
-	MOVQ	·_consts+9792(SB), R10
+	MOVQ	·_consts+9776(SB), R10
 	MOVBLZX	(R10)(R8*1), AX
 	LEAQ	(R11)(BX*1), DI
 	LEAQ	64(DI), DI
@@ -155603,7 +155603,7 @@ pc1120:
 	MOVQ	DI, R11
 	JMP	pc1431
 pc1295:
-	MOVQ	·_consts+9792(SB), R10
+	MOVQ	·_consts+9776(SB), R10
 	MOVBLZX	(R8)(R10*1), R15
 	NOP
 	TESTL	R15, R15
@@ -156060,7 +156060,7 @@ pc342:
 	JMP	pc788
 pc375:
 	MOVBLZX	R12B, R10
-	MOVQ	·_consts+9800(SB), R12
+	MOVQ	·_consts+9784(SB), R12
 	MOVL	R15, R15
 	SHLQ	$2, R15
 	ADDL	R15, R12
@@ -156470,7 +156470,7 @@ pc1823:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc2073
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc2073
@@ -156522,12 +156522,12 @@ pc2094:
 pc2112:
 	CMPL	R12, $2
 	JGT	pc2599
-	MOVQ	·_consts+9808(SB), R10
+	MOVQ	·_consts+9792(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	160(SP), R11
 	LEAL	24(R11), R12
 	MOVQ	R10, (R8)(R12*1)
-	MOVQ	·_consts+9816(SB), R10
+	MOVQ	·_consts+9800(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	ADDL	$16, R11
 	MOVQ	R10, (R8)(R11*1)
@@ -156613,7 +156613,7 @@ pc2365:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc2573
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc2573
@@ -156720,7 +156720,7 @@ pc2777:
 	MOVL	$-34, SI
 	JMP	pc3180
 pc2811:
-	MOVQ	·_consts+9800(SB), R12
+	MOVQ	·_consts+9784(SB), R12
 	MOVL	DI, DI
 	SHLQ	$2, DI
 	ADDL	R12, DI
@@ -157029,7 +157029,7 @@ pc3790:
 	NOP
 	TESTL	R11, R11
 	JNE	pc4046
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc4046
@@ -157230,7 +157230,7 @@ pc4543:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc4793
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc4793
@@ -157282,12 +157282,12 @@ pc4814:
 pc4832:
 	CMPL	R12, $2
 	JGT	pc5319
-	MOVQ	·_consts+9808(SB), R10
+	MOVQ	·_consts+9792(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	160(SP), R11
 	LEAL	24(R11), R12
 	MOVQ	R10, (R8)(R12*1)
-	MOVQ	·_consts+9816(SB), R10
+	MOVQ	·_consts+9800(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	ADDL	$16, R11
 	MOVQ	R10, (R8)(R11*1)
@@ -157373,7 +157373,7 @@ pc5085:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc5293
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc5293
@@ -157480,7 +157480,7 @@ pc5501:
 	MOVL	$-34, CX
 	JMP	pc5901
 pc5534:
-	MOVQ	·_consts+9800(SB), R13
+	MOVQ	·_consts+9784(SB), R13
 	MOVL	R10, R10
 	SHLQ	$2, R10
 	ADDL	R13, R10
@@ -157785,7 +157785,7 @@ pc6510:
 	NOP
 	TESTL	R11, R11
 	JNE	pc6766
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc6766
@@ -157980,7 +157980,7 @@ pc7237:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc7481
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc7481
@@ -158032,12 +158032,12 @@ pc7502:
 pc7520:
 	CMPL	R12, $2
 	JGT	pc8007
-	MOVQ	·_consts+9808(SB), R10
+	MOVQ	·_consts+9792(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	160(SP), R11
 	LEAL	24(R11), R12
 	MOVQ	R10, (R8)(R12*1)
-	MOVQ	·_consts+9816(SB), R10
+	MOVQ	·_consts+9800(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	ADDL	$16, R11
 	MOVQ	R10, (R8)(R11*1)
@@ -158123,7 +158123,7 @@ pc7773:
 	MOVL	R12, (R9)(R10*1)
 	TESTL	R11, R11
 	JNE	pc7981
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc7981
@@ -158230,7 +158230,7 @@ pc8189:
 	MOVL	$-34, CX
 	JMP	pc8589
 pc8222:
-	MOVQ	·_consts+9800(SB), R13
+	MOVQ	·_consts+9784(SB), R13
 	MOVL	R10, R10
 	SHLQ	$2, R10
 	ADDL	R13, R10
@@ -158535,7 +158535,7 @@ pc9198:
 	NOP
 	TESTL	R11, R11
 	JNE	pc9454
-	MOVQ	·_consts+9608(SB), R10
+	MOVQ	·_consts+9592(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc9454
@@ -159374,7 +159374,7 @@ pc997:
 	MOVL	$-34, R11
 	JMP	pc1377
 pc1023:
-	MOVQ	·_consts+9800(SB), R10
+	MOVQ	·_consts+9784(SB), R10
 	MOVL	R8, R8
 	SHLQ	$2, R8
 	ADDL	R10, R8
@@ -163759,7 +163759,7 @@ pc926:
 	MOVQ	l0+8(FP), BX
 	LEAQ	42(BX), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+9824(SB), R10
+	MOVQ	·_consts+9808(SB), R10
 	MOVQ	(R10)(R12*1), R10
 	MOVBLZX	(R9)(R12*1), R9
 	NOP
@@ -164281,7 +164281,7 @@ pc81:
 	MOVQ	R13, (SI)(R12*1)
 	LEAL	40(R8), R12
 	MOVQ	R10, (SI)(R12*1)
-	MOVQ	·_consts+9600(SB), R12
+	MOVQ	·_consts+9584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	LEAL	56(R8), R13
 	MOVQ	104(SP), R15
@@ -164685,7 +164685,7 @@ pc132:
 	SHLL	CX, R10
 	MOVB	R10B, (R8)(R13*1)
 	MOVQ	(R15)(R8*1), R10
-	MOVQ	·_consts+9600(SB), R13
+	MOVQ	·_consts+9584(SB), R13
 	MOVL	(R8)(R13*1), R13
 	LEAQ	(R10)(R13*8), R10
 	MOVL	R10, R10
@@ -165585,7 +165585,7 @@ pc113:
 	MOVL	(R11)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc308
-	MOVQ	·_consts+9832(SB), R11
+	MOVQ	·_consts+9816(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc308
@@ -165799,7 +165799,7 @@ pc1142:
 	MOVQ	248(SP), R9
 	JMP	pc1348
 pc1177:
-	MOVQ	·_consts+9840(SB), R10
+	MOVQ	·_consts+9824(SB), R10
 	MOVBLZX	(DX)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1276
@@ -166063,7 +166063,7 @@ pc2189:
 	MOVQ	240(SP), R12
 	JMP	pc2408
 pc2224:
-	MOVQ	·_consts+9840(SB), R10
+	MOVQ	·_consts+9824(SB), R10
 	MOVBLZX	(DX)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -166299,7 +166299,7 @@ pc120:
 	LEAQ	1912(BX), R11
 	MOVL	R11, R11
 	MOVQ	(R11)(SI*1), R11
-	MOVQ	·_consts+9600(SB), R12
+	MOVQ	·_consts+9584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	LEAQ	(R11)(R12*8), R11
 	MOVL	R11, R11
@@ -169795,7 +169795,7 @@ pc2320:
 	MOVL	172(SP), CX
 	JMP	pc265
 pc2394:
-	MOVQ	·_consts+9848(SB), R9
+	MOVQ	·_consts+9832(SB), R9
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc2473
@@ -170761,7 +170761,7 @@ pc97:
 	MOVQ	(R10)(R8*1), R10
 	CMPQ	R10, R9
 	JEQ	pc207
-	MOVQ	·_consts+9856(SB), R9
+	MOVQ	·_consts+9840(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc207
@@ -173724,7 +173724,7 @@ TEXT ·Fn11742(SB), $0-20
 	LEAQ	1912(BX), DX
 	MOVL	DX, DX
 	MOVQ	(DX)(CX*1), DX
-	MOVQ	·_consts+9864(SB), BX
+	MOVQ	·_consts+9848(SB), BX
 	MOVL	(CX)(BX*1), BX
 	LEAQ	(DX)(BX*8), DX
 	MOVL	DX, DX
@@ -174443,13 +174443,13 @@ pc478:
 	MOVL	R10, R10
 	ADDL	(R9)(R10*1), R11
 	MOVL	R11, (R9)(R10*1)
-	MOVQ	·_consts+9872(SB), R13
+	MOVQ	·_consts+9856(SB), R13
 	MOVL	(R13)(R9*1), R13
 	CMPL	R13, R11
 	CMOVLHI	R11, R13
 	MOVL	R13, (R9)(R10*1)
 	MOVQ	R15, (R9)(R12*1)
-	MOVQ	·_consts+9880(SB), R11
+	MOVQ	·_consts+9864(SB), R11
 	MOVL	(R11)(R9*1), R11
 	CMPL	R11, R13
 	JHI	pc792
@@ -176574,7 +176574,7 @@ pc113:
 	BTL	$29, R11
 	NOP
 	JCC	pc3127
-	MOVQ	·_consts+9888(SB), R11
+	MOVQ	·_consts+9872(SB), R11
 	MOVWLZX	(R11)(SI*1), R11
 	TESTL	R11, R11
 	JEQ	pc256
@@ -176685,7 +176685,7 @@ pc614:
 	CMPL	R15, $1
 	JEQ	pc815
 pc663:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -177338,7 +177338,7 @@ pc3326:
 	CMPL	R13, $1
 	JEQ	pc3524
 pc3375:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -179290,7 +179290,7 @@ pc1095:
 	JCS	pc1341
 	TESTL	R8, R8
 	JGE	pc1232
-	MOVQ	·_consts+9896(SB), R8
+	MOVQ	·_consts+9880(SB), R8
 	MOVBLZX	(R8)(SI*1), R9
 	TESTL	R9, R9
 	JNE	pc1281
@@ -179728,7 +179728,7 @@ pc349:
 	CMPL	R13, $1
 	JEQ	pc547
 pc398:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R10)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -181373,7 +181373,7 @@ pc113:
 	NOP
 	TESTQ	R13, R13
 	JEQ	pc291
-	MOVQ	·_consts+9912(SB), R13
+	MOVQ	·_consts+9896(SB), R13
 	MOVBLZX	(R13)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc291
@@ -181409,7 +181409,7 @@ pc291:
 	LEAQ	14(BX), R15
 	MOVL	R15, R15
 	MOVWLZX	(R8)(R15*1), R15
-	MOVQ	·_consts+9904(SB), SI
+	MOVQ	·_consts+9888(SB), SI
 	MOVL	(R8)(SI*1), SI
 	ADDQ	$552, R10
 	MOVL	R10, R10
@@ -181518,7 +181518,7 @@ pc656:
 	MOVQ	144(SP), DX
 	JMP	pc791
 pc684:
-	MOVQ	·_consts+9920(SB), DX
+	MOVQ	·_consts+9904(SB), DX
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc708
@@ -181734,7 +181734,7 @@ pc81:
 	JNE	pc1615
 	MOVQ	R10, 232(SP)
 	MOVQ	R12, 208(SP)
-	MOVQ	·_consts+9928(SB), R13
+	MOVQ	·_consts+9912(SB), R13
 	MOVL	(R13)(R8*1), R13
 	TESTL	R13, R13
 	JLE	pc1100
@@ -181864,7 +181864,7 @@ pc367:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1107(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+4552(SB), DX
+	ADDQ	·_consts+4536(SB), DX
 	MOVQ	(DX), BX
 	DECQ	240(AX)
 	MOVL	$2080, CX
@@ -182101,7 +182101,7 @@ pc1615:
 	MOVQ	R12, (SI)(R9*1)
 	JMP	pc1902
 pc1790:
-	MOVQ	·_consts+9936(SB), CX
+	MOVQ	·_consts+9920(SB), CX
 	INCL	(SI)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	(SI)(CX*1), DI
@@ -182304,7 +182304,7 @@ pc2515:
 pc2566:
 	MOVL	SI, 96(SP)
 	MOVQ	R11, 248(SP)
-	MOVQ	·_consts+7840(SB), SI
+	MOVQ	·_consts+7824(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -185500,7 +185500,7 @@ pc549:
 	MOVBQSX	(DI), DI
 	TESTL	DI, DI
 	JLT	pc885
-	MOVQ	·_consts+9944(SB), DI
+	MOVQ	·_consts+9928(SB), DI
 	MOVQ	(R8)(DI*1), DI
 	TESTQ	DI, DI
 	JEQ	pc595
@@ -186047,7 +186047,7 @@ pc2655:
 	MOVBQSX	(DI), DI
 	TESTL	DI, DI
 	JLT	pc2997
-	MOVQ	·_consts+9944(SB), DI
+	MOVQ	·_consts+9928(SB), DI
 	MOVQ	(R8)(DI*1), DI
 	NOP
 	TESTQ	DI, DI
@@ -187451,7 +187451,7 @@ pc549:
 	SUBL	R12, R15
 	BTL	$1, DI
 	JCC	pc744
-	MOVQ	·_consts+9952(SB), R12
+	MOVQ	·_consts+9936(SB), R12
 	MOVBLZX	(R9)(R12*1), DI
 	TESTL	DI, DI
 	JNE	pc741
@@ -187866,7 +187866,7 @@ pc2281:
 	MOVL	128(SP), R11
 	CMPL	AX, R11
 	JLS	pc2529
-	MOVQ	·_consts+9960(SB), R12
+	MOVQ	·_consts+9944(SB), R12
 	MOVBLZX	(R12)(R9*1), R13
 	NOP
 	TESTL	R13, R13
@@ -188033,7 +188033,7 @@ pc2992:
 pc3075:
 	MOVQ	$0, (R9)(R10*1)
 	MOVQ	$0, (R9)(R13*1)
-	MOVQ	·_consts+9968(SB), DX
+	MOVQ	·_consts+9952(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NOP
 	TESTL	DX, DX
@@ -188061,7 +188061,7 @@ pc3173:
 	MOVWLZX	(R9)(DX*1), DX
 	TESTL	DX, DX
 	JEQ	pc3284
-	MOVQ	·_consts+9976(SB), DX
+	MOVQ	·_consts+9960(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc3284
@@ -188116,7 +188116,7 @@ pc3347:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn10069(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+9984(SB), SI
+	MOVQ	·_consts+9968(SB), SI
 	MOVL	(SI)(DX*1), DI
 	LEAL	1(DI), R8
 	MOVL	DI, R9
@@ -188131,7 +188131,7 @@ pc3347:
 	NOP
 	CMPL	DI, $127
 	JNE	pc3530
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R10), DX
 	MOVQ	DX, 240(AX)
@@ -188144,7 +188144,7 @@ pc3347:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2689(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+9984(SB), DX
+	ADDQ	·_consts+9968(SB), DX
 	MOVQ	240(AX), R10
 	MOVL	$96, (DX)
 pc3530:
@@ -188244,7 +188244,7 @@ pc3938:
 	SUBL	DI, R13
 	BTL	$1, BX
 	JCC	pc4126
-	MOVQ	·_consts+9952(SB), BX
+	MOVQ	·_consts+9936(SB), BX
 	MOVBLZX	(CX)(BX*1), DI
 	TESTL	DI, DI
 	JNE	pc4123
@@ -188477,7 +188477,7 @@ pc4924:
 pc5002:
 	MOVQ	$0, (R9)(R10*1)
 	MOVQ	$0, (R9)(R13*1)
-	MOVQ	·_consts+9968(SB), R10
+	MOVQ	·_consts+9952(SB), R10
 	MOVL	(R9)(R10*1), R10
 	TESTL	R10, R10
 	JGT	pc5214
@@ -188505,7 +188505,7 @@ pc5102:
 	NOP
 	TESTL	R10, R10
 	JEQ	pc5214
-	MOVQ	·_consts+9976(SB), R10
+	MOVQ	·_consts+9960(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc5214
@@ -188560,7 +188560,7 @@ pc5277:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn10069(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+9984(SB), SI
+	MOVQ	·_consts+9968(SB), SI
 	MOVL	(SI)(DX*1), DI
 	LEAL	1(DI), R8
 	MOVL	DI, R9
@@ -188574,7 +188574,7 @@ pc5277:
 	MOVQ	SI, (DX)(R9*1)
 	CMPL	DI, $127
 	JNE	pc5459
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R10), DX
 	MOVQ	DX, 240(AX)
@@ -188587,7 +188587,7 @@ pc5277:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2689(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+9984(SB), DX
+	ADDQ	·_consts+9968(SB), DX
 	MOVQ	240(AX), R10
 	MOVL	$96, (DX)
 pc5459:
@@ -189016,7 +189016,7 @@ pc7192:
 	SUBL	SI, R15
 	BTL	$1, DX
 	JCC	pc7384
-	MOVQ	·_consts+9952(SB), DX
+	MOVQ	·_consts+9936(SB), DX
 	MOVBLZX	(R9)(DX*1), SI
 	TESTL	SI, SI
 	JNE	pc7381
@@ -189196,7 +189196,7 @@ pc7997:
 	BTL	$1, R11
 	NOP
 	JCC	pc8212
-	MOVQ	·_consts+9952(SB), R11
+	MOVQ	·_consts+9936(SB), R11
 	MOVBLZX	(R9)(R11*1), SI
 	TESTL	SI, SI
 	JNE	pc8206
@@ -192306,7 +192306,7 @@ pc61:
 	JNE	pc1659
 	LEAQ	1064(BX), R12
 	MOVL	R12, R12
-	MOVQ	·_consts+9992(SB), R13
+	MOVQ	·_consts+9976(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	MOVL	(R8)(R12*1), R12
 	TESTL	R15, R15
@@ -192414,7 +192414,7 @@ pc620:
 	JNE	pc1448
 	LEAQ	1064(BX), R12
 	MOVL	R12, R12
-	MOVQ	·_consts+9992(SB), R13
+	MOVQ	·_consts+9976(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	MOVL	(R8)(R12*1), R12
 	TESTL	R15, R15
@@ -192896,7 +192896,7 @@ pc366:
 	MOVBQSX	(R10), R10
 	TESTL	R10, R10
 	JLT	pc820
-	MOVQ	·_consts+9944(SB), R10
+	MOVQ	·_consts+9928(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	NOP
 	TESTQ	R10, R10
@@ -193048,7 +193048,7 @@ pc1140:
 	MOVBQSX	(R8), R8
 	TESTL	R8, R8
 	JLT	pc1365
-	MOVQ	·_consts+9944(SB), R8
+	MOVQ	·_consts+9928(SB), R8
 	MOVQ	(R9)(R8*1), R8
 	TESTQ	R8, R8
 	JEQ	pc1365
@@ -193251,7 +193251,7 @@ pc1876:
 	MOVBQSX	(DI), DI
 	TESTL	DI, DI
 	JLT	pc2094
-	MOVQ	·_consts+9944(SB), DI
+	MOVQ	·_consts+9928(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	TESTQ	DI, DI
 	JEQ	pc2094
@@ -193421,7 +193421,7 @@ pc2373:
 	MOVBQSX	(R10), R10
 	TESTL	R10, R10
 	JLT	pc2712
-	MOVQ	·_consts+9944(SB), R10
+	MOVQ	·_consts+9928(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc2712
@@ -193568,7 +193568,7 @@ pc3019:
 	MOVBQSX	(DI), DI
 	TESTL	DI, DI
 	JLT	pc3240
-	MOVQ	·_consts+9944(SB), DI
+	MOVQ	·_consts+9928(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	NOP
 	TESTQ	DI, DI
@@ -193769,7 +193769,7 @@ pc3740:
 	MOVBQSX	(SI), SI
 	TESTL	SI, SI
 	JLT	pc3951
-	MOVQ	·_consts+9944(SB), SI
+	MOVQ	·_consts+9928(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	TESTQ	SI, SI
 	JEQ	pc3951
@@ -199341,7 +199341,7 @@ pc605:
 	JEQ	pc948
 	TESTL	R8, R8
 	JNE	pc775
-	MOVQ	·_consts+10000(SB), R10
+	MOVQ	·_consts+9984(SB), R10
 	MOVBLZX	(DX)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc775
@@ -199378,7 +199378,7 @@ pc775:
 pc818:
 	TESTL	R8, R8
 	JNE	pc910
-	MOVQ	·_consts+10000(SB), R10
+	MOVQ	·_consts+9984(SB), R10
 	MOVBLZX	(DX)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc910
@@ -199659,7 +199659,7 @@ pc136:
 	MOVQ	240(CX), DI
 	TESTL	AX, AX
 	JGT	pc398
-	MOVQ	·_consts+10000(SB), DX
+	MOVQ	·_consts+9984(SB), DX
 	MOVBLZX	(DX)(SI*1), R8
 	TESTL	R8, R8
 	JNE	pc398
@@ -199826,7 +199826,7 @@ pc819:
 	MOVQ	240(CX), DI
 	TESTL	AX, AX
 	JGT	pc1054
-	MOVQ	·_consts+10000(SB), DX
+	MOVQ	·_consts+9984(SB), DX
 	MOVBLZX	(DX)(SI*1), R8
 	TESTL	R8, R8
 	JNE	pc1054
@@ -200002,7 +200002,7 @@ pc1522:
 	MOVQ	240(CX), DI
 	TESTL	AX, AX
 	JGT	pc1742
-	MOVQ	·_consts+10000(SB), DX
+	MOVQ	·_consts+9984(SB), DX
 	MOVBLZX	(DX)(SI*1), R8
 	TESTL	R8, R8
 	JNE	pc1742
@@ -200143,7 +200143,7 @@ pc2065:
 	MOVQ	240(CX), DI
 	TESTL	AX, AX
 	JGT	pc2286
-	MOVQ	·_consts+10000(SB), DX
+	MOVQ	·_consts+9984(SB), DX
 	MOVBLZX	(DX)(SI*1), R8
 	TESTL	R8, R8
 	JNE	pc2286
@@ -200677,7 +200677,7 @@ TEXT ·Fn12077(SB), $32-20
 	MOVBQSX	(R9), R9
 	TESTL	R9, R9
 	JLT	pc479
-	MOVQ	·_consts+9944(SB), R9
+	MOVQ	·_consts+9928(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	NOP
 	TESTQ	R9, R9
@@ -200833,7 +200833,7 @@ pc738:
 	NOP
 	TESTL	R10, R10
 	JLT	pc953
-	MOVQ	·_consts+9944(SB), R10
+	MOVQ	·_consts+9928(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	TESTQ	R10, R10
 	JEQ	pc953
@@ -201041,7 +201041,7 @@ pc1396:
 	MOVBQSX	(R9), R9
 	TESTL	R9, R9
 	JLT	pc1599
-	MOVQ	·_consts+9944(SB), R9
+	MOVQ	·_consts+9928(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	TESTQ	R9, R9
 	JEQ	pc1599
@@ -201207,7 +201207,7 @@ pc1842:
 	MOVBQSX	(R10), R10
 	TESTL	R10, R10
 	JLT	pc2175
-	MOVQ	·_consts+9944(SB), R10
+	MOVQ	·_consts+9928(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	NOP
 	TESTQ	R10, R10
@@ -201348,7 +201348,7 @@ pc2384:
 	MOVBQSX	(R10), R10
 	TESTL	R10, R10
 	JLT	pc2592
-	MOVQ	·_consts+9944(SB), R10
+	MOVQ	·_consts+9928(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	TESTQ	R10, R10
 	JEQ	pc2592
@@ -201528,7 +201528,7 @@ pc2945:
 	NOP
 	TESTL	R9, R9
 	JLT	pc3146
-	MOVQ	·_consts+9944(SB), R9
+	MOVQ	·_consts+9928(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	TESTQ	R9, R9
 	JEQ	pc3146
@@ -201697,7 +201697,7 @@ pc61:
 	MOVBQSX	(R11), R11
 	TESTL	R11, R11
 	JLT	pc2516
-	MOVQ	·_consts+9944(SB), R11
+	MOVQ	·_consts+9928(SB), R11
 	MOVQ	(R11)(SI*1), R11
 	TESTQ	R11, R11
 	JEQ	pc1364
@@ -201781,7 +201781,7 @@ pc293:
 	MOVL	R11, (CX)(R13*1)
 	MOVQ	·_consts+368(SB), R13
 	MOVQ	R12, (CX)(R13*1)
-	MOVQ	·_consts+8264(SB), R12
+	MOVQ	·_consts+8248(SB), R12
 	MOVL	(CX)(R12*1), R12
 	CMPL	R12, R11
 	JGT	pc596
@@ -202076,7 +202076,7 @@ pc1448:
 	MOVL	R11, (CX)(R13*1)
 	MOVQ	·_consts+368(SB), R13
 	MOVQ	R12, (CX)(R13*1)
-	MOVQ	·_consts+8264(SB), R12
+	MOVQ	·_consts+8248(SB), R12
 	MOVL	(CX)(R12*1), R12
 	CMPL	R12, R11
 	JGT	pc1754
@@ -202370,7 +202370,7 @@ pc2600:
 	MOVL	R11, (CX)(R13*1)
 	MOVQ	·_consts+368(SB), R13
 	MOVQ	R12, (CX)(R13*1)
-	MOVQ	·_consts+8264(SB), R12
+	MOVQ	·_consts+8248(SB), R12
 	MOVL	(CX)(R12*1), R12
 	CMPL	R12, R11
 	JGT	pc2906
@@ -208077,7 +208077,7 @@ pc5844:
 pc5856:
 	TESTL	R10, R10
 	JNE	pc5946
-	MOVQ	·_consts+10024(SB), DX
+	MOVQ	·_consts+10008(SB), DX
 	MOVBLZX	(DI)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc5946
@@ -210725,7 +210725,7 @@ pc269:
 	CMPL	R11, $1
 	JNE	pc200
 	MOVQ	72(AX), SI
-	MOVQ	·_consts+7776(SB), DI
+	MOVQ	·_consts+7760(SB), DI
 	MOVQ	(R8)(DI*1), DI
 	NOP
 	CMPQ	DI, SI
@@ -210850,7 +210850,7 @@ pc813:
 	JEQ	pc951
 	CMPL	R13, $1
 	JEQ	pc951
-	MOVQ	·_consts+10032(SB), DX
+	MOVQ	·_consts+10016(SB), DX
 	MOVBLZX	(R8)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc951
@@ -212487,12 +212487,12 @@ pc1492:
 pc1568:
 	TESTQ	CX, CX
 	JEQ	pc1768
-	MOVQ	·_consts+10040(SB), DI
+	MOVQ	·_consts+10024(SB), DI
 	MOVQ	(R10)(DI*1), DI
 	MOVQ	216(SP), R8
 	LEAQ	552(R8), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+10048(SB), R11
+	MOVQ	·_consts+10032(SB), R11
 	MOVL	(R10)(R11*1), R11
 	MOVL	128(SP), R13
 	XORL	(R10)(R9*1), R13
@@ -213725,7 +213725,7 @@ pc3676:
 	MOVQ	256(SP), R15
 	MOVQ	AX, DX
 pc3768:
-	MOVQ	·_consts+10056(SB), R9
+	MOVQ	·_consts+10040(SB), R9
 	MOVL	(R8)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc5322
@@ -213750,7 +213750,7 @@ pc3790:
 	MOVL	R12, R11
 	MOVQ	(R8)(R11*1), R11
 	MOVQ	R11, (R8)(R10*1)
-	MOVQ	·_consts+10056(SB), R11
+	MOVQ	·_consts+10040(SB), R11
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, R9
 	JNE	pc3668
@@ -214149,7 +214149,7 @@ pc5322:
 	MOVQ	256(SP), R15
 	MOVQ	AX, DX
 pc5416:
-	MOVQ	·_consts+10056(SB), R9
+	MOVQ	·_consts+10040(SB), R9
 	MOVL	(R8)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc5322
@@ -214211,8 +214211,8 @@ pc234:
 	MOVQ	(CX)(DX*1), CX
 	TESTQ	CX, CX
 	JNE	pc293
-	MOVQ	·_consts+10040(SB), R9
-	MOVQ	·_consts+10048(SB), R10
+	MOVQ	·_consts+10024(SB), R9
+	MOVQ	·_consts+10032(SB), R10
 	ADDQ	DX, R10
 	MOVQ	(DX)(R9*1), R9
 	MOVLQSX	(R10), CX
@@ -214439,9 +214439,9 @@ pc1187:
 pc1197:
 	LEAQ	552(R13), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+10040(SB), R15
+	MOVQ	·_consts+10024(SB), R15
 	MOVQ	(DX)(R15*1), R15
-	MOVQ	·_consts+10048(SB), SI
+	MOVQ	·_consts+10032(SB), SI
 	MOVL	(DX)(SI*1), SI
 	MOVQ	72(AX), DI
 	ADDQ	$8, DI
@@ -215096,7 +215096,7 @@ pc89:
 	JNE	pc422
 	CMPL	432(SI), $1
 	JEQ	pc343
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215155,7 +215155,7 @@ pc343:
 	MOVQ	240(DX), DI
 	JMP	pc2560
 pc422:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215221,7 +215221,7 @@ pc563:
 	NOP
 	CMPL	R12, $1
 	JEQ	pc837
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215284,7 +215284,7 @@ pc837:
 	MOVQ	240(DX), DI
 	JMP	pc2560
 pc925:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215345,7 +215345,7 @@ pc1085:
 	NOP
 	CMPL	R12, $1
 	JEQ	pc1317
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215408,7 +215408,7 @@ pc1317:
 	MOVQ	240(DX), DI
 	JMP	pc2560
 pc1405:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215467,7 +215467,7 @@ pc1565:
 	NOP
 	CMPL	R12, $1
 	JEQ	pc1797
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215530,7 +215530,7 @@ pc1797:
 	MOVQ	240(DX), DI
 	JMP	pc2560
 pc1885:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -215600,7 +215600,7 @@ pc2045:
 	MOVL	(R8)(SI*1), R9
 	CMPL	R9, $1
 	JEQ	pc2309
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -215666,7 +215666,7 @@ pc2309:
 	NOP
 	JMP	pc2560
 pc2405:
-	MOVQ	·_consts+8344(SB), R8
+	MOVQ	·_consts+8328(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -215876,7 +215876,7 @@ pc3033:
 	MOVL	R13, (SI)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	R15, (SI)(CX*1)
-	MOVQ	·_consts+8264(SB), R15
+	MOVQ	·_consts+8248(SB), R15
 	MOVL	(SI)(R15*1), R15
 	CMPL	R15, R13
 	JGT	pc3322
@@ -218339,7 +218339,7 @@ pc1755:
 	CMPL	R10, $1
 	JEQ	pc1954
 pc1802:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	m+0(FP), AX
@@ -219321,7 +219321,7 @@ pc173:
 	MOVQ	64(AX), R15
 	LEAQ	-16(R15), DI
 	MOVQ	DI, 64(AX)
-	MOVQ	·_consts+10064(SB), R9
+	MOVQ	·_consts+10048(SB), R9
 	MOVL	(R9)(R12*1), R9
 	TESTL	R9, R9
 	JLE	pc747
@@ -219391,7 +219391,7 @@ pc747:
 	LEAQ	16(R10), DI
 	MOVL	DI, DI
 	MOVL	(R12)(BX*1), R9
-	MOVQ	·_consts+10072(SB), R11
+	MOVQ	·_consts+10056(SB), R11
 	ADDL	(R12)(R11*1), R9
 	MOVQ	R15, 64(AX)
 	MOVQ	272(SP), R15
@@ -219484,7 +219484,7 @@ pc991:
 	CMPL	R15, $1
 	JEQ	pc1694
 pc1098:
-	MOVQ	·_consts+10080(SB), R15
+	MOVQ	·_consts+10064(SB), R15
 	MOVL	(R15)(R12*1), R15
 	TESTL	R15, R15
 	JGT	pc1134
@@ -220234,7 +220234,7 @@ pc1124:
 	NOP
 	JMP	pc1879
 pc1189:
-	MOVQ	·_consts+10088(SB), R10
+	MOVQ	·_consts+10072(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc1285
@@ -221038,7 +221038,7 @@ pc213:
 	BTL	$4, SI
 	JCC	pc310
 pc239:
-	MOVQ	·_consts+10096(SB), SI
+	MOVQ	·_consts+10080(SB), SI
 	MOVL	(SI)(R8*1), SI
 	NOP
 	TESTL	SI, SI
@@ -221764,7 +221764,7 @@ pc745:
 	BTL	$6, R11
 	JCS	pc2599
 	MOVQ	SI, 136(SP)
-	MOVQ	·_consts+10104(SB), R9
+	MOVQ	·_consts+10088(SB), R9
 	MOVBLZX	(R9)(CX*1), R9
 	TESTL	R9, R9
 	JNE	pc926
@@ -221791,7 +221791,7 @@ pc745:
 	MOVQ	l0+8(FP), R8
 pc926:
 	MOVQ	CX, 176(SP)
-	MOVQ	·_consts+10096(SB), DX
+	MOVQ	·_consts+10080(SB), DX
 	MOVL	(DX)(CX*1), DX
 	JMP	pc2607
 pc949:
@@ -221869,7 +221869,7 @@ pc1137:
 	JCS	pc2416
 	MOVQ	SI, 120(SP)
 	MOVQ	R9, 168(SP)
-	MOVQ	·_consts+10104(SB), R10
+	MOVQ	·_consts+10088(SB), R10
 	MOVBLZX	(R10)(CX*1), R10
 	NOP
 	TESTL	R10, R10
@@ -221898,7 +221898,7 @@ pc1137:
 	MOVQ	168(SP), R9
 pc1378:
 	MOVQ	CX, 176(SP)
-	MOVQ	·_consts+10096(SB), DI
+	MOVQ	·_consts+10080(SB), DI
 	MOVL	(DI)(CX*1), DI
 	JMP	pc2427
 pc1401:
@@ -222195,7 +222195,7 @@ pc2490:
 	LEAL	1(DI), R8
 	TESTL	R8, R8
 	JLT	pc2416
-	MOVQ	·_consts+10096(SB), R10
+	MOVQ	·_consts+10080(SB), R10
 	MOVL	(R10)(CX*1), R11
 	CMPL	DI, R11
 	MOVL	R11, DI
@@ -222244,7 +222244,7 @@ pc2665:
 	LEAL	1(DX), DI
 	TESTL	DI, DI
 	JLT	pc2599
-	MOVQ	·_consts+10096(SB), R9
+	MOVQ	·_consts+10080(SB), R9
 	MOVL	(R9)(CX*1), R10
 	CMPL	DX, R10
 	MOVL	R10, DX
@@ -222810,7 +222810,7 @@ pc88:
 	MOVL	(SI)(R8*1), R12
 	MOVWLZX	(DI)(R8*1), SI
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+10064(SB), DI
+	MOVQ	·_consts+10048(SB), DI
 	MOVL	(DI)(R8*1), DI
 	TESTL	DI, DI
 	JLE	pc631
@@ -222882,7 +222882,7 @@ pc502:
 pc631:
 	LEAQ	80(BX), R10
 	MOVL	R10, R10
-	MOVQ	·_consts+10072(SB), DI
+	MOVQ	·_consts+10056(SB), DI
 	MOVL	(R8)(DI*1), DI
 	ADDL	(R8)(R11*1), DI
 	MOVQ	R15, 64(AX)
@@ -224664,7 +224664,7 @@ pc81:
 	MOVBLZX	(R9)(R8*1), R11
 	TESTL	$24, R11
 	JEQ	pc260
-	MOVQ	·_consts+10112(SB), R11
+	MOVQ	·_consts+10096(SB), R11
 	MOVL	(R11)(R8*1), DI
 	NOP
 	TESTQ	DI, DI
@@ -226483,7 +226483,7 @@ pc100:
 	LEAQ	8(R10), R11
 	MOVL	R11, R11
 	MOVQ	$1610752, (SI)(R11*1)
-	MOVQ	·_consts+10120(SB), R11
+	MOVQ	·_consts+10104(SB), R11
 	MOVQ	(R11)(SI*1), R11
 	ADDQ	$16, R10
 	MOVL	R10, R10
@@ -230825,7 +230825,7 @@ pc88:
 	MOVQ	R9, 64(AX)
 	CMPQ	11367488(R8), $7
 	JHI	pc219
-	MOVQ	·_consts+10128(SB), R10
+	MOVQ	·_consts+10112(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc219
@@ -230850,7 +230850,7 @@ pc88:
 	MOVQ	32(AX), R8
 	MOVQ	240(AX), DX
 pc219:
-	ADDQ	·_consts+4456(SB), R8
+	ADDQ	·_consts+4440(SB), R8
 	MOVQ	(R8), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -231142,7 +231142,7 @@ pc1325:
 	ADDQ	$8, R9
 	MOVL	R9, R9
 	ADDL	$512, (SI)(R9*1)
-	MOVQ	·_consts+10136(SB), R9
+	MOVQ	·_consts+10120(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	LEAQ	24(AX), R10
 	MOVL	R10, R10
@@ -231150,7 +231150,7 @@ pc1325:
 	LEAQ	16(AX), R10
 	MOVL	R10, R11
 	MOVQ	R9, (SI)(R11*1)
-	MOVQ	·_consts+10136(SB), R11
+	MOVQ	·_consts+10120(SB), R11
 	MOVQ	R10, (SI)(R11*1)
 	ADDQ	$8, R9
 	MOVL	R9, R9
@@ -231541,7 +231541,7 @@ pc3013:
 	LEAQ	8(DI), R10
 	MOVL	R10, R11
 	MOVL	$1, (SI)(R11*1)
-	MOVQ	·_consts+10144(SB), R12
+	MOVQ	·_consts+10128(SB), R12
 	MOVQ	(SI)(R12*1), R12
 	NOP
 	CMPQ	R12, BX
@@ -231667,7 +231667,7 @@ pc3466:
 	MOVQ	R10, 64(DX)
 	CMPQ	11367488(R8), $7
 	JHI	pc3626
-	MOVQ	·_consts+10152(SB), R11
+	MOVQ	·_consts+10136(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc3626
@@ -231758,7 +231758,7 @@ pc3626:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc4041
-	MOVQ	·_consts+10160(SB), R8
+	MOVQ	·_consts+10144(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc4041
@@ -232197,7 +232197,7 @@ pc251:
 	MOVL	R12, 104(SP)
 	CMPQ	11367488(R9), $7
 	JHI	pc450
-	MOVQ	·_consts+10168(SB), R13
+	MOVQ	·_consts+10152(SB), R13
 	MOVBLZX	(R13)(R9*1), R15
 	TESTL	R15, R15
 	JNE	pc450
@@ -232273,7 +232273,7 @@ pc574:
 	MOVQ	R10, (R9)(R13*1)
 	CMPQ	11367488(R9), $7
 	JHI	pc781
-	MOVQ	·_consts+10176(SB), R10
+	MOVQ	·_consts+10160(SB), R10
 	MOVBLZX	(R9)(R10*1), R13
 	NOP
 	TESTL	R13, R13
@@ -232856,7 +232856,7 @@ pc2828:
 	CMPQ	11367488(R9), $7
 	NOP
 	JHI	pc3111
-	MOVQ	·_consts+10176(SB), R10
+	MOVQ	·_consts+10160(SB), R10
 	MOVBLZX	(R9)(R10*1), R13
 	TESTL	R13, R13
 	JNE	pc3111
@@ -233277,7 +233277,7 @@ pc127:
 	MOVQ	R15, 200(SP)
 	CMPQ	11367488(R8), $7
 	JHI	pc435
-	MOVQ	·_consts+10184(SB), CX
+	MOVQ	·_consts+10168(SB), CX
 	MOVBLZX	(CX)(R8*1), DI
 	TESTL	DI, DI
 	JEQ	pc266
@@ -233472,7 +233472,7 @@ pc874:
 	CMPQ	11367488(R8), $7
 	NOP
 	JHI	pc1222
-	MOVQ	·_consts+10192(SB), R12
+	MOVQ	·_consts+10176(SB), R12
 	MOVBLZX	(R12)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc1222
@@ -233545,7 +233545,7 @@ pc1303:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+8768(SB), SI
+	MOVQ	·_consts+8752(SB), SI
 	MOVQ	64(AX), BX
 	MOVQ	BX, 168(SP)
 	LEAQ	-16(BX), DI
@@ -235032,7 +235032,7 @@ TEXT ·Fn12317(SB), $368-20
 	MOVQ	m+0(FP), AX
 pc80:
 	MOVQ	32(AX), SI
-	ADDQ	·_consts+7840(SB), SI
+	ADDQ	·_consts+7824(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -235177,7 +235177,7 @@ pc576:
 	NOP
 	CMPQ	R9, $11362624
 	JEQ	pc887
-	MOVQ	·_consts+10200(SB), R8
+	MOVQ	·_consts+10184(SB), R8
 	MOVL	(SI)(R8*1), R8
 	NOP
 	CMPQ	R8, $3
@@ -235214,7 +235214,7 @@ pc576:
 	NOP
 	JMP	pc839
 pc802:
-	MOVQ	·_consts+10208(SB), R8
+	MOVQ	·_consts+10192(SB), R8
 	MOVQ	(R8)(SI*1), CX
 	MOVQ	DX, AX
 	MOVL	$152, DI
@@ -236440,7 +236440,7 @@ pc933:
 	CMPL	R8, $1
 	JNE	pc1056
 	MOVQ	R12, 488(SP)
-	MOVQ	·_consts+4728(SB), SI
+	MOVQ	·_consts+4712(SB), SI
 	LEAQ	64(CX), R8
 	MOVQ	R8, 200(SP)
 	MOVQ	(R12)(SI*1), SI
@@ -236488,7 +236488,7 @@ pc1138:
 pc1196:
 	MOVL	R8, R9
 	MOVQ	SI, (R12)(R9*1)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	MOVQ	(R12)(R9*1), R10
 	CMPQ	SI, R10
 	MOVQ	R10, R11
@@ -236497,7 +236497,7 @@ pc1196:
 	JNE	pc1132
 	TESTQ	SI, SI
 	JNE	pc1294
-	MOVQ	·_consts+4736(SB), SI
+	MOVQ	·_consts+4720(SB), SI
 	MOVQ	(R12)(SI*1), CX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(DX)
@@ -238286,7 +238286,7 @@ pc732:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc857
-	MOVQ	·_consts+10216(SB), R9
+	MOVQ	·_consts+10200(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc857
@@ -238314,7 +238314,7 @@ pc857:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc965
-	MOVQ	·_consts+10224(SB), R9
+	MOVQ	·_consts+10208(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc965
@@ -238343,7 +238343,7 @@ pc965:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc1068
-	MOVQ	·_consts+10232(SB), R9
+	MOVQ	·_consts+10216(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1068
@@ -238371,7 +238371,7 @@ pc1068:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc1171
-	MOVQ	·_consts+10240(SB), R9
+	MOVQ	·_consts+10224(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1171
@@ -242084,7 +242084,7 @@ pc110:
 	MOVL	CX, (R10)(R12*1)
 	CMPQ	11367488(R10), $7
 	JHI	pc279
-	MOVQ	·_consts+10248(SB), R12
+	MOVQ	·_consts+10232(SB), R12
 	MOVBLZX	(R10)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc279
@@ -242370,7 +242370,7 @@ pc1231:
 	CMPL	AX, $-90
 	JNE	pc1384
 	MOVQ	32(DX), R9
-	ADDQ	·_consts+10256(SB), R9
+	ADDQ	·_consts+10240(SB), R9
 	MOVBLZX	(R9), R10
 	TESTL	R10, R10
 	JNE	pc1384
@@ -244230,7 +244230,7 @@ pc95:
 	CMPQ	11367488(R8), $7
 	NOP
 	JHI	pc250
-	MOVQ	·_consts+10264(SB), R10
+	MOVQ	·_consts+10248(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc250
@@ -244375,7 +244375,7 @@ pc624:
 	CMPL	AX, $-90
 	JNE	pc785
 	MOVQ	32(DX), R9
-	ADDQ	·_consts+10256(SB), R9
+	ADDQ	·_consts+10240(SB), R9
 	MOVBLZX	(R9), R10
 	TESTL	R10, R10
 	JNE	pc785
@@ -246583,12 +246583,12 @@ pc2274:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+10272(SB), R9
+	MOVQ	·_consts+10256(SB), R9
 	MOVQ	·_consts+640(SB), R10
 	MOVQ	(R8)(R10*1), BX
-	MOVQ	·_consts+10280(SB), R10
+	MOVQ	·_consts+10264(SB), R10
 	ANDL	(R8)(R10*1), AX
-	MOVQ	·_consts+10288(SB), R10
+	MOVQ	·_consts+10272(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	(R10)(R11*4), R10
@@ -246698,12 +246698,12 @@ pc2745:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+10272(SB), R9
+	MOVQ	·_consts+10256(SB), R9
 	MOVQ	·_consts+640(SB), R10
 	MOVQ	(R8)(R10*1), BX
-	MOVQ	·_consts+10280(SB), R10
+	MOVQ	·_consts+10264(SB), R10
 	ANDL	(R8)(R10*1), AX
-	MOVQ	·_consts+10288(SB), R10
+	MOVQ	·_consts+10272(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	(R10)(R11*4), R10
@@ -247453,12 +247453,12 @@ pc5762:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+10272(SB), R9
+	MOVQ	·_consts+10256(SB), R9
 	MOVQ	·_consts+640(SB), R10
 	MOVQ	(R8)(R10*1), BX
-	MOVQ	·_consts+10280(SB), R10
+	MOVQ	·_consts+10264(SB), R10
 	ANDL	(R8)(R10*1), AX
-	MOVQ	·_consts+10288(SB), R10
+	MOVQ	·_consts+10272(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	(R10)(R11*4), R10
@@ -247568,12 +247568,12 @@ pc6233:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+10272(SB), R9
+	MOVQ	·_consts+10256(SB), R9
 	MOVQ	·_consts+640(SB), R10
 	MOVQ	(R8)(R10*1), BX
-	MOVQ	·_consts+10280(SB), R10
+	MOVQ	·_consts+10264(SB), R10
 	ANDL	(R8)(R10*1), AX
-	MOVQ	·_consts+10288(SB), R10
+	MOVQ	·_consts+10272(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	(R10)(R11*4), R10
@@ -249012,7 +249012,7 @@ pc2858:
 	JNE	pc2744
 	JMP	pc3212
 pc2905:
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(R10)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -249435,7 +249435,7 @@ pc114:
 	MOVQ	R8, 304(SP)
 	CMPQ	11367488(R10), $7
 	JHI	pc433
-	MOVQ	·_consts+10296(SB), R9
+	MOVQ	·_consts+10280(SB), R9
 	MOVBLZX	(R9)(R10*1), R15
 	TESTL	R15, R15
 	JEQ	pc274
@@ -249781,7 +249781,7 @@ pc1492:
 	TESTL	AX, AX
 	JNE	pc1783
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+10304(SB), R9
+	MOVQ	·_consts+10288(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1783
@@ -251285,12 +251285,12 @@ pc2700:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+10272(SB), R9
+	MOVQ	·_consts+10256(SB), R9
 	MOVQ	·_consts+640(SB), R10
 	MOVQ	(R10)(R8*1), BX
-	MOVQ	·_consts+10280(SB), R10
+	MOVQ	·_consts+10264(SB), R10
 	ANDL	(R8)(R10*1), AX
-	MOVQ	·_consts+10288(SB), R10
+	MOVQ	·_consts+10272(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	MOVL	AX, R11
 	LEAQ	(R10)(R11*4), R10
@@ -258323,7 +258323,7 @@ pc309:
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R10
 	JEQ	pc756
-	MOVQ	·_consts+8768(SB), R10
+	MOVQ	·_consts+8752(SB), R10
 	LEAQ	16(BX), DI
 	MOVQ	·_consts+640(SB), R11
 	MOVQ	(R8)(R11*1), R11
@@ -259495,7 +259495,7 @@ pc5017:
 	MOVQ	232(SP), R13
 	JMP	pc5511
 pc5030:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc5065
@@ -259552,7 +259552,7 @@ pc5212:
 	MOVL	l2+20(FP), R8
 	JMP	pc5511
 pc5273:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc5308
@@ -260363,7 +260363,7 @@ pc8488:
 	MOVL	l1+16(FP), R12
 	JMP	pc8997
 pc8523:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc8558
@@ -260420,7 +260420,7 @@ pc8714:
 	MOVQ	264(SP), DX
 	JMP	pc8997
 pc8767:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc8802
@@ -261454,7 +261454,7 @@ pc12895:
 	MOVQ	232(SP), CX
 	JMP	pc13438
 pc12908:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc12943
@@ -261518,7 +261518,7 @@ pc13119:
 	MOVL	l2+20(FP), R13
 	JMP	pc13438
 pc13178:
-	MOVQ	·_consts+10312(SB), R9
+	MOVQ	·_consts+10296(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc13213
@@ -261678,7 +261678,7 @@ pc269:
 	MOVL	CX, 76(SP)
 	LEAL	20(R13), SI
 	MOVL	$3, (R11)(SI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R11*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -263882,7 +263882,7 @@ pc1440:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1641
-	MOVQ	·_consts+8792(SB), R11
+	MOVQ	·_consts+8776(SB), R11
 	MOVBLZX	(R11)(DX*1), R12
 	TESTL	R12, R12
 	JNE	pc1641
@@ -264811,7 +264811,7 @@ pc96:
 	ADDL	$8, SI
 	MOVQ	$0, (DX)(SI*1)
 	MOVL	$2048, (DX)(R8*1)
-	MOVQ	·_consts+7840(SB), SI
+	MOVQ	·_consts+7824(SB), SI
 	MOVQ	(SI)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -264837,7 +264837,7 @@ pc96:
 	MOVQ	R11, 64(DX)
 	MOVL	AX, R12
 	MOVB	$0, (SI)(R12*1)
-	MOVQ	·_consts+10320(SB), R12
+	MOVQ	·_consts+10304(SB), R12
 	MOVQ	(SI)(R12*1), R12
 	CMPQ	R12, $1609312
 	JEQ	pc398
@@ -265107,7 +265107,7 @@ pc1382:
 	JNE	pc907
 	JMP	pc3173
 pc1406:
-	MOVQ	·_consts+10320(SB), R10
+	MOVQ	·_consts+10304(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	CMPQ	R10, $1609312
 	JNE	pc3056
@@ -265771,7 +265771,7 @@ pc3932:
 	MOVQ	BX, R8
 	JMP	pc398
 pc3960:
-	MOVQ	·_consts+10328(SB), DX
+	MOVQ	·_consts+10312(SB), DX
 	MOVBLZX	(DX)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc3996
@@ -265855,7 +265855,7 @@ pc120:
 	MOVQ	$0, (SI)(R8*1)
 	MOVQ	$0, (SI)(CX*1)
 	MOVL	$74, (SI)(R10*1)
-	MOVQ	·_consts+4192(SB), R8
+	MOVQ	·_consts+4176(SB), R8
 	MOVQ	(R8)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3264, CX
@@ -266157,7 +266157,7 @@ pc1545:
 	MOVQ	R10, R8
 	JMP	pc1635
 pc1556:
-	MOVQ	·_consts+10336(SB), R9
+	MOVQ	·_consts+10320(SB), R9
 	MOVBLZX	(R9)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc1578
@@ -266364,7 +266364,7 @@ pc2379:
 	LEAQ	-128(R9), R10
 pc2391:
 	MOVQ	R10, 192(SP)
-	ADDQ	·_consts+4552(SB), SI
+	ADDQ	·_consts+4536(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -269255,7 +269255,7 @@ pc342:
 	MOVQ	(R9)(SI*1), R10
 	TESTQ	R10, R10
 	JNE	pc624
-	MOVQ	·_consts+10344(SB), R10
+	MOVQ	·_consts+10328(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	MOVL	R10, R11
 	MOVQ	(R11)(SI*1), R12
@@ -269270,7 +269270,7 @@ pc342:
 	MOVQ	R12, (SI)(R10*1)
 	JMP	pc605
 pc587:
-	MOVQ	·_consts+10352(SB), R10
+	MOVQ	·_consts+10336(SB), R10
 	MOVQ	(R10)(SI*1), R12
 	DECQ	R12
 	MOVQ	R12, (SI)(R10*1)
@@ -269483,7 +269483,7 @@ pc1429:
 	NOP
 	CMPL	R8, $262
 	JHI	pc2437
-	MOVQ	·_consts+10360(SB), R11
+	MOVQ	·_consts+10344(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVL	R8, R8
 	LEAQ	(R11)(R8*8), R8
@@ -269858,7 +269858,7 @@ pc88:
 	LEAQ	8(BX), R8
 	MOVL	R8, R8
 	MOVL	BX, R9
-	MOVQ	·_consts+4552(SB), R10
+	MOVQ	·_consts+4536(SB), R10
 	MOVQ	(R10)(SI*1), BX
 	DECQ	DX
 	MOVQ	(R8)(SI*1), R8
@@ -271236,7 +271236,7 @@ pc121:
 	MOVL	(DX)(R11*1), R12
 	CMPL	R12, R10
 	JLS	pc988
-	MOVQ	·_consts+10368(SB), R12
+	MOVQ	·_consts+10352(SB), R12
 	MOVL	(R12)(DX*1), R12
 	TESTL	R12, R12
 	JEQ	pc987
@@ -271268,15 +271268,15 @@ pc121:
 	MOVL	(DX)(R13*1), R13
 	MOVL	R13, (DX)(R12*1)
 pc328:
-	MOVQ	·_consts+10376(SB), R12
+	MOVQ	·_consts+10360(SB), R12
 	MOVL	(R12)(DX*1), R12
 	CMPL	R12, R10
 	JHI	pc986
-	MOVQ	·_consts+10384(SB), R10
+	MOVQ	·_consts+10368(SB), R10
 	MOVBLZX	(R10)(DX*1), R10
 	BTL	$0, R10
 	JCC	pc726
-	MOVQ	·_consts+10392(SB), R10
+	MOVQ	·_consts+10376(SB), R10
 	LEAQ	1568(BX), R12
 	MOVL	R12, R12
 	MOVL	(DX)(R12*1), R12
@@ -271363,7 +271363,7 @@ pc527:
 	MOVL	(DX)(R9*1), CX
 	MOVL	CX, (DX)(R11*1)
 pc726:
-	MOVQ	·_consts+10384(SB), CX
+	MOVQ	·_consts+10368(SB), CX
 	MOVBLZX	(CX)(DX*1), CX
 	BTL	$1, CX
 	JCC	pc985
@@ -271473,7 +271473,7 @@ pc1041:
 	MOVL	(DX)(R11*1), R12
 	CMPL	R12, R10
 	JLS	pc1916
-	MOVQ	·_consts+10368(SB), R12
+	MOVQ	·_consts+10352(SB), R12
 	MOVL	(R12)(DX*1), R12
 	NOP
 	TESTL	R12, R12
@@ -271506,15 +271506,15 @@ pc1041:
 	MOVL	(DX)(R13*1), R13
 	MOVL	R13, (DX)(R12*1)
 pc1255:
-	MOVQ	·_consts+10376(SB), R12
+	MOVQ	·_consts+10360(SB), R12
 	MOVL	(R12)(DX*1), R12
 	CMPL	R12, R10
 	JHI	pc1914
-	MOVQ	·_consts+10384(SB), R10
+	MOVQ	·_consts+10368(SB), R10
 	MOVBLZX	(R10)(DX*1), R10
 	BTL	$0, R10
 	JCC	pc1654
-	MOVQ	·_consts+10392(SB), R10
+	MOVQ	·_consts+10376(SB), R10
 	LEAQ	1568(BX), R12
 	MOVL	R12, R12
 	MOVL	(DX)(R12*1), R12
@@ -271602,7 +271602,7 @@ pc1455:
 	MOVL	(DX)(R9*1), CX
 	MOVL	CX, (DX)(R11*1)
 pc1654:
-	MOVQ	·_consts+10384(SB), CX
+	MOVQ	·_consts+10368(SB), CX
 	MOVBLZX	(CX)(DX*1), CX
 	BTL	$1, CX
 	JCC	pc1913
@@ -271710,11 +271710,11 @@ TEXT ·Fn12609(SB), $216-40
 	MOVQ	m+0(FP), AX
 pc125:
 	MOVQ	32(AX), R9
-	MOVQ	·_consts+10400(SB), R10
+	MOVQ	·_consts+10384(SB), R10
 	MOVQ	(R9)(R10*1), R11
 	INCQ	R11
 	MOVQ	R11, (R9)(R10*1)
-	MOVQ	·_consts+10408(SB), R10
+	MOVQ	·_consts+10392(SB), R10
 	MOVQ	(R10)(R9*1), R10
 	ADDQ	R10, R10
 	CMPQ	R11, R10
@@ -271989,14 +271989,14 @@ pc1207:
 	MOVQ AX, r0+32(FP)
 	RET
 pc1323:
-	MOVQ	·_consts+10400(SB), CX
+	MOVQ	·_consts+10384(SB), CX
 	DECQ	(R9)(CX*1)
 	MOVQ	R10, 240(DX)
 	MOVQ	$-12, AX
 	MOVQ AX, r0+32(FP)
 	RET
 pc1357:
-	MOVQ	·_consts+10400(SB), CX
+	MOVQ	·_consts+10384(SB), CX
 	DECQ	(R9)(CX*1)
 	MOVQ	DX, 240(AX)
 	MOVQ	$-23, AX
@@ -272548,16 +272548,16 @@ pc2152:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), R8
 pc2190:
-	MOVQ	·_consts+10416(SB), SI
+	MOVQ	·_consts+10400(SB), SI
 	MOVBLZX	(SI)(DX*1), SI
 	NOP
 	TESTL	SI, SI
 	JEQ	pc2582
-	MOVQ	·_consts+10424(SB), SI
+	MOVQ	·_consts+10408(SB), SI
 	MOVBLZX	(SI)(DX*1), SI
 	TESTL	SI, SI
 	JNE	pc2582
-	MOVQ	·_consts+5792(SB), SI
+	MOVQ	·_consts+5776(SB), SI
 	MOVQ	64(AX), BX
 	LEAQ	-16(BX), R9
 	MOVQ	(SI)(DX*1), CX
@@ -274079,7 +274079,7 @@ pc1532:
 	JCC	pc2573
 	MOVQ	72(AX), CX
 	LEAQ	1504(CX), SI
-	MOVQ	·_consts+7696(SB), DI
+	MOVQ	·_consts+7680(SB), DI
 	MOVQ	(DI)(R9*1), DI
 	MOVL	SI, SI
 	MOVQ	SI, 336(SP)
@@ -274090,7 +274090,7 @@ pc1532:
 	MOVQ	(SI)(R9*1), R8
 	MOVQ	R8, 208(SP)
 	MOVQ	DI, (R9)(SI*1)
-	MOVQ	·_consts+10432(SB), SI
+	MOVQ	·_consts+10416(SB), SI
 	MOVQ	(SI)(R9*1), SI
 	MOVQ	(CX)(R9*1), DI
 	MOVQ	DI, 200(SP)
@@ -275341,7 +275341,7 @@ pc1839:
 	MOVBLZX	(R8)(R9*1), R9
 	BTL	$0, R9
 	JCC	pc1946
-	MOVQ	·_consts+4168(SB), R9
+	MOVQ	·_consts+4152(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1881
@@ -276096,7 +276096,7 @@ pc1015:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc1064:
-	ADDQ	·_consts+4192(SB), SI
+	ADDQ	·_consts+4176(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -276259,7 +276259,7 @@ pc1577:
 	MOVQ	208(SP), R9
 	ADDQ	$32, R9
 	MOVL	R9, R9
-	MOVQ	·_consts+10416(SB), R10
+	MOVQ	·_consts+10400(SB), R10
 	MOVBLZX	(R10)(SI*1), R10
 	MOVQ	(R9)(SI*1), R9
 	NOP
@@ -276287,11 +276287,11 @@ pc1765:
 	MOVQ	R8, DX
 	JMP	pc945
 pc1819:
-	MOVQ	·_consts+10424(SB), R10
+	MOVQ	·_consts+10408(SB), R10
 	MOVBLZX	(R10)(SI*1), R10
 	TESTL	R10, R10
 	JNE	pc2176
-	MOVQ	·_consts+5792(SB), R10
+	MOVQ	·_consts+5776(SB), R10
 	MOVQ	64(DX), BX
 	LEAQ	-16(BX), R11
 	MOVQ	(R10)(SI*1), CX
@@ -276391,7 +276391,7 @@ pc2179:
 	NOP
 	JMP	pc945
 pc2213:
-	MOVQ	·_consts+10440(SB), DI
+	MOVQ	·_consts+10424(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	TESTQ	DI, DI
 	JNE	pc2258
@@ -277666,12 +277666,12 @@ pc440:
 	LEAQ	8(BX), R12
 	MOVL	R12, R12
 	MOVQ	(SI)(R12*1), R11
-	MOVQ	·_consts+10448(SB), R12
+	MOVQ	·_consts+10432(SB), R12
 	MOVQ	(R12)(SI*1), R12
 	LEAQ	40(R11), AX
 	MOVL	AX, AX
 	MOVQ	R12, (SI)(AX*1)
-	MOVQ	·_consts+10456(SB), R12
+	MOVQ	·_consts+10440(SB), R12
 	MOVQ	(R12)(SI*1), AX
 	INCQ	AX
 	MOVQ	AX, (SI)(R12*1)
@@ -277703,7 +277703,7 @@ pc440:
 	MOVQ	DX, (SI)(R9*1)
 	MOVL	DX, DX
 	MOVQ	AX, (SI)(DX*1)
-	MOVQ	·_consts+10464(SB), DX
+	MOVQ	·_consts+10448(SB), DX
 	MOVQ	(DX)(SI*1), R9
 	MOVQ	R11, (SI)(DX*1)
 	MOVQ	R9, (SI)(BX*1)
@@ -277748,7 +277748,7 @@ pc959:
 	MOVQ	(SI)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc990
-	MOVQ	·_consts+10416(SB), R10
+	MOVQ	·_consts+10400(SB), R10
 	MOVB	$1, (SI)(R10*1)
 pc990:
 	INCL	R8
@@ -277823,31 +277823,31 @@ pc240:
 	MOVL	$-22, CX
 	JMP	pc482
 pc250:
-	MOVQ	·_consts+10472(SB), R10
+	MOVQ	·_consts+10456(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	56(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10480(SB), R10
+	MOVQ	·_consts+10464(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	48(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10488(SB), R10
+	MOVQ	·_consts+10472(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	40(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10496(SB), R10
+	MOVQ	·_consts+10480(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	32(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10504(SB), R10
+	MOVQ	·_consts+10488(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	24(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10512(SB), R10
+	MOVQ	·_consts+10496(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	LEAL	16(R9), R11
 	MOVQ	R10, (R8)(R11*1)
-	MOVQ	·_consts+10520(SB), R10
+	MOVQ	·_consts+10504(SB), R10
 	MOVQ	(R10)(R8*1), R10
 	ADDL	$8, R9
 	MOVQ	R10, (R8)(R9*1)
@@ -278022,7 +278022,7 @@ pc1001:
 	MOVQ	(R8)(DI*1), R11
 	TESTQ	R11, R11
 	JNE	pc1129
-	MOVQ	·_consts+10344(SB), R11
+	MOVQ	·_consts+10328(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	MOVL	R11, R9
 	MOVQ	(R8)(R9*1), BX
@@ -278037,7 +278037,7 @@ pc1001:
 	MOVQ	R11, (R8)(R10*1)
 	JMP	pc1086
 pc1068:
-	MOVQ	·_consts+10352(SB), R10
+	MOVQ	·_consts+10336(SB), R10
 	MOVQ	(R8)(R10*1), R11
 	DECQ	R11
 	MOVQ	R11, (R8)(R10*1)
@@ -280354,7 +280354,7 @@ pc2061:
 	MOVQ	232(SP), R13
 	JMP	pc2243
 pc2128:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -280455,7 +280455,7 @@ pc2432:
 	MOVQ	232(SP), R13
 	JMP	pc2644
 pc2520:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R8
 	TESTL	R8, R8
 	JNE	pc2644
@@ -281161,7 +281161,7 @@ pc720:
 	MOVQ	DI, (DX)(R9*1)
 	JMP	pc2530
 pc1270:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2530
@@ -281185,7 +281185,7 @@ pc1270:
 	MOVQ	152(SP), R8
 	JMP	pc2530
 pc1361:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -281233,7 +281233,7 @@ pc1473:
 	MOVQ	R9, (DX)(DI*1)
 	JMP	pc2530
 pc1525:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2530
@@ -281296,7 +281296,7 @@ pc1687:
 	MOVQ	R9, (DX)(DI*1)
 	JMP	pc2530
 pc1740:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -281349,7 +281349,7 @@ pc1839:
 	MOVQ	DI, (DX)(R9*1)
 	JMP	pc2530
 pc1968:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -281374,7 +281374,7 @@ pc1968:
 	MOVQ	152(SP), R8
 	JMP	pc2530
 pc2063:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -281422,7 +281422,7 @@ pc2177:
 	MOVQ	R9, (DX)(DI*1)
 	JMP	pc2530
 pc2236:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2530
@@ -281482,7 +281482,7 @@ pc2389:
 	MOVQ	R9, (DX)(DI*1)
 	JMP	pc2530
 pc2445:
-	MOVQ	·_consts+10528(SB), R9
+	MOVQ	·_consts+10512(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2530
@@ -281761,7 +281761,7 @@ pc3450:
 	LEAQ	608(DI), CX
 	MOVL	CX, CX
 	MOVQ	(CX)(DX*1), CX
-	MOVQ	·_consts+10536(SB), DI
+	MOVQ	·_consts+10520(SB), DI
 	MOVL	(DI)(DX*1), DI
 	LEAQ	(CX)(DI*4), CX
 	LEAQ	4(CX), CX
@@ -283095,7 +283095,7 @@ pc2534:
 	MOVQ	DX, (CX)(SI*1)
 	JMP	pc2958
 pc2587:
-	MOVQ	·_consts+10528(SB), DX
+	MOVQ	·_consts+10512(SB), DX
 	MOVBLZX	(CX)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc2958
@@ -283179,7 +283179,7 @@ pc2816:
 	MOVQ	DI, (CX)(DX*1)
 	JMP	pc2958
 pc2871:
-	MOVQ	·_consts+10528(SB), DX
+	MOVQ	·_consts+10512(SB), DX
 	MOVBLZX	(CX)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc2958
@@ -285085,7 +285085,7 @@ pc2109:
 	CMPL	R8, $15
 	JNE	pc2299
 	MOVL	DI, 100(SP)
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R12), DX
 	MOVQ	DX, 240(AX)
@@ -285119,7 +285119,7 @@ pc2336:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc2440
-	MOVQ	·_consts+8344(SB), R10
+	MOVQ	·_consts+8328(SB), R10
 	MOVQ	(R8)(R10*1), BX
 	DECQ	SI
 	MOVQ	m+0(FP), AX
@@ -285249,7 +285249,7 @@ pc2800:
 	CMPL	R8, $15
 	JNE	pc2992
 	MOVL	DI, 100(SP)
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R12), DX
 	MOVQ	DX, 240(AX)
@@ -285283,7 +285283,7 @@ pc3022:
 	MOVL	(R8)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc3124
-	MOVQ	·_consts+8344(SB), R10
+	MOVQ	·_consts+8328(SB), R10
 	MOVQ	(R8)(R10*1), BX
 	DECQ	SI
 	MOVQ	m+0(FP), AX
@@ -285323,7 +285323,7 @@ pc3141:
 	IMUL3Q	$272, R13, R13
 	ADDQ	(R8)(R9*1), R13
 	ADDL	$512, (R8)(R10*1)
-	MOVQ	·_consts+9888(SB), R9
+	MOVQ	·_consts+9872(SB), R9
 	MOVWLZX	(R8)(R9*1), R10
 	INCL	R10
 	MOVW	R10, (R8)(R9*1)
@@ -285346,7 +285346,7 @@ pc3290:
 	LEAQ	8(CX), DI
 	MOVL	DI, DI
 	MOVQ	(R8)(DI*1), DI
-	MOVQ	·_consts+10544(SB), R9
+	MOVQ	·_consts+10528(SB), R9
 	MOVB	$0, (R8)(R9*1)
 	ADDQ	$32, DI
 	MOVL	DI, DI
@@ -285413,7 +285413,7 @@ pc3517:
 	MOVL	$-1, (R8)(DX*1)
 pc3545:
 	MOVL	AX, 96(SP)
-	MOVQ	·_consts+9888(SB), DX
+	MOVQ	·_consts+9872(SB), DX
 	MOVWLZX	(R8)(DX*1), R9
 	DECL	R9
 	MOVW	R9, (R8)(DX*1)
@@ -285710,7 +285710,7 @@ pc4677:
 	CMPL	R8, $15
 	JNE	pc4870
 	MOVL	DI, 100(SP)
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R12), DX
 	MOVQ	DX, 240(AX)
@@ -285743,7 +285743,7 @@ pc4896:
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JEQ	pc4992
-	MOVQ	·_consts+8344(SB), R9
+	MOVQ	·_consts+8328(SB), R9
 	MOVQ	(R8)(R9*1), R8
 	LEAQ	-1(BX), R9
 	MOVQ	m+0(FP), AX
@@ -286443,7 +286443,7 @@ pc62:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), BX
 pc133:
-	MOVQ	·_consts+10552(SB), SI
+	MOVQ	·_consts+10536(SB), SI
 	MOVL	(DX)(SI*1), R8
 	LEAL	1(R8), R9
 	MOVL	R9, (DX)(SI*1)
@@ -286458,21 +286458,21 @@ pc133:
 	NOP
 	JMP	pc5133
 pc197:
-	MOVQ	·_consts+10560(SB), SI
+	MOVQ	·_consts+10544(SB), SI
 	MOVWLZX	(DX)(SI*1), SI
-	MOVQ	·_consts+10568(SB), R8
+	MOVQ	·_consts+10552(SB), R8
 	MOVWLZX	(DX)(R8*1), R8
-	MOVQ	·_consts+10576(SB), R9
+	MOVQ	·_consts+10560(SB), R9
 	MOVWLZX	(DX)(R9*1), R9
 	ORL	R9, R8
 	ORL	R8, SI
 	TESTL	SI, SI
 	JNE	pc259
-	MOVQ	·_consts+10600(SB), SI
+	MOVQ	·_consts+10584(SB), SI
 	MOVQ	$873216, (DX)(SI*1)
 	JMP	pc291
 pc259:
-	MOVQ	·_consts+10608(SB), SI
+	MOVQ	·_consts+10592(SB), SI
 	MOVBLZX	(DX)(SI*1), SI
 	SHLQ	$3, SI
 	ADDQ	$11369552, SI
@@ -286540,7 +286540,7 @@ pc374:
 	MOVQ 40(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
-	MOVQ	·_consts+10616(SB), R8
+	MOVQ	·_consts+10600(SB), R8
 	MOVQ	240(DX), R9
 	MOVQ	AX, (SI)(R8*1)
 	MOVQ	256(SP), R8
@@ -286560,7 +286560,7 @@ pc374:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1128(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+8552(SB), CX
+	ADDQ	·_consts+8536(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVL	$1618080, CX
@@ -286607,7 +286607,7 @@ pc374:
 	TESTL	AX, AX
 	JNE	pc1911
 	MOVQ	32(CX), SI
-	MOVQ	·_consts+8536(SB), DI
+	MOVQ	·_consts+8520(SB), DI
 	MOVBLZX	(DI)(SI*1), DI
 	BTL	$0, DI
 	JCC	pc1911
@@ -286659,17 +286659,17 @@ pc957:
 	MOVQ	AX, DX
 	MOVL	92(SP), R8
 pc1040:
-	MOVQ	·_consts+10560(SB), R10
+	MOVQ	·_consts+10544(SB), R10
 	MOVWLZX	(SI)(R10*1), R10
-	MOVQ	·_consts+10568(SB), R11
+	MOVQ	·_consts+10552(SB), R11
 	MOVWLZX	(SI)(R11*1), R11
-	MOVQ	·_consts+10576(SB), R12
+	MOVQ	·_consts+10560(SB), R12
 	MOVWLZX	(SI)(R12*1), R12
 	ORL	R12, R11
 	ORL	R10, R11
 	TESTL	R11, R11
 	JNE	pc1104
-	MOVQ	·_consts+10600(SB), R10
+	MOVQ	·_consts+10584(SB), R10
 	MOVQ	$0, (SI)(R10*1)
 	JMP	pc1137
 pc1104:
@@ -286682,13 +286682,13 @@ pc1104:
 pc1137:
 	MOVQ	·_consts+448(SB), R10
 	ADDQ	$2, (SI)(R10*1)
-	MOVQ	·_consts+10552(SB), R10
+	MOVQ	·_consts+10536(SB), R10
 	MOVL	(SI)(R10*1), R11
 	LEAL	-1(R11), R12
 	MOVL	R12, (SI)(R10*1)
 	CMPL	R11, $1
 	JNE	pc1545
-	MOVQ	·_consts+10584(SB), R10
+	MOVQ	·_consts+10568(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	LEAQ	4(BX), R10
 	MOVL	R10, R11
@@ -286814,7 +286814,7 @@ pc1621:
 	RET
 pc1640:
 	MOVL	DX, 96(SP)
-	ADDQ	·_consts+10616(SB), SI
+	ADDQ	·_consts+10600(SB), SI
 	MOVQ	(SI), BX
 	DECQ	CX
 	MOVQ	CX, 240(AX)
@@ -286912,13 +286912,13 @@ pc1911:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc2090
-	MOVQ	·_consts+10632(SB), R8
+	MOVQ	·_consts+10616(SB), R8
 	MOVQ	(DX)(R8*1), R8
 	MOVQ	R8, 1618512(DX)
 	MOVQ	$1595872, 1618504(DX)
 	MOVL	R8, R8
 	MOVQ	$1618504, (DX)(R8*1)
-	MOVQ	·_consts+10632(SB), R8
+	MOVQ	·_consts+10616(SB), R8
 	MOVQ	$1618504, (DX)(R8*1)
 pc2090:
 	JNE	pc2336
@@ -287014,7 +287014,7 @@ pc2336:
 	TESTL	AX, AX
 	JNE	pc2803
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+10624(SB), SI
+	ADDQ	·_consts+10608(SB), SI
 	MOVQ	(SI), SI
 	CMPQ	SI, $1592712
 	JEQ	pc2803
@@ -287038,7 +287038,7 @@ pc2483:
 	MOVQ	240(AX), SI
 	MOVQ	AX, CX
 pc2556:
-	MOVQ	·_consts+10664(SB), DI
+	MOVQ	·_consts+10648(SB), DI
 	MOVQ	$6779, (DX)(DI*1)
 	MOVQ	11362072(DX), DI
 	CMPQ	72(CX), DI
@@ -287134,7 +287134,7 @@ pc2865:
 	MOVL	DX, R8
 	MOVQ	240(AX), R9
 	MOVQ	DX, 64(AX)
-	MOVQ	·_consts+10624(SB), R10
+	MOVQ	·_consts+10608(SB), R10
 	MOVQ	(R10)(CX*1), R10
 	MOVQ	DX, (CX)(SI*1)
 	MOVQ	DX, (CX)(R8*1)
@@ -287262,16 +287262,16 @@ pc3429:
 	JMP	pc2336
 pc3446:
 	MOVL	CX, 108(SP)
-	MOVQ	·_consts+10648(SB), R9
+	MOVQ	·_consts+10632(SB), R9
 	MOVQ	(DX)(R9*1), R9
-	MOVQ	·_consts+10656(SB), R10
+	MOVQ	·_consts+10640(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	LEAQ	8(R9), R11
 	MOVL	R11, R11
 	MOVQ	R10, (DX)(R11*1)
 	MOVL	R10, R10
 	MOVQ	R9, (DX)(R10*1)
-	MOVQ	·_consts+10656(SB), R9
+	MOVQ	·_consts+10640(SB), R9
 	MOVQ	$290, (DX)(R9*1)
 	MOVQ	·_consts+448(SB), R9
 	ADDQ	$2, (DX)(R9*1)
@@ -287602,13 +287602,13 @@ pc4801:
 	MOVQ	BX, R8
 	JMP	pc3429
 pc4825:
-	MOVQ	·_consts+10640(SB), SI
+	MOVQ	·_consts+10624(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	MOVQ	SI, 1618184(CX)
 	MOVQ	$1595856, 1618176(CX)
 	MOVL	SI, SI
 	MOVQ	$1618176, (CX)(SI*1)
-	MOVQ	·_consts+10640(SB), SI
+	MOVQ	·_consts+10624(SB), SI
 	MOVQ	$1618176, (CX)(SI*1)
 	LEAQ	-1(DX), CX
 	MOVQ	CX, 240(AX)
@@ -287709,7 +287709,7 @@ pc5184:
 	XORL	CX, CX
 	JMP	pc5337
 pc5232:
-	MOVQ	·_consts+7840(SB), SI
+	MOVQ	·_consts+7824(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -287744,7 +287744,7 @@ pc5337:
 	MOVQ	CX, 240(AX)
 	MOVQ AX, 0(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn300(SB)
-	MOVQ	·_consts+10584(SB), CX
+	MOVQ	·_consts+10568(SB), CX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), BX
@@ -287803,7 +287803,7 @@ pc5503:
 	LEAQ	8(AX), DI
 	MOVL	DI, DI
 	MOVQ	$5736, (CX)(DI*1)
-	MOVQ	·_consts+10592(SB), DI
+	MOVQ	·_consts+10576(SB), DI
 	MOVQ	(CX)(DI*1), DI
 	LEAQ	32(AX), R8
 	MOVL	R8, R8
@@ -287813,7 +287813,7 @@ pc5503:
 	MOVQ	$1598600, (CX)(R9*1)
 	MOVL	DI, DI
 	MOVQ	R8, (CX)(DI*1)
-	MOVQ	·_consts+10592(SB), DI
+	MOVQ	·_consts+10576(SB), DI
 	MOVQ	R8, (CX)(DI*1)
 	MOVQ	DX, AX
 	MOVQ	192(SP), CX
@@ -288355,7 +288355,7 @@ pc97:
 	CMPQ	11367488(R9), $7
 	NOP
 	JHI	pc295
-	MOVQ	·_consts+10672(SB), R12
+	MOVQ	·_consts+10656(SB), R12
 	MOVBLZX	(R12)(R9*1), R13
 	TESTL	R13, R13
 	JNE	pc295
@@ -289101,7 +289101,7 @@ pc241:
 	MOVQ	R9, 224(SP)
 	MOVQ	R10, 216(SP)
 	MOVL	R11, 76(SP)
-	MOVQ	·_consts+10616(SB), R12
+	MOVQ	·_consts+10600(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	MOVQ	64(AX), R13
 	LEAQ	-32(R13), R15
@@ -289603,7 +289603,7 @@ pc2133:
 	MOVQ	BX, CX
 	JMP	pc2006
 pc2157:
-	MOVQ	·_consts+10616(SB), SI
+	MOVQ	·_consts+10600(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	m+0(FP), AX
@@ -294723,7 +294723,7 @@ pc3575:
 	CMOVLEQ	CX, DI
 	JMP	pc3614
 pc3592:
-	MOVQ	·_consts+10680(SB), R9
+	MOVQ	·_consts+10664(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc3664
@@ -296600,7 +296600,7 @@ pc114:
 	NOP
 	CMPL	R13, $3519
 	JHI	pc373
-	MOVQ	·_consts+8432(SB), R13
+	MOVQ	·_consts+8416(SB), R13
 	MOVL	(R13)(R15*1), R13
 	LEAL	130(DI), DX
 	MOVL	DX, 132(SP)
@@ -297182,7 +297182,7 @@ pc2503:
 	XORL	R11, R11
 	MOVQ	DI, R10
 pc2527:
-	MOVQ	·_consts+10688(SB), R12
+	MOVQ	·_consts+10672(SB), R12
 	MOVQ	(R12)(R15*1), R12
 pc2538:
 	TESTQ	R11, R11
@@ -297199,7 +297199,7 @@ pc2559:
 	MOVQ	DX, 176(SP)
 	ADDQ	$-16, DX
 	MOVQ	DX, 64(AX)
-	MOVQ	·_consts+8344(SB), DX
+	MOVQ	·_consts+8328(SB), DX
 	MOVQ	(R15)(DX*1), BX
 	LEAQ	-1(R10), DX
 	MOVQ	DX, 240(AX)
@@ -297578,7 +297578,7 @@ pc4191:
 	MOVQ	DI, R10
 pc4215:
 	MOVQ	R11, 216(SP)
-	MOVQ	·_consts+10696(SB), R12
+	MOVQ	·_consts+10680(SB), R12
 	MOVQ	72(AX), R13
 	ADDQ	$8, R13
 	MOVL	R13, R13
@@ -297690,7 +297690,7 @@ pc97:
 	MOVQ	R9, 64(AX)
 	CMPQ	11367488(R8), $7
 	JHI	pc258
-	MOVQ	·_consts+10712(SB), R10
+	MOVQ	·_consts+10696(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc258
@@ -297760,7 +297760,7 @@ pc389:
 	MOVQ	R10, (R8)(SI*1)
 	LEAL	56(R9), SI
 	MOVQ	$0, (R8)(SI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -297933,7 +297933,7 @@ pc1075:
 	MOVQ	SI, (R8)(R10*1)
 	LEAL	56(R9), SI
 	MOVQ	$0, (R8)(SI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -309295,7 +309295,7 @@ pc65:
 	MOVQ	240(AX), SI
 	MOVQ	440(SP), DI
 	MOVQ	DI, 64(AX)
-	MOVQ	·_consts+10720(SB), DI
+	MOVQ	·_consts+10704(SB), DI
 	MOVQ	$-19, (DX)(DI*1)
 	MOVQ	64(AX), CX
 	MOVQ	CX, 312(SP)
@@ -309331,7 +309331,7 @@ pc371:
 	TESTQ	R8, R8
 	JNE	pc1100
 pc380:
-	MOVQ	·_consts+4456(SB), R8
+	MOVQ	·_consts+4440(SB), R8
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -309436,7 +309436,7 @@ pc624:
 	LEAQ	56(BX), DI
 	MOVL	DI, DI
 	MOVQ	$567024, (SI)(DI*1)
-	MOVQ	·_consts+6880(SB), DI
+	MOVQ	·_consts+6864(SB), DI
 	MOVQ	(DI)(SI*1), DI
 	LEAQ	48(BX), R8
 	MOVL	R8, R8
@@ -309677,7 +309677,7 @@ pc1647:
 	JMP	pc2187
 pc1789:
 	MOVQ	$0, 11385688(SI)
-	MOVQ	·_consts+10728(SB), R10
+	MOVQ	·_consts+10712(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	LEAQ	-1(DI), R11
 	MOVQ	R11, 240(DX)
@@ -309967,7 +309967,7 @@ pc2887:
 	JMP	pc3419
 pc3029:
 	MOVQ	$0, 11385736(SI)
-	MOVQ	·_consts+10728(SB), R10
+	MOVQ	·_consts+10712(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	LEAQ	-1(DI), R11
 	MOVQ	R11, 240(DX)
@@ -310206,7 +310206,7 @@ pc4019:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
 	MOVQ	240(AX), DX
-	MOVQ	·_consts+10736(SB), SI
+	MOVQ	·_consts+10720(SB), SI
 	MOVQ	(SI)(CX*1), DI
 	MOVQ	$1620168, (CX)(SI*1)
 	MOVQ	DI, 1620176(CX)
@@ -310284,7 +310284,7 @@ pc4256:
 	JMP	pc4905
 pc4398:
 	MOVQ	$0, 11385752(SI)
-	MOVQ	·_consts+10728(SB), R10
+	MOVQ	·_consts+10712(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	LEAQ	-1(DI), R11
 	MOVQ	R11, 240(DX)
@@ -310349,7 +310349,7 @@ pc4398:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), SI
-	MOVQ	·_consts+10736(SB), DI
+	MOVQ	·_consts+10720(SB), DI
 	MOVQ	(DI)(DX*1), R8
 	MOVQ	$1620728, (DX)(DI*1)
 	MOVQ	R8, 1620736(DX)
@@ -310539,7 +310539,7 @@ pc5498:
 pc5514:
 	TESTL	CX, CX
 	JNE	pc5684
-	MOVQ	·_consts+10744(SB), DI
+	MOVQ	·_consts+10728(SB), DI
 	MOVWLZX	(DX)(DI*1), DI
 	NOP
 	CMPL	DI, $3
@@ -310562,7 +310562,7 @@ pc5514:
 	MOVQ	240(AX), SI
 pc5610:
 	MOVQ	DX, 496(SP)
-	MOVQ	·_consts+10744(SB), DI
+	MOVQ	·_consts+10728(SB), DI
 	MOVWLZX	(DX)(DI*1), DI
 	MOVL	DI, 196(SP)
 	MOVL	$1619608, CX
@@ -310604,7 +310604,7 @@ pc5684:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1107(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+10728(SB), CX
+	ADDQ	·_consts+10712(SB), CX
 	MOVQ	(CX), CX
 	DECQ	240(AX)
 	MOVL	$905298, BX
@@ -310747,7 +310747,7 @@ pc6440:
 	MOVL	184(SP), CX
 pc6450:
 	MOVL	CX, 180(SP)
-	ADDQ	·_consts+10728(SB), DX
+	ADDQ	·_consts+10712(SB), DX
 	MOVQ	(DX), CX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -310921,7 +310921,7 @@ pc7098:
 	MOVQ	CX, 64(AX)
 	MOVL	176(SP), CX
 pc7283:
-	MOVQ	·_consts+6880(SB), DI
+	MOVQ	·_consts+6864(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	NOP
 	TESTQ	DI, DI
@@ -311008,7 +311008,7 @@ pc7616:
 	TESTL	CX, CX
 	JEQ	pc8380
 	MOVL	CX, 188(SP)
-	ADDQ	·_consts+10728(SB), DX
+	ADDQ	·_consts+10712(SB), DX
 	MOVQ	(DX), CX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -311206,12 +311206,12 @@ pc8455:
 	MOVL	$-114, CX
 	JMP	pc8556
 pc8499:
-	MOVQ	·_consts+10752(SB), SI
+	MOVQ	·_consts+10736(SB), SI
 	MOVQ	(DX)(SI*1), DI
 	MOVQ	$1619560, (DX)(SI*1)
-	MOVQ	·_consts+10760(SB), SI
+	MOVQ	·_consts+10744(SB), SI
 	MOVQ	DI, (DX)(SI*1)
-	MOVQ	·_consts+10768(SB), SI
+	MOVQ	·_consts+10752(SB), SI
 	MOVQ	$1619608, (DX)(SI*1)
 	MOVL	DI, SI
 	MOVQ	$1619560, (DX)(SI*1)
@@ -311514,7 +311514,7 @@ pc1108:
 	NOP
 	JMP	pc1494
 pc1125:
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -311934,7 +311934,7 @@ pc653:
 	MOVBLZX	(R13)(R15*1), R15
 pc669:
 	MOVL	R15, 76(SP)
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(R13)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -312832,7 +312832,7 @@ pc81:
 	MOVWLZX	(DI)(DX*1), SI
 	ANDL	$65532, SI
 	MOVW	SI, (DX)(DI*1)
-	MOVQ	·_consts+10776(SB), SI
+	MOVQ	·_consts+10760(SB), SI
 	MOVL	(SI)(DX*1), SI
 	TESTL	SI, SI
 	JEQ	pc1168
@@ -313092,7 +313092,7 @@ pc1168:
 	MOVL	(DX)(R10*1), R10
 	TESTL	R10, R10
 	JEQ	pc1260
-	MOVQ	·_consts+10784(SB), R10
+	MOVQ	·_consts+10768(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc1253
@@ -314595,7 +314595,7 @@ pc774:
 	CMPL	DI, $1
 	JEQ	pc957
 pc817:
-	MOVQ	·_consts+8344(SB), SI
+	MOVQ	·_consts+8328(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -314845,10 +314845,10 @@ pc1608:
 	MOVQ	·_consts+368(SB), R8
 	MOVQ	(R9)(R8*1), R13
 	MOVQ	$0, (R9)(R8*1)
-	MOVQ	·_consts+7784(SB), R8
+	MOVQ	·_consts+7768(SB), R8
 	MOVQ	(R9)(R8*1), R8
 	MOVQ	R8, (R9)(R12*1)
-	MOVQ	·_consts+7784(SB), R8
+	MOVQ	·_consts+7768(SB), R8
 	MOVQ	DI, (R9)(R8*1)
 	MOVQ	·_consts+688(SB), DI
 	ORL	$4, (R9)(DI*1)
@@ -317536,7 +317536,7 @@ pc2111:
 	MOVQ	l0+8(FP), BX
 	MOVQ	272(SP), R8
 pc2214:
-	MOVQ	·_consts+10792(SB), R9
+	MOVQ	·_consts+10776(SB), R9
 	MOVQ	(R11)(R9*1), R9
 	CMPQ	R9, $1619528
 	JNE	pc2717
@@ -319760,7 +319760,7 @@ pc2214:
 	MOVQ	280(SP), R13
 	MOVQ	248(SP), R15
 pc2338:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	CMPQ	SI, $1619528
 	JNE	pc3725
@@ -325015,7 +325015,7 @@ pc2770:
 	MOVQ	280(SP), R13
 	MOVQ	272(SP), R15
 pc2894:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	NOP
 	CMPQ	SI, $1619528
@@ -325987,7 +325987,7 @@ pc2790:
 	MOVQ	168(SP), R10
 	MOVL	76(SP), R12
 pc2887:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	CMPQ	SI, $1619528
 	JNE	pc3498
@@ -326888,7 +326888,7 @@ pc2487:
 	MOVQ	352(SP), R11
 	MOVQ	368(SP), R12
 pc2615:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	CMPQ	SI, $1619528
 	JNE	pc5213
@@ -326920,7 +326920,7 @@ pc2656:
 	MOVQ	352(SP), R11
 	MOVQ	368(SP), R12
 pc2768:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	NOP
 	CMPQ	SI, $1619528
@@ -331799,7 +331799,7 @@ pc1186:
 	MOVQ	240(AX), R10
 	MOVQ	320(SP), BX
 pc1261:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	NOP
 	CMPQ	SI, $1619528
@@ -332321,7 +332321,7 @@ pc3333:
 	MOVQ	240(AX), R10
 	MOVL	108(SP), R8
 pc3421:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R11)(SI*1), SI
 	CMPQ	SI, $1619528
 	JNE	pc3664
@@ -333811,7 +333811,7 @@ pc1061:
 	MOVL	$3117, R15
 	BTL	R9, R15
 	JCC	pc1269
-	MOVQ	·_consts+10800(SB), R9
+	MOVQ	·_consts+10784(SB), R9
 	LEAL	(R9)(R13*1), R13
 	LEAL	-16(R13), R13
 	MOVL	R13, R13
@@ -334583,7 +334583,7 @@ pc1320:
 	MOVQ	m+0(FP), DX
 	MOVL	104(SP), DI
 pc1503:
-	MOVQ	·_consts+10792(SB), R9
+	MOVQ	·_consts+10776(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	CMPQ	R9, $1619528
 	JNE	pc2187
@@ -335196,7 +335196,7 @@ pc1312:
 	MOVQ	m+0(FP), DX
 	MOVL	104(SP), DI
 pc1490:
-	MOVQ	·_consts+10792(SB), R9
+	MOVQ	·_consts+10776(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	NOP
 	CMPQ	R9, $1619528
@@ -335830,7 +335830,7 @@ pc1477:
 	MOVQ	312(SP), R13
 	MOVQ	328(SP), R15
 pc1628:
-	MOVQ	·_consts+10792(SB), SI
+	MOVQ	·_consts+10776(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	CMPQ	SI, $1619528
 	JNE	pc5244
@@ -336220,7 +336220,7 @@ pc3121:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), SI
 pc3352:
-	MOVQ	·_consts+10792(SB), DI
+	MOVQ	·_consts+10776(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	CMPQ	DI, $1619528
 	JNE	pc4736
@@ -336288,7 +336288,7 @@ pc3409:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), SI
 pc3641:
-	MOVQ	·_consts+10792(SB), DI
+	MOVQ	·_consts+10776(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	CMPQ	DI, $1619528
 	JNE	pc4022
@@ -337588,7 +337588,7 @@ pc3495:
 	MOVQ	l1+16(FP), R12
 	MOVQ	312(SP), R15
 pc3690:
-	MOVQ	·_consts+10792(SB), DI
+	MOVQ	·_consts+10776(SB), DI
 	MOVQ	(R11)(DI*1), DI
 	NOP
 	CMPQ	DI, $1619528
@@ -341248,7 +341248,7 @@ pc4750:
 	CMPL	R11, R8
 	JNE	pc6373
 pc5001:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -342782,7 +342782,7 @@ pc544:
 	MOVL	$3, R12
 	JMP	pc572
 pc557:
-	MOVQ	·_consts+10808(SB), R12
+	MOVQ	·_consts+10792(SB), R12
 	ADDL	DI, R12
 	MOVBLZX	(R9)(R12*1), R12
 pc572:
@@ -345324,7 +345324,7 @@ pc6192:
 	MOVQ	BX, DX
 	JMP	pc5406
 pc6270:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -349147,7 +349147,7 @@ pc4417:
 	JMP	pc4667
 pc4554:
 	MOVQ	AX, 168(SP)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -351175,7 +351175,7 @@ pc6332:
 	MOVQ	BX, R8
 	JMP	pc4285
 pc6358:
-	ADDQ	·_consts+4192(SB), SI
+	ADDQ	·_consts+4176(SB), SI
 	MOVQ	(SI), SI
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(DX)
@@ -357468,7 +357468,7 @@ pc19078:
 	MOVQ	AX, SI
 	JMP	pc21231
 pc19092:
-	MOVQ	·_consts+10808(SB), R8
+	MOVQ	·_consts+10792(SB), R8
 	ADDL	DI, R8
 	LEAQ	48(CX), R9
 	MOVL	R9, R9
@@ -358486,7 +358486,7 @@ pc1555:
 	MOVQ	288(SP), R8
 	MOVB	$0, (CX)(R8*1)
 	MOVL	SI, (CX)(DI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3520, CX
@@ -359712,7 +359712,7 @@ pc6397:
 	MOVQ	288(SP), R8
 	MOVB	$0, (CX)(R8*1)
 	MOVL	SI, (CX)(DI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3520, CX
@@ -360949,7 +360949,7 @@ pc11283:
 	MOVQ	288(SP), R8
 	MOVB	$0, (CX)(R8*1)
 	MOVL	SI, (CX)(DI*1)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3520, CX
@@ -365210,7 +365210,7 @@ pc5548:
 	MOVQ	BX, DX
 	JMP	pc4757
 pc5626:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -365805,7 +365805,7 @@ pc421:
 	MOVL	$3, R10
 	JMP	pc449
 pc434:
-	MOVQ	·_consts+10808(SB), R10
+	MOVQ	·_consts+10792(SB), R10
 	ADDL	DI, R10
 	MOVBLZX	(R10)(R9*1), R10
 pc449:
@@ -369032,7 +369032,7 @@ pc6019:
 	MOVQ	DI, SI
 	JMP	pc5892
 pc6030:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -370019,7 +370019,7 @@ pc448:
 	CMPL	R10, R11
 	JNE	pc2841
 pc592:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -372853,7 +372853,7 @@ pc4357:
 	MOVQ	280(SP), R10
 	JMP	pc4877
 pc4582:
-	MOVQ	·_consts+4552(SB), R9
+	MOVQ	·_consts+4536(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -374347,7 +374347,7 @@ pc3969:
 	TESTQ	R9, R9
 	JNE	pc6449
 pc4009:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(CX)
@@ -380822,7 +380822,7 @@ pc4122:
 	NOP
 	JMP	pc12568
 pc4133:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -384634,7 +384634,7 @@ pc6600:
 	MOVL AX, r0+40(FP)
 	RET
 pc6616:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -388565,7 +388565,7 @@ pc10235:
 	MOVQ	AX, SI
 	JMP	pc12262
 pc10249:
-	MOVQ	·_consts+10808(SB), SI
+	MOVQ	·_consts+10792(SB), SI
 	ADDL	DI, SI
 	LEAQ	48(CX), R8
 	MOVL	R8, R8
@@ -389251,12 +389251,12 @@ pc235:
 	LEAQ	3840(R9), R11
 	MOVL	R11, R11
 	MOVQ	(R8)(R11*1), R11
-	MOVQ	·_consts+10816(SB), R12
+	MOVQ	·_consts+10800(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	LEAQ	2(AX), R13
 	MOVL	R13, R13
 	MOVQ	R12, (R8)(R13*1)
-	MOVQ	·_consts+10824(SB), R12
+	MOVQ	·_consts+10808(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	LEAQ	10(AX), R13
 	MOVL	R13, R13
@@ -389279,9 +389279,40 @@ pc349:
 	LEAQ	3840(R9), R11
 	MOVL	R11, R11
 	MOVQ	(R11)(R8*1), R11
-	MOVQ	·_consts+10832(SB), R12
+	MOVQ	·_consts+10816(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	SHRQ	$48, R11
+	ANDL	$1, R11
+	MOVL	R10, R13
+	LEAQ	(R13)(R13*4), R13
+	LEAQ	(AX)(R13*4), R15
+	LEAQ	2(R15), R15
+	MOVL	R15, R15
+	LEAQ	(AX)(R13*4), CX
+	LEAQ	10(CX), CX
+	MOVL	CX, CX
+	LEAQ	(AX)(R13*4), R13
+	LEAQ	18(R13), R13
+	MOVL	R13, R13
+	NOP
+	MOVQ	R12, (R8)(R15*1)
+	MOVQ	·_consts+10824(SB), R12
+	MOVQ	(R12)(R8*1), R12
+	MOVQ	R12, (R8)(CX*1)
+	MOVL	R11, (R8)(R13*1)
+	INCL	R10
+pc467:
+	LEAQ	5200(R9), R11
+	MOVL	R11, R11
+	MOVQ	(R11)(R8*1), R11
+	TESTQ	R11, R11
+	JEQ	pc585
+	LEAQ	3840(R9), R11
+	MOVL	R11, R11
+	MOVQ	(R11)(R8*1), R11
+	MOVQ	·_consts+10832(SB), R12
+	MOVQ	(R12)(R8*1), R12
+	SHRQ	$49, R11
 	ANDL	$1, R11
 	MOVL	R10, R13
 	LEAQ	(R13)(R13*4), R13
@@ -389301,42 +389332,11 @@ pc349:
 	MOVQ	R12, (R8)(CX*1)
 	MOVL	R11, (R8)(R13*1)
 	INCL	R10
-pc467:
-	LEAQ	5200(R9), R11
-	MOVL	R11, R11
-	MOVQ	(R11)(R8*1), R11
-	TESTQ	R11, R11
-	JEQ	pc585
-	LEAQ	3840(R9), R11
-	MOVL	R11, R11
-	MOVQ	(R11)(R8*1), R11
-	MOVQ	·_consts+10848(SB), R12
-	MOVQ	(R12)(R8*1), R12
-	SHRQ	$49, R11
-	ANDL	$1, R11
-	MOVL	R10, R13
-	LEAQ	(R13)(R13*4), R13
-	LEAQ	(AX)(R13*4), R15
-	LEAQ	2(R15), R15
-	MOVL	R15, R15
-	LEAQ	(AX)(R13*4), CX
-	LEAQ	10(CX), CX
-	MOVL	CX, CX
-	LEAQ	(AX)(R13*4), R13
-	LEAQ	18(R13), R13
-	MOVL	R13, R13
-	NOP
-	MOVQ	R12, (R8)(R15*1)
-	MOVQ	·_consts+10856(SB), R12
-	MOVQ	(R12)(R8*1), R12
-	MOVQ	R12, (R8)(CX*1)
-	MOVL	R11, (R8)(R13*1)
-	INCL	R10
 pc585:
 	MOVQ	AX, 136(SP)
-	MOVQ	·_consts+10864(SB), R11
+	MOVQ	·_consts+10848(SB), R11
 	MOVBLZX	(R11)(R8*1), R11
-	MOVQ	·_consts+10872(SB), R12
+	MOVQ	·_consts+10856(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	MOVL	R10, R13
 	LEAQ	(R13)(R13*4), R13
@@ -389349,7 +389349,7 @@ pc585:
 	MOVL	R13, R13
 	NOP
 	MOVQ	R12, (R8)(CX*1)
-	MOVQ	·_consts+10880(SB), R12
+	MOVQ	·_consts+10864(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	MOVQ	R12, (R8)(R15*1)
 	MOVL	R11, (R8)(R13*1)
@@ -389373,7 +389373,7 @@ pc724:
 	LEAQ	3840(R9), R12
 	MOVL	R12, R12
 	MOVQ	(R12)(R8*1), R12
-	MOVQ	·_consts+10888(SB), R13
+	MOVQ	·_consts+10872(SB), R13
 	MOVQ	(R13)(R8*1), R13
 	SHRQ	$52, R12
 	ANDL	$1, R12
@@ -389388,7 +389388,7 @@ pc724:
 	MOVL	R15, R15
 	NOP
 	MOVQ	R13, (R8)(BX*1)
-	MOVQ	·_consts+10896(SB), R13
+	MOVQ	·_consts+10880(SB), R13
 	MOVQ	(R13)(R8*1), R13
 	MOVQ	R13, (R8)(CX*1)
 	MOVL	R12, (R8)(R15*1)
@@ -390295,7 +390295,7 @@ pc2497:
 	MOVQ	R8, SI
 	JMP	pc624
 pc2510:
-	ADDQ	·_consts+4192(SB), R8
+	ADDQ	·_consts+4176(SB), R8
 	MOVQ	(R8), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -392652,7 +392652,7 @@ pc7078:
 	TESTL	R12, R12
 	JEQ	pc8421
 pc7163:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -394721,7 +394721,7 @@ pc3661:
 	MOVL	$3, SI
 	JMP	pc3688
 pc3673:
-	MOVQ	·_consts+10808(SB), R12
+	MOVQ	·_consts+10792(SB), R12
 	ADDL	DI, R12
 	MOVBLZX	(SI)(R12*1), SI
 pc3688:
@@ -396927,7 +396927,7 @@ pc8081:
 	NOP
 	TESTL	R11, R11
 	JEQ	pc9329
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -399142,7 +399142,7 @@ pc5600:
 	JNE	pc5323
 	JMP	pc8780
 pc5626:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -401243,7 +401243,7 @@ pc5107:
 	MOVQ	R8, DX
 	MOVQ	SI, R8
 pc5116:
-	ADDQ	·_consts+4192(SB), R8
+	ADDQ	·_consts+4176(SB), R8
 	MOVQ	(R8), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -408331,7 +408331,7 @@ pc385:
 	MOVW	R9, (R8)(R11*1)
 	JMP	pc482
 pc411:
-	MOVQ	·_consts+10904(SB), R9
+	MOVQ	·_consts+10888(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc469
@@ -409557,7 +409557,7 @@ pc1218:
 	CMPL	R12, $1
 	JEQ	pc1407
 pc1267:
-	MOVQ	·_consts+8344(SB), DI
+	MOVQ	·_consts+8328(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -410491,7 +410491,7 @@ pc61:
 	XORL	CX, CX
 	JMP	pc389
 pc121:
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -410567,7 +410567,7 @@ pc389:
 	TESTQ	CX, CX
 	JEQ	pc1373
 	MOVQ	CX, 88(SP)
-	ADDQ	·_consts+4456(SB), SI
+	ADDQ	·_consts+4440(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -411606,7 +411606,7 @@ pc3306:
 	MOVL	BX, BX
 	ORQ	$32, (R9)(BX*1)
 pc3352:
-	MOVQ	·_consts+10912(SB), BX
+	MOVQ	·_consts+10896(SB), BX
 	MOVBLZX	(R9)(BX*1), BX
 	TESTL	BX, BX
 	JEQ	pc3372
@@ -411710,7 +411710,7 @@ pc3760:
 	NOP
 	TESTL	R15, R15
 	JNE	pc3927
-	MOVQ	·_consts+10912(SB), R10
+	MOVQ	·_consts+10896(SB), R10
 	MOVBLZX	(R9)(R10*1), R10
 	TESTL	R10, R10
 	JEQ	pc3813
@@ -412377,7 +412377,7 @@ pc6368:
 	NOP
 	JCS	pc20481
 	MOVQ	R11, 264(SP)
-	MOVQ	·_consts+10912(SB), R13
+	MOVQ	·_consts+10896(SB), R13
 	MOVQ	l0+8(FP), R15
 	LEAQ	20(R15), AX
 	MOVL	AX, AX
@@ -414167,7 +414167,7 @@ pc13432:
 	MOVQ	AX, DX
 	JMP	pc20481
 pc13446:
-	MOVQ	·_consts+10912(SB), R10
+	MOVQ	·_consts+10896(SB), R10
 	MOVQ	l0+8(FP), R11
 	LEAQ	20(R11), R12
 	MOVL	R12, R12
@@ -419160,7 +419160,7 @@ pc98:
 	NOP
 	CMPL	CX, $60
 	JHI	pc220
-	MOVQ	·_consts+10920(SB), R8
+	MOVQ	·_consts+10904(SB), R8
 	MOVL	CX, R9
 	SHLQ	$2, R9
 	ADDL	R9, R8
@@ -422992,7 +422992,7 @@ pc1338:
 	MOVQ	DI, 192(SP)
 	TESTL	R9, R9
 	JEQ	pc1490
-	MOVQ	·_consts+10928(SB), R12
+	MOVQ	·_consts+10912(SB), R12
 	MOVQ	(CX)(R12*1), R12
 	NOP
 	CMPQ	R12, $1620152
@@ -423180,7 +423180,7 @@ pc2054:
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
 pc2136:
-	MOVQ	·_consts+10928(SB), SI
+	MOVQ	·_consts+10912(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	CMPQ	SI, $1620152
 	JEQ	pc2622
@@ -426774,7 +426774,7 @@ pc959:
 	MOVQ	SI, 280(SP)
 	MOVQ	SI, 64(AX)
 	MOVL	R11, SI
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(R8)(R9*1), BX
 	DECQ	DX
 	MOVQ	(R8)(CX*1), R9
@@ -429127,7 +429127,7 @@ pc566:
 	MOVQ	240(CX), DX
 	TESTL	AX, AX
 	JNE	pc880
-	MOVQ	·_consts+10936(SB), R8
+	MOVQ	·_consts+10920(SB), R8
 	MOVQ	l0+8(FP), R9
 	LEAQ	354(R9), R10
 	MOVL	R10, R10
@@ -429148,25 +429148,25 @@ pc566:
 	MOVQ	32(CX), DI
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(R10*1)
-	MOVQ	·_consts+10944(SB), R8
+	MOVQ	·_consts+10928(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(R11*1)
-	MOVQ	·_consts+10952(SB), R8
+	MOVQ	·_consts+10936(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(R12*1)
-	MOVQ	·_consts+10960(SB), R8
+	MOVQ	·_consts+10944(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(R13*1)
-	MOVQ	·_consts+10968(SB), R8
+	MOVQ	·_consts+10952(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(R15*1)
-	MOVQ	·_consts+10976(SB), R8
+	MOVQ	·_consts+10960(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(AX*1)
-	MOVQ	·_consts+10984(SB), R8
+	MOVQ	·_consts+10968(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(BX*1)
-	MOVQ	·_consts+10992(SB), R8
+	MOVQ	·_consts+10976(SB), R8
 	MOVQ	(R8)(DI*1), R8
 	MOVQ	R8, (DI)(SI*1)
 	MOVQ	CX, AX
@@ -432331,7 +432331,7 @@ pc2904:
 	MOVWLZX	(SI)(DI*1), DI
 	CMPL	DI, $60
 	JHI	pc2943
-	MOVQ	·_consts+10920(SB), R8
+	MOVQ	·_consts+10904(SB), R8
 	MOVL	DI, DI
 	SHLQ	$2, DI
 	ADDL	R8, DI
@@ -441757,7 +441757,7 @@ pc862:
 	MOVL	$2147483648, R9
 	CMPQ	R11, R9
 	JCS	pc1038
-	MOVQ	·_consts+11000(SB), R8
+	MOVQ	·_consts+10984(SB), R8
 	MOVBLZX	(R8)(R10*1), R9
 	TESTL	R9, R9
 	JEQ	pc933
@@ -442581,7 +442581,7 @@ pc81:
 	JCC	pc204
 	LEAQ	800(BX), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+11008(SB), R10
+	MOVQ	·_consts+10992(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	MOVBLZX	(R9)(SI*1), R9
 	TESTQ	R10, R10
@@ -442965,7 +442965,7 @@ pc1545:
 	MOVBLZX	(SI)(DX*1), SI
 	CMPL	SI, $60
 	JHI	pc1663
-	MOVQ	·_consts+10920(SB), DI
+	MOVQ	·_consts+10904(SB), DI
 	MOVL	SI, SI
 	SHLQ	$2, SI
 	ADDL	DI, SI
@@ -443321,7 +443321,7 @@ pc1063:
 	MOVQ	240(AX), R8
 	MOVQ	200(SP), CX
 pc1106:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -443554,7 +443554,7 @@ pc1959:
 	MOVQ	240(AX), R8
 	MOVQ	200(SP), CX
 pc2002:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -443920,7 +443920,7 @@ pc3391:
 	MOVQ	240(AX), R8
 	MOVQ	168(SP), CX
 pc3431:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -444407,7 +444407,7 @@ pc261:
 	LEAL	24(R12), R13
 	MOVL	R13, 120(SP)
 	MOVQ	R9, (R10)(R13*1)
-	MOVQ	·_consts+6456(SB), R9
+	MOVQ	·_consts+6440(SB), R9
 	MOVQ	(R9)(R10*1), R9
 	MOVQ	64(AX), R15
 	LEAQ	-32(R15), CX
@@ -445061,7 +445061,7 @@ pc2720:
 	LEAQ	136(CX), AX
 	MOVL	AX, AX
 	MOVQ	R15, (SI)(AX*1)
-	MOVQ	·_consts+5120(SB), R15
+	MOVQ	·_consts+5104(SB), R15
 	MOVL	(SI)(R15*1), R15
 	NOP
 	CMPL	R15, $10
@@ -445156,7 +445156,7 @@ pc3198:
 	MOVQ	256(SP), CX
 	MOVQ	AX, DX
 pc3247:
-	ADDQ	·_consts+6456(SB), SI
+	ADDQ	·_consts+6440(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -445209,19 +445209,19 @@ pc3396:
 	NOP
 	TESTQ	AX, AX
 	JEQ	pc3657
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(R9)(SI*1), R9
 	CMPL	R9, $10
 	JHI	pc3531
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	LEAQ	8(AX), R11
 	MOVL	R11, R11
 	MOVQ	R10, (SI)(R11*1)
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	AX, (SI)(R10*1)
 	INCL	R9
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	R9, (SI)(R10*1)
 	JMP	pc3597
 pc3531:
@@ -445237,7 +445237,7 @@ pc3531:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+5120(SB), DX
+	MOVQ	·_consts+5104(SB), DX
 	MOVQ	240(AX), DI
 	MOVL	(DX)(SI*1), R9
 	MOVQ	AX, DX
@@ -445536,7 +445536,7 @@ pc4760:
 	MOVQ	240(AX), R8
 	MOVQ	256(SP), CX
 pc4803:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -445665,7 +445665,7 @@ pc5265:
 	MOVQ	240(AX), R8
 	MOVQ	256(SP), CX
 pc5312:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -446590,7 +446590,7 @@ pc125:
 	MOVQ	BX, SI
 	JMP	pc917
 pc204:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -446633,7 +446633,7 @@ pc274:
 	MOVL	R11, R11
 	MOVQ	R11, 240(SP)
 	MOVL	R10, (R9)(R11*1)
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	(R9)(R10*1), R10
 	CMPL	R10, $10
 	JHI	pc722
@@ -446675,19 +446675,19 @@ pc472:
 	MOVQ	240(DX), DI
 	TESTQ	AX, AX
 	JEQ	pc703
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, $10
 	JHI	pc599
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	LEAQ	8(AX), R11
 	MOVL	R11, R11
 	MOVQ	R10, (SI)(R11*1)
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	AX, (SI)(R10*1)
 	INCL	R9
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	R9, (SI)(R10*1)
 	JMP	pc672
 pc599:
@@ -446703,7 +446703,7 @@ pc599:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+5120(SB), DX
+	MOVQ	·_consts+5104(SB), DX
 	MOVQ	240(AX), DI
 	MOVL	(SI)(DX*1), R9
 	MOVQ	AX, DX
@@ -447018,7 +447018,7 @@ pc1895:
 	MOVQ	240(AX), R8
 	MOVQ	200(SP), CX
 pc1938:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -447702,7 +447702,7 @@ pc1464:
 	MOVQ	240(AX), R8
 	MOVQ	248(SP), CX
 pc1507:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -447730,7 +447730,7 @@ pc1573:
 	JEQ	pc2380
 	TESTL	R13, R13
 	JGE	pc1722
-	MOVQ	·_consts+11016(SB), R13
+	MOVQ	·_consts+11000(SB), R13
 	MOVBLZX	(R13)(R8*1), R15
 	NOP
 	TESTL	R15, R15
@@ -447911,7 +447911,7 @@ pc2264:
 	MOVQ	240(AX), R8
 	MOVQ	248(SP), CX
 pc2307:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -448073,7 +448073,7 @@ pc2890:
 	MOVQ	240(AX), R8
 	MOVQ	248(SP), CX
 pc2933:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -448237,7 +448237,7 @@ pc3544:
 	MOVQ	240(AX), R8
 	MOVQ	248(SP), CX
 pc3587:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -448931,7 +448931,7 @@ pc2392:
 	MOVQ	160(SP), CX
 	MOVQ	SI, R8
 pc2400:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -449494,7 +449494,7 @@ pc4568:
 	MOVQ	160(SP), CX
 	MOVQ	SI, R8
 pc4576:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -449774,7 +449774,7 @@ pc5580:
 	MOVQ	152(SP), CX
 	MOVQ	SI, R8
 pc5588:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -449931,7 +449931,7 @@ pc6141:
 	MOVQ	152(SP), CX
 	MOVQ	SI, R8
 pc6149:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -452892,7 +452892,7 @@ pc4797:
 	MOVQ	216(SP), CX
 	MOVQ	SI, R8
 pc4808:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -455945,7 +455945,7 @@ pc17250:
 	MOVQ	216(SP), CX
 	MOVQ	SI, R8
 pc17261:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -460632,7 +460632,7 @@ pc2257:
 	CMPL	R11, $5
 	JNE	pc6385
 pc2267:
-	MOVQ	·_consts+11024(SB), R11
+	MOVQ	·_consts+11008(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc3008
@@ -460646,7 +460646,7 @@ pc2303:
 	MOVL	$11390176, DX
 	JMP	pc2992
 pc2320:
-	MOVQ	·_consts+11032(SB), R11
+	MOVQ	·_consts+11016(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	NOP
 	TESTQ	R11, R11
@@ -460700,7 +460700,7 @@ pc2485:
 	NOP
 	JMP	pc2715
 pc2533:
-	MOVQ	·_consts+11040(SB), R9
+	MOVQ	·_consts+11024(SB), R9
 	MOVQ	(R9)(DI*1), R9
 	TESTQ	R9, R9
 	JNE	pc2559
@@ -460770,7 +460770,7 @@ pc2746:
 	NOP
 	JMP	pc2992
 pc2789:
-	MOVQ	·_consts+11040(SB), R11
+	MOVQ	·_consts+11024(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc2815
@@ -460832,7 +460832,7 @@ pc2992:
 pc3008:
 	CMPL	R8, $1
 	JEQ	pc4427
-	MOVQ	·_consts+11040(SB), R11
+	MOVQ	·_consts+11024(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc3535
@@ -460850,7 +460850,7 @@ pc3066:
 	MOVL	$11390176, DX
 	JMP	pc4420
 pc3084:
-	MOVQ	·_consts+11032(SB), R11
+	MOVQ	·_consts+11016(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	NOP
 	TESTQ	R11, R11
@@ -460904,7 +460904,7 @@ pc3253:
 	NOP
 	JMP	pc3483
 pc3301:
-	MOVQ	·_consts+11040(SB), R9
+	MOVQ	·_consts+11024(SB), R9
 	MOVQ	(R9)(DI*1), R9
 	TESTQ	R9, R9
 	JNE	pc3327
@@ -461008,7 +461008,7 @@ pc3660:
 	MOVL	$11390176, AX
 	JMP	pc4391
 pc3687:
-	MOVQ	·_consts+11032(SB), R8
+	MOVQ	·_consts+11016(SB), R8
 	MOVQ	(R8)(BX*1), R8
 	TESTQ	R8, R8
 	JEQ	pc4133
@@ -461066,7 +461066,7 @@ pc3868:
 	MOVL	$11390184, AX
 	JMP	pc4109
 pc3913:
-	MOVQ	·_consts+11040(SB), R9
+	MOVQ	·_consts+11024(SB), R9
 	MOVQ	(R9)(DI*1), R9
 	TESTQ	R9, R9
 	JNE	pc3941
@@ -461139,7 +461139,7 @@ pc4133:
 	MOVL	$11390184, AX
 	JMP	pc4391
 pc4178:
-	MOVQ	·_consts+11040(SB), R9
+	MOVQ	·_consts+11024(SB), R9
 	MOVQ	(R9)(BX*1), R9
 	NOP
 	TESTQ	R9, R9
@@ -463789,7 +463789,7 @@ pc205:
 	MOVQ	296(SP), R13
 	MOVL	92(SP), R15
 pc333:
-	MOVQ	·_consts+11040(SB), DX
+	MOVQ	·_consts+11024(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	NOP
 	TESTQ	DX, DX
@@ -463892,14 +463892,14 @@ pc753:
 pc815:
 	CMPL	R15, $2
 	JNE	pc837
-	MOVQ	·_consts+11032(SB), DX
+	MOVQ	·_consts+11016(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	TESTQ	DX, DX
 	JNE	pc873
 pc837:
 	CMPL	R15, $1
 	JNE	pc1155
-	MOVQ	·_consts+11024(SB), R15
+	MOVQ	·_consts+11008(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	NOP
 	TESTQ	R15, R15
@@ -467661,7 +467661,7 @@ pc281:
 	XORL	R10, R10
 	JMP	pc811
 pc305:
-	MOVQ	·_consts+11048(SB), R8
+	MOVQ	·_consts+11032(SB), R8
 	MOVBLZX	(R8)(R11*1), R9
 	NOP
 	TESTL	R9, R9
@@ -469727,7 +469727,7 @@ pc817:
 	TESTL	R13, R13
 	JEQ	pc1052
 pc894:
-	MOVQ	·_consts+11056(SB), R12
+	MOVQ	·_consts+11040(SB), R12
 	MOVBLZX	(R9)(R12*1), R13
 	TESTL	R13, R13
 	JEQ	pc924
@@ -469950,7 +469950,7 @@ pc1646:
 pc1797:
 	TESTL	CX, CX
 	JGE	pc1957
-	MOVQ	·_consts+11064(SB), R8
+	MOVQ	·_consts+11048(SB), R8
 	MOVBLZX	(R9)(R8*1), R15
 	NOP
 	TESTL	R15, R15
@@ -470251,7 +470251,7 @@ pc2944:
 	CMPL	R15, $3
 	JCS	pc3198
 	MOVQ	R8, 272(SP)
-	MOVQ	·_consts+11072(SB), R8
+	MOVQ	·_consts+11056(SB), R8
 	MOVBLZX	(R9)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc3137
@@ -472422,7 +472422,7 @@ pc852:
 pc875:
 	MOVQ	BX, 144(SP)
 	MOVQ	CX, 152(SP)
-	ADDQ	·_consts+4192(SB), R12
+	ADDQ	·_consts+4176(SB), R12
 	MOVQ	(R12), BX
 	LEAQ	-1(R11), DX
 	MOVQ	DX, 240(AX)
@@ -474970,7 +474970,7 @@ pc1703:
 	JMP	pc274
 pc1758:
 	MOVQ	R11, 352(SP)
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -475056,7 +475056,7 @@ pc2016:
 	MOVQ	368(SP), R11
 	JMP	pc274
 pc2164:
-	MOVQ	·_consts+11080(SB), R9
+	MOVQ	·_consts+11064(SB), R9
 	MOVQ	(R9)(DX*1), BX
 	MOVQ	l0+8(FP), R9
 	CMPQ	R9, $-48
@@ -475205,7 +475205,7 @@ pc2690:
 	MOVQ	368(SP), R11
 	JMP	pc274
 pc2731:
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -475274,7 +475274,7 @@ pc2961:
 	JMP	pc274
 pc3020:
 	MOVQ	R11, 352(SP)
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -475358,7 +475358,7 @@ pc3272:
 	MOVQ	368(SP), R11
 	JMP	pc274
 pc3402:
-	MOVQ	·_consts+11080(SB), R9
+	MOVQ	·_consts+11064(SB), R9
 	MOVQ	(R9)(DX*1), BX
 	MOVQ	l0+8(FP), R9
 	NOP
@@ -475508,7 +475508,7 @@ pc3923:
 	MOVQ	368(SP), R11
 	JMP	pc274
 pc3964:
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -475564,7 +475564,7 @@ pc4145:
 	JEQ	pc5028
 	MOVQ	DX, 384(SP)
 	MOVQ	DI, 144(SP)
-	MOVQ	·_consts+11080(SB), R9
+	MOVQ	·_consts+11064(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	MOVL	DI, R10
 	MOVL	(R8)(R10*1), R11
@@ -476025,7 +476025,7 @@ pc220:
 	RET
 pc242:
 	MOVQ	R8, 80(SP)
-	MOVQ	·_consts+11080(SB), R10
+	MOVQ	·_consts+11064(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	ADDQ	$40, R8
 	MOVL	R8, R8
@@ -476174,7 +476174,7 @@ pc659:
 	MOVBLZX	R11B, R11
 	TESTL	SI, R11
 	JNE	pc814
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -476199,7 +476199,7 @@ pc659:
 	JNE	pc365
 	JMP	pc340
 pc814:
-	MOVQ	·_consts+11080(SB), SI
+	MOVQ	·_consts+11064(SB), SI
 	LEAQ	36(R8), R9
 	MOVL	R9, R9
 	MOVL	(DX)(R9*1), R9
@@ -479520,7 +479520,7 @@ pc427:
 	MOVL	R10, R10
 	LEAQ	16(DI), R11
 	MOVL	R11, R11
-	MOVQ	·_consts+11096(SB), R12
+	MOVQ	·_consts+11080(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	ADDL	$24, R9
 	ANDL	$1, R13
@@ -479561,7 +479561,7 @@ pc600:
 	TESTL	R10, R10
 pc608:
 	SETEQ	R10B
-	MOVQ	·_consts+11088(SB), R11
+	MOVQ	·_consts+11072(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	MOVQ	128(SP), R12
 	ADDL	$16, R12
@@ -479598,7 +479598,7 @@ pc723:
 	MOVL	R10, R10
 	ADDQ	R8, R10
 	MOVLQSX	(R10), DI
-	MOVQ	·_consts+11088(SB), R10
+	MOVQ	·_consts+11072(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	128(SP), R11
 	ADDL	$8, R11
@@ -479650,7 +479650,7 @@ pc899:
 	MOVL	R10, R10
 	ADDQ	R8, R10
 	MOVLQSX	(R10), DI
-	MOVQ	·_consts+11088(SB), R10
+	MOVQ	·_consts+11072(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	ADDL	$24, R9
 	MOVQ	R10, (R8)(R9*1)
@@ -479678,7 +479678,7 @@ pc1012:
 	MOVL	R10, R10
 	ADDQ	R8, R10
 	MOVLQSX	(R10), DI
-	MOVQ	·_consts+11088(SB), R10
+	MOVQ	·_consts+11072(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	144(SP), R11
 	ADDL	$16, R11
@@ -479710,7 +479710,7 @@ pc1133:
 	MOVL	R10, R10
 	ADDQ	R8, R10
 	MOVLQSX	(R10), DI
-	MOVQ	·_consts+11088(SB), R10
+	MOVQ	·_consts+11072(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	144(SP), R11
 	ADDL	$8, R11
@@ -480160,7 +480160,7 @@ pc1310:
 	MOVQ	m+0(FP), AX
 	JMP	pc1472
 pc1446:
-	MOVQ	·_consts+11104(SB), R15
+	MOVQ	·_consts+11088(SB), R15
 	ADDL	R15, R13
 	MOVBLZX	(R13)(SI*1), R13
 	MOVL	R10, R15
@@ -481129,7 +481129,7 @@ pc145:
 	MOVL	CX, 96(SP)
 	JMP	pc444
 pc311:
-	MOVQ	·_consts+11112(SB), R8
+	MOVQ	·_consts+11096(SB), R8
 	MOVBLZX	(R8)(R9*1), R11
 	TESTL	R11, R11
 	JEQ	pc337
@@ -493643,7 +493643,7 @@ pc584:
 	SHRL	$22, R11
 	ANDL	$3, R11
 	XORL	$2, R11
-	MOVQ	·_consts+11120(SB), R10
+	MOVQ	·_consts+11104(SB), R10
 	DECQ	DX
 	LEAQ	-8(R9), R8
 	MOVL	R11, R9
@@ -495932,7 +495932,7 @@ pc718:
 	SHRL	$22, R11
 	ANDL	$3, R11
 	XORL	$2, R11
-	MOVQ	·_consts+11120(SB), R10
+	MOVQ	·_consts+11104(SB), R10
 	DECQ	DX
 	LEAQ	-8(R9), R8
 	MOVL	R11, R9
@@ -499692,7 +499692,7 @@ pc168:
 	CMPL	R13, $1075
 	JCC	pc840
 	XORL	$4, CX
-	MOVQ	·_consts+11128(SB), SI
+	MOVQ	·_consts+11112(SB), SI
 	LEAL	-1075(R13), R15
 	NEGL	R15
 	MOVL	CX, CX
@@ -500215,7 +500215,7 @@ TEXT ·Fn15307(SB), $456-36
 	SHRQ	$8, R8
 	ANDL	$262128, R8
 	LEAQ	(BX)(R8*1), R12
-	MOVQ	·_consts+11136(SB), R13
+	MOVQ	·_consts+11120(SB), R13
 	ADDL	R12, R13
 	MOVQ	(R10)(R13*1), R13
 	MOVQ	R11, R15
@@ -500392,7 +500392,7 @@ pc888:
 	ANDQ	$-4096, CX
 	MOVQ	CX, 336(SP)
 	ORQ	$1, CX
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	R13, DX
 	MOVQ	(R10)(DX*1), DX
 	MOVQ	DX, R13
@@ -500868,7 +500868,7 @@ pc2850:
 	ANDQ	$-4096, R13
 	MOVQ	R13, R15
 	ORQ	$1, R13
-	MOVQ	·_consts+11144(SB), R11
+	MOVQ	·_consts+11128(SB), R11
 	ADDL	R12, R11
 	MOVQ	(R10)(R11*1), R11
 	MOVQ	R11, R12
@@ -501254,7 +501254,7 @@ pc4441:
 	NOP
 	TESTL	$63, R11
 	JNE	pc4775
-	MOVQ	·_consts+11152(SB), R11
+	MOVQ	·_consts+11136(SB), R11
 	ADDL	$8, R11
 	MOVQ	(R10)(R11*1), R11
 	ORQ	R8, R11
@@ -501292,7 +501292,7 @@ pc4587:
 	ANDQ	DI, R11
 	MOVQ	400(SP), R13
 	ADDQ	BX, R13
-	MOVQ	·_consts+11136(SB), CX
+	MOVQ	·_consts+11120(SB), CX
 	ADDL	CX, R13
 	MOVQ	(R10)(R13*1), R13
 	MOVQ	R8, CX
@@ -501307,7 +501307,7 @@ pc4587:
 	ADDQ	R13, R12
 	ANDL	$16383, R12
 	LEAQ	(BX)(R12*2), R13
-	MOVQ	·_consts+11176(SB), SI
+	MOVQ	·_consts+11168(SB), SI
 	ADDL	R13, SI
 	MOVWLZX	(R10)(SI*1), SI
 	DECL	SI
@@ -501373,7 +501373,7 @@ pc4969:
 	SHRQ	$11, DI
 	ANDL	$32766, DI
 	ADDQ	BX, DI
-	MOVQ	·_consts+11184(SB), R13
+	MOVQ	·_consts+11176(SB), R13
 	ADDL	R13, DI
 	MOVWLZX	(R10)(DI*1), DI
 	MOVL	SI, SI
@@ -501388,7 +501388,7 @@ pc5026:
 	LEAQ	(CX)(BX*1), AX
 	ANDQ	$-4096, R13
 	ORQ	$1, R13
-	MOVQ	·_consts+11144(SB), R12
+	MOVQ	·_consts+11128(SB), R12
 	ADDL	AX, R12
 	MOVQ	(R10)(R12*1), R12
 	ANDQ	$-4081, R12
@@ -501480,7 +501480,7 @@ pc5383:
 	ANDL	$32766, R8
 	ADDQ	BX, R8
 	INCL	R11
-	MOVQ	·_consts+11176(SB), AX
+	MOVQ	·_consts+11168(SB), AX
 	ADDL	AX, R8
 	MOVWLZX	(R10)(R8*1), AX
 	MOVW	R11, (R10)(R8*1)
@@ -501488,10 +501488,10 @@ pc5383:
 	SHRQ	$11, DI
 	ANDL	$32766, DI
 	ADDQ	BX, DI
-	MOVQ	·_consts+11184(SB), R11
+	MOVQ	·_consts+11176(SB), R11
 	ADDL	R11, DI
 	MOVW	AX, (R10)(DI*1)
-	MOVQ	·_consts+3880(SB), DI
+	MOVQ	·_consts+11152(SB), DI
 	ADDL	BX, DI
 	MOVQ	(R10)(DI*1), DI
 	CMPQ	DI, $256
@@ -501503,12 +501503,12 @@ pc5500:
 	ANDL	$16383, R12
 	ORL	$32768, R12
 	LEAQ	(BX)(DI*2), AX
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, AX
 	MOVW	R12, (R10)(AX*1)
 	MOVQ	R11, R12
 pc5538:
-	MOVQ	·_consts+3880(SB), R11
+	MOVQ	·_consts+11152(SB), R11
 	ADDL	BX, R11
 	INCQ	DI
 	MOVQ	DI, (R10)(R11*1)
@@ -501660,7 +501660,7 @@ pc6202:
 	MOVL	44(SP), R8
 	TESTL	$63, R8
 	JNE	pc6564
-	MOVQ	·_consts+11152(SB), R8
+	MOVQ	·_consts+11136(SB), R8
 	ADDL	$8, R8
 	MOVQ	(R10)(R8*1), R8
 	ORQ	R11, R8
@@ -501704,7 +501704,7 @@ pc6382:
 	ANDQ	DX, R8
 	MOVQ	400(SP), R11
 	ADDQ	BX, R11
-	MOVQ	·_consts+11136(SB), CX
+	MOVQ	·_consts+11120(SB), CX
 	ADDL	CX, R11
 	MOVQ	(R10)(R11*1), R11
 	MOVQ	DI, CX
@@ -501719,7 +501719,7 @@ pc6382:
 	ADDQ	R12, R11
 	ANDL	$16383, R11
 	LEAQ	(BX)(R11*2), R12
-	MOVQ	·_consts+11176(SB), SI
+	MOVQ	·_consts+11168(SB), SI
 	ADDL	R12, SI
 	MOVWLZX	(R10)(SI*1), SI
 	DECL	SI
@@ -501789,7 +501789,7 @@ pc6773:
 	SHRQ	$11, DX
 	ANDL	$32766, DX
 	ADDQ	BX, DX
-	MOVQ	·_consts+11184(SB), R12
+	MOVQ	·_consts+11176(SB), R12
 	ADDL	R12, DX
 	MOVWLZX	(R10)(DX*1), DX
 	MOVL	SI, SI
@@ -501804,7 +501804,7 @@ pc6832:
 	LEAQ	(CX)(BX*1), R12
 	ANDQ	$-4096, R11
 	ORQ	$1, R11
-	MOVQ	·_consts+11144(SB), AX
+	MOVQ	·_consts+11128(SB), AX
 	ADDL	AX, R12
 	MOVQ	(R10)(R12*1), R12
 	ANDQ	$-4081, R12
@@ -501895,7 +501895,7 @@ pc7187:
 	ANDL	$32766, DI
 	ADDQ	BX, DI
 	INCL	R8
-	MOVQ	·_consts+11176(SB), AX
+	MOVQ	·_consts+11168(SB), AX
 	ADDL	AX, DI
 	MOVWLZX	(R10)(DI*1), AX
 	MOVW	R8, (R10)(DI*1)
@@ -501903,10 +501903,10 @@ pc7187:
 	SHRQ	$11, DX
 	ANDL	$32766, DX
 	ADDQ	BX, DX
-	MOVQ	·_consts+11184(SB), R8
+	MOVQ	·_consts+11176(SB), R8
 	ADDL	R8, DX
 	MOVW	AX, (R10)(DX*1)
-	MOVQ	·_consts+3880(SB), DX
+	MOVQ	·_consts+11152(SB), DX
 	ADDL	BX, DX
 	MOVQ	(R10)(DX*1), DX
 	CMPQ	DX, $256
@@ -501919,12 +501919,12 @@ pc7300:
 	ANDL	$16383, R11
 	ORL	$32768, R11
 	LEAQ	(BX)(DX*2), AX
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, AX
 	MOVW	R11, (R10)(AX*1)
 	MOVQ	R8, R11
 pc7338:
-	MOVQ	·_consts+3880(SB), R8
+	MOVQ	·_consts+11152(SB), R8
 	ADDL	BX, R8
 	INCQ	DX
 	MOVQ	DX, (R10)(R8*1)
@@ -501974,7 +501974,7 @@ pc7529:
 	ANDQ	$-4096, R11
 	MOVQ	R11, R15
 	ORQ	$1, R11
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	R12, DX
 	MOVQ	(R10)(DX*1), DX
 	MOVQ	DX, R12
@@ -502368,7 +502368,7 @@ pc9082:
 	NOP
 	TESTL	$63, R11
 	JNE	pc9410
-	MOVQ	·_consts+11152(SB), R11
+	MOVQ	·_consts+11136(SB), R11
 	ADDL	$8, R11
 	MOVQ	(R10)(R11*1), R11
 	ORQ	CX, R11
@@ -502405,7 +502405,7 @@ pc9226:
 	MOVQ	DI, 224(SP)
 	MOVQ	$281474976706560, R11
 	ANDQ	R15, R11
-	MOVQ	·_consts+11136(SB), R13
+	MOVQ	·_consts+11120(SB), R13
 	ADDL	R13, R12
 	MOVQ	(R10)(R12*1), R12
 	MOVQ	DI, R13
@@ -502421,7 +502421,7 @@ pc9226:
 	ADDQ	CX, R12
 	ANDL	$16383, R12
 	LEAQ	(BX)(R12*2), CX
-	MOVQ	·_consts+11176(SB), DX
+	MOVQ	·_consts+11168(SB), DX
 	ADDL	CX, DX
 	MOVWLZX	(R10)(DX*1), DX
 	DECL	DX
@@ -502487,7 +502487,7 @@ pc9609:
 	SHRQ	$11, R15
 	ANDL	$32766, R15
 	ADDQ	BX, R15
-	MOVQ	·_consts+11184(SB), CX
+	MOVQ	·_consts+11176(SB), CX
 	ADDL	CX, R15
 	MOVWLZX	(R10)(R15*1), R15
 	MOVL	DX, DX
@@ -502502,7 +502502,7 @@ pc9667:
 	LEAQ	(R13)(BX*1), CX
 	ANDQ	$-4096, R12
 	ORQ	$1, R12
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	CX, DX
 	MOVQ	(R10)(DX*1), DX
 	ANDQ	$-4081, DX
@@ -502594,7 +502594,7 @@ pc10023:
 	ANDL	$32766, DX
 	ADDQ	BX, DX
 	INCL	R11
-	MOVQ	·_consts+11176(SB), R13
+	MOVQ	·_consts+11168(SB), R13
 	ADDL	R13, DX
 	MOVWLZX	(R10)(DX*1), R13
 	MOVW	R11, (R10)(DX*1)
@@ -502602,10 +502602,10 @@ pc10023:
 	SHRQ	$11, R15
 	ANDL	$32766, R15
 	LEAQ	(BX)(R15*1), R11
-	MOVQ	·_consts+11184(SB), R15
+	MOVQ	·_consts+11176(SB), R15
 	ADDL	R15, R11
 	MOVW	R13, (R10)(R11*1)
-	MOVQ	·_consts+3880(SB), R11
+	MOVQ	·_consts+11152(SB), R11
 	ADDL	BX, R11
 	MOVQ	(R10)(R11*1), R11
 	CMPQ	R11, $256
@@ -502618,12 +502618,12 @@ pc10146:
 	ANDL	$16383, R12
 	ORL	$32768, R12
 	LEAQ	(BX)(R11*2), R15
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, R15
 	MOVW	R12, (R10)(R15*1)
 	MOVQ	R13, R12
 pc10185:
-	MOVQ	·_consts+3880(SB), R13
+	MOVQ	·_consts+11152(SB), R13
 	ADDL	BX, R13
 	INCQ	R11
 	MOVQ	R11, (R10)(R13*1)
@@ -502653,7 +502653,7 @@ TEXT ·Fn15308(SB), $96-36
 	ANDQ	$-4096, R9
 	MOVQ	R9, R10
 	ORQ	$1, R9
-	MOVQ	·_consts+11144(SB), R11
+	MOVQ	·_consts+11128(SB), R11
 	ADDL	R11, R8
 	MOVQ	(R8)(DX*1), R8
 	MOVQ	R8, R11
@@ -502957,7 +502957,7 @@ TEXT ·Fn15314(SB), $448-36
 	SHRQ	$8, R8
 	ANDL	$262128, R8
 	LEAQ	(BX)(R8*1), R12
-	MOVQ	·_consts+11136(SB), R13
+	MOVQ	·_consts+11120(SB), R13
 	ADDL	R12, R13
 	MOVQ	(R10)(R13*1), R13
 	MOVQ	R11, R15
@@ -503134,7 +503134,7 @@ pc887:
 	ANDQ	$-4096, CX
 	MOVQ	CX, 336(SP)
 	ORQ	$1, CX
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	R13, DX
 	MOVQ	(R10)(DX*1), DX
 	MOVQ	DX, R13
@@ -503533,7 +503533,7 @@ pc2504:
 	ANDQ	$-4096, R13
 	MOVQ	R13, R15
 	ORQ	$1, R13
-	MOVQ	·_consts+11144(SB), R11
+	MOVQ	·_consts+11128(SB), R11
 	ADDL	R12, R11
 	MOVQ	(R10)(R11*1), R11
 	MOVQ	R11, R12
@@ -503922,7 +503922,7 @@ pc4109:
 	MOVL	48(SP), R11
 	TESTL	$63, R11
 	JNE	pc4439
-	MOVQ	·_consts+11152(SB), R11
+	MOVQ	·_consts+11136(SB), R11
 	ADDL	$8, R11
 	MOVQ	(R10)(R11*1), R11
 	ORQ	R8, R11
@@ -503960,7 +503960,7 @@ pc4254:
 	ANDQ	DI, R11
 	MOVQ	392(SP), R13
 	ADDQ	BX, R13
-	MOVQ	·_consts+11136(SB), CX
+	MOVQ	·_consts+11120(SB), CX
 	ADDL	CX, R13
 	MOVQ	(R10)(R13*1), R13
 	MOVQ	R8, CX
@@ -503975,7 +503975,7 @@ pc4254:
 	ADDQ	R13, R12
 	ANDL	$16383, R12
 	LEAQ	(BX)(R12*2), R13
-	MOVQ	·_consts+11176(SB), SI
+	MOVQ	·_consts+11168(SB), SI
 	ADDL	R13, SI
 	MOVWLZX	(R10)(SI*1), SI
 	DECL	SI
@@ -504042,7 +504042,7 @@ pc4635:
 	SHRQ	$11, DI
 	ANDL	$32766, DI
 	ADDQ	BX, DI
-	MOVQ	·_consts+11184(SB), R13
+	MOVQ	·_consts+11176(SB), R13
 	ADDL	R13, DI
 	MOVWLZX	(R10)(DI*1), DI
 	MOVL	SI, SI
@@ -504057,7 +504057,7 @@ pc4692:
 	LEAQ	(CX)(BX*1), AX
 	ANDQ	$-4096, R13
 	ORQ	$1, R13
-	MOVQ	·_consts+11144(SB), R12
+	MOVQ	·_consts+11128(SB), R12
 	ADDL	AX, R12
 	MOVQ	(R10)(R12*1), R12
 	ANDQ	$-4081, R12
@@ -504149,7 +504149,7 @@ pc5052:
 	ANDL	$32766, R8
 	ADDQ	BX, R8
 	INCL	R11
-	MOVQ	·_consts+11176(SB), AX
+	MOVQ	·_consts+11168(SB), AX
 	ADDL	AX, R8
 	MOVWLZX	(R10)(R8*1), AX
 	MOVW	R11, (R10)(R8*1)
@@ -504157,10 +504157,10 @@ pc5052:
 	SHRQ	$11, DI
 	ANDL	$32766, DI
 	ADDQ	BX, DI
-	MOVQ	·_consts+11184(SB), R11
+	MOVQ	·_consts+11176(SB), R11
 	ADDL	R11, DI
 	MOVW	AX, (R10)(DI*1)
-	MOVQ	·_consts+3880(SB), DI
+	MOVQ	·_consts+11152(SB), DI
 	ADDL	BX, DI
 	MOVQ	(R10)(DI*1), DI
 	CMPQ	DI, $256
@@ -504172,12 +504172,12 @@ pc5169:
 	ANDL	$16383, R12
 	ORL	$32768, R12
 	LEAQ	(BX)(DI*2), AX
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, AX
 	MOVW	R12, (R10)(AX*1)
 	MOVQ	R11, R12
 pc5207:
-	MOVQ	·_consts+3880(SB), R11
+	MOVQ	·_consts+11152(SB), R11
 	ADDL	BX, R11
 	INCQ	DI
 	MOVQ	DI, (R10)(R11*1)
@@ -504331,7 +504331,7 @@ pc5881:
 	MOVL	44(SP), R8
 	TESTL	$63, R8
 	JNE	pc6244
-	MOVQ	·_consts+11152(SB), R8
+	MOVQ	·_consts+11136(SB), R8
 	ADDL	$8, R8
 	MOVQ	(R10)(R8*1), R8
 	ORQ	R11, R8
@@ -504375,7 +504375,7 @@ pc6061:
 	ANDQ	DX, R8
 	MOVQ	392(SP), R11
 	ADDQ	BX, R11
-	MOVQ	·_consts+11136(SB), CX
+	MOVQ	·_consts+11120(SB), CX
 	ADDL	CX, R11
 	MOVQ	(R10)(R11*1), R11
 	MOVQ	DI, CX
@@ -504390,7 +504390,7 @@ pc6061:
 	ADDQ	R12, R11
 	ANDL	$16383, R11
 	LEAQ	(BX)(R11*2), R12
-	MOVQ	·_consts+11176(SB), SI
+	MOVQ	·_consts+11168(SB), SI
 	ADDL	R12, SI
 	MOVWLZX	(R10)(SI*1), SI
 	DECL	SI
@@ -504458,7 +504458,7 @@ pc6442:
 	SHRQ	$11, DX
 	ANDL	$32766, DX
 	ADDQ	BX, DX
-	MOVQ	·_consts+11184(SB), R12
+	MOVQ	·_consts+11176(SB), R12
 	ADDL	R12, DX
 	MOVWLZX	(R10)(DX*1), DX
 	MOVL	SI, SI
@@ -504473,7 +504473,7 @@ pc6501:
 	LEAQ	(CX)(BX*1), R12
 	ANDQ	$-4096, R11
 	ORQ	$1, R11
-	MOVQ	·_consts+11144(SB), AX
+	MOVQ	·_consts+11128(SB), AX
 	ADDL	AX, R12
 	MOVQ	(R10)(R12*1), R12
 	ANDQ	$-4081, R12
@@ -504564,7 +504564,7 @@ pc6855:
 	ANDL	$32766, DI
 	ADDQ	BX, DI
 	INCL	R8
-	MOVQ	·_consts+11176(SB), AX
+	MOVQ	·_consts+11168(SB), AX
 	ADDL	AX, DI
 	MOVWLZX	(R10)(DI*1), AX
 	MOVW	R8, (R10)(DI*1)
@@ -504572,10 +504572,10 @@ pc6855:
 	SHRQ	$11, DX
 	ANDL	$32766, DX
 	ADDQ	BX, DX
-	MOVQ	·_consts+11184(SB), R8
+	MOVQ	·_consts+11176(SB), R8
 	ADDL	R8, DX
 	MOVW	AX, (R10)(DX*1)
-	MOVQ	·_consts+3880(SB), DX
+	MOVQ	·_consts+11152(SB), DX
 	ADDL	BX, DX
 	MOVQ	(R10)(DX*1), DX
 	CMPQ	DX, $256
@@ -504587,12 +504587,12 @@ pc6967:
 	ANDL	$16383, R11
 	ORL	$32768, R11
 	LEAQ	(BX)(DX*2), AX
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, AX
 	MOVW	R11, (R10)(AX*1)
 	MOVQ	R8, R11
 pc7005:
-	MOVQ	·_consts+3880(SB), R8
+	MOVQ	·_consts+11152(SB), R8
 	ADDL	BX, R8
 	INCQ	DX
 	MOVQ	DX, (R10)(R8*1)
@@ -504640,7 +504640,7 @@ pc7189:
 	ANDQ	$-4096, R11
 	MOVQ	R11, R15
 	ORQ	$1, R11
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	R12, DX
 	MOVQ	(R10)(DX*1), DX
 	MOVQ	DX, R12
@@ -505035,7 +505035,7 @@ pc8743:
 	MOVL	52(SP), R11
 	TESTL	$63, R11
 	JNE	pc9063
-	MOVQ	·_consts+11152(SB), R11
+	MOVQ	·_consts+11136(SB), R11
 	ADDL	$8, R11
 	MOVQ	(R10)(R11*1), R11
 	ORQ	CX, R11
@@ -505071,7 +505071,7 @@ pc8885:
 	MOVQ	DI, 216(SP)
 	MOVQ	$281474976706560, R11
 	ANDQ	R15, R11
-	MOVQ	·_consts+11136(SB), R13
+	MOVQ	·_consts+11120(SB), R13
 	ADDL	R13, R12
 	MOVQ	(R10)(R12*1), R12
 	MOVQ	DI, R13
@@ -505086,7 +505086,7 @@ pc8885:
 	ADDQ	CX, R12
 	ANDL	$16383, R12
 	LEAQ	(BX)(R12*2), CX
-	MOVQ	·_consts+11176(SB), DX
+	MOVQ	·_consts+11168(SB), DX
 	ADDL	CX, DX
 	MOVWLZX	(R10)(DX*1), DX
 	DECL	DX
@@ -505152,7 +505152,7 @@ pc9257:
 	SHRQ	$11, R15
 	ANDL	$32766, R15
 	ADDQ	BX, R15
-	MOVQ	·_consts+11184(SB), CX
+	MOVQ	·_consts+11176(SB), CX
 	ADDL	CX, R15
 	MOVWLZX	(R10)(R15*1), R15
 	MOVL	DX, DX
@@ -505167,7 +505167,7 @@ pc9314:
 	LEAQ	(R13)(BX*1), CX
 	ANDQ	$-4096, R12
 	ORQ	$1, R12
-	MOVQ	·_consts+11144(SB), DX
+	MOVQ	·_consts+11128(SB), DX
 	ADDL	CX, DX
 	MOVQ	(R10)(DX*1), DX
 	ANDQ	$-4081, DX
@@ -505259,7 +505259,7 @@ pc9671:
 	ANDL	$32766, DX
 	ADDQ	BX, DX
 	INCL	R11
-	MOVQ	·_consts+11176(SB), R13
+	MOVQ	·_consts+11168(SB), R13
 	ADDL	R13, DX
 	MOVWLZX	(R10)(DX*1), R13
 	MOVW	R11, (R10)(DX*1)
@@ -505267,10 +505267,10 @@ pc9671:
 	SHRQ	$11, R15
 	ANDL	$32766, R15
 	LEAQ	(BX)(R15*1), R11
-	MOVQ	·_consts+11184(SB), R15
+	MOVQ	·_consts+11176(SB), R15
 	ADDL	R15, R11
 	MOVW	R13, (R10)(R11*1)
-	MOVQ	·_consts+3880(SB), R11
+	MOVQ	·_consts+11152(SB), R11
 	ADDL	BX, R11
 	MOVQ	(R10)(R11*1), R11
 	CMPQ	R11, $256
@@ -505283,12 +505283,12 @@ pc9794:
 	ANDL	$16383, R12
 	ORL	$32768, R12
 	LEAQ	(BX)(R11*2), R15
-	MOVQ	·_consts+11168(SB), CX
+	MOVQ	·_consts+11160(SB), CX
 	ADDL	CX, R15
 	MOVW	R12, (R10)(R15*1)
 	MOVQ	R13, R12
 pc9833:
-	MOVQ	·_consts+3880(SB), R13
+	MOVQ	·_consts+11152(SB), R13
 	ADDL	BX, R13
 	INCQ	R11
 	MOVQ	R11, (R10)(R13*1)
@@ -505303,530 +505303,6 @@ pc9850:
 	MOVQ	320(SP), DX
 	JMP	pc7142
 
-TEXT ·Fn15318(SB), $104-8
-	NO_LOCAL_POINTERS
-	MOVQ m+0(FP), AX
-	MOVQ	AX, m+0(FP)
-	MOVQ	32(AX), CX
-	MOVQ	CX, 88(SP)
-	MOVQ	·_consts+3864(SB), DX
-	MOVQ	(CX)(DX*1), DX
-	MOVQ	240(AX), SI
-	CMPQ	DX, $257
-	JCC	pc83
-	NOP
-	TESTQ	DX, DX
-	JEQ	pc1071
-	MOVL	$2247824, BX
-	JMP	pc894
-pc83:
-	MOVQ	$-262144, DX
-	JMP	pc99
-pc92:
-	SUBQ	$-128, DX
-	MOVQ	BX, SI
-pc99:
-	LEAQ	-1(SI), BX
-	TESTQ	BX, BX
-	JGE	pc136
-	MOVQ	DX, 40(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	40(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc136:
-	LEAQ	1985672(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985688(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985704(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985720(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985736(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985752(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985768(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985784(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	CMPQ	DX, $-128
-	JNE	pc92
-	MOVQ	$-262144, DX
-	JMP	pc295
-pc291:
-	SUBQ	$-128, DX
-pc295:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc331
-	MOVQ	DX, 80(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	80(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc331:
-	LEAQ	2247816(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247832(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247848(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247864(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247880(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247896(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247912(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247928(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	CMPQ	DX, $-128
-	JNE	pc291
-	MOVQ	$-32768, DX
-	JMP	pc490
-pc486:
-	ADDQ	$16, DX
-pc490:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc526
-	MOVQ	DX, 56(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	56(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc526:
-	LEAQ	2281104(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281106(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281108(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281110(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281112(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281114(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281116(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281118(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	CMPQ	DX, $-16
-	JNE	pc486
-pc656:
-	MOVQ	·_consts+3864(SB), DX
-	MOVQ	$0, (CX)(DX*1)
-	MOVQ	$-16384, DX
-	JMP	pc684
-pc680:
-	SUBQ	$-128, DX
-pc684:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc720
-	MOVQ	DX, 48(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	48(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc720:
-	LEAQ	2330256(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330272(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330288(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330304(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330320(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330336(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330352(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330368(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	NOP
-	CMPQ	DX, $-128
-	JNE	pc680
-	MOVQ	BX, 240(AX)
-	RET
-pc887:
-	DECQ	DX
-	ADDQ	$2, BX
-pc894:
-	DECQ	SI
-	TESTQ	SI, SI
-	JGE	pc943
-	MOVQ	DX, 64(SP)
-	MOVQ	BX, 72(SP)
-	MOVQ	SI, BX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	64(SP), DX
-	MOVQ	72(SP), BX
-	MOVQ	AX, SI
-	MOVQ	m+0(FP), AX
-pc943:
-	MOVL	BX, DI
-	ADDQ	CX, DI
-	MOVWQSX	(DI), DI
-	XCHGL	AX, AX
-	MOVL	DI, R8
-	ANDL	$32767, DI
-	TESTL	R8, R8
-	JGE	pc1040
-	SHLQ	$4, DI
-	ADDQ	$1985672, DI
-	MOVL	DI, R8
-	MOVQ	(CX)(R8*1), R9
-	CMPQ	R9, $-1
-	JEQ	pc1030
-	ADDL	$8, DI
-	MOVQ	(DI)(CX*1), DI
-	SHRQ	$12, DI
-	ADDQ	R9, DI
-	ANDL	$16383, DI
-	LEAQ	(DI)(DI*1), DI
-	LEAQ	2248336(DI), DI
-	MOVL	DI, DI
-	MOVW	$0, (CX)(DI*1)
-pc1030:
-	MOVQ	$-1, (CX)(R8*1)
-	JMP	pc1061
-pc1040:
-	SHLQ	$4, DI
-	ADDQ	$1723528, DI
-	MOVL	DI, DI
-	MOVQ	$-1, (CX)(DI*1)
-pc1061:
-	CMPQ	DX, $1
-	JNE	pc887
-pc1071:
-	MOVQ	SI, BX
-	JMP	pc656
-
-TEXT ·Fn15319(SB), $104-16
-	NO_LOCAL_POINTERS
-	MOVQ m+0(FP), AX
-	MOVQ l0+8(FP), BX
-	MOVQ	AX, m+0(FP)
-	MOVQ	32(AX), CX
-	MOVQ	CX, 88(SP)
-	MOVQ	·_consts+11192(SB), DX
-	MOVQ	240(AX), SI
-	MOVQ	BX, (CX)(DX*1)
-	MOVQ	·_consts+3864(SB), DX
-	MOVQ	(CX)(DX*1), DX
-	NOP
-	CMPQ	DX, $257
-	JCC	pc92
-	TESTQ	DX, DX
-	JEQ	pc1110
-	MOVL	$2247824, BX
-	JMP	pc927
-pc92:
-	MOVQ	$-262144, DX
-	JMP	pc108
-pc101:
-	SUBQ	$-128, DX
-	MOVQ	BX, SI
-pc108:
-	LEAQ	-1(SI), BX
-	TESTQ	BX, BX
-	JGE	pc145
-	MOVQ	DX, 40(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	40(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc145:
-	LEAQ	1985672(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985688(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985704(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985720(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985736(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985752(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985768(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	1985784(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	NOP
-	CMPQ	DX, $-128
-	JNE	pc101
-	MOVQ	$-262144, DX
-	JMP	pc311
-pc307:
-	SUBQ	$-128, DX
-pc311:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc347
-	MOVQ	DX, 80(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	80(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc347:
-	LEAQ	2247816(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247832(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247848(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247864(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247880(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247896(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247912(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2247928(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	CMPQ	DX, $-128
-	JNE	pc307
-	MOVQ	$-32768, DX
-	JMP	pc506
-pc502:
-	ADDQ	$16, DX
-pc506:
-	DECQ	BX
-	NOP
-	TESTQ	BX, BX
-	JGE	pc545
-	MOVQ	DX, 56(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	56(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc545:
-	LEAQ	2281104(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281106(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281108(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281110(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281112(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281114(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281116(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	LEAQ	2281118(DX), SI
-	MOVL	SI, SI
-	MOVW	$0, (CX)(SI*1)
-	NOP
-	CMPQ	DX, $-16
-	JNE	pc502
-pc682:
-	MOVQ	·_consts+3864(SB), DX
-	MOVQ	$0, (CX)(DX*1)
-	MOVQ	$-16384, DX
-	JMP	pc710
-pc706:
-	SUBQ	$-128, DX
-pc710:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc746
-	MOVQ	DX, 48(SP)
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	48(SP), DX
-	MOVQ	AX, BX
-	MOVQ	m+0(FP), AX
-pc746:
-	LEAQ	2330256(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330272(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330288(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330304(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330320(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330336(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	LEAQ	2330352(DX), SI
-	MOVL	SI, SI
-	MOVQ	$-1, (CX)(SI*1)
-	LEAQ	2330368(DX), SI
-	MOVL	SI, SI
-	MOVQ	$0, (CX)(SI*1)
-	CMPQ	DX, $-128
-	JNE	pc706
-	MOVQ	·_consts+11200(SB), DX
-	MOVQ	$-1, (CX)(DX*1)
-	MOVQ	BX, 240(AX)
-	RET
-pc920:
-	DECQ	DX
-	ADDQ	$2, BX
-pc927:
-	DECQ	SI
-	TESTQ	SI, SI
-	JGE	pc976
-	MOVQ	DX, 64(SP)
-	MOVQ	BX, 72(SP)
-	MOVQ	SI, BX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	88(SP), CX
-	MOVQ	64(SP), DX
-	MOVQ	72(SP), BX
-	MOVQ	AX, SI
-	MOVQ	m+0(FP), AX
-pc976:
-	MOVL	BX, DI
-	ADDQ	CX, DI
-	MOVWQSX	(DI), DI
-	XCHGL	AX, AX
-	MOVL	DI, R8
-	ANDL	$32767, DI
-	TESTL	R8, R8
-	JGE	pc1079
-	SHLQ	$4, DI
-	ADDQ	$1985672, DI
-	MOVL	DI, R8
-	MOVQ	(CX)(R8*1), R9
-	NOP
-	CMPQ	R9, $-1
-	JEQ	pc1069
-	ADDL	$8, DI
-	MOVQ	(DI)(CX*1), DI
-	SHRQ	$12, DI
-	ADDQ	R9, DI
-	ANDL	$16383, DI
-	LEAQ	(DI)(DI*1), DI
-	LEAQ	2248336(DI), DI
-	MOVL	DI, DI
-	MOVW	$0, (CX)(DI*1)
-pc1069:
-	MOVQ	$-1, (CX)(R8*1)
-	JMP	pc1100
-pc1079:
-	SHLQ	$4, DI
-	ADDQ	$1723528, DI
-	MOVL	DI, DI
-	MOVQ	$-1, (CX)(DI*1)
-pc1100:
-	CMPQ	DX, $1
-	JNE	pc920
-pc1110:
-	MOVQ	SI, BX
-	JMP	pc682
-
 TEXT ·Fn15324(SB), $104-36
 	NO_LOCAL_POINTERS
 	MOVQ m+0(FP), AX
@@ -505839,7 +505315,7 @@ TEXT ·Fn15324(SB), $104-36
 	ANDL	$65408, CX
 	LEAQ	(BX)(CX*1), R8
 	ORQ	$1, SI
-	MOVQ	·_consts+11144(SB), R9
+	MOVQ	·_consts+11128(SB), R9
 	ADDL	R8, R9
 	MOVQ	(R9)(DX*1), R9
 	ANDQ	$-4081, R9
@@ -506178,7 +505654,7 @@ pc115:
 	MOVQ	SI, 64(SP)
 	IMUL3Q	$56, SI, R12
 	LEAQ	(R12)(CX*1), R13
-	MOVQ	·_consts+11208(SB), R15
+	MOVQ	·_consts+11184(SB), R15
 	ADDL	R15, R13
 	MOVQ	(R13)(R8*1), R13
 	LEAQ	(R12)(CX*1), R15
@@ -506364,7 +505840,7 @@ pc763:
 	MOVQ	R15, 72(SP)
 	MOVQ	R15, 64(AX)
 	MOVBLZX	(R10)(R8*1), R10
-	MOVQ	·_consts+11216(SB), R15
+	MOVQ	·_consts+11192(SB), R15
 	ADDL	R10, R15
 	MOVBLZX	(R8)(R15*1), R15
 	ANDL	$7, R15
@@ -506408,7 +505884,7 @@ pc1014:
 	NOP
 	CMPL	R10, $10
 	JHI	pc1058
-	MOVQ	·_consts+11224(SB), R10
+	MOVQ	·_consts+11200(SB), R10
 	MOVL	R15, R13
 	MOVBLZX	R13B, R13
 	SHLQ	$3, R13
@@ -506443,7 +505919,7 @@ pc1094:
 pc1125:
 	CMPL	R15, $4
 	JNE	pc1766
-	MOVQ	·_consts+11232(SB), R10
+	MOVQ	·_consts+11208(SB), R10
 	MOVBLZX	(R10)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -507458,13 +506934,13 @@ TEXT ·Fn15353(SB), $160-32
 	MOVQ	$0, (DX)(R10*1)
 	MOVQ	DI, (DX)(R11*1)
 	MOVQ	CX, (DX)(R12*1)
-	MOVQ	·_consts+11240(SB), R9
+	MOVQ	·_consts+11216(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	MOVQ	R9, (DX)(R13*1)
-	MOVQ	·_consts+11248(SB), R9
+	MOVQ	·_consts+11224(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	MOVQ	R9, (DX)(R15*1)
-	MOVQ	·_consts+11256(SB), R9
+	MOVQ	·_consts+11232(SB), R9
 	MOVBLZX	(R9)(DX*1), R9
 	TESTQ	DI, DI
 	JEQ	pc240
@@ -507499,16 +506975,16 @@ pc244:
 	MOVQ	DI, (DX)(R8*1)
 	LEAL	80(BX), DI
 	MOVQ	CX, (DX)(DI*1)
-	MOVQ	·_consts+11264(SB), CX
+	MOVQ	·_consts+11240(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	LEAQ	72(BX), DI
 	MOVL	DI, DI
 	MOVQ	CX, (DX)(DI*1)
-	MOVQ	·_consts+11272(SB), CX
+	MOVQ	·_consts+11248(SB), CX
 	MOVQ	(CX)(DX*1), CX
 	LEAL	64(BX), DI
 	MOVQ	CX, (DX)(DI*1)
-	MOVQ	·_consts+11280(SB), CX
+	MOVQ	·_consts+11256(SB), CX
 	MOVL	(DX)(CX*1), CX
 	LEAL	96(BX), DI
 	MOVL	CX, (DX)(DI*1)
@@ -507556,7 +507032,7 @@ pc395:
 pc511:
 	MOVL	DI, R8
 	MOVBLZX	(R8)(DX*1), R8
-	MOVQ	·_consts+11216(SB), BX
+	MOVQ	·_consts+11192(SB), BX
 	ADDL	R8, BX
 	MOVBLZX	(DX)(BX*1), BX
 	MOVL	BX, 48(SP)
@@ -508048,7 +507524,7 @@ pc1238:
 pc1312:
 	MOVL	CX, R9
 	MOVBLZX	(DX)(R9*1), R9
-	MOVQ	·_consts+11216(SB), R11
+	MOVQ	·_consts+11192(SB), R11
 	ADDL	R9, R11
 	MOVBLZX	(DX)(R11*1), R11
 	MOVL	R11, R12
@@ -514039,7 +513515,7 @@ pc110:
 	MOVL	(R13)(SI*1), R13
 	IMUL3Q	$56, R13, R13
 	ADDQ	(SI)(R12*1), R13
-	MOVQ	·_consts+11208(SB), R12
+	MOVQ	·_consts+11184(SB), R12
 	ADDL	R13, R12
 	MOVQ	(R12)(SI*1), R12
 	NOP
@@ -514067,7 +513543,7 @@ pc304:
 	MOVL	(R10)(SI*1), R10
 	IMUL3Q	$56, R10, R10
 	ADDQ	(SI)(R9*1), R10
-	MOVQ	·_consts+11208(SB), R9
+	MOVQ	·_consts+11184(SB), R9
 	ADDL	R10, R9
 	MOVQ	(R9)(SI*1), R12
 pc356:
@@ -520342,7 +519818,7 @@ pc198:
 	JCS	pc297
 	LEAL	136(BX), R13
 	MOVB	$0, (SI)(R13*1)
-	MOVQ	·_consts+11288(SB), DI
+	MOVQ	·_consts+11264(SB), DI
 	MOVL	R12, R12
 	ANDL	$3, R12
 	ADDQ	R12, R12
@@ -520365,7 +519841,7 @@ pc297:
 	JCS	pc389
 	LEAL	136(BX), R8
 	MOVB	$0, (SI)(R8*1)
-	MOVQ	·_consts+11288(SB), R13
+	MOVQ	·_consts+11264(SB), R13
 	MOVL	R12, R12
 	ANDL	$3, R12
 	ADDQ	R12, R12
@@ -520407,7 +519883,7 @@ pc389:
 	MOVQ	(R10)(SI*1), R8
 	LEAQ	1(R8), R11
 	MOVQ	R11, (SI)(R10*1)
-	MOVQ	·_consts+11288(SB), R13
+	MOVQ	·_consts+11264(SB), R13
 	MOVL	R12, R12
 	ANDL	$3, R12
 	ADDQ	R12, R12
@@ -520430,7 +519906,7 @@ pc568:
 	MOVQ	R11, (SI)(R10*1)
 	JMP	pc684
 pc602:
-	MOVQ	·_consts+11288(SB), R8
+	MOVQ	·_consts+11264(SB), R8
 	LEAL	136(BX), R13
 	MOVL	R12, DI
 	ANDL	$3, DI
@@ -520444,7 +519920,7 @@ pc602:
 pc642:
 	LEAL	136(BX), R8
 	MOVB	$0, (SI)(R8*1)
-	MOVQ	·_consts+11288(SB), R13
+	MOVQ	·_consts+11264(SB), R13
 	MOVL	R12, DI
 	ANDL	$3, DI
 	ADDQ	DI, DI
@@ -520460,7 +519936,7 @@ pc694:
 	JCS	pc750
 	LEAL	136(BX), R13
 	MOVB	$0, (SI)(R13*1)
-	MOVQ	·_consts+11288(SB), DI
+	MOVQ	·_consts+11264(SB), DI
 	MOVL	R12, R12
 	ANDL	$3, R12
 	ADDQ	R12, R12
@@ -520499,7 +519975,7 @@ pc750:
 	MOVQ	(R10)(SI*1), R8
 	LEAQ	1(R8), R11
 	MOVQ	R11, (SI)(R10*1)
-	MOVQ	·_consts+11288(SB), R13
+	MOVQ	·_consts+11264(SB), R13
 	MOVL	R12, R12
 	ANDL	$3, R12
 	ADDQ	R12, R12
@@ -520522,7 +519998,7 @@ pc920:
 	MOVQ	R11, (SI)(R10*1)
 	JMP	pc1036
 pc954:
-	MOVQ	·_consts+11288(SB), R8
+	MOVQ	·_consts+11264(SB), R8
 	LEAL	136(BX), R13
 	MOVL	R12, DI
 	ANDL	$3, DI
@@ -520536,7 +520012,7 @@ pc954:
 pc994:
 	LEAL	136(BX), R8
 	MOVB	$0, (SI)(R8*1)
-	MOVQ	·_consts+11288(SB), R13
+	MOVQ	·_consts+11264(SB), R13
 	MOVL	R12, DI
 	ANDL	$3, DI
 	ADDQ	DI, DI
@@ -526454,6 +525930,530 @@ pc852:
 	MOVB	R8B, (AX)(CX*1)
 	INCQ	(AX)(DX*1)
 	RET
+
+TEXT ·Fn15479(SB), $104-16
+	NO_LOCAL_POINTERS
+	MOVQ m+0(FP), AX
+	MOVQ l0+8(FP), BX
+	MOVQ	AX, m+0(FP)
+	MOVQ	32(AX), CX
+	MOVQ	CX, 88(SP)
+	MOVQ	·_consts+11272(SB), DX
+	MOVQ	240(AX), SI
+	MOVQ	BX, (CX)(DX*1)
+	MOVQ	·_consts+11280(SB), DX
+	MOVQ	(CX)(DX*1), DX
+	NOP
+	CMPQ	DX, $257
+	JCC	pc92
+	TESTQ	DX, DX
+	JEQ	pc1110
+	MOVL	$2247824, BX
+	JMP	pc927
+pc92:
+	MOVQ	$-262144, DX
+	JMP	pc108
+pc101:
+	SUBQ	$-128, DX
+	MOVQ	BX, SI
+pc108:
+	LEAQ	-1(SI), BX
+	TESTQ	BX, BX
+	JGE	pc145
+	MOVQ	DX, 40(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	40(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc145:
+	LEAQ	1985672(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985688(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985704(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985720(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985736(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985752(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985768(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985784(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	NOP
+	CMPQ	DX, $-128
+	JNE	pc101
+	MOVQ	$-262144, DX
+	JMP	pc311
+pc307:
+	SUBQ	$-128, DX
+pc311:
+	DECQ	BX
+	TESTQ	BX, BX
+	JGE	pc347
+	MOVQ	DX, 80(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	80(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc347:
+	LEAQ	2247816(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247832(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247848(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247864(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247880(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247896(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247912(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247928(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	CMPQ	DX, $-128
+	JNE	pc307
+	MOVQ	$-32768, DX
+	JMP	pc506
+pc502:
+	ADDQ	$16, DX
+pc506:
+	DECQ	BX
+	NOP
+	TESTQ	BX, BX
+	JGE	pc545
+	MOVQ	DX, 56(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	56(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc545:
+	LEAQ	2281104(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281106(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281108(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281110(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281112(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281114(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281116(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281118(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	NOP
+	CMPQ	DX, $-16
+	JNE	pc502
+pc682:
+	MOVQ	·_consts+11280(SB), DX
+	MOVQ	$0, (CX)(DX*1)
+	MOVQ	$-16384, DX
+	JMP	pc710
+pc706:
+	SUBQ	$-128, DX
+pc710:
+	DECQ	BX
+	TESTQ	BX, BX
+	JGE	pc746
+	MOVQ	DX, 48(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	48(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc746:
+	LEAQ	2330256(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330272(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330288(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330304(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330320(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330336(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330352(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330368(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	CMPQ	DX, $-128
+	JNE	pc706
+	MOVQ	·_consts+11288(SB), DX
+	MOVQ	$-1, (CX)(DX*1)
+	MOVQ	BX, 240(AX)
+	RET
+pc920:
+	DECQ	DX
+	ADDQ	$2, BX
+pc927:
+	DECQ	SI
+	TESTQ	SI, SI
+	JGE	pc976
+	MOVQ	DX, 64(SP)
+	MOVQ	BX, 72(SP)
+	MOVQ	SI, BX
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	64(SP), DX
+	MOVQ	72(SP), BX
+	MOVQ	AX, SI
+	MOVQ	m+0(FP), AX
+pc976:
+	MOVL	BX, DI
+	ADDQ	CX, DI
+	MOVWQSX	(DI), DI
+	XCHGL	AX, AX
+	MOVL	DI, R8
+	ANDL	$32767, DI
+	TESTL	R8, R8
+	JGE	pc1079
+	SHLQ	$4, DI
+	ADDQ	$1985672, DI
+	MOVL	DI, R8
+	MOVQ	(CX)(R8*1), R9
+	NOP
+	CMPQ	R9, $-1
+	JEQ	pc1069
+	ADDL	$8, DI
+	MOVQ	(DI)(CX*1), DI
+	SHRQ	$12, DI
+	ADDQ	R9, DI
+	ANDL	$16383, DI
+	LEAQ	(DI)(DI*1), DI
+	LEAQ	2248336(DI), DI
+	MOVL	DI, DI
+	MOVW	$0, (CX)(DI*1)
+pc1069:
+	MOVQ	$-1, (CX)(R8*1)
+	JMP	pc1100
+pc1079:
+	SHLQ	$4, DI
+	ADDQ	$1723528, DI
+	MOVL	DI, DI
+	MOVQ	$-1, (CX)(DI*1)
+pc1100:
+	CMPQ	DX, $1
+	JNE	pc920
+pc1110:
+	MOVQ	SI, BX
+	JMP	pc682
+
+TEXT ·Fn15480(SB), $104-8
+	NO_LOCAL_POINTERS
+	MOVQ m+0(FP), AX
+	MOVQ	AX, m+0(FP)
+	MOVQ	32(AX), CX
+	MOVQ	CX, 88(SP)
+	MOVQ	·_consts+11280(SB), DX
+	MOVQ	(CX)(DX*1), DX
+	MOVQ	240(AX), SI
+	CMPQ	DX, $257
+	JCC	pc83
+	NOP
+	TESTQ	DX, DX
+	JEQ	pc1071
+	MOVL	$2247824, BX
+	JMP	pc894
+pc83:
+	MOVQ	$-262144, DX
+	JMP	pc99
+pc92:
+	SUBQ	$-128, DX
+	MOVQ	BX, SI
+pc99:
+	LEAQ	-1(SI), BX
+	TESTQ	BX, BX
+	JGE	pc136
+	MOVQ	DX, 40(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	40(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc136:
+	LEAQ	1985672(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985688(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985704(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985720(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985736(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985752(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985768(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	1985784(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	CMPQ	DX, $-128
+	JNE	pc92
+	MOVQ	$-262144, DX
+	JMP	pc295
+pc291:
+	SUBQ	$-128, DX
+pc295:
+	DECQ	BX
+	TESTQ	BX, BX
+	JGE	pc331
+	MOVQ	DX, 80(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	80(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc331:
+	LEAQ	2247816(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247832(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247848(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247864(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247880(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247896(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247912(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2247928(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	CMPQ	DX, $-128
+	JNE	pc291
+	MOVQ	$-32768, DX
+	JMP	pc490
+pc486:
+	ADDQ	$16, DX
+pc490:
+	DECQ	BX
+	TESTQ	BX, BX
+	JGE	pc526
+	MOVQ	DX, 56(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	56(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc526:
+	LEAQ	2281104(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281106(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281108(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281110(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281112(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281114(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281116(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	LEAQ	2281118(DX), SI
+	MOVL	SI, SI
+	MOVW	$0, (CX)(SI*1)
+	CMPQ	DX, $-16
+	JNE	pc486
+pc656:
+	MOVQ	·_consts+11280(SB), DX
+	MOVQ	$0, (CX)(DX*1)
+	MOVQ	$-16384, DX
+	JMP	pc684
+pc680:
+	SUBQ	$-128, DX
+pc684:
+	DECQ	BX
+	TESTQ	BX, BX
+	JGE	pc720
+	MOVQ	DX, 48(SP)
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	48(SP), DX
+	MOVQ	AX, BX
+	MOVQ	m+0(FP), AX
+pc720:
+	LEAQ	2330256(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330272(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330288(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330304(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330320(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330336(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	LEAQ	2330352(DX), SI
+	MOVL	SI, SI
+	MOVQ	$-1, (CX)(SI*1)
+	LEAQ	2330368(DX), SI
+	MOVL	SI, SI
+	MOVQ	$0, (CX)(SI*1)
+	NOP
+	CMPQ	DX, $-128
+	JNE	pc680
+	MOVQ	BX, 240(AX)
+	RET
+pc887:
+	DECQ	DX
+	ADDQ	$2, BX
+pc894:
+	DECQ	SI
+	TESTQ	SI, SI
+	JGE	pc943
+	MOVQ	DX, 64(SP)
+	MOVQ	BX, 72(SP)
+	MOVQ	SI, BX
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVQ 16(SP), AX
+	MOVQ	88(SP), CX
+	MOVQ	64(SP), DX
+	MOVQ	72(SP), BX
+	MOVQ	AX, SI
+	MOVQ	m+0(FP), AX
+pc943:
+	MOVL	BX, DI
+	ADDQ	CX, DI
+	MOVWQSX	(DI), DI
+	XCHGL	AX, AX
+	MOVL	DI, R8
+	ANDL	$32767, DI
+	TESTL	R8, R8
+	JGE	pc1040
+	SHLQ	$4, DI
+	ADDQ	$1985672, DI
+	MOVL	DI, R8
+	MOVQ	(CX)(R8*1), R9
+	CMPQ	R9, $-1
+	JEQ	pc1030
+	ADDL	$8, DI
+	MOVQ	(DI)(CX*1), DI
+	SHRQ	$12, DI
+	ADDQ	R9, DI
+	ANDL	$16383, DI
+	LEAQ	(DI)(DI*1), DI
+	LEAQ	2248336(DI), DI
+	MOVL	DI, DI
+	MOVW	$0, (CX)(DI*1)
+pc1030:
+	MOVQ	$-1, (CX)(R8*1)
+	JMP	pc1061
+pc1040:
+	SHLQ	$4, DI
+	ADDQ	$1723528, DI
+	MOVL	DI, DI
+	MOVQ	$-1, (CX)(DI*1)
+pc1061:
+	CMPQ	DX, $1
+	JNE	pc887
+pc1071:
+	MOVQ	SI, BX
+	JMP	pc656
 
 TEXT ·Fn1558(SB), $232-32
 	NO_LOCAL_POINTERS
@@ -594368,7 +594368,7 @@ pc3964:
 	XCHGL	AX, AX
 	JMP	pc3964
 
-TEXT ·Fn2428(SB), $648-44
+TEXT ·Fn2428(SB), $520-44
 	NO_LOCAL_POINTERS
 	MOVQ m+0(FP), AX
 	MOVQ l0+8(FP), BX
@@ -594401,21 +594401,21 @@ TEXT ·Fn2428(SB), $648-44
 pc151:
 	MOVQ	32(AX), R9
 	MOVQ	64(AX), R10
-	MOVQ	R10, 392(SP)
+	MOVQ	R10, 368(SP)
 	LEAQ	-16(R10), R11
-	MOVQ	R11, 384(SP)
+	MOVQ	R11, 360(SP)
 	MOVQ	R11, 64(AX)
 	LEAQ	88(BX), R12
-	MOVQ	R12, 376(SP)
+	MOVQ	R12, 352(SP)
 	MOVL	R12, R13
-	MOVQ	R13, 584(SP)
+	MOVQ	R13, 456(SP)
 	MOVQ	(R13)(R9*1), R15
 	ADDQ	$256, R15
 	MOVQ	R15, (R9)(R13*1)
 	NOP
 	TESTQ	R15, R15
 	JGE	pc655
-	MOVQ	R15, 320(SP)
+	MOVQ	R15, 296(SP)
 	MOVQ	·_consts+3112(SB), R11
 	MOVBLZX	(R11)(R9*1), R8
 	NOP
@@ -594441,23 +594441,23 @@ pc151:
 	MOVQ	l0+8(FP), BX
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
-	MOVQ	320(SP), R15
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	MOVQ	296(SP), R15
 pc378:
-	MOVQ	R9, 592(SP)
+	MOVQ	R9, 464(SP)
 	LEAQ	96(BX), R8
 	MOVL	R8, R8
-	MOVQ	R8, 576(SP)
+	MOVQ	R8, 448(SP)
 	MOVQ	(R9)(R8*1), R11
 	JMP	pc426
 pc407:
-	MOVQ	392(SP), R10
+	MOVQ	368(SP), R10
 	MOVQ	R12, R11
-	MOVQ	376(SP), R12
+	MOVQ	352(SP), R12
 pc426:
-	MOVQ	R11, 272(SP)
+	MOVQ	R11, 248(SP)
 	DECQ	DX
 	TESTQ	DX, DX
 	JGE	pc551
@@ -594471,13 +594471,13 @@ pc426:
 	MOVQ	l0+8(FP), BX
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
-	MOVQ	576(SP), R8
-	MOVQ	592(SP), R9
-	MOVQ	392(SP), R10
-	MOVQ	272(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
-	MOVQ	320(SP), R15
+	MOVQ	448(SP), R8
+	MOVQ	464(SP), R9
+	MOVQ	368(SP), R10
+	MOVQ	248(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	MOVQ	296(SP), R15
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc551:
@@ -594485,22 +594485,22 @@ pc551:
 	CMPQ	R11, $1
 	JNE	pc639
 	MOVQ	(R9)(R8*1), R11
-	MOVQ	272(SP), R10
+	MOVQ	248(SP), R10
 	ORQ	$2, R10
-	MOVQ	272(SP), R12
+	MOVQ	248(SP), R12
 	CMPQ	R12, R11
 	MOVQ	R11, R12
 	CMOVQEQ	R10, R11
 	MOVQ	R11, (R9)(R8*1)
 	JNE	pc407
 	MOVL	l4+36(FP), R8
-	MOVQ	392(SP), R10
-	MOVQ	384(SP), R11
-	MOVQ	376(SP), R12
+	MOVQ	368(SP), R10
+	MOVQ	360(SP), R11
+	MOVQ	352(SP), R12
 	JMP	pc655
 pc639:
 	MOVL	l4+36(FP), R8
-	MOVQ	384(SP), R11
+	MOVQ	360(SP), R11
 pc655:
 	MOVQ	$-9223372036854775801, R11
 	TESTQ	R11, R15
@@ -594534,9 +594534,9 @@ pc699:
 	MOVQ	l1+16(FP), CX
 	MOVQ	l0+8(FP), BX
 	MOVQ	l2+24(FP), DI
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	R8, DX
 	MOVQ	SI, R9
 	MOVL	l3+32(FP), SI
@@ -594549,9 +594549,9 @@ pc829:
 	MOVQ	l1+16(FP), CX
 	MOVQ	l0+8(FP), BX
 	MOVQ	l2+24(FP), DI
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVL	$-4, R11
 	MOVQ	R8, DX
 	MOVQ	SI, R9
@@ -594583,11 +594583,11 @@ pc907:
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 pc1037:
-	MOVQ	R9, 592(SP)
+	MOVQ	R9, 464(SP)
 	JMP	pc1071
 pc1047:
 	XORL	CX, CX
@@ -594611,24 +594611,24 @@ pc1071:
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	592(SP), R9
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	464(SP), R9
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc1169:
 	LEAQ	16(BX), R11
 	MOVL	R11, R11
-	MOVQ	R11, 576(SP)
+	MOVQ	R11, 448(SP)
 	MOVQ	(R9)(R11*1), R15
 	CMPQ	R15, $4097
 	JCS	pc1282
-	MOVQ	R15, 488(SP)
+	MOVQ	R15, 408(SP)
 	ANDL	$3, R15
 	CMPQ	R15, $2
 	JNE	pc1274
-	MOVQ	488(SP), R15
+	MOVQ	408(SP), R15
 	ANDQ	$-256, R15
 	MOVL	R15, R11
 	MOVQ	(R9)(R11*1), R11
@@ -594636,11 +594636,11 @@ pc1169:
 	NOP
 	CMPQ	R11, R15
 	JEQ	pc1071
-	MOVQ	488(SP), R11
+	MOVQ	408(SP), R11
 	ANDQ	$-4, R11
-	JMP	pc9696
+	JMP	pc6602
 pc1274:
-	MOVQ	488(SP), R15
+	MOVQ	408(SP), R15
 pc1282:
 	TESTQ	R15, R15
 	JNE	pc1292
@@ -594651,7 +594651,7 @@ pc1292:
 	MOVL	$0, R10
 	CMOVQEQ	R15, R10
 	MOVQ	R10, R15
-	MOVQ	392(SP), R10
+	MOVQ	368(SP), R10
 pc1316:
 	CMPQ	R15, $1030
 	MOVL	$0, R10
@@ -594659,9 +594659,9 @@ pc1316:
 	TESTQ	R10, R10
 	JNE	pc2189
 	MOVQ	64(AX), CX
-	MOVQ	CX, 368(SP)
+	MOVQ	CX, 344(SP)
 	ADDQ	$-96, CX
-	MOVQ	CX, 360(SP)
+	MOVQ	CX, 336(SP)
 	MOVQ	CX, 64(AX)
 	LEAQ	-1(DX), CX
 	MOVQ	CX, 240(AX)
@@ -594671,7 +594671,7 @@ pc1316:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1132(SB)
 	MOVQ	m+0(FP), AX
 	DECQ	240(AX)
-	MOVQ	376(SP), BX
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1130(SB)
@@ -594685,9 +594685,9 @@ pc1316:
 	XORL	AX, AX
 	JMP	pc2099
 pc1451:
-	MOVQ	DX, 632(SP)
-	MOVQ	SI, 528(SP)
-	MOVQ	368(SP), BX
+	MOVQ	DX, 504(SP)
+	MOVQ	SI, 416(SP)
+	MOVQ	344(SP), BX
 	ADDQ	$-72, BX
 	MOVQ	CX, AX
 	XORL	CX, CX
@@ -594697,9 +594697,9 @@ pc1451:
 	MOVL CX, 12(SP)
 	MOVL DI, 16(SP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVQ	360(SP), DX
+	MOVQ	336(SP), DX
 	LEAL	80(DX), SI
-	MOVQ	632(SP), R8
+	MOVQ	504(SP), R8
 	MOVL	$1, (R8)(SI*1)
 	LEAL	16(DX), SI
 	MOVQ	l1+16(FP), R9
@@ -594708,10 +594708,10 @@ pc1451:
 	MOVQ	l0+8(FP), SI
 	ADDQ	$8, SI
 	MOVQ	SI, (R8)(DX*1)
-	MOVQ	368(SP), BX
+	MOVQ	344(SP), BX
 	ADDQ	$-88, BX
-	MOVQ	BX, 352(SP)
-	MOVQ	528(SP), DX
+	MOVQ	BX, 328(SP)
+	MOVQ	416(SP), DX
 	DECQ	DX
 	MOVQ	m+0(FP), AX
 	MOVQ	DX, 240(AX)
@@ -594719,10 +594719,10 @@ pc1451:
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn14048(SB)
 	MOVQ 16(SP), AX
-	MOVQ	AX, 344(SP)
+	MOVQ	AX, 320(SP)
 	MOVQ	m+0(FP), AX
 	DECQ	240(AX)
-	MOVQ	352(SP), BX
+	MOVQ	328(SP), BX
 	XORL	CX, CX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
@@ -594731,7 +594731,7 @@ pc1451:
 	MOVQ 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	240(AX), DX
-	MOVQ	344(SP), SI
+	MOVQ	320(SP), SI
 	TESTQ	SI, SI
 	JEQ	pc1678
 	MOVQ	32(AX), R8
@@ -594739,7 +594739,7 @@ pc1451:
 pc1678:
 	DECQ	DX
 	MOVQ	DX, 240(AX)
-	MOVQ	352(SP), BX
+	MOVQ	328(SP), BX
 	MOVQ	$-1, CX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
@@ -594757,7 +594757,7 @@ pc1678:
 	MOVQ	AX, SI
 	MOVQ	m+0(FP), AX
 pc1754:
-	MOVQ	SI, 336(SP)
+	MOVQ	SI, 312(SP)
 	MOVL	SI, R9
 	MOVQ	(R8)(R9*1), R9
 	MOVQ	l1+16(FP), CX
@@ -594781,9 +594781,9 @@ pc1754:
 	MOVQ	l1+16(FP), CX
 	MOVQ	SI, R8
 	MOVQ	DI, DX
-	MOVQ	336(SP), SI
+	MOVQ	312(SP), SI
 pc1857:
-	MOVQ	584(SP), R9
+	MOVQ	456(SP), R9
 	MOVQ	(R8)(R9*1), R8
 	BTL	$0, R8
 	JCS	pc1921
@@ -594804,7 +594804,7 @@ pc1857:
 pc1921:
 	LEAQ	-1(DX), CX
 	MOVQ	CX, 240(AX)
-	MOVQ	376(SP), BX
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1135(SB)
@@ -594812,10 +594812,10 @@ pc1921:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), SI
 	MOVQ	AX, CX
-	MOVQ	336(SP), AX
+	MOVQ	312(SP), AX
 	JMP	pc2099
 pc1977:
-	MOVQ	584(SP), R8
+	MOVQ	456(SP), R8
 	MOVQ	(SI)(R8*1), R9
 	BTL	$0, R9
 	JCS	pc2048
@@ -594839,7 +594839,7 @@ pc2048:
 	LEAQ	-1(DI), CX
 	MOVQ	CX, 240(DX)
 	MOVQ	DX, AX
-	MOVQ	376(SP), BX
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1134(SB)
@@ -594849,7 +594849,7 @@ pc2048:
 	MOVQ	AX, CX
 	XORL	AX, AX
 pc2099:
-	MOVQ	368(SP), R8
+	MOVQ	344(SP), R8
 	MOVQ	R8, 64(CX)
 	NOP
 	TESTQ	AX, AX
@@ -594859,9 +594859,9 @@ pc2099:
 	MOVQ	l0+8(FP), BX
 	MOVQ	l2+24(FP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	DX, R9
 	MOVQ	SI, DX
 	MOVL	l3+32(FP), SI
@@ -594869,13 +594869,13 @@ pc2189:
 	TESTL	SI, SI
 	JEQ	pc2201
 	MOVQ	DI, R10
-	JMP	pc2408
+	JMP	pc2399
 pc2201:
 	MOVQ	DI, CX
 	JMP	pc2227
 pc2206:
 	MOVQ	CX, AX
-	MOVQ	392(SP), R10
+	MOVQ	368(SP), R10
 	XORL	CX, CX
 	MOVQ	SI, DX
 	JMP	pc1049
@@ -594885,8 +594885,8 @@ pc2227:
 	MOVQ	R8, (R9)(R13*1)
 	ANDQ	$-253, SI
 	CMPQ	SI, $258
-	JNE	pc2319
-	MOVQ	DI, 416(SP)
+	JNE	pc2313
+	MOVQ	DI, 120(SP)
 	LEAQ	-1(DX), CX
 	MOVQ	CX, 240(AX)
 	MOVQ	R12, BX
@@ -594897,18 +594897,17 @@ pc2227:
 	MOVQ	240(CX), DX
 	MOVQ	CX, AX
 	MOVQ	l2+24(FP), CX
-	MOVQ	416(SP), DI
-pc2319:
+	MOVQ	120(SP), DI
+pc2313:
 	SUBQ	CX, DI
-	MOVQ	392(SP), R10
+	MOVQ	368(SP), R10
 	MOVQ	DI, CX
-	NOP
 	JMP	pc1049
-pc2341:
+pc2332:
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	BX, DX
 	MOVQ	AX, R9
 	MOVL	DI, SI
@@ -594916,39 +594915,39 @@ pc2341:
 	MOVQ	l0+8(FP), BX
 	MOVQ	R8, DI
 	MOVL	l4+36(FP), R8
-pc2408:
-	MOVQ	CX, 328(SP)
-	MOVQ	DI, 312(SP)
+pc2399:
+	MOVQ	CX, 304(SP)
+	MOVQ	DI, 288(SP)
 	MOVL	SI, 104(SP)
 	DECQ	DX
-	NOP
 	TESTQ	DX, DX
-	JGE	pc2540
-	MOVQ	R9, 624(SP)
+	JGE	pc2530
+	MOVQ	R9, 496(SP)
 	MOVQ	DX, BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVQ	l0+8(FP), BX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
+	MOVQ	288(SP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	624(SP), R9
+	MOVQ	496(SP), R9
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
-pc2540:
+pc2530:
 	BTL	$4, R8
-	JCC	pc2693
+	JCC	pc2687
 	MOVQ	·_consts+3848(SB), R15
 	MOVBLZX	(R9)(R15*1), BX
+	NOP
 	TESTL	BX, BX
-	JNE	pc3387
+	JNE	pc3379
 	MOVB	$1, (R9)(R15*1)
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -594965,24 +594964,23 @@ pc2540:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
 	MOVQ	240(AX), DX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
+	MOVQ	288(SP), DI
 	MOVL	l4+36(FP), R8
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
-	NOP
-	JMP	pc3387
-pc2693:
-	MOVQ	384(SP), R10
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	JMP	pc3379
+pc2687:
+	MOVQ	360(SP), R10
 	ADDL	$8, R10
 	MOVL	R10, 116(SP)
 	MOVQ	$0, (R9)(R10*1)
 	DECQ	DX
 	MOVQ	DX, 240(AX)
-	MOVQ	392(SP), SI
+	MOVQ	368(SP), SI
 	ADDQ	$-8, SI
 	MOVL	R8, DI
 	MOVQ AX, 0(SP)
@@ -594994,77 +594992,77 @@ pc2693:
 	MOVQ 40(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	R8, 592(SP)
+	MOVQ	R8, 464(SP)
 	MOVQ	240(DX), R9
 	BTL	$31, AX
-	JCC	pc2812
+	JCC	pc2806
 	XCHGL	AX, AX
 	MOVLQSX	AX, CX
-	MOVQ	576(SP), R10
+	MOVQ	448(SP), R10
 	MOVQ	R9, BX
 	XORL	R11, R11
-	MOVQ	328(SP), R9
-	JMP	pc3309
-pc2812:
-	MOVQ	576(SP), R10
-	JMP	pc2825
-pc2822:
+	MOVQ	304(SP), R9
+	JMP	pc3301
+pc2806:
+	MOVQ	448(SP), R10
+	NOP
+	JMP	pc2821
+pc2818:
 	MOVQ	BX, R9
-pc2825:
+pc2821:
 	LEAQ	-1(R9), BX
 	TESTQ	BX, BX
-	JGE	pc2869
+	JGE	pc2865
 	MOVQ	DX, AX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
 	MOVQ	m+0(FP), DX
-	MOVQ	592(SP), R8
-	MOVQ	576(SP), R10
+	MOVQ	464(SP), R8
+	MOVQ	448(SP), R10
 	MOVQ	AX, BX
-pc2869:
+pc2865:
 	MOVQ	(R8)(R10*1), R9
-	NOP
 	CMPQ	R9, $4097
-	JCS	pc2936
+	JCS	pc2925
 	MOVQ	R9, R11
 	ANDL	$3, R9
 	CMPQ	R9, $2
-	JNE	pc2944
+	JNE	pc2928
 	MOVQ	R11, R9
 	ANDQ	$-256, R11
 	MOVL	R11, R12
-	MOVQ	(R12)(R8*1), R12
+	MOVQ	(R8)(R12*1), R12
 	ANDQ	$-256, R12
 	CMPQ	R12, R11
-	JEQ	pc2822
-	JMP	pc4434
-pc2936:
+	JEQ	pc2818
+	JMP	pc4394
+pc2925:
 	MOVQ	R9, R11
-	NOP
-pc2944:
+pc2928:
 	TESTQ	R11, R11
-	JNE	pc2962
-	MOVQ	328(SP), R9
+	JNE	pc2946
+	MOVQ	304(SP), R9
 	XORL	R11, R11
-	JMP	pc2978
-pc2962:
-	MOVQ	328(SP), R9
+	JMP	pc2962
+pc2946:
+	MOVQ	304(SP), R9
 	TESTQ	R9, R9
-	JEQ	pc2978
+	JEQ	pc2962
 	XORL	R11, R11
-pc2978:
+pc2962:
 	CMPQ	R11, $1030
-	JNE	pc2990
+	JNE	pc2976
 	XORL	R11, R11
-pc2990:
+	NOP
+pc2976:
 	TESTQ	R11, R11
-	JNE	pc3301
+	JNE	pc3293
 	MOVQ	·_consts+3856(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
-	JNE	pc3093
+	JNE	pc3083
 	MOVB	$1, (R8)(R11*1)
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(DX)
@@ -595073,6 +595071,7 @@ pc2990:
 	MOVL	$3428, CX
 	XORL	DI, DI
 	MOVQ	DI, SI
+	NOP
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	MOVL CX, 16(SP)
@@ -595083,34 +595082,34 @@ pc2990:
 	MOVQ	32(AX), R8
 	MOVQ	240(AX), BX
 	MOVQ	AX, DX
-	MOVQ	328(SP), R9
-	MOVQ	576(SP), R10
-pc3093:
+	MOVQ	304(SP), R9
+	MOVQ	448(SP), R10
+pc3083:
 	MOVL	116(SP), CX
 	MOVQ	(R8)(CX*1), CX
 	LEAQ	8(CX), SI
 	MOVL	SI, SI
 	MOVQ	(R8)(SI*1), SI
 	BTL	$0, SI
-	JCC	pc3121
+	JCC	pc3111
 	LEAQ	-1(SI), CX
-pc3121:
+pc3111:
 	LEAQ	51(CX), SI
 	MOVL	SI, SI
 	MOVBLZX	(R8)(SI*1), SI
 	SHLL	$24, SI
-	NOP
 	CMPL	SI, $-184549376
-	JEQ	pc3235
+	JEQ	pc3227
+	NOP
 	CMPL	SI, $-134217728
-	JEQ	pc3235
+	JEQ	pc3227
 	LEAQ	52(CX), SI
 	MOVL	SI, SI
 	MOVL	(R8)(SI*1), DI
 	LEAL	-1(DI), R11
 	MOVL	R11, (R8)(SI*1)
 	CMPL	DI, $1
-	JNE	pc3235
+	JNE	pc3227
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(DX)
 	MOVQ	DX, AX
@@ -595122,54 +595121,55 @@ pc3121:
 	MOVQ	32(AX), R8
 	MOVQ	240(AX), BX
 	MOVQ	AX, DX
-	MOVQ	328(SP), R9
-	MOVQ	576(SP), R10
-pc3235:
+	MOVQ	304(SP), R9
+	MOVQ	448(SP), R10
+pc3227:
 	MOVQ	DX, AX
 	MOVQ	R9, CX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
+	MOVQ	288(SP), DI
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	R8, R9
 	MOVQ	BX, DX
 	MOVL	l4+36(FP), R8
-	JMP	pc3387
-pc3301:
+	JMP	pc3379
+pc3293:
 	MOVL	116(SP), SI
-	MOVQ	(SI)(R8*1), CX
-pc3309:
+	MOVQ	(R8)(SI*1), CX
+pc3301:
 	CMPQ	CX, $-4095
-	JCS	pc3400
+	JCS	pc3397
 	MOVQ	DX, AX
 	MOVQ	R9, CX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
+	MOVQ	288(SP), DI
 	MOVL	l4+36(FP), R8
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
-	MOVQ	592(SP), R9
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	MOVQ	464(SP), R9
 	MOVQ	BX, DX
-pc3387:
-	MOVQ	R9, 592(SP)
-	JMP	pc7514
-pc3400:
-	MOVQ	BX, 568(SP)
-	MOVQ	CX, 256(SP)
-	MOVQ	R11, 264(SP)
+pc3379:
+	MOVQ	R9, 464(SP)
+	NOP
+	JMP	pc4464
+pc3397:
+	MOVQ	BX, 440(SP)
+	MOVQ	CX, 232(SP)
+	MOVQ	R11, 240(SP)
 	LEAQ	8(CX), SI
 	MOVL	SI, SI
-	MOVQ	(SI)(R8*1), SI
+	MOVQ	(R8)(SI*1), SI
 	BTL	$0, SI
-	JCC	pc3446
+	JCC	pc3443
 	DECQ	SI
 	MOVQ	SI, CX
-pc3446:
-	MOVQ	CX, 176(SP)
+pc3443:
+	MOVQ	CX, 152(SP)
 	MOVQ	·_consts+96(SB), DX
 	MOVQ	(DX)(R8*1), DX
 	MOVQ	CX, AX
@@ -595179,19 +595179,19 @@ pc3446:
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_I64_div_s(SB)
 	MOVQ 16(SP), AX
-	MOVQ	AX, 168(SP)
-	MOVQ	256(SP), AX
-	MOVQ	176(SP), CX
+	MOVQ	AX, 144(SP)
+	MOVQ	232(SP), AX
+	MOVQ	152(SP), CX
 	SUBQ	CX, AX
 	MOVL	$56, BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_I64_div_s(SB)
 	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVQ	CX, BX
 	ANDL	$4095, BX
-	MOVQ	168(SP), DX
+	MOVQ	144(SP), DX
 	SHLQ	$12, DX
 	SHLQ	$12, AX
 	ADDQ	AX, DX
@@ -595202,156 +595202,151 @@ pc3446:
 	ORQ	DX, BX
 	XCHGL	AX, AX
 	CMPQ	R8, SI
-	JHI	pc3577
-	MOVQ	R8, SI
-pc3577:
-	MOVQ	SI, 160(SP)
+	CMOVQHI	SI, R8
+	MOVQ	R8, 136(SP)
 	MOVL	l4+36(FP), DX
 	BTL	$0, DX
-	JCC	pc4023
-	TESTQ	SI, SI
-	JEQ	pc3652
-	MOVQ	m+0(FP), AX
-	MOVQ	312(SP), CX
-	MOVQ	SI, DI
-	MOVQ AX, 0(SP)
-	MOVL BX, 8(SP)
-	MOVL CX, 12(SP)
-	MOVL DI, 16(SP)
-	CALL ·gcasmFwdH_base_MemoryCopy(SB)
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-pc3652:
-	MOVQ	264(SP), R8
-	LEAQ	32(R8), R9
-	MOVL	R9, R9
-	MOVQ	592(SP), R10
-	MOVQ	(R9)(R10*1), R9
-	BTL	$3, R9
-	JCC	pc3762
-	MOVQ	·_consts+3864(SB), R8
-	MOVQ	(R10)(R8*1), R8
-	CMPQ	R8, $257
-	JCC	pc3742
+	NOP
+	JCS	pc3685
 	TESTQ	R8, R8
-	JNE	pc3724
-	MOVQ	568(SP), BX
-	JMP	pc7007
-pc3724:
-	MOVQ	568(SP), BX
-	MOVL	$2247824, AX
-	JMP	pc7278
-pc3742:
-	MOVQ	568(SP), BX
-	MOVQ	$-262144, AX
-	JMP	pc6324
-pc3762:
-	BTL	$2, R9
-	JCC	pc4010
-	ADDQ	$16, R8
-	MOVL	R8, R8
-	MOVQ	(R8)(R10*1), R8
-	MOVQ	·_consts+3872(SB), R9
-	MOVQ	(R9)(R10*1), R9
-	CMPQ	R9, R8
-	JNE	pc3997
-	MOVQ	CX, R8
-	ANDQ	$-4096, CX
-	MOVLQSX	SI, R9
-	LEAQ	(R8)(R9*1), R9
-	LEAQ	4095(R9), R9
-	ANDQ	$-4096, R9
-	NOP
-	NOP
-	CMPQ	R9, CX
-	JLS	pc3984
-	DECQ	R9
-	SHRQ	$12, R9
-	SHRQ	$12, CX
-	MOVQ	R9, R11
-	SUBQ	CX, R9
-	NOP
-	CMPQ	R9, $255
-	JHI	pc3902
-	MOVQ	R11, 560(SP)
-	MOVQ	568(SP), BX
-	JMP	pc5778
-pc3902:
-	MOVQ	·_consts+3880(SB), CX
-	ADDL	$1721728, CX
-	MOVQ	(CX)(R10*1), CX
-	CMPQ	CX, $257
-	JCS	pc3948
-	MOVQ	568(SP), BX
-	MOVQ	$-262144, AX
-	JMP	pc5082
-pc3948:
-	TESTQ	CX, CX
-	JNE	pc3966
-	MOVQ	568(SP), BX
-	JMP	pc4818
-pc3966:
-	MOVQ	568(SP), BX
-	MOVL	$2247824, AX
-	JMP	pc4585
-pc3984:
-	MOVQ	568(SP), AX
-	JMP	pc4572
-pc3997:
-	MOVQ	568(SP), AX
-	JMP	pc4489
-pc4010:
-	MOVQ	568(SP), AX
-	JMP	pc4489
-pc4023:
-	TESTQ	SI, SI
-	JNE	pc4046
-	MOVQ	592(SP), AX
-	MOVQ	568(SP), BX
-	JMP	pc4113
-pc4046:
+	JNE	pc3612
+	MOVQ	464(SP), AX
+	MOVQ	440(SP), BX
+	JMP	pc4077
+pc3612:
 	MOVQ	m+0(FP), AX
 	MOVQ	BX, CX
-	MOVQ	SI, DI
-	MOVQ	312(SP), BX
+	MOVQ	R8, DI
+	MOVQ	288(SP), BX
 	MOVQ AX, 0(SP)
 	MOVL BX, 8(SP)
 	MOVL CX, 12(SP)
 	MOVL DI, 16(SP)
 	CALL ·gcasmFwdH_base_MemoryCopy(SB)
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
 	MOVL	104(SP), DI
-	MOVQ	592(SP), AX
-	MOVQ	568(SP), BX
-pc4113:
-	MOVQ	176(SP), R8
-	LEAQ	52(R8), R9
+	MOVQ	136(SP), R8
+	MOVQ	464(SP), AX
+	MOVQ	440(SP), BX
+	NOP
+	JMP	pc4077
+pc3685:
+	TESTQ	R8, R8
+	JEQ	pc3741
+	MOVQ	m+0(FP), AX
+	MOVQ	288(SP), CX
+	MOVQ	R8, DI
+	NOP
+	MOVQ AX, 0(SP)
+	MOVL BX, 8(SP)
+	MOVL CX, 12(SP)
+	MOVL DI, 16(SP)
+	CALL ·gcasmFwdH_base_MemoryCopy(SB)
+	MOVQ	304(SP), CX
+	MOVL	l4+36(FP), DX
+	MOVL	104(SP), DI
+	MOVQ	136(SP), R8
+pc3741:
+	MOVQ	240(SP), SI
+	LEAQ	32(SI), R9
 	MOVL	R9, R9
-	MOVL	(AX)(R9*1), R10
-	LEAL	-1(R10), R11
-	MOVL	R11, (AX)(R9*1)
-	CMPL	R10, $1
-	JNE	pc4408
+	MOVQ	464(SP), R10
+	MOVQ	(R9)(R10*1), R9
+	BTL	$3, R9
+	NOP
+	JCS	pc3956
+	BTL	$2, R9
+	JCS	pc3802
+	MOVQ	440(SP), BX
+	JMP	pc4002
+pc3802:
+	ADDQ	$16, SI
+	MOVL	SI, SI
+	MOVQ	(SI)(R10*1), SI
+	MOVQ	·_consts+3864(SB), R9
+	MOVQ	(R9)(R10*1), R9
+	CMPQ	R9, SI
+	JEQ	pc3845
+	MOVQ	440(SP), BX
+	NOP
+	JMP	pc4002
+pc3845:
+	MOVQ	440(SP), DX
+	DECQ	DX
+	MOVQ	m+0(FP), AX
+	MOVQ	DX, 240(AX)
+	MOVQ	CX, DX
+	ANDQ	$-4096, DX
+	MOVLQSX	R8, SI
+	LEAQ	(CX)(SI*1), DI
+	LEAQ	4095(DI), DI
+	ANDQ	$-4096, DI
+	NOP
+	MOVL	$1721728, BX
+	MOVQ	DX, CX
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	MOVQ CX, 16(SP)
+	MOVQ DI, 24(SP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
+	MOVQ	m+0(FP), AX
+	MOVQ	240(AX), BX
+	MOVQ	304(SP), CX
+	MOVL	l4+36(FP), DX
+	MOVL	104(SP), DI
+	MOVQ	136(SP), R8
+	JMP	pc4002
+pc3956:
+	MOVQ	440(SP), CX
+	DECQ	CX
+	MOVQ	m+0(FP), AX
+	MOVQ	CX, 240(AX)
+	MOVQ AX, 0(SP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15318(SB)
+	MOVQ	m+0(FP), AX
+	MOVQ	240(AX), BX
+pc4002:
+	LEAQ	-1(BX), CX
+	MOVQ	m+0(FP), AX
+	MOVQ	CX, 240(AX)
+	MOVQ	152(SP), BX
+	MOVQ AX, 0(SP)
+	MOVQ BX, 8(SP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn2065(SB)
+	MOVQ	m+0(FP), AX
+	MOVQ	32(AX), R8
+	MOVQ	240(AX), BX
+	MOVQ	304(SP), CX
+	MOVL	l4+36(FP), DX
+	MOVL	104(SP), DI
+	MOVQ	R8, AX
+	MOVQ	136(SP), R8
+pc4077:
+	MOVQ	152(SP), R9
+	LEAQ	52(R9), R10
+	MOVL	R10, R10
+	MOVL	(AX)(R10*1), R11
+	LEAL	-1(R11), R12
+	MOVL	R12, (AX)(R10*1)
+	CMPL	R11, $1
+	JNE	pc4360
 	MOVQ	m+0(FP), DX
 	MOVQ	64(DX), DI
-	MOVQ	DI, 424(SP)
+	MOVQ	DI, 128(SP)
 	LEAQ	-16(DI), SI
 	MOVQ	SI, 64(DX)
-	LEAL	8(SI), R9
-	MOVL	R9, 116(SP)
-	MOVQ	$0, (AX)(R9*1)
-	MOVL	SI, R9
-	MOVQ	R9, 552(SP)
-	MOVQ	$0, (AX)(R9*1)
-	LEAQ	-1(BX), R9
-	MOVQ	R9, 240(DX)
+	LEAL	8(SI), R8
+	MOVL	R8, 116(SP)
+	MOVQ	$0, (AX)(R8*1)
+	MOVL	SI, R8
+	MOVQ	R8, 432(SP)
+	MOVQ	$0, (AX)(R8*1)
+	LEAQ	-1(BX), R8
+	MOVQ	R8, 240(DX)
 	LEAQ	-8(DI), CX
 	MOVQ	DX, AX
-	MOVQ	R8, BX
+	MOVQ	R9, BX
 	MOVQ	SI, DI
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
@@ -595361,27 +595356,27 @@ pc4113:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
 	MOVL	116(SP), SI
-	MOVQ	(SI)(DX*1), SI
+	MOVQ	(DX)(SI*1), SI
 	MOVQ	240(AX), R8
 	TESTQ	SI, SI
-	JEQ	pc4298
-	MOVQ	552(SP), SI
-	MOVQ	(SI)(DX*1), SI
+	JEQ	pc4256
+	MOVQ	432(SP), SI
+	MOVQ	(DX)(SI*1), SI
 	MOVQ	·_consts+368(SB), DI
 	MOVQ	SI, (DX)(DI*1)
-pc4298:
-	MOVQ	176(SP), BX
+pc4256:
+	MOVQ	152(SP), BX
 	MOVL	BX, SI
 	MOVQ	(SI)(DX*1), SI
 	BTL	$6, SI
-	JCC	pc4330
+	JCC	pc4285
 	LEAQ	56(BX), SI
 	MOVL	SI, SI
 	MOVBLZX	(SI)(DX*1), DX
-	JMP	pc4332
-pc4330:
+	JMP	pc4287
+pc4285:
 	XORL	DX, DX
-pc4332:
+pc4287:
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(AX)
 	MOVL	DX, CX
@@ -595392,776 +595387,108 @@ pc4332:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), BX
-	MOVQ	424(SP), SI
+	MOVQ	128(SP), SI
 	MOVQ	SI, 64(AX)
-	MOVQ	328(SP), CX
-	MOVQ	160(SP), SI
+	MOVQ	304(SP), CX
 	MOVL	104(SP), DI
+	MOVQ	136(SP), R8
 	MOVQ	DX, AX
 	MOVL	l4+36(FP), DX
-pc4408:
-	ADDQ	SI, CX
-	SUBL	SI, DI
-	MOVQ	312(SP), R8
-	ADDQ	SI, R8
-pc4424:
+pc4360:
+	ADDQ	R8, CX
+	SUBL	R8, DI
+	MOVQ	288(SP), R9
+	ADDQ	R9, R8
+	NOP
+pc4384:
 	TESTL	DI, DI
-	JNE	pc2341
-	JMP	pc4443
-pc4434:
+	JNE	pc2332
+	JMP	pc4403
+pc4394:
 	ANDQ	$-4, R9
-	JMP	pc9214
-pc4443:
+	JMP	pc6132
+pc4403:
 	MOVQ	l2+24(FP), CX
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, R9
 	MOVQ	BX, DX
 	MOVQ	R8, DI
 	MOVQ	m+0(FP), AX
+	NOP
 	JMP	pc2227
-pc4489:
-	LEAQ	-1(AX), CX
-	MOVQ	m+0(FP), AX
-	MOVQ	CX, 240(AX)
-	MOVQ	176(SP), BX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn2065(SB)
-	MOVQ	m+0(FP), AX
-	MOVQ	32(AX), CX
-	MOVQ	240(AX), BX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	CX, AX
-	MOVQ	328(SP), CX
-	JMP	pc4113
-pc4572:
-	MOVQ	R8, CX
-	NOP
-	JMP	pc4489
-pc4578:
-	DECQ	CX
-	ADDQ	$2, AX
-pc4585:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc4673
-	MOVQ	AX, 464(SP)
-	MOVQ	CX, 456(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	456(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	464(SP), AX
-pc4673:
-	MOVL	AX, R9
-	ADDQ	R10, R9
-	MOVWQSX	(R9), R9
-	XCHGL	AX, AX
-	MOVL	R9, R11
-	ANDL	$32767, R9
-	TESTL	R11, R11
-	JGE	pc4786
-	SHLQ	$4, R9
-	ADDQ	$1985672, R9
-	MOVL	R9, R11
-	MOVQ	(R11)(R10*1), R12
-	CMPQ	R12, $-1
-	JEQ	pc4776
-	ADDL	$8, R9
-	MOVQ	(R9)(R10*1), R9
-	SHRQ	$12, R9
-	ADDQ	R12, R9
-	ANDL	$16383, R9
-	LEAQ	(R9)(R9*1), R9
-	LEAQ	2248336(R9), R9
-	MOVL	R9, R9
-	MOVW	$0, (R10)(R9*1)
-	MOVQ	$-1, (R10)(R11*1)
-	JMP	pc4808
-pc4776:
-	MOVQ	$-1, (R10)(R11*1)
-	JMP	pc4808
-pc4786:
-	SHLQ	$4, R9
-	ADDQ	$1723528, R9
-	MOVL	R9, R9
-	MOVQ	$-1, (R10)(R9*1)
-pc4808:
-	CMPQ	CX, $1
-	JNE	pc4578
-pc4818:
-	MOVQ	·_consts+3880(SB), CX
-	ADDL	$1721728, CX
-	MOVQ	$0, (R10)(CX*1)
-	MOVQ	$-16384, AX
-	JMP	pc4852
-pc4848:
-	SUBQ	$-128, AX
-pc4852:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc4924
-	MOVQ	AX, 440(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	440(SP), AX
-pc4924:
-	LEAQ	2330256(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2330272(AX), CX
-	MOVL	CX, CX
-	MOVQ	$0, (R10)(CX*1)
-	LEAQ	2330288(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2330304(AX), CX
-	MOVL	CX, CX
-	MOVQ	$0, (R10)(CX*1)
-	LEAQ	2330320(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2330336(AX), CX
-	MOVL	CX, CX
-	MOVQ	$0, (R10)(CX*1)
-	LEAQ	2330352(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2330368(AX), CX
-	MOVL	CX, CX
-	MOVQ	$0, (R10)(CX*1)
-	CMPQ	AX, $-128
-	JNE	pc4848
-	MOVQ	BX, AX
-	JMP	pc4572
-pc5078:
-	SUBQ	$-128, AX
-pc5082:
-	DECQ	BX
-	NOP
-	TESTQ	BX, BX
-	JGE	pc5157
-	MOVQ	AX, 496(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	496(SP), AX
-pc5157:
-	LEAQ	1985672(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985688(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985704(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985720(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985736(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985752(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985768(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	1985784(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	CMPQ	AX, $-128
-	JNE	pc5078
-	MOVQ	$-262144, AX
-	NOP
-	JMP	pc5318
-pc5314:
-	SUBQ	$-128, AX
-pc5318:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc5392
-	MOVQ	AX, 480(SP)
-	MOVQ	m+0(FP), AX
-	NOP
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	480(SP), AX
-pc5392:
-	LEAQ	2247816(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247832(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247848(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247864(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247880(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247896(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247912(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	LEAQ	2247928(AX), CX
-	MOVL	CX, CX
-	MOVQ	$-1, (R10)(CX*1)
-	NOP
-	CMPQ	AX, $-128
-	JNE	pc5314
-	MOVQ	$-32768, AX
-	JMP	pc5559
-pc5555:
-	ADDQ	$16, AX
-pc5559:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc5631
-	MOVQ	AX, 472(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	472(SP), AX
-pc5631:
-	LEAQ	2281104(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281106(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281108(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281110(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281112(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281114(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281116(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	LEAQ	2281118(AX), CX
-	MOVL	CX, CX
-	MOVW	$0, (R10)(CX*1)
-	NOP
-	CMPQ	AX, $-16
-	JNE	pc5555
-	JMP	pc4818
-pc5775:
-	INCQ	CX
-pc5778:
-	MOVQ	CX, 512(SP)
-	DECQ	BX
-	NOP
-	TESTQ	BX, BX
-	JGE	pc5861
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	512(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	560(SP), R11
-	MOVQ	AX, BX
-pc5861:
-	MOVQ	CX, R9
-	ANDL	$16383, CX
-	MOVQ	CX, R12
-	SHLQ	$4, CX
-	LEAQ	1723528(CX), R13
-	MOVL	R13, R13
-	MOVQ	(R13)(R10*1), R15
-	CMPQ	R15, R9
-	JNE	pc5905
-	MOVQ	$-1, (R10)(R13*1)
-pc5905:
-	ADDQ	$1985672, CX
-	MOVL	CX, R13
-	MOVQ	(R13)(R10*1), R15
-	MOVQ	R15, AX
-	BTRQ	$63, R15
-	CMPQ	R9, R15
-	JNE	pc6014
-	ADDL	$8, CX
-	MOVQ	(CX)(R10*1), CX
-	SHRQ	$12, CX
-	ADDQ	AX, CX
-	ANDL	$16383, CX
-	LEAQ	(CX)(CX*1), CX
-	LEAQ	2248336(CX), CX
-	MOVL	CX, R15
-	MOVWLZX	(R15)(R10*1), R15
-	DECL	R15
-	MOVL	R15, R15
-	MOVWLZX	R15, R15
-	NOP
-	NOP
-	CMPQ	R15, R12
-	JEQ	pc6129
-	MOVQ	R12, 544(SP)
-	MOVQ	R13, 552(SP)
-	JMP	pc6169
-pc6014:
-	MOVQ	R9, CX
-	SHLQ	$6, R9
-	ANDL	$16320, R9
-	ADDQ	$2313872, R9
-	MOVL	R9, R12
-	MOVQ	(R12)(R10*1), R13
-	CMPQ	R13, CX
-	JNE	pc6067
-	LEAL	16(R9), R13
-	MOVQ	$0, (R10)(R13*1)
-	MOVQ	$-1, (R10)(R12*1)
-pc6067:
-	LEAL	32(R9), R12
-	MOVQ	(R12)(R10*1), R13
-	NOP
-	CMPQ	R13, CX
-	JNE	pc6112
-	ADDL	$48, R9
-	MOVQ	$0, (R10)(R9*1)
-	MOVQ	$-1, (R10)(R12*1)
-	NOP
-pc6112:
-	CMPQ	CX, R11
-	JNE	pc5775
-	MOVQ	BX, AX
-	JMP	pc4572
-pc6129:
-	MOVQ	$-1, (R10)(R13*1)
-	LEAQ	(R12)(R12*1), R12
-	LEAQ	2281104(R12), R12
-	MOVL	R12, R12
-	MOVWLZX	(R10)(R12*1), R12
-	MOVL	CX, CX
-	MOVW	R12, (R10)(CX*1)
-	JMP	pc6014
-pc6169:
-	DECQ	BX
-	NOP
-	TESTQ	BX, BX
-	JGE	pc6277
-	MOVQ	R15, 504(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	328(SP), R8
-	MOVQ	512(SP), R9
-	MOVQ	592(SP), R10
-	MOVQ	560(SP), R11
-	MOVQ	544(SP), R12
-	MOVQ	552(SP), R13
-	MOVQ	504(SP), R15
-	MOVQ	AX, BX
-pc6277:
-	LEAQ	(R15)(R15*1), CX
-	LEAQ	2281104(CX), CX
-	MOVL	CX, R15
-	MOVWLZX	(R15)(R10*1), R15
-	DECL	R15
-	MOVL	R15, R15
-	MOVWLZX	R15, R15
-	NOP
-	CMPQ	R15, R12
-	JNE	pc6169
-	JMP	pc6129
-pc6320:
-	SUBQ	$-128, AX
-pc6324:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc6390
-	MOVQ	AX, 136(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	136(SP), AX
-pc6390:
-	LEAQ	1985672(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985688(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985704(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985720(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985736(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985752(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985768(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	1985784(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	CMPQ	AX, $-128
-	JNE	pc6320
-	MOVQ	$-262144, AX
-	JMP	pc6557
-pc6553:
-	SUBQ	$-128, AX
-pc6557:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc6623
-	MOVQ	AX, 128(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	128(SP), AX
-pc6623:
-	LEAQ	2247816(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247832(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247848(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247864(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247880(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247896(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247912(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2247928(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	CMPQ	AX, $-128
-	JNE	pc6553
-	MOVQ	$-32768, AX
-	JMP	pc6790
-pc6786:
-	ADDQ	$16, AX
-pc6790:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc6861
-	MOVQ	AX, 120(SP)
-	MOVQ	m+0(FP), AX
-	NOP
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	120(SP), AX
-pc6861:
-	LEAQ	2281104(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281106(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281108(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281110(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281112(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281114(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281116(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	LEAQ	2281118(AX), R8
-	MOVL	R8, R8
-	MOVW	$0, (R10)(R8*1)
-	CMPQ	AX, $-16
-	JNE	pc6786
-pc7007:
-	MOVQ	·_consts+3864(SB), R8
-	MOVQ	$0, (R10)(R8*1)
-	MOVQ	$-16384, AX
-	JMP	pc7035
-pc7031:
-	SUBQ	$-128, AX
-pc7035:
-	DECQ	BX
-	NOP
-	TESTQ	BX, BX
-	JGE	pc7109
-	MOVQ	AX, 520(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	520(SP), AX
-pc7109:
-	LEAQ	2330256(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2330272(AX), R8
-	MOVL	R8, R8
-	MOVQ	$0, (R10)(R8*1)
-	LEAQ	2330288(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2330304(AX), R8
-	MOVL	R8, R8
-	MOVQ	$0, (R10)(R8*1)
-	LEAQ	2330320(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2330336(AX), R8
-	MOVL	R8, R8
-	MOVQ	$0, (R10)(R8*1)
-	LEAQ	2330352(AX), R8
-	MOVL	R8, R8
-	MOVQ	$-1, (R10)(R8*1)
-	LEAQ	2330368(AX), R8
-	MOVL	R8, R8
-	MOVQ	$0, (R10)(R8*1)
-	CMPQ	AX, $-128
-	JNE	pc7031
-	MOVQ	BX, AX
-	JMP	pc4489
-pc7271:
-	DECQ	R8
-	ADDQ	$2, AX
-pc7278:
-	DECQ	BX
-	TESTQ	BX, BX
-	JGE	pc7354
-	MOVQ	AX, 152(SP)
-	MOVQ	R8, 144(SP)
-	MOVQ	m+0(FP), AX
-	MOVQ AX, 0(SP)
-	MOVQ BX, 8(SP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVL	l4+36(FP), DX
-	MOVQ	160(SP), SI
-	MOVL	104(SP), DI
-	MOVQ	144(SP), R8
-	MOVQ	592(SP), R10
-	MOVQ	AX, BX
-	MOVQ	152(SP), AX
-pc7354:
-	MOVL	AX, R9
-	ADDQ	R10, R9
-	MOVWQSX	(R9), R9
-	XCHGL	AX, AX
-	MOVL	R9, R11
-	ANDL	$32767, R9
-	TESTL	R11, R11
-	JGE	pc7458
-	SHLQ	$4, R9
-	ADDQ	$1985672, R9
-	MOVL	R9, R11
-	MOVQ	(R11)(R10*1), R12
-	CMPQ	R12, $-1
-	JEQ	pc7447
-	ADDL	$8, R9
-	MOVQ	(R9)(R10*1), R9
-	SHRQ	$12, R9
-	ADDQ	R12, R9
-	ANDL	$16383, R9
-	LEAQ	(R9)(R9*1), R9
-	LEAQ	2248336(R9), R9
-	MOVL	R9, R9
-	MOVW	$0, (R10)(R9*1)
-pc7447:
-	MOVQ	$-1, (R10)(R11*1)
-	NOP
-	JMP	pc7488
-pc7458:
-	SHLQ	$4, R9
-	ADDQ	$1723528, R9
-	MOVL	R9, R9
-	MOVQ	$-1, (R10)(R9*1)
-	NOP
-pc7488:
-	CMPQ	R8, $1
-	JNE	pc7271
-	JMP	pc7007
-pc7503:
+pc4453:
 	MOVL	l4+36(FP), R8
 	MOVQ	BX, DX
-pc7514:
+pc4464:
 	LEAQ	-1(DX), BX
-	NOP
 	TESTQ	BX, BX
-	JGE	pc7609
+	JGE	pc4557
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
+	MOVQ	288(SP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	592(SP), R9
+	MOVQ	464(SP), R9
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
-pc7609:
+pc4557:
 	MOVQ	(R9)(R11*1), DX
-	NOP
 	CMPQ	DX, $4097
-	JCS	pc7679
+	JCS	pc4626
 	MOVQ	DX, R15
 	ANDL	$3, DX
 	CMPQ	DX, $2
-	JNE	pc7682
+	JNE	pc4629
 	MOVQ	R15, DX
 	ANDQ	$-256, R15
 	MOVL	R15, R8
 	MOVQ	(R9)(R8*1), R8
 	ANDQ	$-256, R8
+	NOP
 	CMPQ	R8, R15
-	JEQ	pc7503
+	JEQ	pc4453
 	ANDQ	$-4, DX
-	JMP	pc8630
-pc7679:
+	JMP	pc5552
+pc4626:
 	MOVQ	DX, R15
-pc7682:
+pc4629:
 	TESTQ	R15, R15
-	JNE	pc7691
+	JNE	pc4638
 	XORL	DX, DX
-	JMP	pc7703
-pc7691:
+	JMP	pc4650
+pc4638:
 	TESTQ	CX, CX
 	MOVL	$0, DX
 	CMOVQEQ	R15, DX
-pc7703:
+pc4650:
 	CMPQ	DX, $1030
 	MOVL	$0, R15
 	CMOVQNE	DX, R15
+	NOP
 	TESTQ	R15, R15
-	JNE	pc8596
+	JNE	pc5518
 	MOVQ	64(AX), CX
-	MOVQ	CX, 216(SP)
+	MOVQ	CX, 192(SP)
 	ADDQ	$-96, CX
-	MOVQ	CX, 208(SP)
+	MOVQ	CX, 184(SP)
 	MOVQ	CX, 64(AX)
 	LEAQ	-1(BX), CX
 	MOVQ	CX, 240(AX)
 	MOVQ	R12, BX
-	NOP
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1132(SB)
 	MOVQ	m+0(FP), AX
 	DECQ	240(AX)
-	MOVQ	376(SP), BX
-	NOP
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1130(SB)
@@ -596170,14 +595497,13 @@ pc7703:
 	MOVQ	32(CX), DX
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
-	JEQ	pc7845
+	JEQ	pc4786
 	XORL	AX, AX
-	NOP
-	JMP	pc8499
-pc7845:
-	MOVQ	DX, 616(SP)
-	MOVQ	SI, 536(SP)
-	MOVQ	216(SP), BX
+	JMP	pc5421
+pc4786:
+	MOVQ	DX, 488(SP)
+	MOVQ	SI, 424(SP)
+	MOVQ	192(SP), BX
 	ADDQ	$-72, BX
 	MOVQ	CX, AX
 	XORL	CX, CX
@@ -596187,33 +595513,32 @@ pc7845:
 	MOVL CX, 12(SP)
 	MOVL DI, 16(SP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVQ	208(SP), DX
+	MOVQ	184(SP), DX
 	LEAL	80(DX), SI
-	MOVQ	616(SP), R8
+	MOVQ	488(SP), R8
 	MOVL	$1, (R8)(SI*1)
 	LEAL	16(DX), SI
-	MOVQ	328(SP), R9
+	MOVQ	304(SP), R9
 	MOVQ	R9, (R8)(SI*1)
 	ADDL	$8, DX
 	MOVQ	l0+8(FP), SI
 	ADDQ	$8, SI
 	MOVQ	SI, (R8)(DX*1)
-	MOVQ	216(SP), BX
+	MOVQ	192(SP), BX
 	ADDQ	$-88, BX
-	MOVQ	BX, 200(SP)
-	MOVQ	536(SP), DX
+	MOVQ	BX, 176(SP)
+	MOVQ	424(SP), DX
 	DECQ	DX
 	MOVQ	m+0(FP), AX
 	MOVQ	DX, 240(AX)
-	NOP
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn14048(SB)
 	MOVQ 16(SP), AX
-	MOVQ	AX, 192(SP)
+	MOVQ	AX, 168(SP)
 	MOVQ	m+0(FP), AX
 	DECQ	240(AX)
-	MOVQ	200(SP), BX
+	MOVQ	176(SP), BX
 	XORL	CX, CX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
@@ -596222,15 +595547,15 @@ pc7845:
 	MOVQ 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	240(AX), DX
-	MOVQ	192(SP), SI
+	MOVQ	168(SP), SI
 	TESTQ	SI, SI
-	JEQ	pc8077
+	JEQ	pc5007
 	MOVQ	32(AX), R8
-	JMP	pc8154
-pc8077:
+	JMP	pc5082
+pc5007:
 	DECQ	DX
 	MOVQ	DX, 240(AX)
-	MOVQ	200(SP), BX
+	MOVQ	176(SP), BX
 	MOVQ	$-1, CX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
@@ -596240,20 +595565,19 @@ pc8077:
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
 	MOVQ	240(DX), DI
-	NOP
 	TESTQ	AX, AX
-	JEQ	pc8377
+	JEQ	pc5299
 	MOVQ	SI, R8
 	MOVQ	DI, DX
 	MOVQ	AX, SI
 	MOVQ	m+0(FP), AX
-pc8154:
-	MOVQ	SI, 184(SP)
+pc5082:
+	MOVQ	SI, 160(SP)
 	MOVL	SI, R9
 	MOVQ	(R8)(R9*1), R9
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	CMPQ	R9, CX
-	JLS	pc8257
+	JLS	pc5182
 	DECQ	DX
 	MOVQ	DX, 240(AX)
 	MOVQ	SI, BX
@@ -596267,17 +595591,17 @@ pc8154:
 	MOVQ	240(DX), DI
 	NOP
 	TESTL	AX, AX
-	JNE	pc8377
+	JNE	pc5299
 	MOVQ	DX, AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVQ	SI, R8
 	MOVQ	DI, DX
-	MOVQ	184(SP), SI
-pc8257:
-	MOVQ	584(SP), R9
+	MOVQ	160(SP), SI
+pc5182:
+	MOVQ	456(SP), R9
 	MOVQ	(R8)(R9*1), R8
 	BTL	$0, R8
-	JCS	pc8321
+	JCS	pc5246
 	DECQ	DX
 	MOVQ	DX, 240(AX)
 	MOVL	$186526, BX
@@ -596292,10 +595616,10 @@ pc8257:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn264(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	240(AX), DX
-pc8321:
+pc5246:
 	LEAQ	-1(DX), CX
 	MOVQ	CX, 240(AX)
-	MOVQ	376(SP), BX
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1135(SB)
@@ -596303,13 +595627,13 @@ pc8321:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), SI
 	MOVQ	AX, CX
-	MOVQ	184(SP), AX
-	JMP	pc8499
-pc8377:
-	MOVQ	584(SP), R8
+	MOVQ	160(SP), AX
+	JMP	pc5421
+pc5299:
+	MOVQ	456(SP), R8
 	MOVQ	(SI)(R8*1), R9
 	BTL	$0, R9
-	JCS	pc8448
+	JCS	pc5370
 	LEAQ	-1(DI), R8
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -596326,11 +595650,11 @@ pc8377:
 	MOVQ	m+0(FP), AX
 	MOVQ	240(AX), DI
 	MOVQ	AX, DX
-pc8448:
+pc5370:
 	LEAQ	-1(DI), CX
 	MOVQ	CX, 240(DX)
 	MOVQ	DX, AX
-	MOVQ	376(SP), BX
+	MOVQ	352(SP), BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1134(SB)
@@ -596339,156 +595663,156 @@ pc8448:
 	MOVQ	240(AX), SI
 	MOVQ	AX, CX
 	XORL	AX, AX
-pc8499:
-	MOVQ	216(SP), R8
+pc5421:
+	MOVQ	192(SP), R8
 	MOVQ	R8, 64(CX)
-	NOP
 	TESTQ	AX, AX
-	JEQ	pc8555
+	JEQ	pc5477
 	MOVL	104(SP), DI
 	MOVQ	SI, BX
-	MOVQ	312(SP), R8
+	MOVQ	288(SP), R8
 	MOVQ	DX, AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVL	l4+36(FP), DX
-	JMP	pc4424
-pc8555:
-	MOVQ	312(SP), BX
+	NOP
+	JMP	pc4384
+pc5477:
+	MOVQ	288(SP), BX
 	MOVQ	l2+24(FP), DI
 	SUBQ	DI, BX
 	MOVQ	CX, AX
-	MOVQ	392(SP), R10
+	MOVQ	368(SP), R10
 	MOVQ	BX, CX
 	MOVQ	SI, DX
 	JMP	pc1049
-pc8596:
+pc5518:
 	MOVQ	R10, CX
 	MOVQ	BX, DX
 	JMP	pc2227
-pc8607:
+pc5529:
 	MOVQ	l2+24(FP), R10
-	MOVQ	584(SP), R13
+	MOVQ	456(SP), R13
 	MOVQ	SI, DX
 	MOVL	104(SP), SI
-pc8630:
+pc5552:
 	DECQ	BX
 	TESTQ	BX, BX
-	JGE	pc8730
-	MOVQ	DX, 248(SP)
+	JGE	pc5652
+	MOVQ	DX, 224(SP)
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
-	MOVQ	248(SP), DX
+	MOVQ	304(SP), CX
+	MOVQ	224(SP), DX
 	MOVL	104(SP), SI
-	MOVQ	312(SP), DI
-	MOVQ	592(SP), R9
+	MOVQ	288(SP), DI
+	MOVQ	464(SP), R9
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
-pc8730:
+pc5652:
 	MOVQ	DX, R8
 	SHRL	$3, DX
 	ANDL	$15, DX
 	LEAL	-1(DX), R15
 	ANDQ	$-256, R8
 	CMPL	R15, $2
-	JHI	pc8762
+	JHI	pc5684
 	LEAQ	8(R8), R15
-	JMP	pc8779
-pc8762:
+	JMP	pc5701
+pc5684:
 	CMPL	DX, $4
-	JNE	pc8776
+	JNE	pc5698
 	LEAQ	224(R8), R15
-	JMP	pc8779
-pc8776:
+	JMP	pc5701
+pc5698:
 	XORL	R15, R15
-pc8779:
+pc5701:
 	MOVQ	·_consts+432(SB), SI
 	ADDL	DX, SI
 	MOVBLZX	(R9)(SI*1), SI
 	CMPL	SI, $1
-	JHI	pc8803
+	JHI	pc5725
 	MOVL	$1, SI
-pc8803:
-	MOVQ	R8, 240(SP)
+pc5725:
+	MOVQ	R8, 216(SP)
 	MOVL	DX, 92(SP)
 	MOVL	SI, 88(SP)
-	MOVQ	AX, 608(SP)
+	MOVQ	AX, 480(SP)
 	XORL	AX, AX
-	MOVQ	AX, 224(SP)
-	MOVQ	608(SP), AX
-	JMP	pc8875
-pc8847:
+	MOVQ	AX, 200(SP)
+	MOVQ	480(SP), AX
+	JMP	pc5797
+pc5769:
 	ADDQ	$8, R15
-	MOVQ	584(SP), R13
-	MOVQ	R10, 224(SP)
+	MOVQ	456(SP), R13
+	MOVQ	R10, 200(SP)
 	MOVQ	l2+24(FP), R10
-pc8875:
+pc5797:
 	DECQ	BX
 	TESTQ	BX, BX
-	JGE	pc8992
-	MOVQ	R15, 232(SP)
-	NOP
+	JGE	pc5909
+	MOVQ	R15, 208(SP)
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
-	MOVQ	328(SP), CX
+	MOVQ	304(SP), CX
 	MOVL	92(SP), DX
 	MOVL	88(SP), SI
-	MOVQ	312(SP), DI
-	MOVQ	240(SP), R8
-	MOVQ	592(SP), R9
+	MOVQ	288(SP), DI
+	MOVQ	216(SP), R8
+	MOVQ	464(SP), R9
 	MOVQ	l2+24(FP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
-	MOVQ	232(SP), R15
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	MOVQ	208(SP), R15
 	MOVQ	AX, BX
 	MOVQ	m+0(FP), AX
-pc8992:
+pc5909:
 	MOVL	R15, R10
 	MOVQ	(R9)(R10*1), R10
+	NOP
 	CMPQ	R10, CX
-	JCC	pc9035
-	MOVQ	224(SP), R10
+	JCC	pc5950
+	MOVQ	200(SP), R10
 	INCQ	R10
 	MOVL	SI, R13
 	NOP
-	NOP
 	CMPQ	R13, R10
-	JNE	pc8847
-	JMP	pc9043
-pc9035:
-	MOVQ	224(SP), SI
-pc9043:
+	JNE	pc5769
+	JMP	pc5958
+pc5950:
+	MOVQ	200(SP), SI
+pc5958:
 	CMPL	DX, $2
-	JGT	pc9067
+	JGT	pc5984
 	TESTL	DX, DX
-	JNE	pc9058
+	JNE	pc5973
 	LEAQ	8(R8), R10
-	JMP	pc9095
-pc9058:
+	JMP	pc6012
+pc5973:
 	LEAQ	128(R8), R10
-	JMP	pc9095
-pc9067:
+	JMP	pc6012
+	NOP
+pc5984:
 	CMPL	DX, $3
-	JNE	pc9078
+	JNE	pc5995
 	LEAQ	80(R8), R10
-	JMP	pc9095
-pc9078:
+	JMP	pc6012
+pc5995:
 	CMPL	DX, $4
-	JNE	pc9092
+	JNE	pc6009
 	LEAQ	168(R8), R10
-	JMP	pc9095
-pc9092:
+	JMP	pc6012
+pc6009:
 	XORL	R10, R10
-pc9095:
+pc6012:
 	MOVL	R8, R13
 	MOVQ	(R9)(R13*1), R13
 	ANDQ	$-256, R13
@@ -596499,135 +595823,135 @@ pc9095:
 	MOVQ	(R9)(SI*1), SI
 	NOP
 	CMPQ	R13, R8
-	JEQ	pc9175
+	JEQ	pc6093
+	NOP
 	CMPL	DX, $1
-	JHI	pc8607
+	JHI	pc5529
 	MOVL	l4+36(FP), R8
 	MOVQ	l2+24(FP), R10
-	MOVQ	584(SP), R13
+	MOVQ	456(SP), R13
 	MOVQ	SI, DX
 	MOVL	104(SP), SI
-	JMP	pc7703
-pc9175:
+	JMP	pc4650
+pc6093:
 	MOVL	104(SP), SI
 	MOVL	l4+36(FP), R8
 	MOVQ	l2+24(FP), R10
-	MOVQ	584(SP), R13
+	MOVQ	456(SP), R13
 	MOVQ	BX, DX
-	JMP	pc7514
-pc9211:
+	JMP	pc4464
+pc6129:
 	MOVQ	R12, R9
-pc9214:
+pc6132:
 	DECQ	BX
 	TESTQ	BX, BX
-	JGE	pc9273
-	MOVQ	R9, 304(SP)
+	JGE	pc6191
+	MOVQ	R9, 280(SP)
 	MOVQ	DX, AX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
 	MOVQ	m+0(FP), DX
-	MOVQ	592(SP), R8
-	MOVQ	304(SP), R9
-	MOVQ	576(SP), R10
+	MOVQ	464(SP), R8
+	MOVQ	280(SP), R9
+	MOVQ	448(SP), R10
 	MOVQ	AX, BX
-pc9273:
+pc6191:
 	MOVQ	R9, R11
 	SHRL	$3, R9
 	ANDL	$15, R9
 	LEAL	-1(R9), R12
 	ANDQ	$-256, R11
 	CMPL	R12, $2
-	JHI	pc9312
+	JHI	pc6225
 	LEAQ	8(R11), R12
-	JMP	pc9330
-	NOP
-pc9312:
+	JMP	pc6245
+pc6225:
 	CMPL	R9, $4
-	JNE	pc9327
+	JNE	pc6242
 	LEAQ	224(R11), R12
-	JMP	pc9330
-pc9327:
+	NOP
+	JMP	pc6245
+pc6242:
 	XORL	R12, R12
-pc9330:
+pc6245:
 	MOVQ	·_consts+432(SB), R13
 	ADDL	R9, R13
-	MOVBLZX	(R13)(R8*1), R13
+	MOVBLZX	(R8)(R13*1), R13
 	CMPL	R13, $1
-	JHI	pc9358
+	JHI	pc6272
 	MOVL	$1, R13
-pc9358:
-	MOVQ	R11, 296(SP)
+pc6272:
+	MOVQ	R11, 272(SP)
 	MOVL	R9, 100(SP)
 	MOVL	R13, 96(SP)
-	MOVQ	328(SP), R15
+	MOVQ	304(SP), R15
 	XORL	AX, AX
-	JMP	pc9392
-pc9388:
+	JMP	pc6306
+pc6302:
 	ADDQ	$8, R12
-pc9392:
+pc6306:
 	DECQ	BX
 	TESTQ	BX, BX
-	JGE	pc9493
-	MOVQ	R12, 288(SP)
-	MOVQ	AX, 280(SP)
+	JGE	pc6410
+	MOVQ	R12, 264(SP)
+	MOVQ	AX, 256(SP)
 	MOVQ	DX, AX
+	NOP
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVQ 16(SP), AX
 	MOVQ	m+0(FP), DX
-	MOVQ	592(SP), R8
+	MOVQ	464(SP), R8
 	MOVL	100(SP), R9
-	MOVQ	576(SP), R10
-	MOVQ	296(SP), R11
-	MOVQ	288(SP), R12
+	MOVQ	448(SP), R10
+	MOVQ	272(SP), R11
+	MOVQ	264(SP), R12
 	MOVL	96(SP), R13
-	MOVQ	328(SP), R15
+	MOVQ	304(SP), R15
 	MOVQ	AX, BX
-	MOVQ	280(SP), AX
-pc9493:
+	MOVQ	256(SP), AX
+pc6410:
 	MOVL	R12, CX
 	MOVQ	(CX)(R8*1), CX
-	NOP
 	CMPQ	CX, R15
-	JCC	pc9526
+	JCC	pc6443
 	INCQ	AX
 	MOVL	R13, CX
 	NOP
+	NOP
 	CMPQ	CX, AX
-	JNE	pc9388
-	JMP	pc9529
-pc9526:
+	JNE	pc6302
+	JMP	pc6446
+pc6443:
 	MOVQ	AX, R13
-pc9529:
+pc6446:
 	CMPL	R9, $2
-	JGT	pc9556
-	NOP
+	JGT	pc6472
 	TESTL	R9, R9
-	JNE	pc9547
+	JNE	pc6463
 	LEAQ	8(R11), R12
-	JMP	pc9588
-pc9547:
+	JMP	pc6502
+pc6463:
 	LEAQ	128(R11), R12
-	JMP	pc9588
-pc9556:
+	JMP	pc6502
+pc6472:
 	CMPL	R9, $3
-	JNE	pc9570
+	JNE	pc6484
 	LEAQ	80(R11), R12
-	NOP
-	JMP	pc9588
-pc9570:
+	JMP	pc6502
+pc6484:
 	CMPL	R9, $4
-	JNE	pc9585
+	JNE	pc6499
 	LEAQ	168(R11), R12
-	JMP	pc9588
-pc9585:
+	JMP	pc6502
+pc6499:
 	XORL	R12, R12
-pc9588:
+pc6502:
 	MOVL	R11, AX
-	MOVQ	(R8)(AX*1), AX
+	MOVQ	(AX)(R8*1), AX
 	ANDQ	$-256, AX
 	MOVL	R13, R13
 	MOVBLZX	R13B, R13
@@ -596636,28 +595960,28 @@ pc9588:
 	MOVQ	(R12)(R8*1), R12
 	NOP
 	CMPQ	AX, R11
-	JEQ	pc9653
-	NOP
+	JEQ	pc6559
 	CMPL	R9, $1
-	JHI	pc9211
+	JHI	pc6129
 	MOVQ	R15, R9
 	MOVQ	R12, R11
-	JMP	pc2978
-pc9653:
+	JMP	pc2962
+pc6559:
 	MOVQ	BX, R9
-	JMP	pc2825
-pc9661:
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	JMP	pc2821
+pc6567:
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	R8, R11
 	MOVL	l4+36(FP), R8
-pc9696:
+pc6602:
 	DECQ	DX
 	TESTQ	DX, DX
-	JGE	pc9810
-	MOVQ	R11, 448(SP)
+	JGE	pc6719
+	MOVQ	R11, 400(SP)
 	MOVQ	DX, BX
+	NOP
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
@@ -596667,58 +595991,59 @@ pc9696:
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	592(SP), R9
-	MOVQ	392(SP), R10
-	MOVQ	448(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	464(SP), R9
+	MOVQ	368(SP), R10
+	MOVQ	400(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
-pc9810:
+pc6719:
 	MOVQ	R11, R15
 	SHRL	$3, R11
 	ANDL	$15, R11
 	LEAL	-1(R11), R10
 	ANDQ	$-256, R15
 	CMPL	R10, $2
-	JHI	pc9844
+	JHI	pc6754
 	LEAQ	8(R15), R10
-	JMP	pc9862
-pc9844:
+	NOP
+	JMP	pc6772
+pc6754:
 	CMPL	R11, $4
-	JNE	pc9859
+	JNE	pc6769
 	LEAQ	224(R15), R10
-	JMP	pc9862
-pc9859:
+	JMP	pc6772
+pc6769:
 	XORL	R10, R10
-pc9862:
+pc6772:
 	MOVQ	·_consts+432(SB), R13
 	ADDL	R11, R13
 	MOVBLZX	(R9)(R13*1), R13
 	CMPL	R13, $1
-	JHI	pc9889
+	JHI	pc6799
 	MOVL	$1, R13
-pc9889:
-	MOVQ	R15, 432(SP)
+pc6799:
+	MOVQ	R15, 392(SP)
 	MOVL	R11, 112(SP)
 	MOVL	R13, 108(SP)
-	MOVQ	AX, 600(SP)
+	MOVQ	AX, 472(SP)
 	XORL	AX, AX
-	MOVQ	AX, 400(SP)
-	MOVQ	600(SP), AX
-	JMP	pc9963
-pc9935:
+	MOVQ	AX, 376(SP)
+	MOVQ	472(SP), AX
+	JMP	pc6873
+pc6845:
 	ADDQ	$8, R10
 	MOVL	l4+36(FP), R8
-	MOVQ	R12, 400(SP)
-	MOVQ	376(SP), R12
-pc9963:
+	MOVQ	R12, 376(SP)
+	MOVQ	352(SP), R12
+pc6873:
 	DECQ	DX
-	TESTQ	DX, DX
-	JGE	pc10081
-	MOVQ	R10, 408(SP)
-	MOVQ	DX, BX
 	NOP
+	TESTQ	DX, DX
+	JGE	pc6993
+	MOVQ	R10, 384(SP)
+	MOVQ	DX, BX
 	MOVQ AX, 0(SP)
 	MOVQ BX, 8(SP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
@@ -596728,52 +596053,53 @@ pc9963:
 	MOVL	l3+32(FP), SI
 	MOVQ	l2+24(FP), DI
 	MOVL	l4+36(FP), R8
-	MOVQ	592(SP), R9
-	MOVQ	408(SP), R10
+	MOVQ	464(SP), R9
+	MOVQ	384(SP), R10
 	MOVL	112(SP), R11
-	MOVQ	376(SP), R12
+	MOVQ	352(SP), R12
 	MOVL	108(SP), R13
-	MOVQ	432(SP), R15
+	MOVQ	392(SP), R15
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
-pc10081:
+pc6993:
 	MOVL	R10, R12
 	MOVQ	(R9)(R12*1), R12
 	CMPQ	R12, CX
-	JCC	pc10123
-	MOVQ	400(SP), R12
+	JCC	pc7030
+	MOVQ	376(SP), R12
 	INCQ	R12
 	MOVL	R13, R8
 	NOP
-	NOP
 	CMPQ	R8, R12
-	JNE	pc9935
-	JMP	pc10131
-pc10123:
-	MOVQ	400(SP), R13
-pc10131:
+	JNE	pc6845
+	JMP	pc7040
+pc7030:
+	MOVQ	376(SP), R13
+	NOP
+pc7040:
 	CMPL	R11, $2
-	JGT	pc10157
+	JGT	pc7072
 	TESTL	R11, R11
-	JNE	pc10148
+	JNE	pc7057
 	LEAQ	8(R15), R8
-	JMP	pc10187
-pc10148:
+	JMP	pc7102
+pc7057:
 	LEAQ	128(R15), R8
-	JMP	pc10187
-pc10157:
+	JMP	pc7102
+	NOP
+pc7072:
 	CMPL	R11, $3
-	JNE	pc10169
+	JNE	pc7084
 	LEAQ	80(R15), R8
-	JMP	pc10187
-pc10169:
+	JMP	pc7102
+pc7084:
 	CMPL	R11, $4
-	JNE	pc10184
+	JNE	pc7099
 	LEAQ	168(R15), R8
-	JMP	pc10187
-pc10184:
+	JMP	pc7102
+pc7099:
 	XORL	R8, R8
-pc10187:
+pc7102:
 	MOVL	R15, R10
 	MOVQ	(R9)(R10*1), R10
 	ANDQ	$-256, R10
@@ -596783,22 +596109,24 @@ pc10187:
 	MOVL	R8, R8
 	MOVQ	(R9)(R8*1), R8
 	NOP
+	NOP
 	CMPQ	R10, R15
-	JEQ	pc10282
+	JEQ	pc7199
 	CMPL	R11, $1
-	JHI	pc9661
-	MOVQ	392(SP), R10
-	MOVQ	576(SP), R11
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	JHI	pc6567
+	MOVQ	368(SP), R10
+	MOVQ	448(SP), R11
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
 	MOVQ	R8, R15
 	MOVL	l4+36(FP), R8
 	JMP	pc1316
-pc10282:
+pc7199:
 	MOVL	l4+36(FP), R8
-	MOVQ	392(SP), R10
-	MOVQ	376(SP), R12
-	MOVQ	584(SP), R13
+	MOVQ	368(SP), R10
+	MOVQ	352(SP), R12
+	MOVQ	456(SP), R13
+	NOP
 	JMP	pc1071
 
 TEXT ·Fn2449(SB), $304-44
@@ -597093,7 +596421,7 @@ pc1168:
 	JEQ	pc1503
 	JMP	pc1381
 pc1299:
-	MOVQ	·_consts+3888(SB), R10
+	MOVQ	·_consts+3872(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	NOP
 	CMPQ	R10, R13
@@ -597425,7 +596753,7 @@ pc2709:
 pc2715:
 	MOVQ	·_consts+3584(SB), SI
 	ADDQ	R9, (R8)(SI*1)
-	MOVQ	·_consts+3904(SB), SI
+	MOVQ	·_consts+3888(SB), SI
 	ADDQ	R9, (R8)(SI*1)
 	SHRQ	$63, R12
 	TESTQ	R12, R12
@@ -597440,7 +596768,7 @@ pc2780:
 	LEAQ	52(R13), R9
 	MOVL	R9, R9
 	INCL	(R8)(R9*1)
-	MOVQ	·_consts+3896(SB), R9
+	MOVQ	·_consts+3880(SB), R9
 	MOVBLZX	(R8)(R9*1), R12
 	LEAL	1(R12), SI
 	MOVB	SIB, (R8)(R9*1)
@@ -597484,7 +596812,7 @@ pc2972:
 	LEAQ	52(R13), R12
 	MOVL	R12, R12
 	INCL	(R8)(R12*1)
-	MOVQ	·_consts+3896(SB), R12
+	MOVQ	·_consts+3880(SB), R12
 	MOVBLZX	(R8)(R12*1), SI
 	LEAL	1(SI), R9
 	MOVB	R9B, (R8)(R12*1)
@@ -597704,7 +597032,7 @@ pc647:
 	CMPQ	R12, R11
 	JCS	pc1947
 	MOVQ	R10, 568(SP)
-	MOVQ	·_consts+3912(SB), R10
+	MOVQ	·_consts+3896(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	SUBQ	R10, R12
 	CMPQ	R12, R11
@@ -597715,7 +597043,7 @@ pc647:
 	JHI	pc1947
 	MOVQ	R15, 536(SP)
 	MOVQ	R11, 344(SP)
-	MOVQ	·_consts+3920(SB), R10
+	MOVQ	·_consts+3904(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	NOP
 	CMPQ	R10, BX
@@ -598284,7 +597612,7 @@ pc3331:
 	MOVQ	$0, (DX)(R8*1)
 	MOVQ	R9, (DX)(DI*1)
 	MOVL	$1, (DX)(SI*1)
-	MOVQ	·_consts+3928(SB), SI
+	MOVQ	·_consts+3912(SB), SI
 	MOVQ	512(SP), DI
 	DECQ	DI
 	MOVQ	536(SP), CX
@@ -598305,7 +597633,7 @@ pc3331:
 	JEQ	pc3696
 	MOVL	AX, R8
 	MOVQ	(R8)(SI*1), R8
-	MOVQ	·_consts+3928(SB), R9
+	MOVQ	·_consts+3912(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R8, R10
 	SUBQ	R9, R8
@@ -598916,7 +598244,7 @@ pc120:
 	MOVQ	(R10)(SI*1), R10
 	MOVQ	$0, (SI)(R11*1)
 	MOVQ	$0, (SI)(R12*1)
-	MOVQ	·_consts+3912(SB), R11
+	MOVQ	·_consts+3896(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	$281474976710656, R12
 	SUBQ	R11, R12
@@ -599048,7 +598376,7 @@ pc790:
 	LEAQ	-128(DX), R8
 	MOVL	R8, R8
 	MOVQ	(SI)(R8*1), R8
-	MOVQ	·_consts+3912(SB), R9
+	MOVQ	·_consts+3896(SB), R9
 	MOVQ	(SI)(R9*1), CX
 	ADDQ	$-120, DX
 	MOVL	DX, DX
@@ -599151,7 +598479,7 @@ pc1254:
 	LEAQ	-128(DX), R8
 	MOVL	R8, R8
 	MOVQ	(SI)(R8*1), R8
-	MOVQ	·_consts+3912(SB), R9
+	MOVQ	·_consts+3896(SB), R9
 	MOVQ	(SI)(R9*1), CX
 	ADDQ	$-120, DX
 	MOVL	DX, DX
@@ -599239,7 +598567,7 @@ pc1450:
 	JCC	pc1691
 	MOVL	AX, R9
 	MOVQ	(R9)(R8*1), R9
-	MOVQ	·_consts+3928(SB), R10
+	MOVQ	·_consts+3912(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	R9, R11
 	SUBQ	R10, R9
@@ -599449,7 +598777,7 @@ pc2402:
 	INCQ	R9
 	MOVL	AX, R10
 	MOVQ	(R10)(DI*1), R10
-	MOVQ	·_consts+3928(SB), R11
+	MOVQ	·_consts+3912(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	MOVQ	R10, R12
 	SUBQ	R11, R10
@@ -599743,7 +599071,7 @@ pc3608:
 	MOVQ	R8, SI
 	JMP	pc498
 pc3675:
-	MOVQ	·_consts+3912(SB), R11
+	MOVQ	·_consts+3896(SB), R11
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R13
 	JLS	pc3724
@@ -599759,7 +599087,7 @@ pc3724:
 	JEQ	pc3834
 	MOVL	R10, R11
 	MOVQ	(R8)(R11*1), R11
-	MOVQ	·_consts+3928(SB), R15
+	MOVQ	·_consts+3912(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	MOVQ	R11, AX
 	SUBQ	R15, R11
@@ -599925,7 +599253,7 @@ pc88:
 	MOVQ	(R10)(R12*1), R10
 	MOVQ	(BX)(R12*1), BX
 	MOVQ	$0, (R12)(R11*1)
-	MOVQ	·_consts+3936(SB), R11
+	MOVQ	·_consts+3920(SB), R11
 	MOVBLZX	(R11)(R12*1), DI
 	TESTL	DI, DI
 	JNE	pc455
@@ -600241,7 +599569,7 @@ pc1588:
 	MOVQ	R11, (R12)(CX*1)
 	TESTQ	R15, R15
 	JGE	pc1819
-	MOVQ	·_consts+3944(SB), R15
+	MOVQ	·_consts+3928(SB), R15
 	MOVBLZX	(R12)(R15*1), R11
 	TESTL	R11, R11
 	JNE	pc1819
@@ -601677,7 +601005,7 @@ pc549:
 	MOVL	$1, SI
 	JMP	pc879
 pc599:
-	MOVQ	·_consts+3952(SB), SI
+	MOVQ	·_consts+3936(SB), SI
 	MOVBLZX	(R11)(SI*1), R13
 	TESTL	R13, R13
 	JNE	pc836
@@ -601691,7 +601019,7 @@ pc599:
 	LEAQ	-24(R10), R12
 	MOVL	R12, R12
 	MOVQ	R9, (R11)(R12*1)
-	MOVQ	·_consts+3960(SB), R9
+	MOVQ	·_consts+3944(SB), R9
 	MOVBLZX	(R11)(R9*1), R9
 	LEAQ	-16(R10), R12
 	MOVL	R12, R12
@@ -601729,7 +601057,7 @@ pc599:
 	MOVQ	216(SP), R10
 	MOVQ	296(SP), R15
 pc836:
-	MOVQ	·_consts+3960(SB), SI
+	MOVQ	·_consts+3944(SB), SI
 	MOVBLZX	(R11)(SI*1), SI
 	CMPL	SI, $1
 	JEQ	pc866
@@ -601799,7 +601127,7 @@ pc1072:
 	MOVL	$1, BX
 	JMP	pc1403
 pc1134:
-	MOVQ	·_consts+3952(SB), R12
+	MOVQ	·_consts+3936(SB), R12
 	MOVBLZX	(R11)(R12*1), R13
 	NOP
 	TESTL	R13, R13
@@ -601812,7 +601140,7 @@ pc1134:
 	LEAQ	-24(R10), R12
 	MOVL	R12, R12
 	MOVQ	R9, (R11)(R12*1)
-	MOVQ	·_consts+3960(SB), R9
+	MOVQ	·_consts+3944(SB), R9
 	MOVBLZX	(R11)(R9*1), R9
 	LEAQ	-16(R10), R12
 	MOVL	R12, R12
@@ -601847,7 +601175,7 @@ pc1134:
 	MOVQ	328(SP), R9
 	MOVQ	216(SP), R10
 pc1345:
-	MOVQ	·_consts+3960(SB), DI
+	MOVQ	·_consts+3944(SB), DI
 	MOVBLZX	(R11)(DI*1), DI
 	CMPL	DI, $1
 	JEQ	pc1382
@@ -604074,7 +603402,7 @@ pc1669:
 	MOVL	$1, CX
 	JMP	pc2031
 pc1790:
-	MOVQ	·_consts+3952(SB), CX
+	MOVQ	·_consts+3936(SB), CX
 	MOVBLZX	(R9)(CX*1), SI
 	TESTL	SI, SI
 	JNE	pc2002
@@ -604087,7 +603415,7 @@ pc1790:
 	LEAQ	-24(R12), R10
 	MOVL	R10, R10
 	MOVQ	R8, (R9)(R10*1)
-	MOVQ	·_consts+3960(SB), R8
+	MOVQ	·_consts+3944(SB), R8
 	MOVBLZX	(R9)(R8*1), R8
 	LEAQ	-16(R12), R10
 	MOVL	R10, R10
@@ -604123,7 +603451,7 @@ pc1790:
 	MOVQ	176(SP), R12
 	MOVQ	416(SP), R13
 pc2002:
-	MOVQ	·_consts+3960(SB), R11
+	MOVQ	·_consts+3944(SB), R11
 	MOVBLZX	(R9)(R11*1), R11
 	NOP
 	CMPL	R11, $1
@@ -605709,7 +605037,7 @@ pc2168:
 	MOVQ	m+0(FP), CX
 	MOVL	108(SP), R13
 pc2231:
-	MOVQ	·_consts+3968(SB), R15
+	MOVQ	·_consts+3952(SB), R15
 	MOVBLZX	(DX)(R15*1), R10
 	TESTL	R10, R10
 	JNE	pc2364
@@ -605813,7 +605141,7 @@ pc2626:
 pc2643:
 	MOVQ	·_consts+3584(SB), CX
 	ADDQ	R11, (DX)(CX*1)
-	MOVQ	·_consts+3904(SB), CX
+	MOVQ	·_consts+3888(SB), CX
 	ADDQ	R11, (DX)(CX*1)
 	SHRQ	$63, DI
 	TESTQ	DI, DI
@@ -605831,7 +605159,7 @@ pc2712:
 	LEAQ	52(R9), CX
 	MOVL	CX, CX
 	INCL	(DX)(CX*1)
-	MOVQ	·_consts+3896(SB), CX
+	MOVQ	·_consts+3880(SB), CX
 	MOVBLZX	(DX)(CX*1), DI
 	LEAL	1(DI), R10
 	MOVB	R10B, (DX)(CX*1)
@@ -606521,7 +605849,7 @@ pc1925:
 	MOVQ	DI, (CX)(R9*1)
 	MOVQ	$290, (CX)(R8*1)
 	MOVQ	$256, (CX)(SI*1)
-	MOVQ	·_consts+3976(SB), SI
+	MOVQ	·_consts+3960(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(AX)
@@ -606613,7 +605941,7 @@ pc2292:
 	MOVQ	R8, (DX)(R10*1)
 	MOVQ	$290, (DX)(R9*1)
 	MOVQ	$256, (DX)(SI*1)
-	MOVQ	·_consts+3976(SB), SI
+	MOVQ	·_consts+3960(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(DI), DX
 	MOVQ	DX, 240(AX)
@@ -606740,7 +606068,7 @@ pc434:
 	MOVL	$1, CX
 	JMP	pc740
 pc485:
-	MOVQ	·_consts+3952(SB), R15
+	MOVQ	·_consts+3936(SB), R15
 	MOVBLZX	(R15)(R9*1), CX
 	TESTL	CX, CX
 	JNE	pc697
@@ -606753,7 +606081,7 @@ pc485:
 	LEAQ	-24(R13), R10
 	MOVL	R10, R10
 	MOVQ	DI, (R9)(R10*1)
-	MOVQ	·_consts+3960(SB), DI
+	MOVQ	·_consts+3944(SB), DI
 	MOVBLZX	(DI)(R9*1), DI
 	LEAQ	-16(R13), R10
 	MOVL	R10, R10
@@ -606787,7 +606115,7 @@ pc485:
 	MOVQ	208(SP), R12
 	MOVQ	176(SP), R13
 pc697:
-	MOVQ	·_consts+3960(SB), R8
+	MOVQ	·_consts+3944(SB), R8
 	MOVBLZX	(R9)(R8*1), R8
 	CMPL	R8, $1
 	JEQ	pc727
@@ -606805,7 +606133,7 @@ pc740:
 	LEAQ	80(R12), R8
 	MOVL	R8, R8
 	MOVL	(R9)(R8*1), R11
-	MOVQ	·_consts+3984(SB), R13
+	MOVQ	·_consts+3968(SB), R13
 	MOVL	(R9)(R13*1), R13
 	CMPL	R13, R11
 	JLT	pc884
@@ -607600,7 +606928,7 @@ pc4049:
 pc4152:
 	MOVQ	R13, 64(AX)
 pc4156:
-	ADDQ	·_consts+3992(SB), R9
+	ADDQ	·_consts+3976(SB), R9
 	MOVQ	(R9), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -607797,7 +607125,7 @@ pc4909:
 	CMPQ	R10, R13
 	JCC	pc5065
 pc4949:
-	MOVQ	·_consts+4000(SB), R10
+	MOVQ	·_consts+3984(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	TESTL	R12, R12
 	JNE	pc5065
@@ -607880,7 +607208,7 @@ pc5257:
 	XORL	CX, CX
 	JMP	pc896
 pc5286:
-	MOVQ	·_consts+3992(SB), SI
+	MOVQ	·_consts+3976(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -608605,7 +607933,7 @@ pc2619:
 	NOP
 	CMPQ	R10, DI
 	JNE	pc578
-	MOVQ	·_consts+4008(SB), DX
+	MOVQ	·_consts+3992(SB), DX
 	ADDQ	R10, (R12)(DX*1)
 	MOVQ	312(SP), DX
 	TESTQ	DX, DX
@@ -609183,7 +608511,7 @@ pc4921:
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	176(SP), BX
 	MOVQ	BX, (R9)(CX*1)
-	MOVQ	·_consts+4008(SB), CX
+	MOVQ	·_consts+3992(SB), CX
 	ADDQ	R10, (R9)(CX*1)
 pc4999:
 	MOVQ	DX, 240(AX)
@@ -609532,7 +608860,7 @@ pc1335:
 	ADDQ	AX, CX
 	MOVL	CX, CX
 	MOVQ	CX, 208(SP)
-	MOVQ	·_consts+4016(SB), CX
+	MOVQ	·_consts+4000(SB), CX
 	MOVL	(CX)(R8*1), CX
 	MOVL	CX, 52(SP)
 	MOVL	$56, BX
@@ -609865,7 +609193,7 @@ pc392:
 	MOVL	l3+28(FP), SI
 	CMPL	SI, $2
 	JHI	pc441
-	MOVQ	·_consts+4016(SB), DI
+	MOVQ	·_consts+4000(SB), DI
 	MOVL	(R8)(DI*1), DI
 	TESTL	DI, DI
 	JEQ	pc441
@@ -610153,7 +609481,7 @@ pc88:
 	NOP
 	TESTQ	BX, BX
 	JEQ	pc1026
-	MOVQ	·_consts+4024(SB), R11
+	MOVQ	·_consts+4008(SB), R11
 	MOVL	(SI)(R11*1), R11
 	CMPL	R11, $8
 	JGE	pc938
@@ -610693,7 +610021,7 @@ pc1523:
 	MOVQ	312(SP), R11
 	MOVQ	336(SP), R12
 pc1633:
-	MOVQ	·_consts+4024(SB), R10
+	MOVQ	·_consts+4008(SB), R10
 	MOVL	(SI)(R10*1), R10
 	TESTL	R10, R10
 	JLE	pc1670
@@ -610740,7 +610068,7 @@ pc1801:
 	MOVQ	$0, (SI)(R15*1)
 	LEAL	56(R13), AX
 	MOVQ	$0, (SI)(AX*1)
-	MOVQ	·_consts+4032(SB), R8
+	MOVQ	·_consts+4016(SB), R8
 	MOVBLZX	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JNE	pc1879
@@ -610812,7 +610140,7 @@ pc2048:
 	TESTQ	AX, AX
 	JEQ	pc2265
 	MOVQ	R9, 360(SP)
-	MOVQ	·_consts+4024(SB), CX
+	MOVQ	·_consts+4008(SB), CX
 	MOVL	(R9)(CX*1), SI
 	LEAL	1(SI), DI
 	MOVL	DI, (R9)(CX*1)
@@ -611111,7 +610439,7 @@ pc3309:
 pc3330:
 	TESTL	R11, R11
 	JEQ	pc3376
-	MOVQ	·_consts+4024(SB), R13
+	MOVQ	·_consts+4008(SB), R13
 	MOVL	(SI)(R13*1), R13
 	MOVQ	R10, AX
 	MOVQ	296(SP), CX
@@ -611857,7 +611185,7 @@ pc602:
 	SHLL	$24, R12
 	CMPL	R12, $-134217728
 	JEQ	pc750
-	MOVQ	·_consts+4040(SB), R10
+	MOVQ	·_consts+4024(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc707
@@ -611893,7 +611221,7 @@ pc750:
 	TESTL	R11, R11
 	JNE	pc960
 	MOVL	R11, 96(SP)
-	MOVQ	·_consts+4048(SB), R12
+	MOVQ	·_consts+4032(SB), R12
 	MOVBLZX	(R9)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc871
@@ -611920,7 +611248,7 @@ pc750:
 	MOVQ	104(SP), R10
 	MOVL	96(SP), R11
 pc871:
-	MOVQ	·_consts+4056(SB), DI
+	MOVQ	·_consts+4040(SB), DI
 	MOVBLZX	(R9)(DI*1), R12
 	TESTL	R12, R12
 	JNE	pc960
@@ -612000,7 +611328,7 @@ pc1141:
 	SHLL	$24, R12
 	CMPL	R12, $-134217728
 	JEQ	pc1290
-	MOVQ	·_consts+4040(SB), R10
+	MOVQ	·_consts+4024(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -612037,7 +611365,7 @@ pc1290:
 	TESTL	R11, R11
 	JNE	pc1500
 	MOVL	R11, 96(SP)
-	MOVQ	·_consts+4048(SB), R12
+	MOVQ	·_consts+4032(SB), R12
 	MOVBLZX	(R9)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc1411
@@ -612064,7 +611392,7 @@ pc1290:
 	MOVQ	104(SP), R10
 	MOVL	96(SP), R11
 pc1411:
-	MOVQ	·_consts+4056(SB), DI
+	MOVQ	·_consts+4040(SB), DI
 	MOVBLZX	(R9)(DI*1), R12
 	TESTL	R12, R12
 	JNE	pc1500
@@ -612930,8 +612258,8 @@ pc81:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+4064(SB), R10
-	MOVQ	·_consts+4072(SB), R11
+	MOVQ	·_consts+4048(SB), R10
+	MOVQ	·_consts+4056(SB), R11
 	MOVBLZX	(R11)(SI*1), R11
 	MOVQ	(SI)(R10*1), R10
 	TESTL	R11, R11
@@ -612960,8 +612288,8 @@ pc186:
 	MOVL	(R11)(SI*1), R11
 	SHRL	$31, R11
 pc201:
-	MOVQ	·_consts+4080(SB), R12
-	MOVQ	·_consts+4088(SB), R13
+	MOVQ	·_consts+4064(SB), R12
+	MOVQ	·_consts+4072(SB), R13
 	MOVBLZX	(R13)(SI*1), R13
 	MOVBLZX	(R12)(SI*1), R12
 	BTL	$0, R13
@@ -613416,13 +612744,13 @@ pc2066:
 	MOVQ	l0+8(FP), R8
 	LEAQ	88(R8), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4096(SB), R10
+	MOVQ	·_consts+4080(SB), R10
 	MOVL	(DX)(R10*1), R10
 	MOVQ	(DX)(R9*1), R9
 	MOVQ	R9, 168(SP)
 	CMPL	R10, $3
 	JNE	pc2934
-	MOVQ	·_consts+4064(SB), R10
+	MOVQ	·_consts+4048(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	CMPQ	R10, $-16
 	JNE	pc2160
@@ -613445,7 +612773,7 @@ pc2164:
 	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn4559(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+4064(SB), SI
+	MOVQ	·_consts+4048(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	CMPQ	SI, $-16
 	JNE	pc2232
@@ -613676,7 +613004,7 @@ pc2934:
 	MOVL	DI, DI
 	MOVQ	168(SP), R8
 	MOVQ	R8, (CX)(DI*1)
-	MOVQ	·_consts+4104(SB), DI
+	MOVQ	·_consts+4088(SB), DI
 	MOVQ	(DI)(CX*1), R8
 	MOVQ	AX, (CX)(DI*1)
 	LEAQ	16(AX), DI
@@ -614227,7 +613555,7 @@ pc260:
 	NOP
 	CMPL	CX, $-16777217
 	JGT	pc442
-	MOVQ	·_consts+4112(SB), R11
+	MOVQ	·_consts+4096(SB), R11
 	MOVBLZX	(R11)(R9*1), R12
 	TESTL	R12, R12
 	JEQ	pc328
@@ -615028,7 +614356,7 @@ pc730:
 	MOVQ	BX, (SI)(R10*1)
 	TESTQ	CX, CX
 	JGE	pc989
-	MOVQ	·_consts+4120(SB), R10
+	MOVQ	·_consts+4104(SB), R10
 	MOVBLZX	(SI)(R10*1), CX
 	TESTL	CX, CX
 	JNE	pc989
@@ -621246,7 +620574,7 @@ pc2089:
 	MOVQ	R9, (DX)(SI*1)
 	MOVQ	·_consts+3584(SB), R9
 	ADDQ	R10, (DX)(R9*1)
-	MOVQ	·_consts+3904(SB), R9
+	MOVQ	·_consts+3888(SB), R9
 	ADDQ	R10, (DX)(R9*1)
 	SHRQ	$63, R11
 	LEAQ	52(BX), R9
@@ -621260,7 +620588,7 @@ pc2089:
 	MOVL	R11, R11
 	ADDQ	R10, (DX)(R11*1)
 	INCL	(DX)(R9*1)
-	MOVQ	·_consts+3896(SB), R9
+	MOVQ	·_consts+3880(SB), R9
 	MOVBLZX	(R9)(DX*1), R10
 	LEAL	1(R10), R11
 	MOVB	R11B, (DX)(R9*1)
@@ -621297,7 +620625,7 @@ pc2309:
 	LEAQ	52(BX), SI
 	MOVL	SI, SI
 	INCL	(DX)(SI*1)
-	MOVQ	·_consts+4128(SB), SI
+	MOVQ	·_consts+4112(SB), SI
 	MOVBLZX	(SI)(DX*1), R9
 	LEAL	1(R9), R10
 	MOVB	R10B, (DX)(SI*1)
@@ -621461,7 +620789,7 @@ pc2995:
 pc2999:
 	MOVQ	240(SP), DX
 	MOVQ	(DI)(DX*1), DX
-	MOVQ	·_consts+3872(SB), SI
+	MOVQ	·_consts+3864(SB), SI
 	MOVQ	(DI)(SI*1), SI
 	CMPQ	SI, DX
 	JNE	pc3076
@@ -621474,7 +620802,7 @@ pc2999:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), BX
 	MOVQ	DX, R11
@@ -621667,7 +620995,7 @@ pc353:
 	ORL	$16, R12
 pc357:
 	MOVL	R12, 124(SP)
-	MOVQ	·_consts+4136(SB), SI
+	MOVQ	·_consts+4120(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -621689,11 +621017,11 @@ pc357:
 	JMP	pc2130
 pc440:
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+4144(SB), R9
+	MOVQ	·_consts+4128(SB), R9
 	MOVWLZX	(R8)(R9*1), R9
 	LEAL	4(AX), R10
 	MOVW	R9, (R8)(R10*1)
-	MOVQ	·_consts+4152(SB), R9
+	MOVQ	·_consts+4136(SB), R9
 	MOVL	(R9)(R8*1), R9
 	MOVL	AX, R10
 	MOVL	R9, (R8)(R10*1)
@@ -621960,7 +621288,7 @@ pc1524:
 	MOVQ	$-38, CX
 	JMP	pc1697
 pc1556:
-	MOVQ	·_consts+4160(SB), R10
+	MOVQ	·_consts+4144(SB), R10
 	MOVQ	(R10)(R9*1), BX
 	LEAQ	-1(SI), R9
 	MOVQ	R9, 240(DX)
@@ -622059,7 +621387,7 @@ pc1894:
 	MOVBLZX	(R9)(R8*1), R8
 	BTL	$0, R8
 	JCC	pc1999
-	MOVQ	·_consts+4168(SB), R8
+	MOVQ	·_consts+4152(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2116
@@ -636780,7 +636108,7 @@ pc2273:
 	ANDL	$263168, CX
 	CMPL	CX, $263168
 	JEQ	pc2502
-	MOVQ	·_consts+4184(SB), CX
+	MOVQ	·_consts+4168(SB), CX
 	MOVBLZX	(R10)(CX*1), AX
 	TESTL	AX, AX
 	JNE	pc2502
@@ -636829,7 +636157,7 @@ pc2502:
 	MOVQ	R9, (R10)(DI*1)
 	MOVQ	R9, (R10)(CX*1)
 	ANDL	$-263169, (R10)(R13*1)
-	MOVQ	·_consts+4176(SB), CX
+	MOVQ	·_consts+4160(SB), CX
 	DECQ	(R10)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	(R10)(CX*1), SI
@@ -638704,7 +638032,7 @@ pc123:
 	JMP	pc1301
 pc313:
 	MOVQ	R9, 232(SP)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R10*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -638750,7 +638078,7 @@ pc474:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc506:
-	MOVQ	·_consts+4200(SB), R8
+	MOVQ	·_consts+4184(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc536
@@ -638758,7 +638086,7 @@ pc506:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc536:
-	MOVQ	·_consts+4208(SB), R8
+	MOVQ	·_consts+4192(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc566
@@ -638766,7 +638094,7 @@ pc536:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc566:
-	MOVQ	·_consts+4216(SB), R8
+	MOVQ	·_consts+4200(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc596
@@ -638774,7 +638102,7 @@ pc566:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc596:
-	MOVQ	·_consts+4224(SB), R8
+	MOVQ	·_consts+4208(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638783,7 +638111,7 @@ pc596:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc627:
-	MOVQ	·_consts+4232(SB), R8
+	MOVQ	·_consts+4216(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638792,7 +638120,7 @@ pc627:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc659:
-	MOVQ	·_consts+4240(SB), R8
+	MOVQ	·_consts+4224(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638801,7 +638129,7 @@ pc659:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc691:
-	MOVQ	·_consts+4248(SB), R8
+	MOVQ	·_consts+4232(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638810,7 +638138,7 @@ pc691:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc723:
-	MOVQ	·_consts+4256(SB), R8
+	MOVQ	·_consts+4240(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638819,7 +638147,7 @@ pc723:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc755:
-	MOVQ	·_consts+4264(SB), R8
+	MOVQ	·_consts+4248(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638828,7 +638156,7 @@ pc755:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc787:
-	MOVQ	·_consts+4272(SB), R8
+	MOVQ	·_consts+4256(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638837,7 +638165,7 @@ pc787:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc819:
-	MOVQ	·_consts+4280(SB), R8
+	MOVQ	·_consts+4264(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638846,7 +638174,7 @@ pc819:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc851:
-	MOVQ	·_consts+4288(SB), R8
+	MOVQ	·_consts+4272(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638855,7 +638183,7 @@ pc851:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc883:
-	MOVQ	·_consts+4296(SB), R8
+	MOVQ	·_consts+4280(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638864,7 +638192,7 @@ pc883:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc915:
-	MOVQ	·_consts+4304(SB), R8
+	MOVQ	·_consts+4288(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638873,7 +638201,7 @@ pc915:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc947:
-	MOVQ	·_consts+4312(SB), R8
+	MOVQ	·_consts+4296(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638882,7 +638210,7 @@ pc947:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc979:
-	MOVQ	·_consts+4320(SB), R8
+	MOVQ	·_consts+4304(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638891,7 +638219,7 @@ pc979:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc1011:
-	MOVQ	·_consts+4328(SB), R8
+	MOVQ	·_consts+4312(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638900,7 +638228,7 @@ pc1011:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc1043:
-	MOVQ	·_consts+4336(SB), R8
+	MOVQ	·_consts+4320(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638909,7 +638237,7 @@ pc1043:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc1075:
-	MOVQ	·_consts+4344(SB), R8
+	MOVQ	·_consts+4328(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638918,7 +638246,7 @@ pc1075:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc1107:
-	MOVQ	·_consts+4352(SB), R8
+	MOVQ	·_consts+4336(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -638927,7 +638255,7 @@ pc1107:
 	MOVQ	SI, BX
 	JMP	pc1706
 pc1139:
-	MOVQ	·_consts+4360(SB), R8
+	MOVQ	·_consts+4344(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -639973,11 +639301,11 @@ pc623:
 	MOVQ	R8, 184(SP)
 	LEAQ	-16(R8), R11
 	MOVQ	R11, 64(R9)
-	MOVQ	·_consts+4368(SB), R12
+	MOVQ	·_consts+4352(SB), R12
 	MOVQ	(DX)(R12*1), R12
-	MOVQ	·_consts+4376(SB), R13
+	MOVQ	·_consts+4360(SB), R13
 	MOVL	(DX)(R13*1), R13
-	MOVQ	·_consts+4384(SB), R15
+	MOVQ	·_consts+4368(SB), R15
 	MOVL	(DX)(R15*1), CX
 	ADDL	$15, R11
 	MOVL	R11, 116(SP)
@@ -641656,7 +640984,7 @@ pc4832:
 	JHI	pc9883
 	TESTL	R12, R12
 	JNE	pc5106
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641669,7 +640997,7 @@ pc5106:
 	JLS	pc7477
 	CMPL	R12, $1
 	JNE	pc5157
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -641682,7 +641010,7 @@ pc5157:
 	JLS	pc6293
 	CMPL	R12, $2
 	JNE	pc5202
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641695,7 +641023,7 @@ pc5202:
 	JLS	pc5717
 	CMPL	R12, $3
 	JNE	pc5253
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -641708,7 +641036,7 @@ pc5253:
 	JLS	pc5445
 	CMPL	R12, $4
 	JNE	pc5298
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641719,7 +641047,7 @@ pc5298:
 	NOP
 	CMPL	R11, SI
 	JLS	pc5336
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641731,7 +641059,7 @@ pc5336:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc5381
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -641740,7 +641068,7 @@ pc5381:
 	CMPQ	R10, $-48
 	JEQ	pc5424
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641749,7 +641077,7 @@ pc5381:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc5424:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -641764,7 +641092,7 @@ pc5445:
 	JLS	pc5653
 	CMPL	R12, $4
 	JNE	pc5509
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -641775,7 +641103,7 @@ pc5509:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc5544
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641788,7 +641116,7 @@ pc5544:
 	NOP
 	CMPL	SI, R12
 	JLS	pc5592
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641796,7 +641124,7 @@ pc5592:
 	CMPQ	R10, $-48
 	JEQ	pc5637
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641806,14 +641134,14 @@ pc5592:
 	NOP
 	JMP	pc9870
 pc5637:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc5653:
 	CMPQ	R10, $-36
 	JEQ	pc5701
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641823,7 +641151,7 @@ pc5653:
 	NOP
 	JMP	pc9870
 pc5701:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc5717:
@@ -641836,7 +641164,7 @@ pc5717:
 	JLS	pc6229
 	CMPL	R12, $3
 	JNE	pc5770
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641849,7 +641177,7 @@ pc5770:
 	NOP
 	CMPL	R12, $4
 	JNE	pc5817
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641859,7 +641187,7 @@ pc5817:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc5852
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641871,7 +641199,7 @@ pc5852:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc5896
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641879,7 +641207,7 @@ pc5896:
 	CMPQ	R10, $-48
 	JEQ	pc5939
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641888,7 +641216,7 @@ pc5896:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc5939:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -641903,7 +641231,7 @@ pc5957:
 	JLS	pc6165
 	CMPL	R12, $4
 	JNE	pc6021
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -641914,7 +641242,7 @@ pc6021:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc6056
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641927,7 +641255,7 @@ pc6056:
 	NOP
 	CMPL	SI, R12
 	JLS	pc6104
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -641935,7 +641263,7 @@ pc6104:
 	CMPQ	R10, $-48
 	JEQ	pc6149
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641945,14 +641273,14 @@ pc6104:
 	NOP
 	JMP	pc9870
 pc6149:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6165:
 	CMPQ	R10, $-36
 	JEQ	pc6213
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641962,14 +641290,14 @@ pc6165:
 	NOP
 	JMP	pc9870
 pc6213:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6229:
 	CMPQ	R10, $-24
 	JEQ	pc6277
 	ADDQ	$24, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -641979,7 +641307,7 @@ pc6229:
 	NOP
 	JMP	pc9870
 pc6277:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6293:
@@ -641992,7 +641320,7 @@ pc6293:
 	JLS	pc7413
 	CMPL	R12, $2
 	JNE	pc6347
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642005,7 +641333,7 @@ pc6347:
 	NOP
 	CMPL	R12, $3
 	JNE	pc6393
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642017,7 +641345,7 @@ pc6393:
 	JLS	pc6581
 	CMPL	R12, $4
 	JNE	pc6438
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642027,7 +641355,7 @@ pc6438:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc6473
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642040,7 +641368,7 @@ pc6473:
 	NOP
 	CMPL	SI, R12
 	JLS	pc6520
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642048,7 +641376,7 @@ pc6520:
 	CMPQ	R10, $-48
 	JEQ	pc6565
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642058,7 +641386,7 @@ pc6520:
 	NOP
 	JMP	pc9870
 pc6565:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6581:
@@ -642071,7 +641399,7 @@ pc6581:
 	JLS	pc6773
 	CMPL	R12, $4
 	JNE	pc6634
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642081,7 +641409,7 @@ pc6634:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc6669
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642093,7 +641421,7 @@ pc6669:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc6713
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642101,7 +641429,7 @@ pc6713:
 	CMPQ	R10, $-48
 	JEQ	pc6757
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642111,14 +641439,14 @@ pc6713:
 	NOP
 	JMP	pc9870
 pc6757:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6773:
 	CMPQ	R10, $-36
 	JEQ	pc6821
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642128,7 +641456,7 @@ pc6773:
 	NOP
 	JMP	pc9870
 pc6821:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc6837:
@@ -642141,7 +641469,7 @@ pc6837:
 	JLS	pc7349
 	CMPL	R12, $3
 	JNE	pc6890
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642154,7 +641482,7 @@ pc6890:
 	NOP
 	CMPL	R12, $4
 	JNE	pc6937
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642164,7 +641492,7 @@ pc6937:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc6972
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642176,7 +641504,7 @@ pc6972:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc7016
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642184,7 +641512,7 @@ pc7016:
 	CMPQ	R10, $-48
 	JEQ	pc7059
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642193,7 +641521,7 @@ pc7016:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc7059:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -642208,7 +641536,7 @@ pc7077:
 	JLS	pc7285
 	CMPL	R12, $4
 	JNE	pc7141
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -642219,7 +641547,7 @@ pc7141:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc7176
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642232,7 +641560,7 @@ pc7176:
 	NOP
 	CMPL	SI, R12
 	JLS	pc7224
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642240,7 +641568,7 @@ pc7224:
 	CMPQ	R10, $-48
 	JEQ	pc7269
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642250,14 +641578,14 @@ pc7224:
 	NOP
 	JMP	pc9870
 pc7269:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc7285:
 	CMPQ	R10, $-36
 	JEQ	pc7333
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642267,14 +641595,14 @@ pc7285:
 	NOP
 	JMP	pc9870
 pc7333:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc7349:
 	CMPQ	R10, $-24
 	JEQ	pc7397
 	ADDQ	$24, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642284,14 +641612,14 @@ pc7349:
 	NOP
 	JMP	pc9870
 pc7397:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc7413:
 	CMPQ	R10, $-12
 	JEQ	pc7461
 	ADDQ	$12, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642301,7 +641629,7 @@ pc7413:
 	NOP
 	JMP	pc9870
 pc7461:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc7477:
@@ -642314,7 +641642,7 @@ pc7477:
 	JLS	pc9824
 	CMPL	R12, $1
 	JNE	pc7531
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642327,7 +641655,7 @@ pc7531:
 	NOP
 	CMPL	R12, $2
 	JNE	pc7577
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642339,7 +641667,7 @@ pc7577:
 	JLS	pc8085
 	CMPL	R12, $3
 	JNE	pc7622
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642352,7 +641680,7 @@ pc7622:
 	NOP
 	CMPL	R12, $4
 	JNE	pc7673
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642362,7 +641690,7 @@ pc7673:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc7708
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642374,7 +641702,7 @@ pc7708:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc7752
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642382,7 +641710,7 @@ pc7752:
 	CMPQ	R10, $-48
 	JEQ	pc7795
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642391,7 +641719,7 @@ pc7752:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc7795:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -642406,7 +641734,7 @@ pc7813:
 	JLS	pc8021
 	CMPL	R12, $4
 	JNE	pc7877
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -642417,7 +641745,7 @@ pc7877:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc7912
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642430,7 +641758,7 @@ pc7912:
 	NOP
 	CMPL	SI, R12
 	JLS	pc7960
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642438,7 +641766,7 @@ pc7960:
 	CMPQ	R10, $-48
 	JEQ	pc8005
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642448,14 +641776,14 @@ pc7960:
 	NOP
 	JMP	pc9870
 pc8005:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8021:
 	CMPQ	R10, $-36
 	JEQ	pc8069
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642465,7 +641793,7 @@ pc8021:
 	NOP
 	JMP	pc9870
 pc8069:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8085:
@@ -642478,7 +641806,7 @@ pc8085:
 	JLS	pc8597
 	CMPL	R12, $3
 	JNE	pc8138
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642491,7 +641819,7 @@ pc8138:
 	NOP
 	CMPL	R12, $4
 	JNE	pc8185
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642501,7 +641829,7 @@ pc8185:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc8220
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642513,7 +641841,7 @@ pc8220:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc8264
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642521,7 +641849,7 @@ pc8264:
 	CMPQ	R10, $-48
 	JEQ	pc8307
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642530,7 +641858,7 @@ pc8264:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc8307:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -642545,7 +641873,7 @@ pc8325:
 	JLS	pc8533
 	CMPL	R12, $4
 	JNE	pc8389
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -642556,7 +641884,7 @@ pc8389:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc8424
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642569,7 +641897,7 @@ pc8424:
 	NOP
 	CMPL	SI, R12
 	JLS	pc8472
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642577,7 +641905,7 @@ pc8472:
 	CMPQ	R10, $-48
 	JEQ	pc8517
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642587,14 +641915,14 @@ pc8472:
 	NOP
 	JMP	pc9870
 pc8517:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8533:
 	CMPQ	R10, $-36
 	JEQ	pc8581
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642604,14 +641932,14 @@ pc8533:
 	NOP
 	JMP	pc9870
 pc8581:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8597:
 	CMPQ	R10, $-24
 	JEQ	pc8645
 	ADDQ	$24, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642621,7 +641949,7 @@ pc8597:
 	NOP
 	JMP	pc9870
 pc8645:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8661:
@@ -642634,7 +641962,7 @@ pc8661:
 	JLS	pc9770
 	CMPL	R12, $2
 	JNE	pc8715
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642647,7 +641975,7 @@ pc8715:
 	NOP
 	CMPL	R12, $3
 	JNE	pc8761
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642659,7 +641987,7 @@ pc8761:
 	JLS	pc8949
 	CMPL	R12, $4
 	JNE	pc8806
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642669,7 +641997,7 @@ pc8806:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc8841
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642682,7 +642010,7 @@ pc8841:
 	NOP
 	CMPL	SI, R12
 	JLS	pc8888
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642690,7 +642018,7 @@ pc8888:
 	CMPQ	R10, $-48
 	JEQ	pc8933
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642700,7 +642028,7 @@ pc8888:
 	NOP
 	JMP	pc9870
 pc8933:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc8949:
@@ -642713,7 +642041,7 @@ pc8949:
 	JLS	pc9141
 	CMPL	R12, $4
 	JNE	pc9002
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642723,7 +642051,7 @@ pc9002:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc9037
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642735,7 +642063,7 @@ pc9037:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc9081
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642743,7 +642071,7 @@ pc9081:
 	CMPQ	R10, $-48
 	JEQ	pc9125
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642753,14 +642081,14 @@ pc9081:
 	NOP
 	JMP	pc9870
 pc9125:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc9141:
 	CMPQ	R10, $-36
 	JEQ	pc9189
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642770,7 +642098,7 @@ pc9141:
 	NOP
 	JMP	pc9870
 pc9189:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc9205:
@@ -642783,7 +642111,7 @@ pc9205:
 	JLS	pc9717
 	CMPL	R12, $3
 	JNE	pc9258
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642796,7 +642124,7 @@ pc9258:
 	NOP
 	CMPL	R12, $4
 	JNE	pc9305
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642806,7 +642134,7 @@ pc9305:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc9340
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642818,7 +642146,7 @@ pc9340:
 	LEAL	-1(R12), R12
 	CMPL	SI, R12
 	JLS	pc9384
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642826,7 +642154,7 @@ pc9384:
 	CMPQ	R10, $-48
 	JEQ	pc9427
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642835,7 +642163,7 @@ pc9384:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc9427:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	NOP
 	JMP	pc9870
@@ -642850,7 +642178,7 @@ pc9445:
 	JLS	pc9653
 	CMPL	R12, $4
 	JNE	pc9509
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	NOP
@@ -642861,7 +642189,7 @@ pc9509:
 	MOVL	(R8)(R11*1), R11
 	CMPL	R11, SI
 	JLS	pc9544
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642874,7 +642202,7 @@ pc9544:
 	NOP
 	CMPL	SI, R12
 	JLS	pc9592
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), R10
 	MOVL	R10, SI
 	JMP	pc9870
@@ -642882,7 +642210,7 @@ pc9592:
 	CMPQ	R10, $-48
 	JEQ	pc9637
 	ADDQ	$48, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642892,14 +642220,14 @@ pc9592:
 	NOP
 	JMP	pc9870
 pc9637:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc9653:
 	CMPQ	R10, $-36
 	JEQ	pc9701
 	ADDQ	$36, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642909,14 +642237,14 @@ pc9653:
 	NOP
 	JMP	pc9870
 pc9701:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc9717:
 	CMPQ	R10, $-24
 	JEQ	pc9757
 	ADDQ	$24, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642925,14 +642253,14 @@ pc9717:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc9757:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 pc9770:
 	CMPQ	R10, $-12
 	JEQ	pc9810
 	ADDQ	$12, R10
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642941,14 +642269,14 @@ pc9770:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc9810:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 	JMP	pc9870
 	NOP
 pc9824:
 	TESTQ	R10, R10
 	JEQ	pc9859
-	MOVQ	·_consts+4392(SB), R12
+	MOVQ	·_consts+4376(SB), R12
 	MOVL	(R8)(R12*1), R12
 	MOVL	R10, R10
 	SUBL	R11, SI
@@ -642957,7 +642285,7 @@ pc9824:
 	CMOVLEQ	R12, SI
 	JMP	pc9870
 pc9859:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R8)(R10*1), SI
 pc9870:
 	MOVQ	304(SP), CX
@@ -642995,7 +642323,7 @@ pc9883:
 	MOVQ	32(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc10047
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R9)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	4(AX), R12
@@ -643008,7 +642336,7 @@ pc9883:
 	CMOVLEQ	R10, R13
 	JMP	pc10058
 pc10047:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R9)(R10*1), R13
 pc10058:
 	MOVQ	240(DX), R8
@@ -643039,7 +642367,7 @@ pc10098:
 	JHI	pc14981
 	TESTL	R12, R12
 	JNE	pc10193
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643052,7 +642380,7 @@ pc10193:
 	JLS	pc12549
 	CMPL	R12, $1
 	JNE	pc10245
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643065,7 +642393,7 @@ pc10245:
 	JLS	pc11366
 	CMPL	R12, $2
 	JNE	pc10289
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643078,7 +642406,7 @@ pc10289:
 	JLS	pc10794
 	CMPL	R12, $3
 	JNE	pc10341
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643091,7 +642419,7 @@ pc10341:
 	JLS	pc10533
 	CMPL	R12, $4
 	JNE	pc10385
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643102,7 +642430,7 @@ pc10385:
 	NOP
 	CMPL	SI, R10
 	JLS	pc10424
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643114,7 +642442,7 @@ pc10424:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc10469
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643123,7 +642451,7 @@ pc10469:
 	CMPQ	R9, $-112
 	JEQ	pc10513
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643132,7 +642460,7 @@ pc10469:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc10513:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643147,7 +642475,7 @@ pc10533:
 	JLS	pc10734
 	CMPL	R12, $4
 	JNE	pc10597
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643158,7 +642486,7 @@ pc10597:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc10631
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643170,7 +642498,7 @@ pc10631:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc10674
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643178,7 +642506,7 @@ pc10674:
 	CMPQ	R9, $-112
 	JEQ	pc10718
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643187,14 +642515,14 @@ pc10674:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc10718:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc10734:
 	CMPQ	R9, $-100
 	JEQ	pc10778
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643203,7 +642531,7 @@ pc10734:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc10778:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc10794:
@@ -643217,7 +642545,7 @@ pc10794:
 	JLS	pc11306
 	CMPL	R12, $3
 	JNE	pc10853
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643230,7 +642558,7 @@ pc10853:
 	JLS	pc11045
 	CMPL	R12, $4
 	JNE	pc10897
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643241,7 +642569,7 @@ pc10897:
 	NOP
 	CMPL	SI, R10
 	JLS	pc10936
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643253,7 +642581,7 @@ pc10936:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc10981
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643262,7 +642590,7 @@ pc10981:
 	CMPQ	R9, $-112
 	JEQ	pc11025
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643271,7 +642599,7 @@ pc10981:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11025:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643286,7 +642614,7 @@ pc11045:
 	JLS	pc11246
 	CMPL	R12, $4
 	JNE	pc11109
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643297,7 +642625,7 @@ pc11109:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc11143
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643309,7 +642637,7 @@ pc11143:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc11186
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643317,7 +642645,7 @@ pc11186:
 	CMPQ	R9, $-112
 	JEQ	pc11230
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643326,14 +642654,14 @@ pc11186:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11230:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11246:
 	CMPQ	R9, $-100
 	JEQ	pc11290
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643342,14 +642670,14 @@ pc11246:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11290:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11306:
 	CMPQ	R9, $-88
 	JEQ	pc11350
 	ADDQ	$88, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643358,7 +642686,7 @@ pc11306:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11350:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11366:
@@ -643372,7 +642700,7 @@ pc11366:
 	JLS	pc12486
 	CMPL	R12, $2
 	JNE	pc11429
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643385,7 +642713,7 @@ pc11429:
 	JLS	pc11914
 	CMPL	R12, $3
 	JNE	pc11473
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643398,7 +642726,7 @@ pc11473:
 	JLS	pc11662
 	CMPL	R12, $4
 	JNE	pc11525
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643409,7 +642737,7 @@ pc11525:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc11559
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643421,7 +642749,7 @@ pc11559:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc11602
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643429,7 +642757,7 @@ pc11602:
 	CMPQ	R9, $-112
 	JEQ	pc11646
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643438,7 +642766,7 @@ pc11602:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11646:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11662:
@@ -643451,7 +642779,7 @@ pc11662:
 	JLS	pc11854
 	CMPL	R12, $4
 	JNE	pc11717
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643462,7 +642790,7 @@ pc11717:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc11751
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643474,7 +642802,7 @@ pc11751:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc11794
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643482,7 +642810,7 @@ pc11794:
 	CMPQ	R9, $-112
 	JEQ	pc11838
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643491,14 +642819,14 @@ pc11794:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11838:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11854:
 	CMPQ	R9, $-100
 	JEQ	pc11898
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643507,7 +642835,7 @@ pc11854:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc11898:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc11914:
@@ -643521,7 +642849,7 @@ pc11914:
 	JLS	pc12426
 	CMPL	R12, $3
 	JNE	pc11973
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643534,7 +642862,7 @@ pc11973:
 	JLS	pc12165
 	CMPL	R12, $4
 	JNE	pc12017
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643545,7 +642873,7 @@ pc12017:
 	NOP
 	CMPL	SI, R10
 	JLS	pc12056
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643557,7 +642885,7 @@ pc12056:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc12101
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643566,7 +642894,7 @@ pc12101:
 	CMPQ	R9, $-112
 	JEQ	pc12145
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643575,7 +642903,7 @@ pc12101:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12145:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643590,7 +642918,7 @@ pc12165:
 	JLS	pc12366
 	CMPL	R12, $4
 	JNE	pc12229
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643601,7 +642929,7 @@ pc12229:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc12263
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643613,7 +642941,7 @@ pc12263:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc12306
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643621,7 +642949,7 @@ pc12306:
 	CMPQ	R9, $-112
 	JEQ	pc12350
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643630,14 +642958,14 @@ pc12306:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12350:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc12366:
 	CMPQ	R9, $-100
 	JEQ	pc12410
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643646,14 +642974,14 @@ pc12366:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12410:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc12426:
 	CMPQ	R9, $-88
 	JEQ	pc12470
 	ADDQ	$88, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643662,14 +642990,14 @@ pc12426:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12470:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc12486:
 	CMPQ	R9, $-76
 	JEQ	pc12530
 	ADDQ	$76, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643678,7 +643006,7 @@ pc12486:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12530:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643693,7 +643021,7 @@ pc12549:
 	JLS	pc14917
 	CMPL	R12, $1
 	JNE	pc12613
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643706,7 +643034,7 @@ pc12613:
 	JLS	pc13734
 	CMPL	R12, $2
 	JNE	pc12657
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643719,7 +643047,7 @@ pc12657:
 	JLS	pc13162
 	CMPL	R12, $3
 	JNE	pc12709
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643732,7 +643060,7 @@ pc12709:
 	JLS	pc12901
 	CMPL	R12, $4
 	JNE	pc12753
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643743,7 +643071,7 @@ pc12753:
 	NOP
 	CMPL	SI, R10
 	JLS	pc12792
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643755,7 +643083,7 @@ pc12792:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc12837
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643764,7 +643092,7 @@ pc12837:
 	CMPQ	R9, $-112
 	JEQ	pc12881
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643773,7 +643101,7 @@ pc12837:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc12881:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643788,7 +643116,7 @@ pc12901:
 	JLS	pc13102
 	CMPL	R12, $4
 	JNE	pc12965
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643799,7 +643127,7 @@ pc12965:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc12999
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643811,7 +643139,7 @@ pc12999:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc13042
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643819,7 +643147,7 @@ pc13042:
 	CMPQ	R9, $-112
 	JEQ	pc13086
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643828,14 +643156,14 @@ pc13042:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13086:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc13102:
 	CMPQ	R9, $-100
 	JEQ	pc13146
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643844,7 +643172,7 @@ pc13102:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13146:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc13162:
@@ -643858,7 +643186,7 @@ pc13162:
 	JLS	pc13674
 	CMPL	R12, $3
 	JNE	pc13221
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643871,7 +643199,7 @@ pc13221:
 	JLS	pc13413
 	CMPL	R12, $4
 	JNE	pc13265
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643882,7 +643210,7 @@ pc13265:
 	NOP
 	CMPL	SI, R10
 	JLS	pc13304
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643894,7 +643222,7 @@ pc13304:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc13349
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643903,7 +643231,7 @@ pc13349:
 	CMPQ	R9, $-112
 	JEQ	pc13393
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643912,7 +643240,7 @@ pc13349:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13393:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -643927,7 +643255,7 @@ pc13413:
 	JLS	pc13614
 	CMPL	R12, $4
 	JNE	pc13477
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -643938,7 +643266,7 @@ pc13477:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc13511
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643950,7 +643278,7 @@ pc13511:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc13554
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -643958,7 +643286,7 @@ pc13554:
 	CMPQ	R9, $-112
 	JEQ	pc13598
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643967,14 +643295,14 @@ pc13554:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13598:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc13614:
 	CMPQ	R9, $-100
 	JEQ	pc13658
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643983,14 +643311,14 @@ pc13614:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13658:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc13674:
 	CMPQ	R9, $-88
 	JEQ	pc13718
 	ADDQ	$88, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -643999,7 +643327,7 @@ pc13674:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc13718:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc13734:
@@ -644013,7 +643341,7 @@ pc13734:
 	JLS	pc14854
 	CMPL	R12, $2
 	JNE	pc13797
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644026,7 +643354,7 @@ pc13797:
 	JLS	pc14282
 	CMPL	R12, $3
 	JNE	pc13841
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644039,7 +643367,7 @@ pc13841:
 	JLS	pc14030
 	CMPL	R12, $4
 	JNE	pc13893
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644050,7 +643378,7 @@ pc13893:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc13927
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644062,7 +643390,7 @@ pc13927:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc13970
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644070,7 +643398,7 @@ pc13970:
 	CMPQ	R9, $-112
 	JEQ	pc14014
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644079,7 +643407,7 @@ pc13970:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14014:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14030:
@@ -644092,7 +643420,7 @@ pc14030:
 	JLS	pc14222
 	CMPL	R12, $4
 	JNE	pc14085
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644103,7 +643431,7 @@ pc14085:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc14119
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644115,7 +643443,7 @@ pc14119:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc14162
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644123,7 +643451,7 @@ pc14162:
 	CMPQ	R9, $-112
 	JEQ	pc14206
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644132,14 +643460,14 @@ pc14162:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14206:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14222:
 	CMPQ	R9, $-100
 	JEQ	pc14266
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644148,7 +643476,7 @@ pc14222:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14266:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14282:
@@ -644162,7 +643490,7 @@ pc14282:
 	JLS	pc14794
 	CMPL	R12, $3
 	JNE	pc14341
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644175,7 +643503,7 @@ pc14341:
 	JLS	pc14533
 	CMPL	R12, $4
 	JNE	pc14385
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644186,7 +643514,7 @@ pc14385:
 	NOP
 	CMPL	SI, R10
 	JLS	pc14424
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644198,7 +643526,7 @@ pc14424:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc14469
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644207,7 +643535,7 @@ pc14469:
 	CMPQ	R9, $-112
 	JEQ	pc14513
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644216,7 +643544,7 @@ pc14469:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14513:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -644231,7 +643559,7 @@ pc14533:
 	JLS	pc14734
 	CMPL	R12, $4
 	JNE	pc14597
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	NOP
@@ -644242,7 +643570,7 @@ pc14597:
 	MOVL	(R8)(SI*1), SI
 	CMPL	SI, R10
 	JLS	pc14631
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644254,7 +643582,7 @@ pc14631:
 	LEAL	-1(R11), R11
 	CMPL	R10, R11
 	JLS	pc14674
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), SI
 	MOVL	SI, R10
 	JMP	pc15174
@@ -644262,7 +643590,7 @@ pc14674:
 	CMPQ	R9, $-112
 	JEQ	pc14718
 	ADDQ	$112, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644271,14 +643599,14 @@ pc14674:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14718:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14734:
 	CMPQ	R9, $-100
 	JEQ	pc14778
 	ADDQ	$100, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644287,14 +643615,14 @@ pc14734:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14778:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14794:
 	CMPQ	R9, $-88
 	JEQ	pc14838
 	ADDQ	$88, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644303,14 +643631,14 @@ pc14794:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14838:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	JMP	pc15174
 pc14854:
 	CMPQ	R9, $-76
 	JEQ	pc14898
 	ADDQ	$76, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644319,7 +643647,7 @@ pc14854:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14898:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -644327,7 +643655,7 @@ pc14917:
 	CMPQ	R9, $-64
 	JEQ	pc14961
 	ADDQ	$64, R9
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R9
 	SUBL	SI, R10
@@ -644336,7 +643664,7 @@ pc14917:
 	CMOVLEQ	R11, R10
 	JMP	pc15174
 pc14961:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 	NOP
 	JMP	pc15174
@@ -644372,7 +643700,7 @@ pc14981:
 	MOVQ	32(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc15134
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R9)(SI*1), SI
 	MOVL	AX, R8
 	LEAQ	4(AX), R10
@@ -644385,7 +643713,7 @@ pc14981:
 	CMOVLEQ	SI, R11
 	JMP	pc15145
 pc15134:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R9)(SI*1), R11
 pc15145:
 	MOVQ	240(DX), CX
@@ -644898,7 +644226,7 @@ pc701:
 pc864:
 	TESTQ	R9, R9
 	JEQ	pc911
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R8)(R11*1), R11
 	MOVL	R9, R12
 	ADDQ	$4, R9
@@ -644910,7 +644238,7 @@ pc864:
 	CMOVLEQ	R11, R10
 	JMP	pc922
 pc911:
-	MOVQ	·_consts+4392(SB), R9
+	MOVQ	·_consts+4376(SB), R9
 	MOVL	(R8)(R9*1), R10
 pc922:
 	MOVQ	BX, 64(AX)
@@ -645067,7 +644395,7 @@ pc1335:
 pc1474:
 	TESTQ	SI, SI
 	JEQ	pc1520
-	MOVQ	·_consts+4400(SB), R9
+	MOVQ	·_consts+4384(SB), R9
 	MOVL	(R8)(R9*1), R9
 	MOVL	SI, R11
 	ADDQ	$4, SI
@@ -645079,7 +644407,7 @@ pc1474:
 	CMOVLEQ	R9, R10
 	JMP	pc1531
 pc1520:
-	MOVQ	·_consts+4400(SB), SI
+	MOVQ	·_consts+4384(SB), SI
 	MOVL	(R8)(SI*1), R10
 pc1531:
 	MOVQ	BX, 64(AX)
@@ -645275,7 +644603,7 @@ pc116:
 	MOVBLZX	(R10)(R8*1), R10
 	BTL	$5, R10
 	JCC	pc225
-	MOVQ	·_consts+4408(SB), R9
+	MOVQ	·_consts+4392(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -645443,7 +644771,7 @@ pc675:
 	XORL	BX, BX
 	JMP	pc1259
 pc775:
-	MOVQ	·_consts+4416(SB), R9
+	MOVQ	·_consts+4400(SB), R9
 	MOVBLZX	(R9)(SI*1), R10
 	TESTL	R10, R10
 	JEQ	pc805
@@ -646820,15 +646148,15 @@ pc112:
 	MOVQ	R8, 288(SP)
 	LEAQ	-64(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+4424(SB), R10
+	MOVQ	·_consts+4408(SB), R10
 	MOVL	(R10)(SI*1), R10
 	LEAL	24(R9), R11
 	MOVL	R10, (SI)(R11*1)
-	MOVQ	·_consts+4432(SB), R10
+	MOVQ	·_consts+4416(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	LEAL	16(R9), R12
 	MOVQ	R10, (SI)(R12*1)
-	MOVQ	·_consts+4440(SB), R10
+	MOVQ	·_consts+4424(SB), R10
 	MOVQ	(R10)(SI*1), R10
 	ADDL	$8, R9
 	MOVQ	R10, (SI)(R9*1)
@@ -646888,7 +646216,7 @@ pc227:
 	NOP
 	JMP	pc5465
 pc421:
-	MOVQ	·_consts+4448(SB), R9
+	MOVQ	·_consts+4432(SB), R9
 	MOVBLZX	(R9)(SI*1), R10
 	TESTL	R10, R10
 	JEQ	pc453
@@ -646938,7 +646266,7 @@ pc606:
 	JHI	pc5108
 	MOVQ	R10, 264(SP)
 	MOVQ	R9, 280(SP)
-	ADDQ	·_consts+4456(SB), SI
+	ADDQ	·_consts+4440(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -647529,7 +646857,7 @@ pc2904:
 	LEAQ	200(BX), R9
 	MOVL	R9, R9
 	MOVQ	R8, (SI)(R9*1)
-	MOVQ	·_consts+3992(SB), R8
+	MOVQ	·_consts+3976(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(R10), R8
 	MOVQ	(SI)(DI*1), SI
@@ -647737,7 +647065,7 @@ pc3766:
 	NOP
 	TESTQ	R11, R11
 	JEQ	pc3911
-	MOVQ	·_consts+4464(SB), R11
+	MOVQ	·_consts+4448(SB), R11
 	MOVBLZX	(SI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc3911
@@ -648006,7 +647334,7 @@ pc4823:
 	MOVQ	272(SP), R8
 	MOVL	R8, R8
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+3992(SB), R8
+	MOVQ	·_consts+3976(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -652072,7 +651400,7 @@ pc80:
 	ADDQ	$-16, SI
 	MOVQ	SI, 224(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+4472(SB), SI
+	MOVQ	·_consts+4456(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	ADDQ	$8, SI
 	MOVL	SI, SI
@@ -652092,7 +651420,7 @@ pc80:
 pc176:
 	MOVQ	AX, 208(SP)
 	MOVQ	32(CX), SI
-	MOVQ	·_consts+4480(SB), R8
+	MOVQ	·_consts+4464(SB), R8
 	MOVL	(R8)(SI*1), R9
 	LEAL	1(R9), R10
 	LEAQ	56(AX), R11
@@ -652152,8 +651480,8 @@ pc367:
 	MOVQ	240(AX), DX
 	MOVQ	AX, CX
 pc412:
-	MOVQ	·_consts+4488(SB), R8
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4472(SB), R8
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVL	(R8)(SI*1), SI
@@ -652211,7 +651539,7 @@ pc597:
 	MOVQ	(DI)(R9*1), R10
 	ADDQ	CX, R10
 	MOVQ	R10, (DI)(R9*1)
-	MOVQ	·_consts+4496(SB), R11
+	MOVQ	·_consts+4480(SB), R11
 	MOVQ	(DI)(R11*1), R11
 	NOP
 	TESTQ	R11, R11
@@ -652275,7 +651603,7 @@ pc843:
 	MOVQ	m+0(FP), DX
 pc870:
 	MOVQ	CX, 216(SP)
-	ADDQ	·_consts+4504(SB), DI
+	ADDQ	·_consts+4488(SB), DI
 	MOVQ	(DI), DI
 	NOP
 	TESTQ	DI, DI
@@ -652787,7 +652115,7 @@ pc2654:
 	MOVL	l1+16(FP), BX
 	BTL	$7, BX
 	JCS	pc4795
-	MOVQ	·_consts+4472(SB), R8
+	MOVQ	·_consts+4456(SB), R8
 	MOVQ	64(AX), R9
 	MOVQ	R9, 192(SP)
 	LEAQ	-32(R9), R10
@@ -652798,7 +652126,7 @@ pc2654:
 	ANDL	$61440, R11
 	CMPL	R11, $16384
 	JNE	pc3173
-	MOVQ	·_consts+4512(SB), R8
+	MOVQ	·_consts+4496(SB), R8
 	MOVBLZX	(R8)(DX*1), R10
 	NOP
 	TESTL	R10, R10
@@ -654914,8 +654242,8 @@ pc266:
 	MOVQ	32(AX), R8
 	MOVQ	240(AX), DX
 pc302:
-	MOVQ	·_consts+4488(SB), SI
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4472(SB), SI
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(R9)(R8*1), BX
 	DECQ	DX
 	MOVL	(SI)(R8*1), SI
@@ -654974,7 +654302,7 @@ pc496:
 	MOVQ	(DI)(R10*1), R11
 	ADDQ	R8, R11
 	MOVQ	R11, (DI)(R10*1)
-	MOVQ	·_consts+4496(SB), R12
+	MOVQ	·_consts+4480(SB), R12
 	MOVQ	(DI)(R12*1), R12
 	NOP
 	TESTQ	R12, R12
@@ -655042,7 +654370,7 @@ pc744:
 	MOVQ	CX, DX
 pc802:
 	MOVQ	R8, 184(SP)
-	ADDQ	·_consts+4504(SB), DI
+	ADDQ	·_consts+4488(SB), DI
 	MOVQ	(DI), DI
 	TESTQ	DI, DI
 	JEQ	pc977
@@ -658661,7 +657989,7 @@ pc3072:
 	MOVL	$-75, SI
 	JMP	pc3635
 pc3088:
-	MOVQ	·_consts+4520(SB), R13
+	MOVQ	·_consts+4504(SB), R13
 	MOVL	(R10)(R13*1), R13
 	NOP
 	TESTL	R13, R13
@@ -667312,7 +666640,7 @@ pc1875:
 	ADDQ	$320, CX
 	MOVL	CX, CX
 	MOVQ	$0, (R9)(CX*1)
-	MOVQ	·_consts+4528(SB), CX
+	MOVQ	·_consts+4512(SB), CX
 	INCQ	(R9)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	(R9)(CX*1), BX
@@ -667350,11 +666678,11 @@ pc104:
 	LEAQ	-32(R10), R11
 	MOVQ	R11, 264(SP)
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+4368(SB), R12
+	MOVQ	·_consts+4352(SB), R12
 	MOVQ	(R12)(R9*1), R12
-	MOVQ	·_consts+4376(SB), R13
+	MOVQ	·_consts+4360(SB), R13
 	MOVL	(R13)(R9*1), R13
-	MOVQ	·_consts+4384(SB), R15
+	MOVQ	·_consts+4368(SB), R15
 	MOVL	(R15)(R9*1), R15
 	LEAL	31(R11), DX
 	MOVL	DX, 92(SP)
@@ -667533,7 +666861,7 @@ pc819:
 	MOVQ	CX, AX
 	JMP	pc1857
 pc967:
-	MOVQ	·_consts+4536(SB), R13
+	MOVQ	·_consts+4520(SB), R13
 	MOVQ	(R9)(R13*1), R13
 	MOVQ	64(AX), CX
 	LEAQ	-32(CX), DI
@@ -667915,7 +667243,7 @@ pc2217:
 	MOVQ	136(SP), R9
 pc2438:
 	MOVQ	DX, 64(AX)
-	ADDQ	·_consts+4544(SB), CX
+	ADDQ	·_consts+4528(SB), CX
 	MOVQ	(CX), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -668059,7 +667387,7 @@ pc2964:
 	MOVQ	144(SP), DI
 	LEAQ	8(DI), R8
 	MOVL	R8, R8
-	MOVQ	·_consts+4528(SB), R9
+	MOVQ	·_consts+4512(SB), R9
 	DECQ	(CX)(R9*1)
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	(CX)(R9*1), R10
@@ -669769,7 +669097,7 @@ pc1396:
 	JMP	pc2001
 pc1417:
 	MOVL	R12, 92(SP)
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -670754,7 +670082,7 @@ pc1221:
 	MOVQ	240(AX), DX
 	MOVQ	120(SP), R8
 pc1343:
-	ADDQ	·_consts+4560(SB), SI
+	ADDQ	·_consts+4544(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -671451,7 +670779,7 @@ pc157:
 	MOVQ	BX, (R8)(R11*1)
 	TESTQ	R15, R15
 	JGE	pc387
-	MOVQ	·_consts+4568(SB), R11
+	MOVQ	·_consts+4552(SB), R11
 	MOVBLZX	(R11)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc387
@@ -671549,7 +670877,7 @@ pc580:
 	MOVQ	BX, (R8)(R13*1)
 	TESTQ	R15, R15
 	JGE	pc719
-	MOVQ	·_consts+4568(SB), R13
+	MOVQ	·_consts+4552(SB), R13
 	MOVBLZX	(R13)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc719
@@ -671683,7 +671011,7 @@ pc105:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc160:
-	MOVQ	·_consts+4576(SB), R8
+	MOVQ	·_consts+4560(SB), R8
 	MOVQ	(SI)(R8*1), CX
 	TESTQ	CX, CX
 	JNE	pc700
@@ -671726,7 +671054,7 @@ pc266:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc330:
-	MOVQ	·_consts+4584(SB), R9
+	MOVQ	·_consts+4568(SB), R9
 	MOVQ	·_consts+56(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	MOVQ	(SI)(R9*1), R9
@@ -671773,8 +671101,8 @@ pc385:
 	LEAQ	32(R9), R9
 	MOVL	R9, R9
 	MOVB	$0, (SI)(R9*1)
-	MOVQ	·_consts+4584(SB), R9
-	MOVQ	·_consts+4576(SB), R10
+	MOVQ	·_consts+4568(SB), R9
+	MOVQ	·_consts+4560(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	MOVQ	(SI)(R9*1), R9
 	TESTQ	BX, BX
@@ -672113,7 +671441,7 @@ pc1813:
 	JNE	pc1737
 	CMPQ	CX, R8
 	JNE	pc1919
-	MOVQ	·_consts+4576(SB), R8
+	MOVQ	·_consts+4560(SB), R8
 	MOVQ	AX, (SI)(R8*1)
 	TESTQ	BX, BX
 	JNE	pc1868
@@ -672137,7 +671465,7 @@ pc1868:
 	XORL	CX, CX
 	JMP	pc678
 pc1919:
-	MOVQ	·_consts+4592(SB), R8
+	MOVQ	·_consts+4576(SB), R8
 	MOVBLZX	(SI)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2006
@@ -672885,7 +672213,7 @@ pc2256:
 	JMP	pc2484
 pc2288:
 	MOVQ	R8, 144(SP)
-	MOVQ	·_consts+4600(SB), R12
+	MOVQ	·_consts+4584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	JCS	pc2757
@@ -672929,7 +672257,7 @@ pc2422:
 pc2446:
 	XORL	R8, R8
 pc2449:
-	MOVQ	·_consts+4600(SB), R13
+	MOVQ	·_consts+4584(SB), R13
 	MOVL	(SI)(R13*1), R13
 	NOP
 	CMPL	R13, R12
@@ -673031,7 +672359,7 @@ pc2757:
 	MOVQ	168(SP), R11
 	MOVQ	AX, BX
 pc2831:
-	MOVQ	·_consts+4600(SB), R12
+	MOVQ	·_consts+4584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	NOP
@@ -673764,7 +673092,7 @@ pc2284:
 	JMP	pc3053
 pc2428:
 	MOVQ	AX, 272(SP)
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -674451,9 +673779,9 @@ pc5143:
 	MOVQ	136(SP), CX
 	JMP	pc5352
 pc5177:
-	MOVQ	·_consts+4608(SB), DX
+	MOVQ	·_consts+4592(SB), DX
 	MOVQ	SI, (CX)(DX*1)
-	MOVQ	·_consts+4616(SB), DX
+	MOVQ	·_consts+4600(SB), DX
 	INCL	(CX)(DX*1)
 	LEAQ	-1(DI), DX
 	MOVQ	DX, 240(AX)
@@ -674465,7 +673793,7 @@ pc5177:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn3400(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+4616(SB), SI
+	MOVQ	·_consts+4600(SB), SI
 	MOVQ	240(AX), DI
 	INCL	(DX)(SI*1)
 	MOVQ	136(SP), SI
@@ -674596,7 +673924,7 @@ pc5704:
 	MOVQ	AX, BX
 	JMP	pc5844
 pc5734:
-	MOVQ	·_consts+4608(SB), BX
+	MOVQ	·_consts+4592(SB), BX
 	MOVQ	CX, (SI)(BX*1)
 pc5745:
 	MOVQ	AX, 184(SP)
@@ -675926,7 +675254,7 @@ pc658:
 	MOVQ	R10, 200(SP)
 	MOVQ	R12, 152(SP)
 	MOVQ	R13, 144(SP)
-	MOVQ	·_consts+4600(SB), R15
+	MOVQ	·_consts+4584(SB), R15
 	MOVL	(R15)(SI*1), R15
 	BTL	$0, R15
 	JCS	pc2408
@@ -676141,7 +675469,7 @@ pc1632:
 	MOVQ	(SI)(R9*1), BX
 	TESTQ	BX, BX
 	JEQ	pc1733
-	MOVQ	·_consts+4624(SB), R9
+	MOVQ	·_consts+4608(SB), R9
 	MOVQ	(SI)(R9*1), R10
 	INCQ	R10
 	MOVQ	R10, (SI)(R9*1)
@@ -676311,7 +675639,7 @@ pc2231:
 pc2255:
 	XORL	R12, R12
 pc2258:
-	MOVQ	·_consts+4600(SB), R8
+	MOVQ	·_consts+4584(SB), R8
 	MOVL	(SI)(R8*1), R8
 	NOP
 	CMPL	R8, R15
@@ -676377,7 +675705,7 @@ pc2408:
 	MOVQ	144(SP), R13
 	MOVQ	AX, BX
 pc2478:
-	MOVQ	·_consts+4600(SB), R8
+	MOVQ	·_consts+4584(SB), R8
 	MOVL	(R8)(SI*1), R8
 	BTL	$0, R8
 	NOP
@@ -681023,7 +680351,7 @@ pc1216:
 	MOVL	$2147483648, R10
 	CMPQ	AX, R10
 	JCS	pc1369
-	MOVQ	·_consts+4640(SB), R10
+	MOVQ	·_consts+4624(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc1286
@@ -688345,12 +687673,12 @@ pc2949:
 	MOVQ	AX, R8
 	MOVQ	m+0(FP), AX
 pc3026:
-	MOVQ	·_consts+4648(SB), R9
+	MOVQ	·_consts+4632(SB), R9
 	MOVL	(DX)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc3674
 pc3048:
-	MOVQ	·_consts+4648(SB), R11
+	MOVQ	·_consts+4632(SB), R11
 	MOVL	(DX)(R11*1), R11
 	CMPL	R11, R9
 	JNE	pc2949
@@ -688523,7 +687851,7 @@ pc3674:
 	MOVQ	AX, R8
 	MOVQ	m+0(FP), AX
 pc3754:
-	MOVQ	·_consts+4648(SB), R9
+	MOVQ	·_consts+4632(SB), R9
 	MOVL	(DX)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc3674
@@ -688731,7 +688059,7 @@ pc876:
 	MOVQ	R10, (R8)(R9*1)
 	MOVL	R12, R9
 	MOVQ	R11, (R8)(R9*1)
-	MOVQ	·_consts+4656(SB), R9
+	MOVQ	·_consts+4640(SB), R9
 	MOVQ	(R8)(R9*1), CX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -689319,7 +688647,7 @@ pc3327:
 	ANDL	$1, DX
 	TESTL	DX, DX
 	JEQ	pc3802
-	MOVQ	·_consts+4656(SB), DX
+	MOVQ	·_consts+4640(SB), DX
 	LEAQ	-176(R10), SI
 	MOVQ	SI, 248(SP)
 	MOVQ	64(AX), DI
@@ -689767,14 +689095,14 @@ pc288:
 pc379:
 	LEAQ	32(R9), R12
 	MOVQ	R12, 288(SP)
-	MOVQ	·_consts+4664(SB), R13
+	MOVQ	·_consts+4648(SB), R13
 	MOVQ	(DX)(R13*1), R13
-	MOVQ	·_consts+4672(SB), R15
+	MOVQ	·_consts+4656(SB), R15
 	MOVL	(DX)(R15*1), R15
 	SHRQ	$6, R10
 	SHRQ	$6, R12
 	ADDQ	R12, R10
-	MOVQ	·_consts+4680(SB), R12
+	MOVQ	·_consts+4664(SB), R12
 	MOVL	(DX)(R12*1), R12
 	MOVQ	R12, CX
 	MOVQ	R10, R12
@@ -690083,15 +689411,15 @@ pc1719:
 	MOVQ	CX, 200(SP)
 	MOVQ	(SI)(DX*1), R12
 	MOVQ	R12, 192(SP)
-	MOVQ	·_consts+4664(SB), R11
+	MOVQ	·_consts+4648(SB), R11
 	MOVQ	(DX)(R11*1), R11
-	MOVQ	·_consts+4672(SB), R9
+	MOVQ	·_consts+4656(SB), R9
 	MOVL	(DX)(R9*1), R9
 	SHRQ	$6, R12
 	SHRQ	$6, CX
 	ADDQ	CX, R12
 	MOVQ	R12, 184(SP)
-	MOVQ	·_consts+4680(SB), CX
+	MOVQ	·_consts+4664(SB), CX
 	MOVL	(DX)(CX*1), CX
 	SHRQ	CX, R12
 	MOVQ	SI, CX
@@ -690324,14 +689652,14 @@ pc2719:
 	MOVQ	R10, 120(SP)
 	MOVQ	(SI)(DX*1), R12
 	MOVQ	R12, 112(SP)
-	MOVQ	·_consts+4664(SB), R15
+	MOVQ	·_consts+4648(SB), R15
 	MOVQ	(DX)(R15*1), R15
-	MOVQ	·_consts+4672(SB), SI
+	MOVQ	·_consts+4656(SB), SI
 	MOVL	(DX)(SI*1), SI
 	SHRQ	$6, R12
 	SHRQ	$6, R10
 	ADDQ	R12, R10
-	MOVQ	·_consts+4680(SB), R12
+	MOVQ	·_consts+4664(SB), R12
 	MOVL	(DX)(R12*1), R12
 	MOVQ	R12, CX
 	MOVQ	R10, R12
@@ -690858,7 +690186,7 @@ pc569:
 	MOVL	$1051840, R9
 	JMP	pc1419
 pc597:
-	MOVQ	·_consts+4688(SB), R8
+	MOVQ	·_consts+4672(SB), R8
 	MOVL	(R8)(R10*1), R8
 	MOVQ	72(DX), R9
 	ADDQ	$44, R9
@@ -690887,7 +690215,7 @@ pc704:
 	MOVL	R8, 112(SP)
 	MOVL	R8, R9
 	ANDL	$15, R8
-	MOVQ	·_consts+4696(SB), R15
+	MOVQ	·_consts+4680(SB), R15
 	MOVL	(R15)(R10*1), R15
 	CMPL	R8, $10
 	SETEQ	R8B
@@ -691720,8 +691048,8 @@ pc280:
 	MOVQ	32(AX), R10
 	MOVQ	240(AX), R9
 pc320:
-	MOVQ	·_consts+4488(SB), DX
-	MOVQ	·_consts+4136(SB), SI
+	MOVQ	·_consts+4472(SB), DX
+	MOVQ	·_consts+4120(SB), SI
 	MOVQ	(SI)(R10*1), BX
 	LEAQ	-1(R9), SI
 	MOVL	(DX)(R10*1), DX
@@ -691780,7 +691108,7 @@ pc515:
 	MOVQ	(DI)(R10*1), R11
 	ADDQ	R8, R11
 	MOVQ	R11, (DI)(R10*1)
-	MOVQ	·_consts+4496(SB), R12
+	MOVQ	·_consts+4480(SB), R12
 	MOVQ	(DI)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc817
@@ -691848,7 +691176,7 @@ pc759:
 	MOVQ	CX, DX
 pc817:
 	MOVQ	R8, 256(SP)
-	ADDQ	·_consts+4504(SB), DI
+	ADDQ	·_consts+4488(SB), DI
 	MOVQ	(DI), DI
 	TESTQ	DI, DI
 	JEQ	pc989
@@ -692029,7 +691357,7 @@ pc1454:
 	MOVQ	(R10)(DX*1), DX
 	CMPL	AX, R15
 	JEQ	pc1719
-	MOVQ	·_consts+4704(SB), R15
+	MOVQ	·_consts+4688(SB), R15
 	MOVBLZX	(R10)(R15*1), AX
 	TESTL	AX, AX
 	JNE	pc1719
@@ -693094,7 +692422,7 @@ TEXT ·Fn3668(SB), $736-36
 	MOVQ	DI, l2+24(FP)
 	MOVQ	32(AX), DX
 	MOVQ	DX, 720(SP)
-	MOVQ	·_consts+4616(SB), SI
+	MOVQ	·_consts+4600(SB), SI
 	MOVL	(SI)(DX*1), SI
 	MOVQ	240(AX), R8
 	BTL	$0, SI
@@ -693162,7 +692490,7 @@ pc284:
 	MOVQ	(R12)(DX*1), R13
 	BTL	$0, R9
 	JCC	pc389
-	MOVQ	·_consts+4600(SB), R9
+	MOVQ	·_consts+4584(SB), R9
 	MOVL	(R9)(DX*1), R9
 	BTL	$0, R9
 	JCC	pc395
@@ -693870,7 +693198,7 @@ pc3260:
 pc3265:
 	BTL	$0, R9
 	JCS	pc3291
-	MOVQ	·_consts+4600(SB), SI
+	MOVQ	·_consts+4584(SB), SI
 	MOVL	(SI)(DX*1), SI
 	CMPL	SI, R9
 	JNE	pc196
@@ -693878,7 +693206,7 @@ pc3291:
 	MOVL	48(SP), SI
 	BTL	$0, SI
 	JCS	pc3321
-	MOVQ	·_consts+4616(SB), R9
+	MOVQ	·_consts+4600(SB), R9
 	MOVL	(R9)(DX*1), R9
 	CMPL	R9, SI
 	JNE	pc104
@@ -694702,7 +694030,7 @@ pc6844:
 	MOVQ	AX, R8
 	MOVQ	m+0(FP), AX
 pc6945:
-	MOVQ	·_consts+4600(SB), R9
+	MOVQ	·_consts+4584(SB), R9
 	MOVL	(R9)(DX*1), R9
 	BTL	$0, R9
 	JCS	pc6844
@@ -694726,7 +694054,7 @@ pc6971:
 	MOVQ	AX, SI
 	MOVQ	m+0(FP), AX
 pc7032:
-	MOVQ	·_consts+4616(SB), R8
+	MOVQ	·_consts+4600(SB), R8
 	MOVL	(R8)(DX*1), R8
 	BTL	$0, R8
 	JCS	pc6968
@@ -695337,7 +694665,7 @@ pc2164:
 	XORL	AX, AX
 	JMP	pc2290
 pc2227:
-	MOVQ	·_consts+4720(SB), DI
+	MOVQ	·_consts+4704(SB), DI
 	MOVQ	(DI)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -695363,7 +694691,7 @@ pc2290:
 	MOVQ	DX, R8
 	MOVQ	136(SP), DX
 pc2317:
-	ADDQ	·_consts+4712(SB), R8
+	ADDQ	·_consts+4696(SB), R8
 	MOVQ	(R8), CX
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(AX)
@@ -696820,7 +696148,7 @@ pc390:
 	CMPL	R11, $1
 	JNE	pc487
 	MOVQ	R8, 128(SP)
-	MOVQ	·_consts+4728(SB), R9
+	MOVQ	·_consts+4712(SB), R9
 	ADDQ	$64, DX
 	MOVQ	DX, 88(SP)
 	MOVQ	(R8)(R9*1), R9
@@ -697681,7 +697009,7 @@ pc3580:
 pc3630:
 	MOVL	DX, R10
 	MOVQ	R9, (R8)(R10*1)
-	MOVQ	·_consts+4728(SB), R10
+	MOVQ	·_consts+4712(SB), R10
 	MOVQ	(R8)(R10*1), R11
 	CMPQ	R9, R11
 	MOVQ	R11, R12
@@ -697690,7 +697018,7 @@ pc3630:
 	JNE	pc3577
 	TESTQ	R9, R9
 	JNE	pc538
-	MOVQ	·_consts+4736(SB), DX
+	MOVQ	·_consts+4720(SB), DX
 	MOVQ	(R8)(DX*1), CX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -698234,7 +697562,7 @@ pc161:
 	MOVQ	32(AX), R11
 	BTL	$0, R9
 	JCC	pc296
-	MOVQ	·_consts+4744(SB), R12
+	MOVQ	·_consts+4728(SB), R12
 	MOVBLZX	(R12)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc296
@@ -699367,7 +698695,7 @@ pc1422:
 	MOVQ	64(SI), BX
 	LEAQ	-16(BX), R10
 	MOVQ	R10, 64(SI)
-	MOVQ	·_consts+4752(SB), R12
+	MOVQ	·_consts+4736(SB), R12
 	MOVL	(DI)(R12*1), R12
 	CMPL	R12, $5
 	JHI	pc1839
@@ -699376,11 +698704,11 @@ pc1422:
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1480:
-	MOVQ	·_consts+4760(SB), R10
+	MOVQ	·_consts+4744(SB), R10
 	MOVL	(DI)(R10*1), R10
 	CMPL	R10, R11
 	JHI	pc1525
-	MOVQ	·_consts+4768(SB), R13
+	MOVQ	·_consts+4752(SB), R13
 	MOVL	(DI)(R13*1), R13
 	LEAL	(R13)(R10*1), R10
 	LEAL	-1(R10), R10
@@ -699392,11 +698720,11 @@ pc1525:
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1542:
-	MOVQ	·_consts+4776(SB), R10
+	MOVQ	·_consts+4760(SB), R10
 	MOVL	(DI)(R10*1), R10
 	CMPL	R10, R11
 	JHI	pc1593
-	MOVQ	·_consts+4784(SB), R13
+	MOVQ	·_consts+4768(SB), R13
 	MOVL	(DI)(R13*1), R13
 	LEAL	(R13)(R10*1), R10
 	LEAL	-1(R10), R10
@@ -699410,11 +698738,11 @@ pc1593:
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1610:
-	MOVQ	·_consts+4792(SB), R10
+	MOVQ	·_consts+4776(SB), R10
 	MOVL	(DI)(R10*1), R10
 	CMPL	R10, R11
 	JHI	pc1664
-	MOVQ	·_consts+4800(SB), R13
+	MOVQ	·_consts+4784(SB), R13
 	MOVL	(DI)(R13*1), R13
 	LEAL	(R13)(R10*1), R10
 	LEAL	-1(R10), R10
@@ -699429,12 +698757,12 @@ pc1664:
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1681:
-	MOVQ	·_consts+4808(SB), R10
+	MOVQ	·_consts+4792(SB), R10
 	MOVL	(DI)(R10*1), R10
 	NOP
 	CMPL	R10, R11
 	JHI	pc1736
-	MOVQ	·_consts+4816(SB), R13
+	MOVQ	·_consts+4800(SB), R13
 	MOVL	(DI)(R13*1), R13
 	LEAL	(R13)(R10*1), R10
 	LEAL	-1(R10), R10
@@ -699448,14 +698776,14 @@ pc1736:
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1753:
-	MOVQ	·_consts+4824(SB), R10
+	MOVQ	·_consts+4808(SB), R10
 	MOVL	(DI)(R10*1), R10
 	CMPL	R10, R11
 	JLS	pc1780
 	MOVL	$-1, R11
 	JMP	pc2001
 pc1780:
-	MOVQ	·_consts+4832(SB), R12
+	MOVQ	·_consts+4816(SB), R12
 	MOVL	(DI)(R12*1), R12
 	LEAL	(R12)(R10*1), R10
 	LEAL	-1(R10), R10
@@ -699479,7 +698807,7 @@ pc1839:
 	MOVL	$0, (DI)(DX*1)
 	LEAL	8(R10), DX
 	MOVL	R11, (DI)(DX*1)
-	MOVQ	·_consts+4760(SB), DX
+	MOVQ	·_consts+4744(SB), DX
 	MOVQ	(DI)(DX*1), CX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(SI)
@@ -699874,17 +699202,17 @@ pc88:
 	MOVQ	$0, (R9)(DI*1)
 	MOVQ	$0, (R9)(CX*1)
 	MOVQ	$0, (R9)(AX*1)
-	MOVQ	·_consts+4840(SB), R12
+	MOVQ	·_consts+4824(SB), R12
 	MOVL	(R12)(R9*1), R12
 	MOVL	R12, (R9)(R8*1)
-	MOVQ	·_consts+4848(SB), R8
+	MOVQ	·_consts+4832(SB), R8
 	MOVQ	(R8)(R9*1), R8
 	MOVL	132(SP), R12
 	MOVQ	R8, (R9)(R12*1)
-	MOVQ	·_consts+4856(SB), R8
+	MOVQ	·_consts+4840(SB), R8
 	MOVQ	(R8)(R9*1), R8
 	MOVQ	R8, (R9)(DX*1)
-	MOVQ	·_consts+4864(SB), R8
+	MOVQ	·_consts+4848(SB), R8
 	MOVQ	(R8)(R9*1), R8
 	MOVQ	R8, (R9)(R10*1)
 	MOVL	92(SP), R8
@@ -702947,7 +702275,7 @@ pc175:
 	MOVQ	(R13)(R15*1), R15
 	CMPQ	R15, BX
 	JEQ	pc390
-	MOVQ	·_consts+4872(SB), R15
+	MOVQ	·_consts+4856(SB), R15
 	MOVBLZX	(R15)(R13*1), R12
 	TESTL	R12, R12
 	JEQ	pc264
@@ -702982,7 +702310,7 @@ pc264:
 pc390:
 	TESTL	R9, R9
 	JLT	pc557
-	MOVQ	·_consts+4880(SB), R15
+	MOVQ	·_consts+4864(SB), R15
 	MOVBLZX	(R13)(R15*1), R12
 	NOP
 	TESTL	R12, R12
@@ -704181,7 +703509,7 @@ pc1477:
 	NOP
 	CMPQ	R9, BX
 	JEQ	pc1641
-	MOVQ	·_consts+4888(SB), R9
+	MOVQ	·_consts+4872(SB), R9
 	MOVBLZX	(R8)(R9*1), R13
 	TESTL	R13, R13
 	JNE	pc1636
@@ -704664,7 +703992,7 @@ pc512:
 	MOVQ	$4294967296, R8
 	CMPQ	R12, R8
 	JCS	pc709
-	MOVQ	·_consts+4896(SB), R8
+	MOVQ	·_consts+4880(SB), R8
 	MOVBLZX	(R8)(R9*1), CX
 	TESTL	CX, CX
 	JNE	pc709
@@ -704698,7 +704026,7 @@ pc709:
 	MOVBLZX	(R9)(R8*1), R8
 	BTL	$1, R8
 	JCC	pc855
-	MOVQ	·_consts+4904(SB), R8
+	MOVQ	·_consts+4888(SB), R8
 	MOVBLZX	(R9)(R8*1), CX
 	TESTL	CX, CX
 	JNE	pc855
@@ -704743,7 +704071,7 @@ pc855:
 	NOTL	R12
 	CMPL	SI, R12
 	JLS	pc1217
-	MOVQ	·_consts+4912(SB), R12
+	MOVQ	·_consts+4896(SB), R12
 	MOVBLZX	(R9)(R12*1), SI
 	TESTL	SI, SI
 	JNE	pc1217
@@ -704776,7 +704104,7 @@ pc855:
 	MOVQ	240(SP), DX
 	JMP	pc1217
 pc1071:
-	MOVQ	·_consts+4912(SB), SI
+	MOVQ	·_consts+4896(SB), SI
 	MOVBLZX	(R9)(SI*1), DI
 	TESTL	DI, DI
 	JNE	pc1214
@@ -705080,7 +704408,7 @@ pc2184:
 	MOVL	(R9)(R15*1), SI
 	ADDQ	SI, (R9)(DX*1)
 	MOVL	(R9)(R15*1), DX
-	MOVQ	·_consts+4920(SB), SI
+	MOVQ	·_consts+4904(SB), SI
 	SHRL	$9, DX
 	ADDQ	DX, (R9)(SI*1)
 	MOVQ	·_consts+368(SB), DX
@@ -705088,7 +704416,7 @@ pc2184:
 	MOVQ	$0, (R9)(DX*1)
 	JMP	pc2336
 pc2291:
-	MOVQ	·_consts+4928(SB), CX
+	MOVQ	·_consts+4912(SB), CX
 	MOVL	(R9)(R15*1), DX
 	SHRL	$9, DX
 	ADDQ	DX, (R9)(CX*1)
@@ -705477,7 +704805,7 @@ pc295:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc396:
-	MOVQ	·_consts+4936(SB), R12
+	MOVQ	·_consts+4920(SB), R12
 	MOVQ	(R8)(R12*1), R12
 	MOVQ	64(AX), R15
 	LEAQ	-32(R15), R10
@@ -705733,20 +705061,20 @@ pc1324:
 	LEAQ	72(R9), R12
 	MOVL	R12, R12
 	MOVQ	R10, (R8)(R12*1)
-	MOVQ	·_consts+4944(SB), R10
+	MOVQ	·_consts+4928(SB), R10
 	MOVL	(R8)(R10*1), R12
 	INCL	R12
 	MOVL	R12, (R8)(R10*1)
-	MOVQ	·_consts+4952(SB), R10
+	MOVQ	·_consts+4936(SB), R10
 	MOVL	(R8)(R10*1), R13
 	LEAL	1(R13), R15
 	MOVL	R15, (R8)(R10*1)
 	CMPL	R13, $4096
 	JLT	pc1456
-	MOVQ	·_consts+4952(SB), R10
+	MOVQ	·_consts+4936(SB), R10
 	MOVL	$0, (R8)(R10*1)
-	MOVQ	·_consts+4960(SB), R10
-	MOVQ	·_consts+4968(SB), R13
+	MOVQ	·_consts+4944(SB), R10
+	MOVQ	·_consts+4952(SB), R13
 	MOVQ	(R8)(R10*1), R10
 	MOVLQSX	R12, R12
 	NOP
@@ -705884,7 +705212,7 @@ pc1924:
 	JNE	pc2136
 	LEAQ	8(CX), DX
 	MOVL	DX, DX
-	MOVQ	·_consts+4936(SB), SI
+	MOVQ	·_consts+4920(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	-1(BX), DI
 	MOVQ	(R8)(DX*1), DX
@@ -705898,22 +705226,22 @@ pc1924:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+4944(SB), SI
+	MOVQ	·_consts+4928(SB), SI
 	MOVL	(DX)(SI*1), DI
 	DECL	DI
 	MOVQ	240(AX), R8
 	MOVL	DI, (DX)(SI*1)
-	MOVQ	·_consts+4952(SB), SI
+	MOVQ	·_consts+4936(SB), SI
 	MOVL	(DX)(SI*1), R9
 	LEAL	1(R9), R10
 	MOVL	R10, (DX)(SI*1)
 	NOP
 	CMPL	R9, $4096
 	JLT	pc2107
-	MOVQ	·_consts+4952(SB), SI
+	MOVQ	·_consts+4936(SB), SI
 	MOVL	$0, (DX)(SI*1)
-	MOVQ	·_consts+4960(SB), SI
-	MOVQ	·_consts+4968(SB), R9
+	MOVQ	·_consts+4944(SB), SI
+	MOVQ	·_consts+4952(SB), R9
 	MOVQ	(DX)(SI*1), SI
 	MOVLQSX	DI, DI
 	NOP
@@ -709035,7 +708363,7 @@ pc371:
 	MOVQ	200(SP), AX
 	JMP	pc629
 pc502:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JEQ	pc529
@@ -709086,7 +708414,7 @@ pc662:
 	MOVQ	200(SP), DX
 	JMP	pc818
 pc710:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc748
@@ -709214,7 +708542,7 @@ pc928:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc1411
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc1411
@@ -709411,10 +708739,10 @@ pc1997:
 	MOVQ	344(SP), SI
 	JMP	pc2237
 pc2076:
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	344(SP), SI
 	INCQ	(SI)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	INCQ	(SI)(DX*1)
 	MOVQ	112(SP), BX
 	MOVL	BX, DX
@@ -709508,7 +708836,7 @@ pc2352:
 	NOP
 	JMP	pc2622
 pc2498:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc2525
@@ -709557,7 +708885,7 @@ pc2652:
 	MOVQ	256(SP), R10
 	JMP	pc2808
 pc2700:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc2738
@@ -709688,7 +709016,7 @@ pc2876:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc3424
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc3424
@@ -709896,7 +709224,7 @@ pc3997:
 	MOVQ	200(SP), AX
 	JMP	pc4263
 pc4136:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	TESTL	R11, R11
 	JEQ	pc4163
@@ -709948,7 +709276,7 @@ pc4296:
 	MOVQ	200(SP), DX
 	JMP	pc4458
 pc4350:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc4388
@@ -710074,7 +709402,7 @@ pc4560:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc5056
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc5056
@@ -710270,10 +709598,10 @@ pc5643:
 	MOVQ	344(SP), SI
 	JMP	pc5883
 pc5722:
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	344(SP), SI
 	INCQ	(SI)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	INCQ	(SI)(DX*1)
 	MOVQ	112(SP), BX
 	MOVL	BX, DX
@@ -710365,7 +709693,7 @@ pc5988:
 	MOVQ	256(SP), R10
 	JMP	pc6256
 pc6130:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -710415,7 +709743,7 @@ pc6286:
 	MOVQ	256(SP), R10
 	JMP	pc6442
 pc6334:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc6372
@@ -710541,7 +709869,7 @@ pc6510:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc7042
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc7042
@@ -710753,7 +710081,7 @@ pc7625:
 	MOVQ	200(SP), AX
 	JMP	pc7891
 pc7762:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R10)(R9*1), R11
 	NOP
 	TESTL	R11, R11
@@ -710805,7 +710133,7 @@ pc7924:
 	MOVQ	200(SP), DX
 	JMP	pc8080
 pc7972:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc8010
@@ -710926,7 +710254,7 @@ pc8175:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc8674
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc8674
@@ -711126,10 +710454,10 @@ pc9276:
 	MOVQ	344(SP), SI
 	JMP	pc9517
 pc9356:
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	344(SP), SI
 	INCQ	(SI)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	INCQ	(SI)(DX*1)
 	MOVQ	112(SP), BX
 	MOVL	BX, DX
@@ -711221,7 +710549,7 @@ pc9629:
 	MOVQ	256(SP), R10
 	JMP	pc9892
 pc9768:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc9795
@@ -711272,7 +710600,7 @@ pc9925:
 	MOVQ	256(SP), R10
 	JMP	pc10090
 pc9982:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc10020
@@ -711396,7 +710724,7 @@ pc10158:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc10692
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc10692
@@ -711610,7 +710938,7 @@ pc11156:
 	MOVBLZX	(R13)(SI*1), R13
 	BTL	$1, R13
 	JCC	pc11584
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc11584
@@ -711794,10 +711122,10 @@ pc12114:
 	NOP
 	JMP	pc12356
 pc12197:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	336(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -711870,7 +711198,7 @@ pc12395:
 	MOVL	DI, DI
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -711881,7 +711209,7 @@ pc12520:
 	LEAQ	48(BX), DI
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), DI
-	MOVQ	·_consts+4928(SB), R11
+	MOVQ	·_consts+4912(SB), R11
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R11*1)
 	MOVQ	·_consts+368(SB), DI
@@ -712155,10 +711483,10 @@ pc13625:
 	MOVQ	320(SP), SI
 	JMP	pc13867
 pc13708:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	320(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -712231,7 +711559,7 @@ pc13906:
 	MOVL	(SI)(R9*1), R11
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -712239,7 +711567,7 @@ pc13906:
 	MOVQ	$0, (SI)(DI*1)
 	JMP	pc14079
 pc14034:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R11
 	MOVL	R11, R11
 	MOVL	(SI)(R11*1), R11
@@ -712515,10 +711843,10 @@ pc15146:
 	MOVQ	336(SP), SI
 	JMP	pc15384
 pc15225:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	336(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -712590,7 +711918,7 @@ pc15423:
 	MOVL	DI, DI
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -712598,7 +711926,7 @@ pc15423:
 	MOVQ	$0, (SI)(DI*1)
 	JMP	pc15592
 pc15547:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R11
 	MOVL	R11, R11
 	MOVL	(SI)(R11*1), R11
@@ -712874,10 +712202,10 @@ pc16650:
 	MOVQ	320(SP), SI
 	JMP	pc16888
 pc16729:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	320(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -712949,7 +712277,7 @@ pc16927:
 	MOVL	(SI)(R9*1), R11
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -712960,7 +712288,7 @@ pc17047:
 	LEAQ	48(BX), DI
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), DI
-	MOVQ	·_consts+4928(SB), R11
+	MOVQ	·_consts+4912(SB), R11
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R11*1)
 	MOVQ	·_consts+368(SB), DI
@@ -713233,10 +712561,10 @@ pc18154:
 	MOVQ	336(SP), SI
 	JMP	pc18392
 pc18233:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	336(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -713308,7 +712636,7 @@ pc18431:
 	MOVL	DI, DI
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -713316,7 +712644,7 @@ pc18431:
 	MOVQ	$0, (SI)(DI*1)
 	JMP	pc18600
 pc18555:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R11
 	MOVL	R11, R11
 	MOVL	(SI)(R11*1), R11
@@ -713592,10 +712920,10 @@ pc19658:
 	MOVQ	320(SP), SI
 	JMP	pc19896
 pc19737:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	320(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -713667,7 +712995,7 @@ pc19935:
 	MOVL	(SI)(R9*1), R11
 	ADDQ	R11, (SI)(DI*1)
 	MOVL	(SI)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -713678,7 +713006,7 @@ pc20055:
 	LEAQ	48(BX), DI
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), DI
-	MOVQ	·_consts+4928(SB), R11
+	MOVQ	·_consts+4912(SB), R11
 	SHRL	$9, DI
 	ADDQ	DI, (SI)(R11*1)
 	MOVQ	·_consts+368(SB), DI
@@ -713951,10 +713279,10 @@ pc21162:
 	MOVQ	336(SP), SI
 	JMP	pc21400
 pc21241:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	336(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	128(SP), BX
 	MOVL	BX, CX
@@ -714025,7 +713353,7 @@ pc21439:
 	MOVL	R9, R9
 	MOVL	(SI)(R9*1), R11
 	ADDQ	R11, (SI)(DI*1)
-	MOVQ	·_consts+4920(SB), DI
+	MOVQ	·_consts+4904(SB), DI
 	MOVL	(SI)(R9*1), R9
 	SHRL	$9, R9
 	ADDQ	R9, (SI)(DI*1)
@@ -714034,7 +713362,7 @@ pc21439:
 	MOVQ	$0, (SI)(DI*1)
 	JMP	pc21609
 pc21564:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R11
 	MOVL	R11, R11
 	MOVL	(SI)(R11*1), R11
@@ -714350,7 +713678,7 @@ pc116:
 	MOVL	(R8)(R15*1), CX
 	BTL	$1, R13
 	JCC	pc469
-	MOVQ	·_consts+5016(SB), R9
+	MOVQ	·_consts+5000(SB), R9
 	MOVBLZX	(R9)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc461
@@ -714380,7 +713708,7 @@ pc461:
 pc469:
 	TESTL	R9, R9
 	JNE	pc585
-	MOVQ	·_consts+5024(SB), R9
+	MOVQ	·_consts+5008(SB), R9
 	MOVBLZX	(R9)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc577
@@ -714675,7 +714003,7 @@ pc1569:
 	MOVBLZX	(R8)(CX*1), CX
 	BTL	$1, CX
 	JCC	pc1880
-	MOVQ	·_consts+5008(SB), CX
+	MOVQ	·_consts+4992(SB), CX
 	MOVBLZX	(R8)(CX*1), SI
 	TESTL	SI, SI
 	JNE	pc1880
@@ -714874,7 +714202,7 @@ pc2432:
 	MOVQ	496(SP), AX
 	JMP	pc2707
 pc2578:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -714926,7 +714254,7 @@ pc2740:
 	MOVQ	496(SP), R9
 	JMP	pc2904
 pc2788:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc2831
@@ -715025,7 +714353,7 @@ pc3038:
 	MOVBLZX	(R8)(R11*1), R11
 	BTL	$1, R11
 	JCC	pc3360
-	MOVQ	·_consts+5008(SB), R11
+	MOVQ	·_consts+4992(SB), R11
 	MOVBLZX	(R11)(R8*1), SI
 	TESTL	SI, SI
 	JNE	pc3352
@@ -715207,7 +714535,7 @@ pc3807:
 	MOVBLZX	(R8)(DI*1), DI
 	BTL	$1, DI
 	JCC	pc4128
-	MOVQ	·_consts+5008(SB), DI
+	MOVQ	·_consts+4992(SB), DI
 	MOVBLZX	(DI)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc4120
@@ -715390,7 +714718,7 @@ pc4575:
 	MOVL	(DX)(R13*1), DI
 	BTL	$1, R15
 	JCC	pc4857
-	MOVQ	·_consts+5016(SB), R9
+	MOVQ	·_consts+5000(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc4850
@@ -715421,7 +714749,7 @@ pc4850:
 pc4857:
 	TESTL	SI, SI
 	JNE	pc4980
-	MOVQ	·_consts+5024(SB), R9
+	MOVQ	·_consts+5008(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc4973
@@ -715727,7 +715055,7 @@ pc5987:
 	MOVBLZX	(DX)(R15*1), R15
 	BTL	$1, R15
 	JCC	pc6308
-	MOVQ	·_consts+5008(SB), R15
+	MOVQ	·_consts+4992(SB), R15
 	MOVBLZX	(DX)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc6308
@@ -715922,7 +715250,7 @@ pc6833:
 	MOVQ	496(SP), CX
 	JMP	pc7107
 pc6981:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc7010
@@ -715974,7 +715302,7 @@ pc7141:
 	MOVQ	496(SP), CX
 	JMP	pc7306
 pc7198:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc7236
@@ -716066,7 +715394,7 @@ pc7469:
 	MOVL	(DX)(DI*1), R12
 	ADDQ	R12, (DX)(SI*1)
 	MOVL	(DX)(DI*1), SI
-	MOVQ	·_consts+4920(SB), DI
+	MOVQ	·_consts+4904(SB), DI
 	SHRL	$9, SI
 	ADDQ	SI, (DX)(DI*1)
 	MOVQ	·_consts+368(SB), SI
@@ -716077,7 +715405,7 @@ pc7590:
 	LEAQ	48(BX), SI
 	MOVL	SI, SI
 	MOVL	(DX)(SI*1), SI
-	MOVQ	·_consts+4928(SB), R12
+	MOVQ	·_consts+4912(SB), R12
 	SHRL	$9, SI
 	ADDQ	SI, (DX)(R12*1)
 	MOVQ	·_consts+368(SB), SI
@@ -716246,7 +715574,7 @@ pc8120:
 	BTL	$1, R9
 	NOP
 	JCC	pc8457
-	MOVQ	·_consts+5016(SB), R8
+	MOVQ	·_consts+5000(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc8450
@@ -716275,7 +715603,7 @@ pc8450:
 pc8457:
 	TESTL	R15, R15
 	JNE	pc8567
-	MOVQ	·_consts+5024(SB), R8
+	MOVQ	·_consts+5008(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc8560
@@ -716634,7 +715962,7 @@ pc9838:
 	MOVQ	472(SP), R10
 	JMP	pc10101
 pc9977:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc10004
@@ -716683,7 +716011,7 @@ pc10131:
 	MOVQ	472(SP), R10
 	JMP	pc10287
 pc10179:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc10217
@@ -716877,7 +716205,7 @@ pc10872:
 	MOVL	(R8)(R15*1), R10
 	MOVL	DI, DI
 	ADDQ	R10, (R8)(DI*1)
-	MOVQ	·_consts+4920(SB), DI
+	MOVQ	·_consts+4904(SB), DI
 	MOVL	(R8)(R15*1), R10
 	SHRL	$9, R10
 	ADDQ	R10, (R8)(DI*1)
@@ -716891,7 +716219,7 @@ pc11019:
 	LEAQ	48(R12), DI
 	MOVL	DI, DI
 	MOVL	(R8)(DI*1), DI
-	MOVQ	·_consts+4928(SB), R15
+	MOVQ	·_consts+4912(SB), R15
 	SHRL	$9, DI
 	ADDQ	DI, (R8)(R15*1)
 	MOVQ	·_consts+368(SB), DI
@@ -717073,7 +716401,7 @@ pc11587:
 	MOVL	(DX)(R13*1), DI
 	BTL	$1, R15
 	JCC	pc11986
-	MOVQ	·_consts+5016(SB), R9
+	MOVQ	·_consts+5000(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc11979
@@ -717104,7 +716432,7 @@ pc11979:
 pc11986:
 	TESTL	SI, SI
 	JNE	pc12109
-	MOVQ	·_consts+5024(SB), R9
+	MOVQ	·_consts+5008(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc12102
@@ -717405,7 +716733,7 @@ pc13105:
 	MOVBLZX	(DX)(DI*1), DI
 	BTL	$1, DI
 	JCC	pc13448
-	MOVQ	·_consts+5008(SB), DI
+	MOVQ	·_consts+4992(SB), DI
 	MOVBLZX	(DX)(DI*1), SI
 	TESTL	SI, SI
 	JNE	pc13440
@@ -717602,7 +716930,7 @@ pc13969:
 	MOVQ	480(SP), CX
 	JMP	pc14243
 pc14117:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc14146
@@ -717654,7 +716982,7 @@ pc14277:
 	MOVQ	480(SP), CX
 	JMP	pc14442
 pc14334:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc14372
@@ -717744,7 +717072,7 @@ pc14607:
 	MOVL	(DX)(R9*1), R15
 	ADDQ	R15, (DX)(DI*1)
 	MOVL	(DX)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (DX)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -717752,7 +717080,7 @@ pc14607:
 	MOVQ	$0, (DX)(DI*1)
 	JMP	pc14783
 pc14738:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R15
 	MOVL	R15, R15
 	MOVL	(DX)(R15*1), R15
@@ -717928,7 +717256,7 @@ pc15323:
 	MOVL	(DX)(R11*1), BX
 	BTL	$1, R9
 	JCC	pc15661
-	MOVQ	·_consts+5016(SB), R8
+	MOVQ	·_consts+5000(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc15654
@@ -717957,7 +717285,7 @@ pc15654:
 pc15661:
 	TESTL	R15, R15
 	JNE	pc15771
-	MOVQ	·_consts+5024(SB), R8
+	MOVQ	·_consts+5008(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -718316,7 +717644,7 @@ pc17038:
 	MOVQ	424(SP), R10
 	JMP	pc17301
 pc17177:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc17204
@@ -718365,7 +717693,7 @@ pc17331:
 	MOVQ	424(SP), R10
 	JMP	pc17487
 pc17379:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc17417
@@ -718660,7 +717988,7 @@ pc18533:
 	MOVL	R9, R9
 	MOVL	(R8)(DI*1), R11
 	ADDQ	R11, (R8)(R9*1)
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	MOVL	(R8)(DI*1), DI
 	SHRL	$9, DI
 	ADDQ	DI, (R8)(R9*1)
@@ -718669,7 +717997,7 @@ pc18533:
 	MOVQ	$0, (R8)(DI*1)
 	JMP	pc18696
 pc18659:
-	MOVQ	·_consts+4928(SB), R11
+	MOVQ	·_consts+4912(SB), R11
 	MOVL	(R8)(DI*1), DI
 	SHRL	$9, DI
 	ADDQ	DI, (R8)(R11*1)
@@ -718852,7 +718180,7 @@ pc19229:
 	MOVL	(DX)(R13*1), DI
 	BTL	$1, R15
 	JCC	pc19621
-	MOVQ	·_consts+5016(SB), R9
+	MOVQ	·_consts+5000(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc19610
@@ -718884,7 +718212,7 @@ pc19610:
 pc19621:
 	TESTL	SI, SI
 	JNE	pc19749
-	MOVQ	·_consts+5024(SB), R9
+	MOVQ	·_consts+5008(SB), R9
 	MOVBLZX	(R9)(DX*1), R15
 	TESTL	R15, R15
 	JNE	pc19737
@@ -719187,7 +718515,7 @@ pc20748:
 	MOVBLZX	(DX)(DI*1), DI
 	BTL	$1, DI
 	JCC	pc21095
-	MOVQ	·_consts+5008(SB), DI
+	MOVQ	·_consts+4992(SB), DI
 	MOVBLZX	(DX)(DI*1), SI
 	TESTL	SI, SI
 	JNE	pc21087
@@ -719384,7 +718712,7 @@ pc21617:
 	MOVQ	480(SP), CX
 	JMP	pc21891
 pc21765:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc21794
@@ -719436,7 +718764,7 @@ pc21925:
 	MOVQ	480(SP), CX
 	JMP	pc22090
 pc21982:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc22020
@@ -719526,7 +718854,7 @@ pc22255:
 	MOVL	(DX)(R9*1), R15
 	ADDQ	R15, (DX)(DI*1)
 	MOVL	(DX)(R9*1), DI
-	MOVQ	·_consts+4920(SB), R9
+	MOVQ	·_consts+4904(SB), R9
 	SHRL	$9, DI
 	ADDQ	DI, (DX)(R9*1)
 	MOVQ	·_consts+368(SB), DI
@@ -719534,7 +718862,7 @@ pc22255:
 	MOVQ	$0, (DX)(DI*1)
 	JMP	pc22431
 pc22386:
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	LEAQ	48(BX), R15
 	MOVL	R15, R15
 	MOVL	(DX)(R15*1), R15
@@ -719710,7 +719038,7 @@ pc22971:
 	MOVL	(DX)(R11*1), BX
 	BTL	$1, R9
 	JCC	pc23309
-	MOVQ	·_consts+5016(SB), R8
+	MOVQ	·_consts+5000(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc23302
@@ -719739,7 +719067,7 @@ pc23302:
 pc23309:
 	TESTL	R15, R15
 	JNE	pc23419
-	MOVQ	·_consts+5024(SB), R8
+	MOVQ	·_consts+5008(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -720098,7 +719426,7 @@ pc24686:
 	MOVQ	424(SP), R10
 	JMP	pc24949
 pc24825:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc24852
@@ -720147,7 +719475,7 @@ pc24979:
 	MOVQ	424(SP), R10
 	JMP	pc25135
 pc25027:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc25065
@@ -720444,7 +719772,7 @@ pc26181:
 	MOVL	(R8)(SI*1), DI
 	ADDQ	DI, (R8)(CX*1)
 	MOVL	(R8)(SI*1), CX
-	MOVQ	·_consts+4920(SB), SI
+	MOVQ	·_consts+4904(SB), SI
 	SHRL	$9, CX
 	ADDQ	CX, (R8)(SI*1)
 	MOVQ	·_consts+368(SB), CX
@@ -720452,7 +719780,7 @@ pc26181:
 	MOVQ	$0, (R8)(CX*1)
 	JMP	pc26346
 pc26302:
-	MOVQ	·_consts+4928(SB), CX
+	MOVQ	·_consts+4912(SB), CX
 	LEAQ	48(R12), DI
 	MOVL	DI, DI
 	MOVL	(R8)(DI*1), DI
@@ -720622,7 +719950,7 @@ pc26819:
 	MOVL	(DX)(R11*1), BX
 	BTL	$1, R9
 	JCC	pc27159
-	MOVQ	·_consts+5016(SB), R8
+	MOVQ	·_consts+5000(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc27152
@@ -720652,7 +719980,7 @@ pc27152:
 pc27159:
 	TESTL	R15, R15
 	JNE	pc27269
-	MOVQ	·_consts+5024(SB), R8
+	MOVQ	·_consts+5008(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc27260
@@ -721009,7 +720337,7 @@ pc28526:
 	MOVQ	472(SP), R10
 	JMP	pc28789
 pc28665:
-	MOVQ	·_consts+4992(SB), R10
+	MOVQ	·_consts+4976(SB), R10
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc28692
@@ -721058,7 +720386,7 @@ pc28819:
 	MOVQ	472(SP), R10
 	JMP	pc28975
 pc28867:
-	MOVQ	·_consts+5000(SB), R8
+	MOVQ	·_consts+4984(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc28905
@@ -721514,7 +720842,7 @@ pc1102:
 	MOVBLZX	(R9)(R11*1), CX
 	BTL	$1, CX
 	JCC	pc1350
-	MOVQ	·_consts+5008(SB), CX
+	MOVQ	·_consts+4992(SB), CX
 	MOVBLZX	(R9)(CX*1), R12
 	TESTL	R12, R12
 	JEQ	pc1240
@@ -721683,7 +721011,7 @@ pc1862:
 	BTL	$1, CX
 	NOP
 	JCC	pc2070
-	MOVQ	·_consts+5008(SB), CX
+	MOVQ	·_consts+4992(SB), CX
 	MOVBLZX	(R9)(CX*1), R12
 	TESTL	R12, R12
 	JEQ	pc1954
@@ -721907,13 +721235,13 @@ pc2830:
 	MOVQ	·_consts+368(SB), DX
 	MOVQ	(SI)(DX*1), R9
 	MOVQ	$0, (SI)(DX*1)
-	MOVQ	·_consts+5032(SB), DX
+	MOVQ	·_consts+5016(SB), DX
 	MOVQ	(SI)(DX*1), DX
 	MOVQ	248(SP), R10
 	MOVQ	DX, (SI)(R10*1)
 	MOVQ	·_consts+368(SB), DX
 	MOVQ	R9, (SI)(DX*1)
-	MOVQ	·_consts+5032(SB), DX
+	MOVQ	·_consts+5016(SB), DX
 	MOVQ	120(SP), R9
 	MOVQ	R9, (SI)(DX*1)
 	MOVQ	·_consts+1960(SB), DX
@@ -721940,7 +721268,7 @@ pc2980:
 	MOVL	108(SP), R9
 	CMPL	R9, $20
 	JCS	pc3083
-	MOVQ	·_consts+5040(SB), R9
+	MOVQ	·_consts+5024(SB), R9
 	MOVBLZX	(CX)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -721968,7 +721296,7 @@ pc3021:
 	JMP	pc3105
 pc3083:
 	LEAL	(R9)(R9*2), R9
-	MOVQ	·_consts+5048(SB), R10
+	MOVQ	·_consts+5032(SB), R10
 	LEAL	(R10)(R9*8), R9
 	MOVL	R9, R9
 	MOVL	(CX)(R9*1), R9
@@ -722430,7 +721758,7 @@ pc829:
 	MOVL	(R8)(DI*1), R9
 	TESTL	R9, R9
 	JNE	pc997
-	MOVQ	·_consts+5056(SB), R9
+	MOVQ	·_consts+5040(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	NOP
 	TESTL	R10, R10
@@ -722522,7 +721850,7 @@ pc1172:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1314
-	MOVQ	·_consts+5064(SB), R8
+	MOVQ	·_consts+5048(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -722552,7 +721880,7 @@ pc1314:
 	MOVBLZX	(DX)(R8*1), R8
 	BTL	$2, R8
 	JCS	pc1415
-	MOVQ	·_consts+5072(SB), R8
+	MOVQ	·_consts+5056(SB), R8
 	MOVBLZX	(DX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1415
@@ -723694,7 +723022,7 @@ pc97:
 	MOVQ	R13, 168(SP)
 	JMP	pc1792
 pc235:
-	MOVQ	·_consts+5080(SB), R11
+	MOVQ	·_consts+5064(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	NOP
 	TESTL	R12, R12
@@ -723753,7 +723081,7 @@ pc438:
 	NOP
 	TESTL	R13, R13
 	JNE	pc620
-	MOVQ	·_consts+5056(SB), R13
+	MOVQ	·_consts+5040(SB), R13
 	MOVBLZX	(R13)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc620
@@ -723923,7 +723251,7 @@ pc1093:
 	MOVQ	176(SP), R10
 	JMP	pc1404
 pc1194:
-	MOVQ	·_consts+5096(SB), R11
+	MOVQ	·_consts+5080(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc1404
@@ -724024,7 +723352,7 @@ pc1456:
 	NOP
 	JMP	pc1770
 pc1605:
-	MOVQ	·_consts+5088(SB), R11
+	MOVQ	·_consts+5072(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc403
@@ -724647,7 +723975,7 @@ pc1723:
 	CMPQ	R9, $-496
 	JEQ	pc6886
 	LEAQ	496(R9), DI
-	MOVQ	·_consts+5104(SB), R15
+	MOVQ	·_consts+5088(SB), R15
 	MOVQ	(SI)(R15*1), CX
 	INCL	CX
 	SHRL	$1, CX
@@ -725007,7 +724335,7 @@ pc3166:
 	MOVQ	DX, SI
 	MOVQ	CX, DX
 pc3182:
-	MOVQ	·_consts+5112(SB), R10
+	MOVQ	·_consts+5096(SB), R10
 	MOVQ	(DX)(R10*1), BX
 	MOVQ	64(AX), R10
 	LEAQ	-32(R10), R11
@@ -725315,7 +724643,7 @@ pc4079:
 	ORL	SI, R9
 	MOVQ	480(SP), SI
 	MOVL	R9, (CX)(SI*1)
-	MOVQ	·_consts+5120(SB), SI
+	MOVQ	·_consts+5104(SB), SI
 	MOVL	(CX)(SI*1), SI
 	CMPL	SI, $10
 	JHI	pc4798
@@ -725357,19 +724685,19 @@ pc4544:
 	MOVQ	240(DX), DI
 	TESTQ	AX, AX
 	JEQ	pc4773
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, $10
 	JHI	pc4669
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	LEAQ	8(AX), R11
 	MOVL	R11, R11
 	MOVQ	R10, (SI)(R11*1)
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	AX, (SI)(R10*1)
 	INCL	R9
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	R9, (SI)(R10*1)
 	JMP	pc4736
 pc4669:
@@ -725385,7 +724713,7 @@ pc4669:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+5120(SB), DX
+	MOVQ	·_consts+5104(SB), DX
 	MOVQ	240(AX), DI
 	MOVL	(SI)(DX*1), R9
 	MOVQ	AX, DX
@@ -725492,7 +724820,7 @@ pc5089:
 	MOVL	(R9)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc5234
-	MOVQ	·_consts+5056(SB), R12
+	MOVQ	·_consts+5040(SB), R12
 	MOVBLZX	(R9)(R12*1), R13
 	NOP
 	TESTL	R13, R13
@@ -725775,7 +725103,7 @@ pc6200:
 	JNE	pc6124
 	JMP	pc6323
 pc6235:
-	MOVQ	·_consts+5136(SB), R9
+	MOVQ	·_consts+5120(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc6323
@@ -725996,7 +725324,7 @@ pc7045:
 	MOVL	(R11)(DX*1), R12
 	TESTL	R12, R12
 	JNE	pc7181
-	MOVQ	·_consts+5056(SB), R12
+	MOVQ	·_consts+5040(SB), R12
 	MOVBLZX	(DX)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc7181
@@ -726640,7 +725968,7 @@ pc2570:
 	MOVL	$-11, DI
 	JMP	pc2785
 pc2588:
-	ADDQ	·_consts+5144(SB), R8
+	ADDQ	·_consts+5128(SB), R8
 	MOVBLZX	(R8), DX
 	TESTL	DX, DX
 	JNE	pc2661
@@ -727516,7 +726844,7 @@ pc2478:
 pc2537:
 	CMPL	DI, $6
 	JEQ	pc2656
-	MOVQ	·_consts+5152(SB), R15
+	MOVQ	·_consts+5136(SB), R15
 	MOVBLZX	(R8)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc2656
@@ -727956,7 +727284,7 @@ pc595:
 	JNE	pc1169
 	MOVL	AX, 128(SP)
 	MOVL	R10, 120(SP)
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -728206,7 +727534,7 @@ pc1688:
 	NOP
 	JMP	pc1258
 pc1733:
-	MOVQ	·_consts+4552(SB), R9
+	MOVQ	·_consts+4536(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -728288,7 +727616,7 @@ pc2061:
 	MOVL	R11, R11
 	SHRL	$2, R10
 	MOVL	R10, (SI)(R11*1)
-	MOVQ	·_consts+5160(SB), R10
+	MOVQ	·_consts+5144(SB), R10
 	MOVL	(R10)(SI*1), R10
 	ADDQ	$52, R9
 	MOVL	R9, R9
@@ -728335,7 +727663,7 @@ pc2061:
 	MOVQ	240(DX), R8
 	TESTL	AX, AX
 	JLT	pc2980
-	MOVQ	·_consts+5168(SB), R9
+	MOVQ	·_consts+5152(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	CMPQ	BX, $-4096
 	JLS	pc2313
@@ -728352,7 +727680,7 @@ pc2313:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn3277(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5176(SB), CX
+	ADDQ	·_consts+5160(SB), CX
 	MOVQ	(CX), CX
 	DECQ	240(AX)
 	MOVL	112(SP), SI
@@ -728438,7 +727766,7 @@ pc2692:
 	MOVBLZX	(SI)(R11*1), R11
 	BTL	$0, R11
 	JCC	pc2804
-	MOVQ	·_consts+4168(SB), R11
+	MOVQ	·_consts+4152(SB), R11
 	MOVBLZX	(SI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc2930
@@ -728840,7 +728168,7 @@ pc281:
 pc303:
 	CMPL	R13, $3
 	JHI	pc448
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc411
@@ -728909,7 +728237,7 @@ pc499:
 pc512:
 	CMPL	R13, $3
 	JHI	pc620
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc616
@@ -728969,7 +728297,7 @@ pc674:
 pc687:
 	CMPL	SI, $3
 	JHI	pc1509
-	MOVQ	·_consts+5192(SB), R11
+	MOVQ	·_consts+5176(SB), R11
 	MOVBLZX	(R11)(R8*1), SI
 	TESTL	SI, SI
 	JNE	pc809
@@ -729036,7 +728364,7 @@ pc889:
 pc911:
 	CMPL	SI, $3
 	JHI	pc1056
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc1018
@@ -729101,7 +728429,7 @@ pc1096:
 pc1120:
 	CMPL	R15, $3
 	JHI	pc1244
-	MOVQ	·_consts+5192(SB), R15
+	MOVQ	·_consts+5176(SB), R15
 	MOVBLZX	(R8)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc1239
@@ -729152,7 +728480,7 @@ pc1265:
 pc1280:
 	CMPL	R11, $3
 	JHI	pc1398
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc1394
@@ -729247,7 +728575,7 @@ pc1547:
 pc1582:
 	CMPL	R11, $3
 	JHI	pc1726
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R15
 	TESTL	R15, R15
 	JEQ	pc1618
@@ -729349,7 +728677,7 @@ pc1881:
 pc1903:
 	CMPL	R13, $3
 	JHI	pc2048
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc2011
@@ -729418,7 +728746,7 @@ pc2099:
 pc2112:
 	CMPL	R13, $3
 	JHI	pc2220
-	MOVQ	·_consts+5184(SB), R11
+	MOVQ	·_consts+5168(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc2216
@@ -729728,7 +729056,7 @@ pc306:
 	XCHGL	AX, AX
 	CMPQ	R10, R9
 	JCC	pc448
-	MOVQ	·_consts+5200(SB), R8
+	MOVQ	·_consts+5184(SB), R8
 	MOVBLZX	(R8)(R11*1), R9
 	TESTL	R9, R9
 	JEQ	pc374
@@ -729777,7 +729105,7 @@ pc463:
 pc517:
 	TESTQ	R8, R8
 	JEQ	pc655
-	MOVQ	·_consts+5208(SB), R8
+	MOVQ	·_consts+5192(SB), R8
 	MOVBLZX	(R8)(R11*1), R9
 	TESTL	R9, R9
 	JEQ	pc553
@@ -729923,7 +729251,7 @@ pc1084:
 	XCHGL	AX, AX
 	CMPQ	SI, CX
 	JLS	pc1200
-	MOVQ	·_consts+5224(SB), R8
+	MOVQ	·_consts+5208(SB), R8
 	MOVBLZX	(R11)(R8*1), R9
 	TESTL	R9, R9
 	JEQ	pc1129
@@ -730042,7 +729370,7 @@ pc1499:
 	JEQ	pc1824
 	CMPQ	R8, R10
 	JCS	pc1630
-	MOVQ	·_consts+5232(SB), R8
+	MOVQ	·_consts+5216(SB), R8
 	MOVBLZX	(R11)(R8*1), R9
 	TESTL	R9, R9
 	JEQ	pc1559
@@ -730119,7 +729447,7 @@ pc1803:
 pc1824:
 	CMPQ	R10, $4
 	JCS	pc1927
-	ADDQ	·_consts+5240(SB), R11
+	ADDQ	·_consts+5224(SB), R11
 	MOVBLZX	(R11), R8
 	TESTL	R8, R8
 	JNE	pc1927
@@ -730160,7 +729488,7 @@ pc1958:
 	MOVL	$-14, CX
 	JMP	pc2067
 pc1977:
-	MOVQ	·_consts+5216(SB), R8
+	MOVQ	·_consts+5200(SB), R8
 	MOVBLZX	(R8)(R11*1), R9
 	TESTL	R9, R9
 	JEQ	pc2001
@@ -730365,7 +729693,7 @@ pc225:
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R10, (SI)(R9*1)
 pc337:
-	MOVQ	·_consts+5248(SB), DI
+	MOVQ	·_consts+5232(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -730460,7 +729788,7 @@ pc639:
 	MOVQ	$290, (SI)(R10*1)
 	TESTQ	R11, R11
 	JEQ	pc746
-	MOVQ	·_consts+5256(SB), DI
+	MOVQ	·_consts+5240(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -730591,7 +729919,7 @@ pc1174:
 	MOVQ	(DX)(R8*1), R8
 	TESTQ	R8, R8
 	JEQ	pc1263
-	MOVQ	·_consts+5272(SB), R8
+	MOVQ	·_consts+5256(SB), R8
 	MOVBLZX	(DX)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1263
@@ -730612,7 +729940,7 @@ pc1174:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), R9
 pc1263:
-	MOVQ	·_consts+5264(SB), R8
+	MOVQ	·_consts+5248(SB), R8
 	MOVBLZX	(R8)(DX*1), R10
 	NOP
 	TESTL	R10, R10
@@ -730976,7 +730304,7 @@ pc384:
 	MOVL	R11, (R8)(R10*1)
 	JMP	pc605
 pc469:
-	MOVQ	·_consts+5280(SB), R11
+	MOVQ	·_consts+5264(SB), R11
 	MOVL	(R11)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc605
@@ -731909,7 +731237,7 @@ pc1017:
 	MOVBLZX	(R12)(SI*1), R12
 	BTL	$0, R12
 	JCC	pc1224
-	MOVQ	·_consts+5288(SB), R11
+	MOVQ	·_consts+5272(SB), R11
 	MOVBLZX	(R11)(SI*1), R12
 	TESTL	R12, R12
 	JNE	pc1455
@@ -732205,7 +731533,7 @@ pc2213:
 	MOVQ	240(AX), DX
 	MOVQ	l0+8(FP), R9
 pc2347:
-	ADDQ	·_consts+5296(SB), SI
+	ADDQ	·_consts+5280(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -732691,7 +732019,7 @@ pc659:
 	NOP
 	CMPL	R12, $-16777217
 	JGT	pc869
-	MOVQ	·_consts+4112(SB), R10
+	MOVQ	·_consts+4096(SB), R10
 	MOVBLZX	(R10)(R8*1), R12
 	TESTL	R12, R12
 	JEQ	pc742
@@ -735165,14 +734493,14 @@ pc232:
 	MOVQ	R9, 160(SP)
 	MOVQ	R11, 208(SP)
 	MOVQ	R13, 104(SP)
-	MOVQ	·_consts+5304(SB), R12
+	MOVQ	·_consts+5288(SB), R12
 	MOVL	(R8)(R12*1), R12
 	TESTL	R12, R12
 	JNE	pc325
 	MOVQ	·_consts+368(SB), R12
 	MOVQ	(R8)(R12*1), R15
 	MOVQ	$0, (R8)(R12*1)
-	MOVQ	·_consts+5312(SB), R12
+	MOVQ	·_consts+5296(SB), R12
 	MOVL	(R8)(R12*1), R12
 	INCL	(R8)(R12*1)
 	MOVQ	·_consts+368(SB), R12
@@ -735423,14 +734751,14 @@ pc1331:
 	MOVL	$2, DX
 pc1336:
 	MOVL	DX, 76(SP)
-	MOVQ	·_consts+5304(SB), R10
+	MOVQ	·_consts+5288(SB), R10
 	MOVL	(R8)(R10*1), R10
 	TESTL	R10, R10
 	JNE	pc1403
 	MOVQ	·_consts+368(SB), R10
 	MOVQ	(R8)(R10*1), R12
 	MOVQ	$0, (R8)(R10*1)
-	MOVQ	·_consts+5312(SB), R10
+	MOVQ	·_consts+5296(SB), R10
 	MOVL	(R8)(R10*1), R10
 	DECL	(R8)(R10*1)
 	MOVQ	·_consts+368(SB), R10
@@ -735497,7 +734825,7 @@ pc1600:
 	MOVQ	DI, (R8)(R9*1)
 	MOVQ	R10, (R8)(SI*1)
 	MOVQ	R10, (R8)(DX*1)
-	MOVQ	·_consts+5320(SB), DX
+	MOVQ	·_consts+5304(SB), DX
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -735720,7 +735048,7 @@ pc126:
 	LEAQ	-16(R10), R11
 	MOVQ	R11, 232(SP)
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+5320(SB), R12
+	MOVQ	·_consts+5304(SB), R12
 	MOVQ	(R9)(R12*1), R12
 	LEAQ	-48(R10), R13
 	MOVQ	R13, 64(AX)
@@ -736017,7 +735345,7 @@ pc1065:
 	MOVQ	R13, 200(SP)
 	MOVL	R15, 100(SP)
 	MOVQ	DX, 216(SP)
-	MOVQ	·_consts+5328(SB), BX
+	MOVQ	·_consts+5312(SB), BX
 	MOVQ	(R9)(BX*1), BX
 	MOVQ	64(AX), DI
 	LEAQ	-32(DI), R15
@@ -736393,7 +735721,7 @@ pc2810:
 pc2862:
 	CMPL	SI, $2
 	JEQ	pc3590
-	MOVQ	·_consts+5336(SB), R10
+	MOVQ	·_consts+5320(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	INCL	R10
 	SHRL	$1, R10
@@ -736405,7 +735733,7 @@ pc2862:
 	INCL	R11
 	NOP
 	MOVW	R11, (R9)(R10*1)
-	MOVQ	·_consts+5344(SB), R11
+	MOVQ	·_consts+5328(SB), R11
 	MOVQ	(R9)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc3250
@@ -736487,7 +735815,7 @@ pc3269:
 	MOVL	$-13, CX
 	JMP	pc3433
 pc3287:
-	MOVQ	·_consts+5320(SB), SI
+	MOVQ	·_consts+5304(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(AX)
@@ -736503,7 +735831,7 @@ pc3287:
 	MOVL	$-12, DX
 	JMP	pc3411
 pc3350:
-	MOVQ	·_consts+5320(SB), SI
+	MOVQ	·_consts+5304(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(AX)
@@ -736525,7 +735853,7 @@ pc3411:
 	RET
 pc3433:
 	MOVL	CX, 84(SP)
-	ADDQ	·_consts+5320(SB), SI
+	ADDQ	·_consts+5304(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -736550,7 +735878,7 @@ pc3492:
 	JMP	pc3411
 pc3524:
 	MOVL	CX, 80(SP)
-	MOVQ	·_consts+5328(SB), R8
+	MOVQ	·_consts+5312(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -741551,7 +740879,7 @@ pc151:
 	NOP
 	TESTQ	R9, R9
 	JEQ	pc2437
-	MOVQ	·_consts+5360(SB), R9
+	MOVQ	·_consts+5344(SB), R9
 	MOVQ	(R9)(R12*1), R9
 	MOVQ	64(AX), R10
 	LEAQ	-32(R10), R13
@@ -741879,7 +741207,7 @@ pc1502:
 	NOP
 	TESTQ	R10, R10
 	JGE	pc1695
-	MOVQ	·_consts+5368(SB), R9
+	MOVQ	·_consts+5352(SB), R9
 	MOVBLZX	(R12)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1695
@@ -743058,7 +742386,7 @@ pc5788:
 	NOP
 	TESTQ	R9, R9
 	JEQ	pc8005
-	MOVQ	·_consts+5360(SB), R9
+	MOVQ	·_consts+5344(SB), R9
 	MOVQ	(R9)(R12*1), R9
 	MOVQ	64(AX), R10
 	LEAQ	-32(R10), R13
@@ -743386,7 +742714,7 @@ pc7070:
 	NOP
 	TESTQ	R10, R10
 	JGE	pc7263
-	MOVQ	·_consts+5368(SB), R9
+	MOVQ	·_consts+5352(SB), R9
 	MOVBLZX	(R12)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc7263
@@ -744558,7 +743886,7 @@ pc11379:
 	MOVQ AX, r0+48(FP)
 	RET
 pc11397:
-	MOVQ	·_consts+5352(SB), DX
+	MOVQ	·_consts+5336(SB), DX
 	MOVBLZX	(DX)(R12*1), R8
 	TESTL	R8, R8
 	JEQ	pc11437
@@ -744634,7 +743962,7 @@ pc11642:
 pc11660:
 	MOVQ	DI, R11
 pc11663:
-	ADDQ	·_consts+5360(SB), SI
+	ADDQ	·_consts+5344(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R11), SI
 	MOVQ	SI, 240(DX)
@@ -744826,7 +744154,7 @@ pc12454:
 	NOP
 	JMP	pc11642
 pc12485:
-	ADDQ	·_consts+5360(SB), SI
+	ADDQ	·_consts+5344(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R11), SI
 	MOVQ	SI, 240(DX)
@@ -745232,7 +744560,7 @@ pc13822:
 pc13840:
 	MOVQ	DI, R11
 pc13843:
-	ADDQ	·_consts+5360(SB), SI
+	ADDQ	·_consts+5344(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R11), SI
 	MOVQ	SI, 240(DX)
@@ -745423,7 +744751,7 @@ pc14630:
 	NOP
 	JMP	pc13822
 pc14661:
-	ADDQ	·_consts+5360(SB), SI
+	ADDQ	·_consts+5344(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R11), SI
 	MOVQ	SI, 240(DX)
@@ -747907,7 +747235,7 @@ pc585:
 	MOVL	(R11)(R15*1), R15
 	TESTL	R15, R15
 	JLE	pc706
-	MOVQ	·_consts+5376(SB), R13
+	MOVQ	·_consts+5360(SB), R13
 	MOVBLZX	(R11)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc696
@@ -748210,7 +747538,7 @@ pc1793:
 	MOVQ	(R9)(R11*1), R13
 	CMPQ	R13, R8
 	JGE	pc1934
-	MOVQ	·_consts+5384(SB), R8
+	MOVQ	·_consts+5368(SB), R8
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc1934
@@ -748242,7 +747570,7 @@ pc1934:
 	MOVQ	R13, AX
 	JMP	pc2068
 pc1956:
-	MOVQ	·_consts+5392(SB), R13
+	MOVQ	·_consts+5376(SB), R13
 	MOVBLZX	(R11)(R13*1), R15
 	TESTL	R15, R15
 	JEQ	pc1977
@@ -748279,7 +747607,7 @@ pc2068:
 	NOP
 	CMPQ	R8, AX
 	JCS	pc2169
-	MOVQ	·_consts+5400(SB), DX
+	MOVQ	·_consts+5384(SB), DX
 	MOVBLZX	(R11)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc2169
@@ -748308,7 +747636,7 @@ pc2169:
 	MOVWQSX	(DX), DX
 	TESTL	DX, DX
 	JGE	pc2272
-	MOVQ	·_consts+5408(SB), DX
+	MOVQ	·_consts+5392(SB), DX
 	MOVBLZX	(R11)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc2272
@@ -748458,7 +747786,7 @@ pc2753:
 	MOVQ	(R13)(R11*1), R15
 	CMPQ	R15, R9
 	JGE	pc2916
-	MOVQ	·_consts+5384(SB), R9
+	MOVQ	·_consts+5368(SB), R9
 	MOVBLZX	(R9)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc2916
@@ -748491,7 +747819,7 @@ pc2916:
 	MOVQ	R15, AX
 	JMP	pc3059
 pc2938:
-	MOVQ	·_consts+5392(SB), R15
+	MOVQ	·_consts+5376(SB), R15
 	MOVBLZX	(R11)(R15*1), AX
 	TESTL	AX, AX
 	JEQ	pc2958
@@ -748528,7 +747856,7 @@ pc3059:
 	NOP
 	CMPQ	R9, AX
 	JCS	pc3172
-	MOVQ	·_consts+5400(SB), R8
+	MOVQ	·_consts+5384(SB), R8
 	MOVBLZX	(R11)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc3172
@@ -748559,7 +747887,7 @@ pc3172:
 	MOVWQSX	(R8), R8
 	TESTL	R8, R8
 	JGE	pc3286
-	MOVQ	·_consts+5408(SB), R8
+	MOVQ	·_consts+5392(SB), R8
 	MOVBLZX	(R11)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc3286
@@ -748697,7 +748025,7 @@ pc3716:
 	MOVQ	(R12)(R8*1), R13
 	CMPQ	R13, R10
 	JGE	pc3869
-	MOVQ	·_consts+5384(SB), R10
+	MOVQ	·_consts+5368(SB), R10
 	MOVBLZX	(R10)(R8*1), R13
 	TESTL	R13, R13
 	JNE	pc3869
@@ -748732,7 +748060,7 @@ pc3869:
 	MOVQ	R13, CX
 	JMP	pc4031
 pc3893:
-	MOVQ	·_consts+5392(SB), R13
+	MOVQ	·_consts+5376(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JEQ	pc3914
@@ -748770,7 +748098,7 @@ pc4031:
 	ADDQ	(R8)(DX*1), CX
 	CMPQ	R10, CX
 	JCS	pc4148
-	MOVQ	·_consts+5400(SB), DX
+	MOVQ	·_consts+5384(SB), DX
 	MOVBLZX	(R8)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc4148
@@ -748803,7 +748131,7 @@ pc4148:
 	MOVWQSX	(DX), DX
 	TESTL	DX, DX
 	JGE	pc4263
-	MOVQ	·_consts+5408(SB), DX
+	MOVQ	·_consts+5392(SB), DX
 	MOVBLZX	(R8)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc4263
@@ -748985,7 +748313,7 @@ pc442:
 	JNE	pc677
 	TESTQ	R10, R10
 	JEQ	pc622
-	MOVQ	·_consts+5424(SB), R9
+	MOVQ	·_consts+5408(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc622
@@ -749106,7 +748434,7 @@ pc945:
 pc968:
 	TESTQ	R10, R10
 	JEQ	pc1052
-	MOVQ	·_consts+5432(SB), R9
+	MOVQ	·_consts+5416(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1052
@@ -749317,7 +748645,7 @@ pc1584:
 pc1776:
 	TESTQ	AX, AX
 	JEQ	pc1867
-	MOVQ	·_consts+5424(SB), R8
+	MOVQ	·_consts+5408(SB), R8
 	MOVBLZX	(SI)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc1867
@@ -749360,7 +748688,7 @@ pc1867:
 pc1946:
 	TESTQ	AX, AX
 	JEQ	pc2033
-	MOVQ	·_consts+5432(SB), R11
+	MOVQ	·_consts+5416(SB), R11
 	MOVBLZX	(SI)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc2033
@@ -749504,7 +748832,7 @@ pc2453:
 	JMP	pc1121
 pc2523:
 	MOVQ	$0, (SI)(R10*1)
-	MOVQ	·_consts+5416(SB), R10
+	MOVQ	·_consts+5400(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	TESTL	R12, R12
 	JEQ	pc2558
@@ -750176,7 +749504,7 @@ pc901:
 	CMOVLNE	R10, R15
 	CMPL	R11, R15
 	JGE	pc1009
-	MOVQ	·_consts+5448(SB), R10
+	MOVQ	·_consts+5432(SB), R10
 	MOVQ	·_consts+3184(SB), R12
 	ADDQ	DX, R12
 	MOVLQSX	(R12), R12
@@ -750188,7 +749516,7 @@ pc1009:
 	MOVQ	·_consts+3184(SB), R10
 	MOVL	$0, (DX)(R10*1)
 pc1024:
-	MOVQ	·_consts+5440(SB), R10
+	MOVQ	·_consts+5424(SB), R10
 	MOVL	(R10)(DX*1), R12
 	TESTL	R12, R12
 	JLE	pc1072
@@ -751095,7 +750423,7 @@ pc4763:
 	CMOVQCS	R15, BX
 	CMPQ	BX, DX
 	JCC	pc4869
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(CX)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc5239
@@ -751913,7 +751241,7 @@ pc1445:
 	MOVQ	(R8)(R10*1), R10
 	BTL	$3, R10
 	JCS	pc1563
-	MOVQ	·_consts+5464(SB), R10
+	MOVQ	·_consts+5448(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -751944,7 +751272,7 @@ pc1563:
 	MOVQ	(R8)(R10*1), R10
 	TESTQ	R10, R10
 	JNE	pc1651
-	MOVQ	·_consts+5472(SB), R9
+	MOVQ	·_consts+5456(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1605
@@ -752133,7 +751461,7 @@ pc2245:
 	JEQ	pc2350
 	CMPQ	CX, R9
 	JEQ	pc2350
-	ADDQ	·_consts+5480(SB), R8
+	ADDQ	·_consts+5464(SB), R8
 	MOVBLZX	(R8), R10
 	NOP
 	TESTL	R10, R10
@@ -752718,7 +752046,7 @@ pc1485:
 	ANDL	$1, R8
 	TESTL	R8, R8
 	JEQ	pc1772
-	MOVQ	·_consts+4656(SB), R8
+	MOVQ	·_consts+4640(SB), R8
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(SI), R8
 	MOVQ	R8, 240(CX)
@@ -753060,7 +752388,7 @@ pc514:
 	MOVL	l3+32(FP), SI
 	JMP	pc714
 pc598:
-	MOVQ	·_consts+5488(SB), R8
+	MOVQ	·_consts+5472(SB), R8
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc628
@@ -753138,7 +752466,7 @@ pc837:
 	MOVQ	CX, 112(SP)
 	BTL	$1, R13
 	JCC	pc1019
-	MOVQ	·_consts+4904(SB), R13
+	MOVQ	·_consts+4888(SB), R13
 	MOVBLZX	(R9)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc1019
@@ -753185,7 +752513,7 @@ pc1019:
 	NOTL	CX
 	CMPL	BX, CX
 	JLS	pc1365
-	MOVQ	·_consts+4912(SB), CX
+	MOVQ	·_consts+4896(SB), CX
 	MOVBLZX	(R9)(CX*1), BX
 	TESTL	BX, BX
 	JNE	pc1365
@@ -753218,7 +752546,7 @@ pc1019:
 	MOVQ	m+0(FP), DX
 	JMP	pc1365
 pc1225:
-	MOVQ	·_consts+4912(SB), BX
+	MOVQ	·_consts+4896(SB), BX
 	MOVBLZX	(R9)(BX*1), DI
 	TESTL	DI, DI
 	JNE	pc1357
@@ -753312,7 +752640,7 @@ pc1548:
 	MOVBLZX	(R9)(R8*1), R8
 	BTL	$7, R8
 	JCC	pc1688
-	MOVQ	·_consts+5496(SB), R8
+	MOVQ	·_consts+5480(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1688
@@ -753350,7 +752678,7 @@ pc1688:
 	MOVL	(R9)(BX*1), SI
 	ADDQ	SI, (R9)(CX*1)
 	MOVL	(R9)(BX*1), CX
-	MOVQ	·_consts+4920(SB), SI
+	MOVQ	·_consts+4904(SB), SI
 	SHRL	$9, CX
 	ADDQ	CX, (R9)(SI*1)
 	MOVQ	·_consts+368(SB), CX
@@ -753358,7 +752686,7 @@ pc1688:
 	MOVQ	$0, (R9)(CX*1)
 	JMP	pc1807
 pc1770:
-	MOVQ	·_consts+4928(SB), CX
+	MOVQ	·_consts+4912(SB), CX
 	MOVL	(R9)(BX*1), DI
 	SHRL	$9, DI
 	ADDQ	DI, (R9)(CX*1)
@@ -753486,7 +752814,7 @@ pc2209:
 	MOVBLZX	(R9)(R8*1), R8
 	BTL	$7, R8
 	JCC	pc2340
-	MOVQ	·_consts+5496(SB), R8
+	MOVQ	·_consts+5480(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2340
@@ -753523,7 +752851,7 @@ pc2340:
 	MOVL	(R9)(BX*1), SI
 	MOVL	CX, CX
 	ADDQ	SI, (R9)(CX*1)
-	MOVQ	·_consts+4920(SB), CX
+	MOVQ	·_consts+4904(SB), CX
 	MOVL	(R9)(BX*1), SI
 	SHRL	$9, SI
 	ADDQ	SI, (R9)(CX*1)
@@ -753533,7 +752861,7 @@ pc2340:
 	JMP	pc2459
 pc2422:
 	MOVL	(R9)(BX*1), CX
-	MOVQ	·_consts+4928(SB), DI
+	MOVQ	·_consts+4912(SB), DI
 	SHRL	$9, CX
 	ADDQ	CX, (R9)(DI*1)
 	MOVQ	·_consts+368(SB), CX
@@ -754017,7 +753345,7 @@ pc1412:
 	MOVBLZX	(R8)(R10*1), R13
 	BTL	$1, R13
 	JCC	pc1550
-	MOVQ	·_consts+5504(SB), R13
+	MOVQ	·_consts+5488(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc1550
@@ -754364,7 +753692,7 @@ pc2769:
 	MOVL	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JGT	pc2940
-	MOVQ	·_consts+5520(SB), R12
+	MOVQ	·_consts+5504(SB), R12
 	MOVBLZX	(R8)(R12*1), R13
 	NOP
 	TESTL	R13, R13
@@ -754403,7 +753731,7 @@ pc2940:
 	JNE	pc3129
 	JMP	pc3048
 pc2965:
-	MOVQ	·_consts+5512(SB), R9
+	MOVQ	·_consts+5496(SB), R9
 	MOVBLZX	(R8)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc3048
@@ -754482,7 +753810,7 @@ pc3240:
 	MOVBLZX	(R8)(R9*1), R10
 	BTL	$1, R10
 	JCC	pc3359
-	MOVQ	·_consts+5504(SB), R10
+	MOVQ	·_consts+5488(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc3359
@@ -755459,7 +754787,7 @@ pc3264:
 	CMOVQCS	CX, R13
 	CMPQ	R13, R15
 	JCC	pc3399
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(SI)(DX*1), R11
 	NOP
 	TESTL	R11, R11
@@ -755581,7 +754909,7 @@ pc3750:
 	CMOVQCS	R12, R8
 	CMPQ	R8, BX
 	JCC	pc3900
-	MOVQ	·_consts+5456(SB), R8
+	MOVQ	·_consts+5440(SB), R8
 	MOVBLZX	(SI)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc3893
@@ -755833,7 +755161,7 @@ pc4783:
 	NOP
 	CMPQ	BX, DI
 	JCC	pc4937
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(SI)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc4930
@@ -756084,7 +755412,7 @@ pc5829:
 	CMOVQCS	CX, BX
 	CMPQ	BX, DI
 	JCC	pc5980
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(SI)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc5973
@@ -756336,7 +755664,7 @@ pc6877:
 	CMOVQCS	CX, BX
 	CMPQ	BX, DI
 	JCC	pc7028
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(SI)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -756582,7 +755910,7 @@ pc7887:
 	NOP
 	CMPQ	BX, DI
 	JCC	pc8041
-	MOVQ	·_consts+5456(SB), DX
+	MOVQ	·_consts+5440(SB), DX
 	MOVBLZX	(SI)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc8034
@@ -756684,7 +756012,7 @@ pc95:
 	MOVBLZX	(R9)(R8*1), R10
 	BTL	$1, R10
 	JCC	pc220
-	MOVQ	·_consts+5528(SB), R10
+	MOVQ	·_consts+5512(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc220
@@ -757169,7 +756497,7 @@ pc1977:
 	MOVBLZX	(R8)(R10*1), R11
 	BTL	$1, R11
 	JCC	pc2096
-	MOVQ	·_consts+5528(SB), R11
+	MOVQ	·_consts+5512(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc2096
@@ -757499,7 +756827,7 @@ pc723:
 	MOVQ	$4294967296, R15
 	CMPQ	R13, R15
 	JCS	pc887
-	MOVQ	·_consts+4896(SB), R15
+	MOVQ	·_consts+4880(SB), R15
 	MOVBLZX	(R9)(R15*1), CX
 	TESTL	CX, CX
 	JNE	pc887
@@ -757532,7 +756860,7 @@ pc887:
 	MOVBLZX	(R9)(R15*1), R15
 	BTL	$1, R15
 	JCC	pc1023
-	MOVQ	·_consts+4904(SB), R15
+	MOVQ	·_consts+4888(SB), R15
 	MOVBLZX	(R9)(R15*1), CX
 	TESTL	CX, CX
 	JNE	pc1023
@@ -757579,7 +756907,7 @@ pc1023:
 	NOP
 	CMPL	BX, R13
 	JLS	pc1354
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(R9)(R13*1), BX
 	TESTL	BX, BX
 	JNE	pc1354
@@ -757611,7 +756939,7 @@ pc1023:
 	MOVQ	120(SP), R8
 	JMP	pc1354
 pc1228:
-	MOVQ	·_consts+4912(SB), BX
+	MOVQ	·_consts+4896(SB), BX
 	MOVBLZX	(R9)(BX*1), SI
 	TESTL	SI, SI
 	JNE	pc1351
@@ -757896,7 +757224,7 @@ pc2252:
 	MOVL	$4096, R10
 	SHLQ	CX, R10
 	DECQ	R10
-	MOVQ	·_consts+4896(SB), R12
+	MOVQ	·_consts+4880(SB), R12
 	MOVBLZX	(DI)(R12*1), R13
 	ANDQ	R11, R10
 	MOVQ	R10, 104(SP)
@@ -757931,7 +757259,7 @@ pc2391:
 	MOVBLZX	(DI)(R11*1), R11
 	BTL	$1, R11
 	JCC	pc2519
-	MOVQ	·_consts+4904(SB), R11
+	MOVQ	·_consts+4888(SB), R11
 	MOVBLZX	(DI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc2519
@@ -757977,7 +757305,7 @@ pc2519:
 	NOTL	R15
 	CMPL	R13, R15
 	JLS	pc2881
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	NOP
 	TESTL	R15, R15
@@ -758010,7 +757338,7 @@ pc2519:
 	MOVQ	184(SP), R9
 	JMP	pc2881
 pc2751:
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc2873
@@ -758284,7 +757612,7 @@ pc3723:
 	MOVQ	R10, 104(SP)
 	BTL	$1, R12
 	JCC	pc3876
-	MOVQ	·_consts+4904(SB), R11
+	MOVQ	·_consts+4888(SB), R11
 	MOVBLZX	(DI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc3876
@@ -758328,7 +757656,7 @@ pc3876:
 	NOTL	R15
 	CMPL	R13, R15
 	JLS	pc4225
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	NOP
 	TESTL	R15, R15
@@ -758361,7 +757689,7 @@ pc3876:
 	MOVQ	184(SP), R9
 	JMP	pc4225
 pc4095:
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc4217
@@ -758631,7 +757959,7 @@ pc5051:
 	MOVQ	R10, 104(SP)
 	BTL	$1, R12
 	JCC	pc5207
-	MOVQ	·_consts+4904(SB), R11
+	MOVQ	·_consts+4888(SB), R11
 	MOVBLZX	(DI)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc5207
@@ -758677,7 +758005,7 @@ pc5207:
 	NOTL	R15
 	CMPL	R13, R15
 	JLS	pc5569
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	NOP
 	TESTL	R15, R15
@@ -758710,7 +758038,7 @@ pc5207:
 	MOVQ	184(SP), R9
 	JMP	pc5569
 pc5439:
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(DI)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc5561
@@ -759033,7 +758361,7 @@ pc6600:
 	MOVQ	R12, 104(SP)
 	BTL	$1, R15
 	JCC	pc6753
-	MOVQ	·_consts+4904(SB), R13
+	MOVQ	·_consts+4888(SB), R13
 	MOVBLZX	(R9)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc6753
@@ -759078,7 +758406,7 @@ pc6753:
 	NOTL	DX
 	CMPL	CX, DX
 	JLS	pc7082
-	MOVQ	·_consts+4912(SB), DX
+	MOVQ	·_consts+4896(SB), DX
 	MOVBLZX	(R9)(DX*1), CX
 	TESTL	CX, CX
 	JNE	pc7082
@@ -759110,7 +758438,7 @@ pc6753:
 	MOVQ	120(SP), R8
 	JMP	pc7082
 pc6957:
-	MOVQ	·_consts+4912(SB), CX
+	MOVQ	·_consts+4896(SB), CX
 	MOVBLZX	(R9)(CX*1), BX
 	TESTL	BX, BX
 	JNE	pc7071
@@ -762131,7 +761459,7 @@ pc3781:
 	MOVL	$-14, CX
 	JMP	pc2279
 pc3796:
-	MOVQ	·_consts+5536(SB), R10
+	MOVQ	·_consts+5520(SB), R10
 	MOVBLZX	(SI)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc3823
@@ -764087,7 +763415,7 @@ pc1663:
 	XORL	R15, R15
 	JMP	pc1897
 pc1766:
-	MOVQ	·_consts+3888(SB), R9
+	MOVQ	·_consts+3872(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	CMPQ	R9, R15
 	JCS	pc1799
@@ -764243,7 +763571,7 @@ pc96:
 	LEAQ	32(CX), R8
 	MOVL	R8, R8
 	MOVQ	R8, 336(SP)
-	MOVQ	·_consts+4552(SB), R9
+	MOVQ	·_consts+4536(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVL	(SI)(R8*1), SI
@@ -764408,7 +763736,7 @@ pc734:
 	MOVBLZX	(R9)(R8*1), R8
 	CMPL	R8, $2
 	JNE	pc873
-	MOVQ	·_consts+5544(SB), R8
+	MOVQ	·_consts+5528(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1090
@@ -764569,7 +763897,7 @@ pc1351:
 	ADDQ	$24, DI
 	MOVL	DI, DI
 	MOVL	$0, (R9)(DI*1)
-	MOVQ	·_consts+5552(SB), DI
+	MOVQ	·_consts+5536(SB), DI
 	MOVL	(R9)(DI*1), R8
 	LEAL	1(R8), R10
 	MOVL	R10, (R9)(DI*1)
@@ -765034,7 +764362,7 @@ pc3199:
 	JEQ	pc3845
 	MOVQ	AX, 168(SP)
 	MOVQ	32(CX), SI
-	MOVQ	·_consts+5560(SB), DI
+	MOVQ	·_consts+5544(SB), DI
 	MOVL	(DI)(SI*1), DI
 	LEAQ	56(AX), R8
 	MOVL	R8, R8
@@ -765334,7 +764662,7 @@ pc4357:
 	JEQ	pc4977
 	MOVQ	AX, 112(SP)
 	MOVQ	32(CX), SI
-	MOVQ	·_consts+5568(SB), DI
+	MOVQ	·_consts+5552(SB), DI
 	MOVL	(DI)(SI*1), DI
 	LEAQ	56(AX), R8
 	MOVL	R8, R8
@@ -765736,7 +765064,7 @@ pc304:
 	NOP
 	CMPL	R8, $1
 	JEQ	pc657
-	MOVQ	·_consts+5560(SB), DX
+	MOVQ	·_consts+5544(SB), DX
 	MOVL	CX, R8
 	ADDQ	R11, R8
 	MOVLQSX	(R8), R8
@@ -765788,7 +765116,7 @@ pc581:
 	MOVQ	R12, R11
 	MOVQ	328(SP), R12
 pc657:
-	MOVQ	·_consts+5568(SB), DX
+	MOVQ	·_consts+5552(SB), DX
 	MOVL	CX, R8
 	ADDQ	R11, R8
 	MOVLQSX	(R8), R8
@@ -766224,7 +765552,7 @@ pc2598:
 	MOVL	$2147483648, R12
 	CMPQ	R10, R12
 	JCS	pc2708
-	MOVQ	·_consts+5576(SB), DX
+	MOVQ	·_consts+5560(SB), DX
 	MOVBLZX	(R11)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -767316,7 +766644,7 @@ pc2501:
 	MOVL	$2147483648, R11
 	CMPQ	R11, DI
 	JHI	pc2660
-	MOVQ	·_consts+5584(SB), R11
+	MOVQ	·_consts+5568(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	NOP
 	TESTL	R12, R12
@@ -767680,7 +767008,7 @@ pc644:
 	MOVQ	R8, DX
 	MOVQ	184(SP), R8
 pc700:
-	MOVQ	·_consts+5592(SB), R11
+	MOVQ	·_consts+5576(SB), R11
 	MOVBLZX	(R11)(SI*1), R12
 	TESTL	R12, R12
 	JNE	pc1130
@@ -771005,7 +770333,7 @@ pc548:
 	MOVQ	l1+16(FP), CX
 	MOVQ	AX, DX
 pc622:
-	ADDQ	·_consts+5600(SB), R8
+	ADDQ	·_consts+5584(SB), R8
 	MOVQ	(R8), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -772029,7 +771357,7 @@ pc1598:
 	TESTQ	R9, R9
 	JEQ	pc3188
 pc1651:
-	MOVQ	·_consts+5600(SB), R9
+	MOVQ	·_consts+5584(SB), R9
 	MOVQ	(DX)(R9*1), R9
 	MOVQ	64(AX), SI
 	LEAQ	-32(SI), R12
@@ -772335,7 +771663,7 @@ pc2765:
 	MOVQ	128(SP), CX
 	MOVQ	AX, DX
 pc2827:
-	ADDQ	·_consts+5600(SB), SI
+	ADDQ	·_consts+5584(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(DX)
@@ -773080,7 +772408,7 @@ pc2077:
 	MOVQ	240(AX), DI
 	MOVQ	160(SP), CX
 pc2142:
-	ADDQ	·_consts+5600(SB), DX
+	ADDQ	·_consts+5584(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(DI), DX
 	MOVQ	DX, 240(AX)
@@ -773165,7 +772493,7 @@ pc2430:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), DI
 pc2494:
-	ADDQ	·_consts+5600(SB), DX
+	ADDQ	·_consts+5584(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(DI), DX
 	MOVQ	DX, 240(AX)
@@ -775013,7 +774341,7 @@ pc581:
 	NOP
 	TESTQ	R15, R15
 	JGE	pc801
-	MOVQ	·_consts+5608(SB), R12
+	MOVQ	·_consts+5592(SB), R12
 	MOVBLZX	(R10)(R12*1), R15
 	TESTL	R15, R15
 	JNE	pc801
@@ -777605,7 +776933,7 @@ pc279:
 	MOVQ	SI, 576(SP)
 	LEAQ	36(CX), R8
 	MOVL	R8, R8
-	MOVQ	·_consts+5616(SB), R9
+	MOVQ	·_consts+5600(SB), R9
 	MOVL	(SI)(R8*1), R8
 	MOVQ	R8, 568(SP)
 	MOVQ	(SI)(R9*1), R9
@@ -777660,7 +776988,7 @@ pc495:
 	TESTL	BX, BX
 	JEQ	pc525
 pc499:
-	MOVQ	·_consts+5624(SB), R9
+	MOVQ	·_consts+5608(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 552(SP)
 	XORL	BX, BX
@@ -778092,7 +777420,7 @@ pc2151:
 	TESTL	BX, BX
 	JEQ	pc2178
 pc2155:
-	MOVQ	·_consts+5632(SB), R9
+	MOVQ	·_consts+5616(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 512(SP)
 	XORL	BX, BX
@@ -778141,7 +777469,7 @@ pc2322:
 	TESTL	BX, BX
 	JEQ	pc2349
 pc2326:
-	MOVQ	·_consts+5640(SB), R9
+	MOVQ	·_consts+5624(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 464(SP)
 	XORL	BX, BX
@@ -778193,7 +777521,7 @@ pc2503:
 	TESTL	BX, BX
 	JEQ	pc2530
 pc2507:
-	MOVQ	·_consts+5648(SB), R9
+	MOVQ	·_consts+5632(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 424(SP)
 	XORL	BX, BX
@@ -778242,7 +777570,7 @@ pc2674:
 	TESTL	BX, BX
 	JEQ	pc2701
 pc2678:
-	MOVQ	·_consts+5656(SB), R9
+	MOVQ	·_consts+5640(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 384(SP)
 	XORL	BX, BX
@@ -778294,7 +777622,7 @@ pc2855:
 	TESTL	BX, BX
 	JEQ	pc2882
 pc2859:
-	MOVQ	·_consts+5664(SB), R9
+	MOVQ	·_consts+5648(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 344(SP)
 	XORL	BX, BX
@@ -778343,7 +777671,7 @@ pc3026:
 	TESTL	BX, BX
 	JEQ	pc3053
 pc3030:
-	MOVQ	·_consts+5672(SB), R9
+	MOVQ	·_consts+5656(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 304(SP)
 	XORL	BX, BX
@@ -778395,7 +777723,7 @@ pc3207:
 	TESTL	BX, BX
 	JEQ	pc3234
 pc3211:
-	MOVQ	·_consts+5680(SB), R9
+	MOVQ	·_consts+5664(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 264(SP)
 	XORL	BX, BX
@@ -778444,7 +777772,7 @@ pc3378:
 	TESTL	BX, BX
 	JEQ	pc3405
 pc3382:
-	MOVQ	·_consts+5688(SB), R9
+	MOVQ	·_consts+5672(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	MOVQ	R9, 216(SP)
 	XORL	BX, BX
@@ -784914,7 +784242,7 @@ pc127:
 	NOP
 	TESTQ	$7, R12
 	JNE	pc254
-	MOVQ	·_consts+5696(SB), R12
+	MOVQ	·_consts+5680(SB), R12
 	MOVQ	(R12)(R8*1), R12
 	SHLQ	$3, R12
 	CMPQ	R13, R12
@@ -785477,7 +784805,7 @@ pc81:
 	MOVQ	R8, 64(AX)
 	LEAQ	32(BX), R8
 	MOVL	R8, R8
-	MOVQ	·_consts+4552(SB), R9
+	MOVQ	·_consts+4536(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	(R8)(SI*1), SI
@@ -786596,11 +785924,11 @@ pc1967:
 	MOVQ	R8, 256(SP)
 	LEAQ	-16(R8), R10
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+4368(SB), R11
+	MOVQ	·_consts+4352(SB), R11
 	MOVQ	(DX)(R11*1), R11
-	MOVQ	·_consts+4376(SB), R12
+	MOVQ	·_consts+4360(SB), R12
 	MOVL	(DX)(R12*1), R12
-	MOVQ	·_consts+4384(SB), R13
+	MOVQ	·_consts+4368(SB), R13
 	MOVL	(DX)(R13*1), CX
 	ADDL	$15, R10
 	MOVL	R10, 108(SP)
@@ -787631,7 +786959,7 @@ pc146:
 	MOVQ	BX, 184(SP)
 	TESTL	R15, R15
 	JLT	pc327
-	MOVQ	·_consts+5704(SB), R12
+	MOVQ	·_consts+5688(SB), R12
 	MOVBLZX	(R12)(R9*1), R15
 	TESTL	R15, R15
 	JNE	pc327
@@ -787813,7 +787141,7 @@ pc973:
 pc995:
 	TESTL	R13, R13
 	JEQ	pc1248
-	MOVQ	·_consts+5712(SB), R13
+	MOVQ	·_consts+5696(SB), R13
 	MOVQ	$7046029254386353131, R15
 	IMULQ	DX, R15
 	SHRQ	$59, R15
@@ -788018,7 +787346,7 @@ pc1829:
 	TESTL	DX, DX
 	JEQ	pc1979
 pc1860:
-	MOVQ	·_consts+5720(SB), DX
+	MOVQ	·_consts+5704(SB), DX
 	MOVBLZX	(R9)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc1979
@@ -788600,7 +787928,7 @@ pc666:
 	MOVQ	R9, R13
 	JMP	pc1033
 pc677:
-	MOVQ	·_consts+5728(SB), R9
+	MOVQ	·_consts+5712(SB), R9
 	MOVBLZX	(R8)(R9*1), R13
 	TESTL	R13, R13
 	JEQ	pc709
@@ -791293,7 +790621,7 @@ pc1022:
 	MOVQ	240(AX), R8
 	MOVQ	AX, DX
 pc1134:
-	ADDQ	·_consts+5736(SB), SI
+	ADDQ	·_consts+5720(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -791365,7 +790693,7 @@ pc1349:
 	ORL	$16, R11
 	MOVL	R11, (SI)(R10*1)
 pc1413:
-	MOVQ	·_consts+5712(SB), R10
+	MOVQ	·_consts+5696(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	MOVQ	$7046029254386353131, R11
 	MOVQ	232(SP), R12
@@ -791405,7 +790733,7 @@ pc1585:
 	MOVQ	(SI)(R13*1), CX
 	TESTQ	CX, CX
 	JNE	pc1898
-	MOVQ	·_consts+4552(SB), DX
+	MOVQ	·_consts+4536(SB), DX
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -791563,7 +790891,7 @@ pc2136:
 	JMP	pc2944
 pc2263:
 	MOVL	AX, 96(SP)
-	MOVQ	·_consts+5712(SB), DX
+	MOVQ	·_consts+5696(SB), DX
 	MOVQ	(SI)(DX*1), DX
 	MOVQ	208(SP), SI
 	LEAQ	(DX)(SI*1), BX
@@ -791594,7 +790922,7 @@ pc2387:
 	MOVBLZX	(CX)(R9*1), R9
 	BTL	$1, R9
 	JCC	pc2512
-	MOVQ	·_consts+5744(SB), R9
+	MOVQ	·_consts+5728(SB), R9
 	MOVBLZX	(R9)(CX*1), R10
 	TESTL	R10, R10
 	JNE	pc2512
@@ -791686,7 +791014,7 @@ pc2709:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5736(SB), CX
+	ADDQ	·_consts+5720(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVQ	112(SP), CX
@@ -792003,7 +791331,7 @@ pc362:
 	XORL	SI, SI
 	JMP	pc486
 pc366:
-	MOVQ	·_consts+5752(SB), R10
+	MOVQ	·_consts+5736(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc392
@@ -792498,10 +791826,10 @@ pc2243:
 	MOVQ	336(SP), R10
 	JMP	pc2475
 pc2316:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	336(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	144(SP), BX
 	MOVL	BX, CX
@@ -797999,7 +797327,7 @@ pc450:
 	MOVQ	R12, (R8)(SI*1)
 	MOVQ	216(SP), SI
 	MOVQ	(SI)(R8*1), SI
-	MOVQ	·_consts+5760(SB), R13
+	MOVQ	·_consts+5744(SB), R13
 	MOVL	(R8)(R13*1), R15
 	INCL	R15
 	MOVL	R15, (R8)(R13*1)
@@ -798098,7 +797426,7 @@ pc1202:
 	ADDQ	$552, CX
 	MOVL	CX, CX
 	INCL	(DI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	(DI)(CX*1), CX
 	MOVQ	72(SP), AX
 	LEAQ	136(AX), DX
@@ -798109,7 +797437,7 @@ pc1202:
 	MOVQ	$1555056, (DI)(BX*1)
 	MOVL	CX, CX
 	MOVQ	DX, (DI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	DX, (DI)(CX*1)
 	MOVQ	R8, 240(SI)
 	MOVQ AX, r0+48(FP)
@@ -798140,7 +797468,7 @@ pc1555:
 	LEAQ	552(R12), CX
 	MOVL	CX, CX
 	INCL	(R8)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	(R8)(CX*1), CX
 	LEAQ	136(BX), DX
 	MOVL	DX, DX
@@ -798150,7 +797478,7 @@ pc1555:
 	MOVQ	$1555056, (R8)(SI*1)
 	MOVL	CX, CX
 	MOVQ	DX, (R8)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	DX, (R8)(CX*1)
 	MOVQ	128(SP), CX
 	MOVQ	m+0(FP), DX
@@ -798294,7 +797622,7 @@ pc1800:
 	MOVQ	R12, (SI)(R11*1)
 	MOVQ	216(SP), R11
 	MOVQ	(R11)(SI*1), R11
-	MOVQ	·_consts+5760(SB), R13
+	MOVQ	·_consts+5744(SB), R13
 	MOVL	(SI)(R13*1), R15
 	INCL	R15
 	MOVL	R15, (SI)(R13*1)
@@ -798393,7 +797721,7 @@ pc2546:
 	ADDQ	$552, CX
 	MOVL	CX, CX
 	INCL	(DI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	(DI)(CX*1), CX
 	MOVQ	80(SP), AX
 	LEAQ	136(AX), DX
@@ -798404,7 +797732,7 @@ pc2546:
 	MOVQ	$1555056, (DI)(BX*1)
 	MOVL	CX, CX
 	MOVQ	DX, (DI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	DX, (DI)(CX*1)
 	MOVQ	R8, 240(SI)
 	MOVQ AX, r0+48(FP)
@@ -798435,7 +797763,7 @@ pc2899:
 	LEAQ	552(R12), CX
 	MOVL	CX, CX
 	INCL	(SI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	(SI)(CX*1), CX
 	LEAQ	136(BX), DX
 	MOVL	DX, DX
@@ -798445,7 +797773,7 @@ pc2899:
 	MOVQ	$1555056, (SI)(DI*1)
 	MOVL	CX, CX
 	MOVQ	DX, (SI)(CX*1)
-	MOVQ	·_consts+5768(SB), CX
+	MOVQ	·_consts+5752(SB), CX
 	MOVQ	DX, (SI)(CX*1)
 	MOVQ	128(SP), CX
 	MOVQ	m+0(FP), DX
@@ -799740,7 +799068,7 @@ pc1796:
 	MOVQ	240(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc6538
-	MOVQ	·_consts+5808(SB), R10
+	MOVQ	·_consts+5792(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc6538
@@ -799849,7 +799177,7 @@ pc2326:
 	MOVL	(R8)(R10*1), R10
 	CMPL	R10, $2
 	JEQ	pc2438
-	MOVQ	·_consts+5800(SB), R10
+	MOVQ	·_consts+5784(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -800100,7 +799428,7 @@ pc3386:
 	MOVQ	240(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc3531
-	MOVQ	·_consts+5808(SB), R10
+	MOVQ	·_consts+5792(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc3531
@@ -800127,7 +799455,7 @@ pc3531:
 	MOVQ	(R8)(R10*1), R11
 	BTL	$2, R11
 	JCS	pc3636
-	MOVQ	·_consts+5776(SB), R11
+	MOVQ	·_consts+5760(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc3636
@@ -800236,7 +799564,7 @@ pc3946:
 	MOVQ	(R8)(R10*1), R11
 	BTL	$2, R11
 	JCS	pc4051
-	MOVQ	·_consts+5776(SB), R11
+	MOVQ	·_consts+5760(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc4051
@@ -800388,7 +799716,7 @@ pc4512:
 	SHLQ	$12, R12
 	CMPQ	R10, R12
 	JLE	pc4664
-	MOVQ	·_consts+5784(SB), R10
+	MOVQ	·_consts+5768(SB), R10
 	MOVBLZX	(R8)(R10*1), R12
 	TESTL	R12, R12
 	JNE	pc4664
@@ -800756,7 +800084,7 @@ pc5919:
 	TESTQ	BX, BX
 	JMP	pc6287
 pc6138:
-	MOVQ	·_consts+5792(SB), DX
+	MOVQ	·_consts+5776(SB), DX
 	MOVQ	(DX)(CX*1), CX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -800821,7 +800149,7 @@ pc6287:
 	MOVQ	SI, DX
 	JMP	pc6497
 pc6381:
-	MOVQ	·_consts+5792(SB), SI
+	MOVQ	·_consts+5776(SB), SI
 	MOVQ	(DX)(SI*1), CX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -800875,7 +800203,7 @@ pc6538:
 	MOVQ	(R8)(R10*1), R11
 	BTL	$2, R11
 	JCS	pc6643
-	MOVQ	·_consts+5776(SB), R11
+	MOVQ	·_consts+5760(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc6643
@@ -802669,7 +801997,7 @@ pc2330:
 	MOVL	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JGT	pc2592
-	MOVQ	·_consts+5816(SB), R9
+	MOVQ	·_consts+5800(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc2388
@@ -802743,7 +802071,7 @@ pc2592:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -803173,7 +802501,7 @@ pc4207:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -804124,7 +803452,7 @@ pc7994:
 	MOVL	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JGT	pc8256
-	MOVQ	·_consts+5816(SB), R9
+	MOVQ	·_consts+5800(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc8052
@@ -804198,7 +803526,7 @@ pc8256:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -804628,7 +803956,7 @@ pc9871:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -805575,7 +804903,7 @@ pc13640:
 	MOVL	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JGT	pc13901
-	MOVQ	·_consts+5816(SB), R9
+	MOVQ	·_consts+5800(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc13698
@@ -805649,7 +804977,7 @@ pc13901:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -806086,7 +805414,7 @@ pc15531:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -807034,7 +806362,7 @@ pc19304:
 	MOVL	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JGT	pc19565
-	MOVQ	·_consts+5816(SB), R9
+	MOVQ	·_consts+5800(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc19362
@@ -807108,7 +806436,7 @@ pc19565:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -807545,7 +806873,7 @@ pc21195:
 	MOVQ	(SI)(R9*1), R10
 	ADDQ	$8, R10
 	MOVL	R10, R10
-	MOVQ	·_consts+5824(SB), R11
+	MOVQ	·_consts+5808(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
@@ -808783,7 +808111,7 @@ pc225:
 	MOVQ	(R12)(R9*1), R11
 	BTL	$0, R11
 	JCS	pc371
-	MOVQ	·_consts+5832(SB), R11
+	MOVQ	·_consts+5816(SB), R11
 	MOVBLZX	(R9)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc371
@@ -809000,7 +808328,7 @@ pc1166:
 	MOVQ	(R12)(R9*1), R13
 	BTL	$0, R13
 	JCS	pc1307
-	MOVQ	·_consts+5832(SB), R13
+	MOVQ	·_consts+5816(SB), R13
 	MOVBLZX	(R9)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc1307
@@ -809360,7 +808688,7 @@ pc2577:
 	MOVQ	(R12)(R9*1), R11
 	BTL	$0, R11
 	JCS	pc2716
-	MOVQ	·_consts+5832(SB), R11
+	MOVQ	·_consts+5816(SB), R11
 	MOVBLZX	(R9)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc2716
@@ -809574,7 +808902,7 @@ pc3502:
 	MOVQ	(R12)(R9*1), R13
 	BTL	$0, R13
 	JCS	pc3639
-	MOVQ	·_consts+5832(SB), R13
+	MOVQ	·_consts+5816(SB), R13
 	MOVBLZX	(R9)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc3639
@@ -809956,7 +809284,7 @@ pc4907:
 	JEQ	pc7041
 	MOVL	AX, 112(SP)
 	MOVQ	R9, 280(SP)
-	MOVQ	·_consts+5840(SB), R10
+	MOVQ	·_consts+5824(SB), R10
 	MOVBLZX	(R10)(SI*1), R11
 	MOVQ	240(DX), R12
 	TESTL	R11, R11
@@ -815358,7 +814686,7 @@ pc293:
 pc403:
 	CMPQ	R13, $1
 	JEQ	pc544
-	MOVQ	·_consts+5848(SB), R13
+	MOVQ	·_consts+5832(SB), R13
 	MOVBLZX	(R13)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc544
@@ -816714,7 +816042,7 @@ pc3738:
 	MOVQ	R15, (DX)(R11*1)
 	TESTQ	R15, R15
 	JGE	pc3955
-	MOVQ	·_consts+5864(SB), R11
+	MOVQ	·_consts+5848(SB), R11
 	MOVBLZX	(DX)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc3955
@@ -816759,7 +816087,7 @@ pc3955:
 	MOVQ	·_consts+368(SB), SI
 	MOVQ	R11, (DX)(SI*1)
 pc4015:
-	ADDQ	·_consts+5856(SB), DX
+	ADDQ	·_consts+5840(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R12), DX
 	MOVQ	DX, 240(AX)
@@ -817253,7 +816581,7 @@ pc5899:
 	MOVQ	R15, (DX)(R11*1)
 	TESTQ	R15, R15
 	JGE	pc6123
-	MOVQ	·_consts+5864(SB), R11
+	MOVQ	·_consts+5848(SB), R11
 	MOVBLZX	(DX)(R11*1), R15
 	NOP
 	TESTL	R15, R15
@@ -817299,7 +816627,7 @@ pc6123:
 	MOVQ	·_consts+368(SB), SI
 	MOVQ	R11, (DX)(SI*1)
 pc6183:
-	ADDQ	·_consts+5856(SB), DX
+	ADDQ	·_consts+5840(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R12), DX
 	MOVQ	DX, 240(AX)
@@ -817818,7 +817146,7 @@ pc1368:
 pc1532:
 	MOVQ	DI, 248(SP)
 	MOVQ	R8, 344(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -818119,7 +817447,7 @@ pc2662:
 	TESTQ	R12, R12
 	JEQ	pc3056
 	MOVQ	R10, 368(SP)
-	MOVQ	·_consts+5880(SB), DI
+	MOVQ	·_consts+5864(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -818179,7 +817507,7 @@ pc2944:
 	MOVQ	352(SP), R9
 	JMP	pc3056
 pc2978:
-	MOVQ	·_consts+5880(SB), DI
+	MOVQ	·_consts+5864(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -818434,7 +817762,7 @@ pc3887:
 	MOVL	(R8)(R9*1), R9
 	NOTL	R9
 	ANDL	R9, (R8)(DI*1)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(R8)(DI*1), DI
 	DECQ	SI
 	MOVQ	SI, 240(DX)
@@ -820614,7 +819942,7 @@ pc1661:
 	MOVL	$1, SI
 	JMP	pc1856
 pc1722:
-	MOVQ	·_consts+5888(SB), R12
+	MOVQ	·_consts+5872(SB), R12
 	MOVBLZX	(R8)(R12*1), R13
 	TESTL	R13, R13
 	JEQ	pc1743
@@ -831276,7 +830604,7 @@ pc860:
 pc911:
 	MOVQ	R8, 408(SP)
 	MOVQ	R9, 568(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -831563,7 +830891,7 @@ pc2040:
 	MOVL	(DX)(R8*1), R8
 	NOTL	R8
 	ANDL	R8, (DX)(DI*1)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -832828,7 +832156,7 @@ pc7345:
 	MOVL	(DX)(R8*1), R8
 	NOTL	R8
 	ANDL	R8, (DX)(DI*1)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -833695,7 +833023,7 @@ pc1246:
 pc1297:
 	MOVQ	R8, 304(SP)
 	MOVQ	R9, 552(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -834584,7 +833912,7 @@ pc5135:
 	MOVL	DI, DI
 	NOTL	R8
 	ANDL	R8, (DX)(DI*1)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), DX
 	DECQ	SI
 	MOVQ	SI, 240(AX)
@@ -835148,7 +834476,7 @@ pc7439:
 	MOVL	(R8)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R8)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -835813,21 +835141,21 @@ pc99:
 	LEAL	32(R10), R12
 	MOVQ	$0, (R9)(R12*1)
 	MOVL	$-61, (R9)(R11*1)
-	MOVQ	·_consts+5896(SB), R11
+	MOVQ	·_consts+5880(SB), R11
 	MOVQ	(R11)(R9*1), R11
 	LEAL	24(R10), R12
 	MOVQ	R11, (R9)(R12*1)
-	MOVQ	·_consts+5904(SB), R11
+	MOVQ	·_consts+5888(SB), R11
 	MOVQ	(R11)(R9*1), R11
 	LEAL	16(R10), R12
 	MOVL	R12, 164(SP)
 	MOVQ	R11, (R9)(R12*1)
-	MOVQ	·_consts+5912(SB), R11
+	MOVQ	·_consts+5896(SB), R11
 	MOVQ	(R11)(R9*1), R11
 	LEAL	8(R10), R12
 	MOVL	R12, 160(SP)
 	MOVQ	R11, (R9)(R12*1)
-	MOVQ	·_consts+5920(SB), R11
+	MOVQ	·_consts+5904(SB), R11
 	MOVQ	(R11)(R9*1), R11
 	MOVL	R10, R10
 	MOVQ	R10, 320(SP)
@@ -836644,19 +835972,19 @@ pc104:
 	MOVQ	$0, (R9)(R15*1)
 	LEAL	32(R10), R15
 	MOVQ	$0, (R9)(R15*1)
-	MOVQ	·_consts+5896(SB), R15
+	MOVQ	·_consts+5880(SB), R15
 	MOVQ	(R15)(R9*1), R15
 	LEAL	24(R10), DI
 	MOVQ	R15, (R9)(DI*1)
-	MOVQ	·_consts+5904(SB), R15
+	MOVQ	·_consts+5888(SB), R15
 	MOVQ	(R15)(R9*1), R15
 	LEAL	16(R10), DI
 	MOVQ	R15, (R9)(DI*1)
-	MOVQ	·_consts+5912(SB), R15
+	MOVQ	·_consts+5896(SB), R15
 	MOVQ	(R15)(R9*1), R15
 	LEAL	8(R10), DI
 	MOVQ	R15, (R9)(DI*1)
-	MOVQ	·_consts+5920(SB), R15
+	MOVQ	·_consts+5904(SB), R15
 	MOVQ	(R15)(R9*1), R15
 	MOVL	R10, DI
 	MOVQ	R15, (R9)(DI*1)
@@ -837931,7 +837259,7 @@ pc1592:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -838289,7 +837617,7 @@ pc2999:
 	MOVL	52(R9), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -838749,7 +838077,7 @@ pc4911:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -839107,7 +838435,7 @@ pc6327:
 	MOVL	52(R9), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -840081,7 +839409,7 @@ pc10171:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -840458,7 +839786,7 @@ pc11631:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -840681,19 +840009,19 @@ pc12407:
 	LEAL	32(SI), AX
 	MOVQ	$0, (R9)(AX*1)
 	MOVL	$-61, (R9)(DI*1)
-	MOVQ	·_consts+5896(SB), AX
+	MOVQ	·_consts+5880(SB), AX
 	MOVQ	(R9)(AX*1), AX
 	LEAL	24(SI), DI
 	MOVQ	AX, (R9)(DI*1)
-	MOVQ	·_consts+5904(SB), DI
+	MOVQ	·_consts+5888(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	LEAL	16(SI), AX
 	MOVQ	DI, (R9)(AX*1)
-	MOVQ	·_consts+5912(SB), DI
+	MOVQ	·_consts+5896(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	LEAL	8(SI), AX
 	MOVQ	DI, (R9)(AX*1)
-	MOVQ	·_consts+5920(SB), DI
+	MOVQ	·_consts+5904(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	MOVL	SI, AX
 	MOVQ	DI, (R9)(AX*1)
@@ -840967,7 +840295,7 @@ pc13726:
 	MOVQ	(R8)(SI*1), SI
 	TESTQ	SI, SI
 	JNE	pc13965
-	MOVQ	·_consts+5928(SB), SI
+	MOVQ	·_consts+5912(SB), SI
 	MOVBLZX	(R8)(SI*1), AX
 	TESTL	AX, AX
 	JNE	pc13958
@@ -841421,7 +840749,7 @@ pc15703:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -841778,7 +841106,7 @@ pc17103:
 	MOVL	52(DX), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -842024,7 +841352,7 @@ pc18092:
 	NOP
 	TESTQ	SI, SI
 	JNE	pc18338
-	MOVQ	·_consts+5928(SB), SI
+	MOVQ	·_consts+5912(SB), SI
 	MOVBLZX	(R8)(SI*1), AX
 	TESTL	AX, AX
 	JNE	pc18331
@@ -842474,7 +841802,7 @@ pc20055:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -842831,7 +842159,7 @@ pc21455:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -843193,7 +842521,7 @@ pc22994:
 	NOP
 	TESTQ	SI, SI
 	JNE	pc23238
-	MOVQ	·_consts+5928(SB), SI
+	MOVQ	·_consts+5912(SB), SI
 	MOVBLZX	(R8)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc23230
@@ -843650,7 +842978,7 @@ pc24983:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -844007,7 +843335,7 @@ pc26383:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -844450,7 +843778,7 @@ pc28175:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -844587,7 +843915,7 @@ pc28687:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -844865,7 +844193,7 @@ pc29807:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -845002,7 +844330,7 @@ pc30319:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -845352,7 +844680,7 @@ pc31768:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -845710,7 +845038,7 @@ pc33175:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -846689,7 +846017,7 @@ pc37019:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -847066,7 +846394,7 @@ pc38479:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -847289,19 +846617,19 @@ pc39255:
 	LEAL	32(SI), AX
 	MOVQ	$0, (R9)(AX*1)
 	MOVL	$-61, (R9)(DI*1)
-	MOVQ	·_consts+5896(SB), AX
+	MOVQ	·_consts+5880(SB), AX
 	MOVQ	(R9)(AX*1), AX
 	LEAL	24(SI), DI
 	MOVQ	AX, (R9)(DI*1)
-	MOVQ	·_consts+5904(SB), DI
+	MOVQ	·_consts+5888(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	LEAL	16(SI), AX
 	MOVQ	DI, (R9)(AX*1)
-	MOVQ	·_consts+5912(SB), DI
+	MOVQ	·_consts+5896(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	LEAL	8(SI), AX
 	MOVQ	DI, (R9)(AX*1)
-	MOVQ	·_consts+5920(SB), DI
+	MOVQ	·_consts+5904(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	MOVL	SI, AX
 	MOVQ	DI, (R9)(AX*1)
@@ -847585,7 +846913,7 @@ pc40617:
 	NOP
 	TESTQ	SI, SI
 	JNE	pc40870
-	MOVQ	·_consts+5928(SB), SI
+	MOVQ	·_consts+5912(SB), SI
 	MOVBLZX	(R8)(SI*1), R9
 	TESTL	R9, R9
 	JNE	pc40862
@@ -848036,7 +847364,7 @@ pc42583:
 	MOVL	(DX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -848393,7 +847721,7 @@ pc43983:
 	MOVL	52(DX), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -848645,7 +847973,7 @@ pc45012:
 	MOVQ	(R8)(SI*1), SI
 	TESTQ	SI, SI
 	JNE	pc45265
-	MOVQ	·_consts+5928(SB), SI
+	MOVQ	·_consts+5912(SB), SI
 	MOVBLZX	(R8)(SI*1), R9
 	NOP
 	TESTL	R9, R9
@@ -849102,7 +848430,7 @@ pc46999:
 	MOVL	(DX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -849459,7 +848787,7 @@ pc48399:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -849820,7 +849148,7 @@ pc49941:
 	NOP
 	TESTQ	R15, R15
 	JNE	pc50182
-	MOVQ	·_consts+5928(SB), R15
+	MOVQ	·_consts+5912(SB), R15
 	MOVBLZX	(R8)(R15*1), R9
 	TESTL	R9, R9
 	JNE	pc50174
@@ -850270,7 +849598,7 @@ pc51895:
 	MOVL	(DX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -850627,7 +849955,7 @@ pc53295:
 	MOVL	52(DX), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -851068,7 +850396,7 @@ pc55088:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -851205,7 +850533,7 @@ pc55599:
 	MOVL	52(R9), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -851486,7 +850814,7 @@ pc56730:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -851621,7 +850949,7 @@ pc57231:
 	MOVL	52(R9), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -854259,7 +853587,7 @@ pc3789:
 pc3850:
 	TESTQ	AX, AX
 	JNE	pc3907
-	ADDQ	·_consts+5856(SB), R11
+	ADDQ	·_consts+5840(SB), R11
 	MOVQ	(R11), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(DX)
@@ -854308,7 +853636,7 @@ pc3907:
 	MOVL	(R9)(R11*1), R9
 	TESTL	R9, R9
 	JNE	pc3382
-	MOVQ	·_consts+5856(SB), SI
+	MOVQ	·_consts+5840(SB), SI
 	MOVQ	(SI)(R11*1), BX
 	LEAQ	-1(R12), SI
 	MOVQ	SI, 240(DX)
@@ -854546,7 +853874,7 @@ pc785:
 	NOP
 	CMPQ	AX, R15
 	JEQ	pc956
-	MOVQ	·_consts+5936(SB), R15
+	MOVQ	·_consts+5920(SB), R15
 	MOVBLZX	(R15)(R8*1), AX
 	TESTL	AX, AX
 	JNE	pc956
@@ -854840,7 +854168,7 @@ pc116:
 	NOP
 	TESTL	R8, R8
 	JLE	pc379
-	MOVQ	·_consts+5376(SB), R12
+	MOVQ	·_consts+5360(SB), R12
 	MOVBLZX	(R12)(R9*1), R15
 	TESTL	R15, R15
 	JEQ	pc261
@@ -857999,7 +857327,7 @@ pc3961:
 pc4125:
 	MOVQ	R8, 192(SP)
 	MOVQ	R9, 504(SP)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R10)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -858193,7 +857521,7 @@ pc4805:
 	MOVL	DX, DX
 	NOTL	SI
 	ANDL	SI, (R8)(DX*1)
-	MOVQ	·_consts+5872(SB), DX
+	MOVQ	·_consts+5856(SB), DX
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(AX)
@@ -858357,7 +857685,7 @@ pc5382:
 	NOP
 	TESTQ	R10, R10
 	JNE	pc5565
-	MOVQ	·_consts+5944(SB), R10
+	MOVQ	·_consts+5928(SB), R10
 	MOVBLZX	(DX)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc5565
@@ -858706,7 +858034,7 @@ pc601:
 	MOVQ	(DX)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc818
-	MOVQ	·_consts+5944(SB), R8
+	MOVQ	·_consts+5928(SB), R8
 	MOVBLZX	(DX)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc818
@@ -859472,7 +858800,7 @@ pc3853:
 	MOVL	(DX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -860719,7 +860047,7 @@ pc1801:
 pc1856:
 	TESTQ	AX, AX
 	JNE	pc1913
-	ADDQ	·_consts+5856(SB), R11
+	ADDQ	·_consts+5840(SB), R11
 	MOVQ	(R11), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(DX)
@@ -860768,7 +860096,7 @@ pc1913:
 	MOVL	(R9)(R11*1), R9
 	TESTL	R9, R9
 	JNE	pc1381
-	MOVQ	·_consts+5856(SB), SI
+	MOVQ	·_consts+5840(SB), SI
 	MOVQ	(R11)(SI*1), BX
 	LEAQ	-1(R12), SI
 	MOVQ	SI, 240(DX)
@@ -860802,7 +860130,7 @@ pc2101:
 pc2156:
 	TESTQ	AX, AX
 	JNE	pc2213
-	ADDQ	·_consts+5856(SB), R11
+	ADDQ	·_consts+5840(SB), R11
 	MOVQ	(R11), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(DX)
@@ -860852,7 +860180,7 @@ pc2213:
 	NOP
 	TESTL	R13, R13
 	JNE	pc837
-	MOVQ	·_consts+5856(SB), SI
+	MOVQ	·_consts+5840(SB), SI
 	MOVQ	(R11)(SI*1), BX
 	LEAQ	-1(R12), SI
 	MOVQ	SI, 240(DX)
@@ -861021,7 +860349,7 @@ pc543:
 	SHLQ	CX, R13
 	CMPQ	R15, R13
 	JLS	pc696
-	MOVQ	·_consts+5952(SB), R13
+	MOVQ	·_consts+5936(SB), R13
 	MOVBLZX	(R13)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc696
@@ -861201,7 +860529,7 @@ pc1274:
 	SHLQ	CX, R11
 	CMPQ	R12, R11
 	JLS	pc1406
-	MOVQ	·_consts+5960(SB), R11
+	MOVQ	·_consts+5944(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc1406
@@ -863884,7 +863212,7 @@ pc1382:
 	JMP	pc2270
 pc1435:
 	MOVL	AX, 112(SP)
-	MOVQ	·_consts+5968(SB), SI
+	MOVQ	·_consts+5952(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -863917,7 +863245,7 @@ pc1574:
 pc1576:
 	MOVL	CX, 112(SP)
 	MOVL	SI, 108(SP)
-	ADDQ	·_consts+5968(SB), R9
+	ADDQ	·_consts+5952(SB), R9
 	MOVQ	(R9), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -874316,12 +873644,12 @@ pc159:
 	MOVL	AX, AX
 	MOVB	$2, (R10)(AX*1)
 pc390:
-	MOVQ	·_consts+5976(SB), AX
+	MOVQ	·_consts+5960(SB), AX
 	MOVBLZX	(R10)(AX*1), AX
 	LEAQ	22(DX), CX
 	MOVL	CX, CX
 	MOVB	AL, (R10)(CX*1)
-	MOVQ	·_consts+5984(SB), AX
+	MOVQ	·_consts+5968(SB), AX
 	MOVWLZX	(R10)(AX*1), AX
 	LEAQ	20(DX), CX
 	MOVL	CX, CX
@@ -875804,7 +875132,7 @@ pc785:
 pc955:
 	MOVQ	R8, 208(SP)
 	MOVQ	R9, 232(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -875986,7 +875314,7 @@ pc1493:
 	MOVBLZX	(R9)(DX*1), R9
 	BTL	$2, R9
 	JCC	pc1808
-	MOVQ	·_consts+5992(SB), R9
+	MOVQ	·_consts+5976(SB), R9
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1808
@@ -876431,7 +875759,7 @@ pc3407:
 	MOVL	(R9)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R9)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(R8), DI
 	MOVQ	DI, 240(DX)
@@ -883179,7 +882507,7 @@ pc593:
 pc645:
 	MOVQ	DI, 288(SP)
 	MOVQ	R8, 336(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -883551,7 +882879,7 @@ pc2130:
 	MOVQ	SI, 232(SP)
 	MOVQ	R12, 224(SP)
 	MOVQ	R13, 216(SP)
-	MOVQ	·_consts+6000(SB), SI
+	MOVQ	·_consts+5984(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -883858,7 +883186,7 @@ pc3420:
 	MOVL	(R8)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R8)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	-1(R10), DI
 	MOVQ	DI, 240(DX)
@@ -884421,7 +883749,7 @@ pc705:
 	MOVL	(R12)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R12)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R12)(SI*1), SI
 	LEAQ	-1(R13), DI
 	MOVQ	DI, 240(DX)
@@ -885136,7 +884464,7 @@ pc3709:
 	MOVL	DI, DI
 	NOTL	R8
 	ANDL	R8, (DX)(DI*1)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), DX
 	DECQ	SI
 	MOVQ	SI, 240(AX)
@@ -885354,7 +884682,7 @@ pc4583:
 	MOVL	(DX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (DX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(CX), SI
 	MOVQ	SI, 240(AX)
@@ -886273,7 +885601,7 @@ pc2190:
 	MOVBLZX	(R8)(R13*1), R13
 	BTL	$2, R13
 	JCC	pc2363
-	MOVQ	·_consts+5992(SB), R13
+	MOVQ	·_consts+5976(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc2363
@@ -886501,7 +885829,7 @@ pc3069:
 	MOVL	DX, DX
 	NOTL	SI
 	ANDL	SI, (DI)(DX*1)
-	MOVQ	·_consts+5872(SB), DX
+	MOVQ	·_consts+5856(SB), DX
 	MOVQ	(DI)(DX*1), DX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(CX)
@@ -886826,7 +886154,7 @@ pc4409:
 	MOVL	(CX)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (CX)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -887507,7 +886835,7 @@ pc1000:
 pc1179:
 	MOVQ	R8, 200(SP)
 	MOVQ	R9, 240(SP)
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(DX)(DI*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -887903,7 +887231,7 @@ pc2703:
 	MOVL	(R8)(DI*1), DI
 	NOTL	DI
 	ANDL	DI, (R8)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -888209,7 +887537,7 @@ pc3790:
 	MOVBLZX	(SI)(R8*1), R8
 	BTL	$2, R8
 	JCC	pc3994
-	MOVQ	·_consts+5992(SB), R8
+	MOVQ	·_consts+5976(SB), R8
 	MOVBLZX	(SI)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -892783,7 +892111,7 @@ pc244:
 	NOP
 	JMP	pc8680
 pc485:
-	MOVQ	·_consts+5872(SB), R9
+	MOVQ	·_consts+5856(SB), R9
 	MOVQ	(R11)(R9*1), R9
 	LEAQ	-64(R10), R15
 	MOVQ	R15, 320(SP)
@@ -893080,7 +892408,7 @@ pc1693:
 	MOVBLZX	(R8)(R11*1), R8
 	BTL	$0, R8
 	JCC	pc1802
-	MOVQ	·_consts+6008(SB), R8
+	MOVQ	·_consts+5992(SB), R8
 	MOVBLZX	(R8)(R11*1), R15
 	NOP
 	TESTL	R15, R15
@@ -893256,7 +892584,7 @@ pc2280:
 	SUBL	(DX)(R9*1), DI
 	MOVL	DI, (DX)(SI*1)
 pc2410:
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -893367,7 +892695,7 @@ pc2735:
 	SUBL	(DX)(R9*1), DI
 	MOVL	DI, (DX)(SI*1)
 pc2874:
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -893479,7 +892807,7 @@ pc3189:
 	SUBL	(DX)(R9*1), DI
 	MOVL	DI, (DX)(SI*1)
 pc3331:
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -893632,7 +892960,7 @@ pc3848:
 	SUBL	(DX)(R9*1), DI
 	MOVL	DI, (DX)(SI*1)
 pc3978:
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -894070,7 +893398,7 @@ pc5776:
 	MOVQ	SI, 408(SP)
 	JMP	pc5894
 pc5801:
-	ADDQ	·_consts+6016(SB), R11
+	ADDQ	·_consts+6000(SB), R11
 	MOVQ	(R11), SI
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -894122,7 +893450,7 @@ pc5953:
 	MOVQ	R12, (R11)(R9*1)
 	MOVQ	$290, (R11)(SI*1)
 	MOVQ	$256, (R11)(R10*1)
-	MOVQ	·_consts+6024(SB), SI
+	MOVQ	·_consts+6008(SB), SI
 	MOVQ	(R11)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -894689,7 +894017,7 @@ pc8332:
 	MOVL	SI, SI
 	NOTL	DI
 	ANDL	DI, (R11)(SI*1)
-	MOVQ	·_consts+5872(SB), SI
+	MOVQ	·_consts+5856(SB), SI
 	MOVQ	(R11)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -894793,7 +894121,7 @@ pc81:
 	MOVBLZX	(R9)(R8*1), R10
 	BTL	$1, R10
 	JCC	pc203
-	MOVQ	·_consts+6032(SB), R10
+	MOVQ	·_consts+6016(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -895183,7 +894511,7 @@ pc1608:
 	MOVBLZX	(R8)(DX*1), R10
 	BTL	$1, R10
 	JCC	pc1718
-	MOVQ	·_consts+6032(SB), R10
+	MOVQ	·_consts+6016(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1718
@@ -896145,7 +895473,7 @@ pc236:
 	MOVBLZX	(R10)(R11*1), R10
 	BTL	$1, R10
 	JCC	pc459
-	MOVQ	·_consts+6040(SB), R10
+	MOVQ	·_consts+6024(SB), R10
 	MOVBLZX	(R10)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc459
@@ -896475,7 +895803,7 @@ pc1440:
 	CMOVLNE	R15, R13
 	MOVL	R13, (R11)(R12*1)
 	INCL	(R11)(BX*1)
-	MOVQ	·_consts+6048(SB), R12
+	MOVQ	·_consts+6032(SB), R12
 	MOVQ	(R11)(R12*1), R12
 	MOVQ	R12, (R11)(AX*1)
 	MOVQ	(R11)(DX*1), R15
@@ -897687,7 +897015,7 @@ pc1733:
 pc1873:
 	BTL	$25, R13
 	JCC	pc1982
-	MOVQ	·_consts+6056(SB), R10
+	MOVQ	·_consts+6040(SB), R10
 	MOVBLZX	(R12)(R10*1), R13
 	TESTL	R13, R13
 	JNE	pc1982
@@ -897773,7 +897101,7 @@ pc2141:
 	LEAQ	1524(SI), R10
 	MOVL	R10, R10
 	INCL	(R12)(R10*1)
-	MOVQ	·_consts+6048(SB), R10
+	MOVQ	·_consts+6032(SB), R10
 	MOVQ	(R12)(R10*1), R10
 	LEAQ	1600(SI), CX
 	MOVL	CX, CX
@@ -898704,7 +898032,7 @@ pc873:
 	MOVL AX, r0+24(FP)
 	RET
 pc891:
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -898780,7 +898108,7 @@ pc1145:
 	MOVL AX, r0+24(FP)
 	RET
 pc1178:
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -898895,7 +898223,7 @@ pc1520:
 	MOVQ	184(SP), R12
 	ADDQ	R12, DX
 	MOVQ	DX, (R9)(R11*1)
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	TESTQ	DX, DX
 	JEQ	pc2313
@@ -898918,7 +898246,7 @@ pc1520:
 	MOVQ	240(AX), BX
 	MOVQ	120(SP), R10
 pc1700:
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	LEAQ	8(DX), R11
 	LEAQ	24(R10), R12
@@ -898955,7 +898283,7 @@ pc1700:
 pc1835:
 	MOVQ	200(SP), DX
 	MOVQ	R10, (R9)(DX*1)
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVL	(R9)(DX*1), DX
 	MOVBLZX	(R9)(DX*1), DX
 	BTL	$1, DX
@@ -898965,7 +898293,7 @@ pc1835:
 	LEAQ	-16(DX), R10
 	MOVQ	R10, 160(SP)
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+6064(SB), R10
+	MOVQ	·_consts+6048(SB), R10
 	MOVQ	(R9)(R10*1), CX
 	ADDQ	$-32, DX
 	MOVQ	DX, 64(AX)
@@ -898993,9 +898321,9 @@ pc1835:
 	MOVQ	R11, 64(DX)
 	CMPQ	AX, $-4095
 	JCS	pc2142
-	MOVQ	·_consts+6072(SB), CX
+	MOVQ	·_consts+6056(SB), CX
 	MOVQ	AX, (R9)(CX*1)
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), CX
@@ -899018,7 +898346,7 @@ pc1835:
 	MOVQ	m+0(FP), DX
 	MOVQ	160(SP), R11
 pc2107:
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), CX
 	LEAQ	8(CX), SI
 	MOVL	SI, DI
@@ -899041,11 +898369,11 @@ pc2142:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+6072(SB), SI
+	MOVQ	·_consts+6056(SB), SI
 	MOVQ	240(AX), R8
 	MOVQ	152(SP), R9
 	MOVQ	R9, (DX)(SI*1)
-	MOVQ	·_consts+6064(SB), SI
+	MOVQ	·_consts+6048(SB), SI
 	MOVL	(DX)(SI*1), SI
 	ORQ	$2, (DX)(SI*1)
 	XORL	CX, CX
@@ -899072,7 +898400,7 @@ pc2295:
 	MOVL AX, r0+24(FP)
 	RET
 pc2313:
-	MOVQ	·_consts+4552(SB), DX
+	MOVQ	·_consts+4536(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -899105,7 +898433,7 @@ pc2384:
 	LEAQ	32(AX), R9
 	MOVL	R9, R9
 	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	AX, (SI)(R9*1)
 	MOVL	AX, R9
 	ORQ	$1, (SI)(R9*1)
@@ -899114,7 +898442,7 @@ pc2384:
 pc2464:
 	TESTL	AX, AX
 	JNE	pc3193
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), R9
@@ -899136,7 +898464,7 @@ pc2464:
 	MOVQ	240(AX), R8
 	MOVQ	AX, DX
 pc2555:
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	8(BX), R9
 	MOVL	R9, R10
@@ -899175,7 +898503,7 @@ pc2555:
 pc2701:
 	MOVQ	200(SP), R9
 	MOVQ	R12, (SI)(R9*1)
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVL	(SI)(R9*1), R9
 	MOVBLZX	(SI)(R9*1), R9
 	BTL	$1, R9
@@ -899185,7 +898513,7 @@ pc2701:
 	LEAQ	-16(R9), R10
 	MOVQ	R10, 160(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+6064(SB), R10
+	MOVQ	·_consts+6048(SB), R10
 	MOVQ	(SI)(R10*1), CX
 	ADDQ	$-32, R9
 	MOVQ	R9, 64(DX)
@@ -899214,9 +898542,9 @@ pc2701:
 	MOVQ	R11, 64(DX)
 	CMPQ	AX, $-4095
 	JCS	pc3022
-	MOVQ	·_consts+6072(SB), CX
+	MOVQ	·_consts+6056(SB), CX
 	MOVQ	AX, (R9)(CX*1)
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), CX
@@ -899239,7 +898567,7 @@ pc2701:
 	MOVQ	m+0(FP), DX
 	MOVQ	160(SP), R11
 pc2980:
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), CX
 	LEAQ	8(CX), SI
 	MOVL	SI, DI
@@ -899263,11 +898591,11 @@ pc3022:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+6072(SB), SI
+	MOVQ	·_consts+6056(SB), SI
 	MOVQ	240(AX), R8
 	MOVQ	152(SP), R9
 	MOVQ	R9, (DX)(SI*1)
-	MOVQ	·_consts+6064(SB), SI
+	MOVQ	·_consts+6048(SB), SI
 	MOVL	(DX)(SI*1), SI
 	ORQ	$2, (DX)(SI*1)
 	XORL	CX, CX
@@ -899381,7 +898709,7 @@ pc3443:
 	MOVQ	240(AX), R10
 	MOVQ	AX, DX
 pc3515:
-	ADDQ	·_consts+6064(SB), R9
+	ADDQ	·_consts+6048(SB), R9
 	MOVQ	(R9), BX
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -899396,7 +898724,7 @@ pc3515:
 	MOVL	SI, DI
 	MOVQ	152(SP), R8
 	MOVL	R8, (CX)(DI*1)
-	MOVQ	·_consts+6064(SB), DI
+	MOVQ	·_consts+6048(SB), DI
 	MOVQ	$0, (CX)(DI*1)
 	MOVQ	64(AX), DI
 	MOVQ	DI, 128(SP)
@@ -899477,7 +898805,7 @@ pc3765:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	240(AX), BX
 	MOVQ	(R9)(CX*1), CX
 	MOVQ	152(SP), AX
@@ -899547,7 +898875,7 @@ pc4120:
 	MOVQ	240(AX), R10
 	MOVQ	AX, DX
 pc4190:
-	ADDQ	·_consts+6064(SB), R9
+	ADDQ	·_consts+6048(SB), R9
 	MOVQ	(R9), BX
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -899562,7 +898890,7 @@ pc4190:
 	MOVL	SI, DI
 	MOVQ	152(SP), R8
 	MOVL	R8, (CX)(DI*1)
-	MOVQ	·_consts+6064(SB), DI
+	MOVQ	·_consts+6048(SB), DI
 	MOVQ	$0, (CX)(DI*1)
 	MOVQ	64(AX), DI
 	MOVQ	DI, 128(SP)
@@ -899643,7 +898971,7 @@ pc4437:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	240(AX), BX
 	MOVQ	(R9)(CX*1), CX
 	MOVQ	152(SP), AX
@@ -899695,7 +899023,7 @@ pc4709:
 	MOVQ	184(SP), R12
 	ADDQ	R12, DX
 	MOVQ	DX, (R9)(R11*1)
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	TESTQ	DX, DX
 	JEQ	pc5503
@@ -899718,7 +899046,7 @@ pc4709:
 	MOVQ	240(AX), BX
 	MOVQ	120(SP), R10
 pc4887:
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	LEAQ	8(DX), R11
 	LEAQ	24(R10), R12
@@ -899756,7 +899084,7 @@ pc4887:
 pc5024:
 	MOVQ	200(SP), DX
 	MOVQ	R10, (R9)(DX*1)
-	MOVQ	·_consts+6064(SB), DX
+	MOVQ	·_consts+6048(SB), DX
 	MOVL	(R9)(DX*1), DX
 	MOVBLZX	(R9)(DX*1), DX
 	BTL	$1, DX
@@ -899766,7 +899094,7 @@ pc5024:
 	LEAQ	-16(DX), R10
 	MOVQ	R10, 160(SP)
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+6064(SB), R10
+	MOVQ	·_consts+6048(SB), R10
 	MOVQ	(R9)(R10*1), CX
 	ADDQ	$-32, DX
 	MOVQ	DX, 64(AX)
@@ -899794,9 +899122,9 @@ pc5024:
 	NOP
 	CMPQ	AX, $-4095
 	JCS	pc5336
-	MOVQ	·_consts+6072(SB), CX
+	MOVQ	·_consts+6056(SB), CX
 	MOVQ	AX, (R9)(CX*1)
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), CX
@@ -899819,7 +899147,7 @@ pc5024:
 	MOVQ	m+0(FP), DX
 	MOVQ	160(SP), R11
 pc5301:
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), CX
 	LEAQ	8(CX), SI
 	MOVL	SI, DI
@@ -899842,11 +899170,11 @@ pc5336:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+6072(SB), SI
+	MOVQ	·_consts+6056(SB), SI
 	MOVQ	240(AX), R8
 	MOVQ	152(SP), R9
 	MOVQ	R9, (DX)(SI*1)
-	MOVQ	·_consts+6064(SB), SI
+	MOVQ	·_consts+6048(SB), SI
 	MOVL	(DX)(SI*1), SI
 	ORQ	$2, (DX)(SI*1)
 	XORL	CX, CX
@@ -899872,7 +899200,7 @@ pc5485:
 	MOVL AX, r0+24(FP)
 	RET
 pc5503:
-	MOVQ	·_consts+4552(SB), DX
+	MOVQ	·_consts+4536(SB), DX
 	MOVQ	(R9)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -899905,7 +899233,7 @@ pc5574:
 	LEAQ	32(AX), R9
 	MOVL	R9, R9
 	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	AX, (SI)(R9*1)
 	MOVL	AX, R9
 	ORQ	$1, (SI)(R9*1)
@@ -899913,7 +899241,7 @@ pc5574:
 pc5647:
 	TESTL	AX, AX
 	JNE	pc6370
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), R9
@@ -899934,7 +899262,7 @@ pc5647:
 	MOVQ	240(AX), R8
 	MOVQ	AX, DX
 pc5735:
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	8(BX), R9
 	MOVQ	120(SP), R10
@@ -899973,7 +899301,7 @@ pc5735:
 pc5878:
 	MOVQ	200(SP), R9
 	MOVQ	R10, (SI)(R9*1)
-	MOVQ	·_consts+6064(SB), R9
+	MOVQ	·_consts+6048(SB), R9
 	MOVL	(SI)(R9*1), R9
 	MOVBLZX	(SI)(R9*1), R9
 	BTL	$1, R9
@@ -899983,7 +899311,7 @@ pc5878:
 	LEAQ	-16(R9), R10
 	MOVQ	R10, 160(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+6064(SB), R10
+	MOVQ	·_consts+6048(SB), R10
 	MOVQ	(SI)(R10*1), CX
 	ADDQ	$-32, R9
 	MOVQ	R9, 64(DX)
@@ -900013,9 +899341,9 @@ pc5878:
 	NOP
 	CMPQ	AX, $-4095
 	JCS	pc6200
-	MOVQ	·_consts+6072(SB), CX
+	MOVQ	·_consts+6056(SB), CX
 	MOVQ	AX, (R9)(CX*1)
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), BX
 	ADDQ	$24, BX
 	MOVQ	72(DX), CX
@@ -900038,7 +899366,7 @@ pc5878:
 	MOVQ	m+0(FP), DX
 	MOVQ	160(SP), R11
 pc6165:
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	(R9)(CX*1), CX
 	LEAQ	8(CX), SI
 	MOVL	SI, DI
@@ -900061,11 +899389,11 @@ pc6200:
 	MOVLQSX 24(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+6072(SB), SI
+	MOVQ	·_consts+6056(SB), SI
 	MOVQ	240(AX), R8
 	MOVQ	152(SP), R9
 	MOVQ	R9, (DX)(SI*1)
-	MOVQ	·_consts+6064(SB), SI
+	MOVQ	·_consts+6048(SB), SI
 	MOVL	(DX)(SI*1), SI
 	ORQ	$2, (DX)(SI*1)
 	XORL	CX, CX
@@ -900176,7 +899504,7 @@ pc6617:
 	MOVQ	240(AX), R10
 	MOVQ	AX, DX
 pc6687:
-	ADDQ	·_consts+6064(SB), R9
+	ADDQ	·_consts+6048(SB), R9
 	MOVQ	(R9), BX
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -900191,7 +899519,7 @@ pc6687:
 	MOVL	SI, DI
 	MOVQ	152(SP), R8
 	MOVL	R8, (CX)(DI*1)
-	MOVQ	·_consts+6064(SB), DI
+	MOVQ	·_consts+6048(SB), DI
 	MOVQ	$0, (CX)(DI*1)
 	MOVQ	64(AX), DI
 	MOVQ	DI, 128(SP)
@@ -900272,7 +899600,7 @@ pc6933:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	240(AX), BX
 	MOVQ	(R9)(CX*1), CX
 	MOVQ	152(SP), AX
@@ -900342,7 +899670,7 @@ pc7288:
 	MOVQ	240(AX), R10
 	MOVQ	AX, DX
 pc7358:
-	ADDQ	·_consts+6064(SB), R9
+	ADDQ	·_consts+6048(SB), R9
 	MOVQ	(R9), BX
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -900357,7 +899685,7 @@ pc7358:
 	MOVL	SI, DI
 	MOVQ	152(SP), R8
 	MOVL	R8, (CX)(DI*1)
-	MOVQ	·_consts+6064(SB), DI
+	MOVQ	·_consts+6048(SB), DI
 	MOVQ	$0, (CX)(DI*1)
 	MOVQ	64(AX), DI
 	MOVQ	DI, 128(SP)
@@ -900438,7 +899766,7 @@ pc7605:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
-	MOVQ	·_consts+6064(SB), CX
+	MOVQ	·_consts+6048(SB), CX
 	MOVQ	240(AX), BX
 	MOVQ	(R9)(CX*1), CX
 	MOVQ	152(SP), AX
@@ -900527,7 +899855,7 @@ pc300:
 	MOVBLZX	(R8)(SI*1), SI
 	BTL	$0, SI
 	JCS	pc391
-	MOVQ	·_consts+6048(SB), SI
+	MOVQ	·_consts+6032(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	48(R11), R15
 	MOVL	R15, R15
@@ -903191,7 +902519,7 @@ pc1637:
 	MOVL	(SI)(DI*1), DI
 	TESTL	DI, DI
 	JEQ	pc3261
-	MOVQ	·_consts+6048(SB), R11
+	MOVQ	·_consts+6032(SB), R11
 	LEAQ	64(CX), R13
 	MOVL	R13, R13
 	MOVL	(SI)(R13*1), R13
@@ -903321,7 +902649,7 @@ pc2213:
 	MOVL	(SI)(DI*1), DI
 	TESTL	DI, DI
 	JEQ	pc3261
-	MOVQ	·_consts+6048(SB), R11
+	MOVQ	·_consts+6032(SB), R11
 	LEAQ	64(CX), R13
 	MOVL	R13, R13
 	MOVL	(SI)(R13*1), R13
@@ -903565,7 +902893,7 @@ pc3328:
 	MOVWLZX	(SI)(R11*1), R13
 	INCL	R13
 	MOVW	R13, (SI)(R11*1)
-	MOVQ	·_consts+6048(SB), R11
+	MOVQ	·_consts+6032(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	LEAQ	44(CX), R13
 	MOVL	R13, R13
@@ -909925,7 +909253,7 @@ pc2252:
 	MOVBLZX	(R9)(R8*1), R8
 	BTL	$5, R8
 	JCS	pc2384
-	MOVQ	·_consts+6080(SB), R8
+	MOVQ	·_consts+6064(SB), R8
 	MOVBLZX	(R9)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc2384
@@ -912497,7 +911825,7 @@ pc3837:
 pc3881:
 	MOVQ	$290, (R9)(SI*1)
 	MOVQ	$256, (R9)(R12*1)
-	MOVQ	·_consts+6088(SB), SI
+	MOVQ	·_consts+6072(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(DX)
@@ -912681,7 +912009,7 @@ pc4546:
 pc4592:
 	MOVQ	$290, (DX)(SI*1)
 	MOVQ	$256, (DX)(R8*1)
-	MOVQ	·_consts+6088(SB), SI
+	MOVQ	·_consts+6072(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(AX)
@@ -912859,7 +912187,7 @@ pc5225:
 pc5278:
 	MOVQ	$256, (R9)(R12*1)
 	MOVQ	$290, (R9)(R11*1)
-	MOVQ	·_consts+6088(SB), SI
+	MOVQ	·_consts+6072(SB), SI
 	MOVQ	(R9)(SI*1), SI
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(DX)
@@ -914677,7 +914005,7 @@ pc230:
 	NOP
 	TESTQ	R13, R13
 	JNE	pc450
-	MOVQ	·_consts+6096(SB), R13
+	MOVQ	·_consts+6080(SB), R13
 	MOVBLZX	(R13)(R9*1), R15
 	TESTL	R15, R15
 	JNE	pc450
@@ -914743,7 +914071,7 @@ pc450:
 	MOVL	(SI)(R8*1), R8
 	CMPL	R8, AX
 	JGT	pc807
-	MOVQ	·_consts+6104(SB), DX
+	MOVQ	·_consts+6088(SB), DX
 	MOVBLZX	(SI)(DX*1), R8
 	TESTL	R8, R8
 	JEQ	pc703
@@ -914922,7 +914250,7 @@ pc1297:
 	MOVQ	240(CX), SI
 	TESTQ	AX, AX
 	JNE	pc1448
-	MOVQ	·_consts+6112(SB), R9
+	MOVQ	·_consts+6096(SB), R9
 	MOVBLZX	(R9)(DX*1), R10
 	NOP
 	TESTL	R10, R10
@@ -917262,7 +916590,7 @@ pc1038:
 	NOP
 	JMP	pc1380
 pc1061:
-	MOVQ	·_consts+6120(SB), SI
+	MOVQ	·_consts+6104(SB), SI
 	MOVBLZX	(R8)(SI*1), DI
 	TESTL	DI, DI
 	JEQ	pc1093
@@ -917408,7 +916736,7 @@ pc1607:
 	MOVQ	(R8)(SI*1), SI
 	TESTQ	SI, SI
 	JEQ	pc1682
-	MOVQ	·_consts+5872(SB), DI
+	MOVQ	·_consts+5856(SB), DI
 	MOVQ	(R8)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -917422,7 +916750,7 @@ pc1607:
 	MOVQ	240(AX), DX
 	MOVQ	l0+8(FP), BX
 pc1682:
-	ADDQ	·_consts+5872(SB), R8
+	ADDQ	·_consts+5856(SB), R8
 	MOVQ	(R8), SI
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -917725,7 +917053,7 @@ pc389:
 	MOVQ	176(SP), AX
 	JMP	pc628
 pc505:
-	MOVQ	·_consts+6128(SB), R8
+	MOVQ	·_consts+6112(SB), R8
 	MOVQ	208(SP), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
@@ -922336,7 +921664,7 @@ pc6525:
 	CALL ·gcasmFwdH_base_Wasm_trap_unreachable(SB)
 	JMP	pc9914
 pc6671:
-	MOVQ	·_consts+6136(SB), R10
+	MOVQ	·_consts+6120(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -922649,7 +921977,7 @@ pc7885:
 	NOP
 	CMPQ	R10, DI
 	JEQ	pc8042
-	MOVQ	·_consts+6144(SB), R10
+	MOVQ	·_consts+6128(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc8024
@@ -922699,7 +922027,7 @@ pc8064:
 pc8102:
 	CMPQ	BX, R11
 	JEQ	pc8233
-	MOVQ	·_consts+6152(SB), R10
+	MOVQ	·_consts+6136(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc8218
@@ -924411,7 +923739,7 @@ pc4703:
 	MOVQ	(R10)(R11*1), DI
 	TESTQ	DI, DI
 	JNE	pc4848
-	MOVQ	·_consts+6160(SB), R12
+	MOVQ	·_consts+6144(SB), R12
 	MOVBLZX	(R10)(R12*1), R13
 	TESTL	R13, R13
 	JEQ	pc4755
@@ -924655,7 +923983,7 @@ pc5627:
 	JNE	pc6072
 	LEAQ	8(R8), DI
 	MOVL	DI, DI
-	MOVQ	·_consts+4936(SB), R9
+	MOVQ	·_consts+4920(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	LEAQ	-1(BX), R10
 	MOVQ	(SI)(DI*1), SI
@@ -924671,22 +923999,22 @@ pc5627:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+4944(SB), SI
+	MOVQ	·_consts+4928(SB), SI
 	MOVL	(SI)(DX*1), DI
 	DECL	DI
 	MOVQ	240(AX), R8
 	MOVL	DI, (DX)(SI*1)
-	MOVQ	·_consts+4952(SB), SI
+	MOVQ	·_consts+4936(SB), SI
 	MOVL	(SI)(DX*1), R9
 	LEAL	1(R9), R10
 	MOVL	R10, (DX)(SI*1)
 	NOP
 	CMPL	R9, $4096
 	JLT	pc5819
-	MOVQ	·_consts+4952(SB), SI
+	MOVQ	·_consts+4936(SB), SI
 	MOVL	$0, (DX)(SI*1)
-	MOVQ	·_consts+4960(SB), SI
-	MOVQ	·_consts+4968(SB), R9
+	MOVQ	·_consts+4944(SB), SI
+	MOVQ	·_consts+4952(SB), R9
 	MOVQ	(SI)(DX*1), SI
 	MOVLQSX	DI, DI
 	NOP
@@ -925078,18 +924406,18 @@ pc986:
 	MOVQ	AX, BX
 	MOVQ	152(SP), AX
 pc1055:
-	MOVQ	·_consts+6168(SB), R12
+	MOVQ	·_consts+6152(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	JCS	pc2620
 pc1077:
-	MOVQ	·_consts+6048(SB), R13
+	MOVQ	·_consts+6032(SB), R13
 	MOVQ	(SI)(R13*1), R13
-	MOVQ	·_consts+6176(SB), R15
+	MOVQ	·_consts+6160(SB), R15
 	MOVL	(SI)(R15*1), R15
 	MOVQ	R15, (SI)(R9*1)
 	MOVQ	R13, (SI)(R8*1)
-	MOVQ	·_consts+6168(SB), R15
+	MOVQ	·_consts+6152(SB), R15
 	MOVL	(SI)(R15*1), R15
 	NOP
 	CMPL	R15, R12
@@ -925507,7 +924835,7 @@ pc2620:
 	MOVQ	AX, BX
 	MOVQ	152(SP), AX
 pc2687:
-	MOVQ	·_consts+6168(SB), R12
+	MOVQ	·_consts+6152(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	JCS	pc2620
@@ -927802,7 +927130,7 @@ pc3020:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn4375(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+6184(SB), DX
+	ADDQ	·_consts+6168(SB), DX
 	MOVQ	(DX), CX
 	DECQ	240(AX)
 	MOVQ	l0+8(FP), BX
@@ -928040,7 +927368,7 @@ pc4007:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+6192(SB), CX
+	ADDQ	·_consts+6176(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVQ	288(SP), CX
@@ -928124,7 +927452,7 @@ pc4345:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+6192(SB), CX
+	ADDQ	·_consts+6176(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVQ	320(SP), CX
@@ -929137,7 +928465,7 @@ pc665:
 	MOVQ	240(AX), DX
 	MOVQ	l0+8(FP), BX
 pc838:
-	ADDQ	·_consts+6200(SB), SI
+	ADDQ	·_consts+6184(SB), SI
 	MOVQ	(SI), SI
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -931741,7 +931069,7 @@ pc92:
 	ADDL	$16, R8
 	MOVL	R8, 160(SP)
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+4456(SB), R8
+	MOVQ	·_consts+4440(SB), R8
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -935166,7 +934494,7 @@ pc104:
 	MOVL	(BX)(SI*1), R9
 	MOVL	R9, 108(SP)
 	MOVL	R9, (SI)(R8*1)
-	MOVQ	·_consts+4456(SB), R8
+	MOVQ	·_consts+4440(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3264, CX
@@ -935213,7 +934541,7 @@ pc421:
 	MOVL	R10, 104(SP)
 	MOVQ	R9, (SI)(R15*1)
 	MOVL	R12, (SI)(R13*1)
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	(R11)(SI*1), SI
 	MOVQ	SI, 336(SP)
@@ -940204,7 +939532,7 @@ pc586:
 	MOVQ	R12, 216(SP)
 	INCL	R13
 	MOVL	R13, (R8)(R12*1)
-	MOVQ	·_consts+6208(SB), R13
+	MOVQ	·_consts+6192(SB), R13
 	MOVQ	(R13)(R8*1), BX
 	MOVQ	64(AX), R13
 	LEAQ	-32(R13), R15
@@ -940588,7 +939916,7 @@ pc1868:
 	JMP	pc2321
 pc2045:
 	MOVQ	SI, 192(SP)
-	MOVQ	·_consts+6208(SB), SI
+	MOVQ	·_consts+6192(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -944542,7 +943870,7 @@ pc89:
 	NEGL	R15
 	JMP	pc686
 pc675:
-	MOVQ	·_consts+6216(SB), CX
+	MOVQ	·_consts+6200(SB), CX
 	MOVL	(CX)(R8*1), R15
 pc686:
 	MOVQ	DI, 200(SP)
@@ -944716,21 +944044,21 @@ pc1362:
 	LEAQ	22(R9), R13
 	MOVL	R13, R13
 	MOVW	R11, (DX)(R13*1)
-	MOVQ	·_consts+6224(SB), R11
+	MOVQ	·_consts+6208(SB), R11
 	MOVL	(DX)(R11*1), R11
 	LEAQ	39(R9), R13
 	MOVL	R13, R13
 	MOVL	R11, (DX)(R13*1)
-	MOVQ	·_consts+6232(SB), R11
+	MOVQ	·_consts+6216(SB), R11
 	MOVQ	(DX)(R11*1), R11
 	LEAQ	32(R9), R13
 	MOVL	R13, R13
 	MOVQ	R11, (DX)(R13*1)
-	MOVQ	·_consts+6240(SB), R11
+	MOVQ	·_consts+6224(SB), R11
 	MOVL	(DX)(R11*1), R11
 	LEAL	7(R9), R13
 	MOVL	R11, (DX)(R13*1)
-	MOVQ	·_consts+6248(SB), R11
+	MOVQ	·_consts+6232(SB), R11
 	MOVQ	(DX)(R11*1), R11
 	MOVL	R9, R13
 	MOVQ	R11, (DX)(R13*1)
@@ -950984,7 +950312,7 @@ pc11024:
 	MOVQ	(SI)(CX*1), DI
 	CMPQ	DI, R12
 	JNE	pc16509
-	MOVQ	·_consts+6208(SB), DI
+	MOVQ	·_consts+6192(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -954802,10 +954130,10 @@ pc367:
 	JEQ	pc497
 	MOVQ	AX, 120(SP)
 	MOVQ	DX, 200(SP)
-	MOVQ	·_consts+6256(SB), DI
-	MOVQ	·_consts+4376(SB), R8
-	MOVQ	·_consts+4384(SB), R9
-	MOVQ	·_consts+4368(SB), R10
+	MOVQ	·_consts+6240(SB), DI
+	MOVQ	·_consts+4360(SB), R8
+	MOVQ	·_consts+4368(SB), R9
+	MOVQ	·_consts+4352(SB), R10
 	MOVL	(DX)(DI*1), DI
 	MOVL	(DX)(R8*1), R8
 	MOVQ	R8, 168(SP)
@@ -954956,7 +954284,7 @@ pc1011:
 	MOVL	R9, R9
 	MOVQ	R9, 144(SP)
 	LEAQ	-1(BX), R10
-	MOVQ	·_consts+6256(SB), R11
+	MOVQ	·_consts+6240(SB), R11
 	MOVL	DI, (DX)(R11*1)
 	MOVQ	$2, (DX)(R8*1)
 	MOVQ	R15, (DX)(R9*1)
@@ -955044,9 +954372,9 @@ pc1360:
 	MOVQ	R10, (DI)(R12*1)
 pc1375:
 	MOVQ	(DI)(R11*1), R10
-	MOVQ	·_consts+4368(SB), R11
+	MOVQ	·_consts+4352(SB), R11
 	MOVQ	(DI)(R11*1), R11
-	MOVQ	·_consts+4376(SB), R12
+	MOVQ	·_consts+4360(SB), R12
 	MOVL	(DI)(R12*1), R12
 	MOVQ	(R9)(DI*1), R9
 	IMULQ	R10, R9
@@ -955054,7 +954382,7 @@ pc1375:
 	ADDQ	R13, R10
 	SHRQ	$6, R10
 	XORQ	R9, R10
-	MOVQ	·_consts+4384(SB), R9
+	MOVQ	·_consts+4368(SB), R9
 	MOVL	(DI)(R9*1), CX
 	XORQ	R10, R13
 	SHRQ	CX, R13
@@ -955570,7 +954898,7 @@ pc1204:
 	MOVQ	(R8)(R10*1), R11
 	BTL	$0, R11
 	JCS	pc1328
-	MOVQ	·_consts+5832(SB), R11
+	MOVQ	·_consts+5816(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc1328
@@ -956175,7 +955503,7 @@ pc3393:
 	NOP
 	JMP	pc3597
 pc3586:
-	MOVQ	·_consts+6216(SB), BX
+	MOVQ	·_consts+6200(SB), BX
 	MOVL	(R8)(BX*1), BX
 pc3597:
 	MOVQ	DI, 152(SP)
@@ -956301,7 +955629,7 @@ pc3934:
 	NEGL	R13
 	JMP	pc4129
 pc4118:
-	MOVQ	·_consts+6216(SB), CX
+	MOVQ	·_consts+6200(SB), CX
 	MOVL	(DX)(CX*1), R13
 pc4129:
 	MOVQ	DI, 128(SP)
@@ -956414,7 +955742,7 @@ pc4515:
 	NEGL	R12
 	JMP	pc4604
 pc4593:
-	MOVQ	·_consts+6216(SB), DI
+	MOVQ	·_consts+6200(SB), DI
 	MOVL	(DX)(DI*1), R12
 pc4604:
 	MOVL	116(SP), R8
@@ -956535,7 +955863,7 @@ pc5085:
 	MOVQ	(DX)(R9*1), R10
 	BTL	$0, R10
 	JCS	pc5204
-	MOVQ	·_consts+5832(SB), R10
+	MOVQ	·_consts+5816(SB), R10
 	MOVBLZX	(DX)(R10*1), R12
 	NOP
 	TESTL	R12, R12
@@ -957406,7 +956734,7 @@ pc2991:
 	MOVQ	(DX)(R15*1), SI
 	CMPQ	SI, R12
 	JNE	pc3173
-	MOVQ	·_consts+6208(SB), SI
+	MOVQ	·_consts+6192(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -967219,7 +966547,7 @@ pc497:
 	MOVQ	(CX)(R10*1), R11
 	BTL	$0, R11
 	JCS	pc644
-	MOVQ	·_consts+5832(SB), R11
+	MOVQ	·_consts+5816(SB), R11
 	MOVBLZX	(CX)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc644
@@ -972930,7 +972258,7 @@ pc1779:
 	MOVQ	AX, DX
 	MOVQ	120(SP), R12
 pc1904:
-	ADDQ	·_consts+6264(SB), R10
+	ADDQ	·_consts+6248(SB), R10
 	MOVQ	(R10), SI
 	LEAQ	-1(BX), DI
 	MOVQ	DI, 240(DX)
@@ -980990,7 +980318,7 @@ pc88:
 	MOVBLZX	(R11)(R8*1), R11
 	CMPL	R11, $20
 	JCS	pc249
-	MOVQ	·_consts+5040(SB), R11
+	MOVQ	·_consts+5024(SB), R11
 	MOVBLZX	(R11)(R8*1), R12
 	TESTL	R12, R12
 	JEQ	pc163
@@ -981020,7 +980348,7 @@ pc163:
 	JMP	pc271
 pc249:
 	LEAL	(R11)(R11*2), R11
-	MOVQ	·_consts+5048(SB), R12
+	MOVQ	·_consts+5032(SB), R12
 	LEAL	(R12)(R11*8), R11
 	MOVL	R11, R11
 	MOVL	(R11)(R8*1), R11
@@ -981032,7 +980360,7 @@ pc271:
 	MOVBLZX	(R8)(R12*1), R13
 	BTL	$1, R13
 	JCC	pc416
-	MOVQ	·_consts+6272(SB), R13
+	MOVQ	·_consts+6256(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	NOP
 	TESTL	R15, R15
@@ -981679,7 +981007,7 @@ pc2806:
 	MOVBLZX	(R8)(R10*1), R11
 	BTL	$1, R11
 	JCC	pc2922
-	MOVQ	·_consts+6272(SB), R11
+	MOVQ	·_consts+6256(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc2922
@@ -984843,7 +984171,7 @@ pc1921:
 	JHI	pc5297
 	TESTL	DI, DI
 	JNE	pc1997
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc1997:
@@ -984853,7 +984181,7 @@ pc1997:
 	NOP
 	CMPL	DI, $1
 	JNE	pc2037
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2037:
@@ -984863,7 +984191,7 @@ pc2037:
 	JLS	pc2813
 	CMPL	DI, $2
 	JNE	pc2078
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2078:
@@ -984872,7 +984200,7 @@ pc2078:
 	JLS	pc2427
 	CMPL	DI, $3
 	JNE	pc2117
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -984882,14 +984210,14 @@ pc2117:
 	JLS	pc2249
 	CMPL	DI, $4
 	JNE	pc2150
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2150:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc2181
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -984899,11 +984227,11 @@ pc2181:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc2215
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2215:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -984919,7 +984247,7 @@ pc2249:
 	NOP
 	CMPL	DI, $4
 	JNE	pc2293
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2293:
@@ -984927,7 +984255,7 @@ pc2293:
 	NOP
 	CMPL	CX, R11
 	JLS	pc2325
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2325:
@@ -984936,11 +984264,11 @@ pc2325:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc2359
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2359:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -984948,7 +984276,7 @@ pc2359:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc2393:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -984963,7 +984291,7 @@ pc2427:
 	JLS	pc2779
 	CMPL	DI, $3
 	JNE	pc2472
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2472:
@@ -984972,14 +984300,14 @@ pc2472:
 	JLS	pc2601
 	CMPL	DI, $4
 	JNE	pc2505
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2505:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc2533
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2533:
@@ -984988,11 +984316,11 @@ pc2533:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc2567
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2567:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985008,7 +984336,7 @@ pc2601:
 	NOP
 	CMPL	DI, $4
 	JNE	pc2645
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2645:
@@ -985016,7 +984344,7 @@ pc2645:
 	NOP
 	CMPL	CX, R11
 	JLS	pc2677
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2677:
@@ -985025,11 +984353,11 @@ pc2677:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc2711
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2711:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985037,7 +984365,7 @@ pc2711:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc2745:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985045,7 +984373,7 @@ pc2745:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc2779:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025976(R9), R11
@@ -985060,7 +984388,7 @@ pc2813:
 	JLS	pc3597
 	CMPL	DI, $2
 	JNE	pc2858
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2858:
@@ -985069,7 +984397,7 @@ pc2858:
 	JLS	pc3211
 	CMPL	DI, $3
 	JNE	pc2895
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2895:
@@ -985079,7 +984407,7 @@ pc2895:
 	NOP
 	CMPL	DI, $4
 	JNE	pc2933
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2933:
@@ -985087,7 +984415,7 @@ pc2933:
 	NOP
 	CMPL	CX, R11
 	JLS	pc2965
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2965:
@@ -985096,11 +984424,11 @@ pc2965:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc2999
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc2999:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985115,7 +984443,7 @@ pc3033:
 	JLS	pc3177
 	CMPL	DI, $4
 	JNE	pc3077
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985123,7 +984451,7 @@ pc3077:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc3109
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985133,11 +984461,11 @@ pc3109:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc3143
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3143:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985145,7 +984473,7 @@ pc3143:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc3177:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985161,7 +984489,7 @@ pc3211:
 	JLS	pc3563
 	CMPL	DI, $3
 	JNE	pc3262
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3262:
@@ -985170,14 +984498,14 @@ pc3262:
 	JLS	pc3391
 	CMPL	DI, $4
 	JNE	pc3295
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3295:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc3323
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3323:
@@ -985186,11 +984514,11 @@ pc3323:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc3357
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3357:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985205,14 +984533,14 @@ pc3391:
 	JLS	pc3529
 	CMPL	DI, $4
 	JNE	pc3432
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3432:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc3461
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985222,11 +984550,11 @@ pc3461:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc3495
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3495:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985234,7 +984562,7 @@ pc3495:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc3529:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985242,7 +984570,7 @@ pc3529:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc3563:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025976(R9), R11
@@ -985250,7 +984578,7 @@ pc3563:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc3597:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025964(R9), R11
@@ -985266,7 +984594,7 @@ pc3631:
 	JLS	pc5263
 	CMPL	DI, $1
 	JNE	pc3678
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3678:
@@ -985275,7 +984603,7 @@ pc3678:
 	JLS	pc4445
 	CMPL	DI, $2
 	JNE	pc3717
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985285,7 +984613,7 @@ pc3717:
 	JLS	pc4059
 	CMPL	DI, $3
 	JNE	pc3754
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3754:
@@ -985294,14 +984622,14 @@ pc3754:
 	JLS	pc3883
 	CMPL	DI, $4
 	JNE	pc3787
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3787:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc3815
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3815:
@@ -985310,11 +984638,11 @@ pc3815:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc3849
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3849:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985330,7 +984658,7 @@ pc3883:
 	NOP
 	CMPL	DI, $4
 	JNE	pc3925
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3925:
@@ -985338,7 +984666,7 @@ pc3925:
 	NOP
 	CMPL	CX, R11
 	JLS	pc3957
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3957:
@@ -985347,11 +984675,11 @@ pc3957:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc3991
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc3991:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985359,7 +984687,7 @@ pc3991:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc4025:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985374,7 +984702,7 @@ pc4059:
 	JLS	pc4411
 	CMPL	DI, $3
 	JNE	pc4104
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4104:
@@ -985383,14 +984711,14 @@ pc4104:
 	JLS	pc4233
 	CMPL	DI, $4
 	JNE	pc4137
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4137:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc4165
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4165:
@@ -985399,11 +984727,11 @@ pc4165:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc4199
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4199:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985419,7 +984747,7 @@ pc4233:
 	NOP
 	CMPL	DI, $4
 	JNE	pc4277
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4277:
@@ -985427,7 +984755,7 @@ pc4277:
 	NOP
 	CMPL	CX, R11
 	JLS	pc4309
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4309:
@@ -985436,11 +984764,11 @@ pc4309:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc4343
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4343:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985448,7 +984776,7 @@ pc4343:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc4377:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985456,7 +984784,7 @@ pc4377:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc4411:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025976(R9), R11
@@ -985471,7 +984799,7 @@ pc4445:
 	JLS	pc5229
 	CMPL	DI, $2
 	JNE	pc4490
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4490:
@@ -985480,7 +984808,7 @@ pc4490:
 	JLS	pc4843
 	CMPL	DI, $3
 	JNE	pc4527
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4527:
@@ -985490,7 +984818,7 @@ pc4527:
 	NOP
 	CMPL	DI, $4
 	JNE	pc4565
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4565:
@@ -985498,7 +984826,7 @@ pc4565:
 	NOP
 	CMPL	CX, R11
 	JLS	pc4597
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4597:
@@ -985507,11 +984835,11 @@ pc4597:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc4631
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4631:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985526,7 +984854,7 @@ pc4665:
 	JLS	pc4809
 	CMPL	DI, $4
 	JNE	pc4709
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985534,7 +984862,7 @@ pc4709:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc4741
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985544,11 +984872,11 @@ pc4741:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc4775
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4775:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985556,7 +984884,7 @@ pc4775:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc4809:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985572,7 +984900,7 @@ pc4843:
 	JLS	pc5195
 	CMPL	DI, $3
 	JNE	pc4894
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4894:
@@ -985581,14 +984909,14 @@ pc4894:
 	JLS	pc5023
 	CMPL	DI, $4
 	JNE	pc4927
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4927:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc4955
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4955:
@@ -985597,11 +984925,11 @@ pc4955:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc4989
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc4989:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985616,14 +984944,14 @@ pc5023:
 	JLS	pc5161
 	CMPL	DI, $4
 	JNE	pc5064
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc5064:
 	MOVL	1026004(R9), CX
 	CMPL	CX, R11
 	JLS	pc5093
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	JMP	pc5511
@@ -985633,11 +984961,11 @@ pc5093:
 	LEAL	-1(DI), DI
 	CMPL	R11, DI
 	JLS	pc5127
-	MOVQ	·_consts+4392(SB), R11
+	MOVQ	·_consts+4376(SB), R11
 	MOVL	(R9)(R11*1), R11
 	JMP	pc5511
 pc5127:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1026000(R9), R11
@@ -985645,7 +984973,7 @@ pc5127:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc5161:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025988(R9), R11
@@ -985653,7 +984981,7 @@ pc5161:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc5195:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025976(R9), R11
@@ -985661,7 +984989,7 @@ pc5195:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc5229:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025964(R9), R11
@@ -985669,7 +984997,7 @@ pc5229:
 	CMOVLEQ	DI, R11
 	JMP	pc5511
 pc5263:
-	MOVQ	·_consts+4392(SB), DI
+	MOVQ	·_consts+4376(SB), DI
 	MOVL	(R9)(DI*1), DI
 	SUBL	CX, R11
 	ADDL	1025952(R9), R11
@@ -985706,7 +985034,7 @@ pc5297:
 	MOVQ	32(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc5445
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R9)(R10*1), R10
 	MOVL	AX, R11
 	LEAQ	4(AX), R12
@@ -985719,7 +985047,7 @@ pc5297:
 	CMOVLEQ	R10, R13
 	JMP	pc5456
 pc5445:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R9)(R10*1), R13
 pc5456:
 	MOVQ	240(DX), R10
@@ -985808,7 +985136,7 @@ pc5753:
 	JHI	pc9253
 	TESTL	CX, CX
 	JNE	pc5829
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -985818,7 +985146,7 @@ pc5829:
 	JLS	pc7517
 	CMPL	CX, $1
 	JNE	pc5866
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc5866:
@@ -985827,7 +985155,7 @@ pc5866:
 	JLS	pc6666
 	CMPL	CX, $2
 	JNE	pc5903
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc5903:
@@ -985837,7 +985165,7 @@ pc5903:
 	NOP
 	CMPL	CX, $3
 	JNE	pc5941
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc5941:
@@ -985847,14 +985175,14 @@ pc5941:
 	JLS	pc6079
 	CMPL	CX, $4
 	JNE	pc5978
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc5978:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6006
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6006:
@@ -985863,11 +985191,11 @@ pc6006:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc6042
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6042:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -985883,14 +985211,14 @@ pc6079:
 	JLS	pc6222
 	CMPL	CX, $4
 	JNE	pc6120
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6120:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6149
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -985900,11 +985228,11 @@ pc6149:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc6185
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6185:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -985913,7 +985241,7 @@ pc6185:
 	MOVL	R11, R8
 	JMP	pc9459
 pc6222:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -985929,7 +985257,7 @@ pc6259:
 	JLS	pc6629
 	CMPL	CX, $3
 	JNE	pc6309
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -985939,14 +985267,14 @@ pc6309:
 	JLS	pc6446
 	CMPL	CX, $4
 	JNE	pc6342
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6342:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6373
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -985956,11 +985284,11 @@ pc6373:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc6409
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6409:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -985977,14 +985305,14 @@ pc6446:
 	JLS	pc6591
 	CMPL	CX, $4
 	JNE	pc6490
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6490:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6518
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6518:
@@ -985993,11 +985321,11 @@ pc6518:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc6554
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6554:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986006,7 +985334,7 @@ pc6554:
 	MOVL	R11, R8
 	JMP	pc9459
 pc6591:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986016,7 +985344,7 @@ pc6591:
 	NOP
 	JMP	pc9459
 pc6629:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026040(R9), R11
@@ -986033,7 +985361,7 @@ pc6666:
 	JLS	pc7480
 	CMPL	CX, $2
 	JNE	pc6718
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6718:
@@ -986042,7 +985370,7 @@ pc6718:
 	JLS	pc7077
 	CMPL	CX, $3
 	JNE	pc6757
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986052,14 +985380,14 @@ pc6757:
 	JLS	pc6894
 	CMPL	CX, $4
 	JNE	pc6790
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6790:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6821
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986069,11 +985397,11 @@ pc6821:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc6857
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6857:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986090,14 +985418,14 @@ pc6894:
 	JLS	pc7039
 	CMPL	CX, $4
 	JNE	pc6938
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6938:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc6966
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc6966:
@@ -986106,11 +985434,11 @@ pc6966:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc7002
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7002:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986119,7 +985447,7 @@ pc7002:
 	MOVL	R11, R8
 	JMP	pc9459
 pc7039:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986137,7 +985465,7 @@ pc7077:
 	NOP
 	CMPL	CX, $3
 	JNE	pc7125
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7125:
@@ -986147,14 +985475,14 @@ pc7125:
 	JLS	pc7263
 	CMPL	CX, $4
 	JNE	pc7162
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7162:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc7190
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7190:
@@ -986163,11 +985491,11 @@ pc7190:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc7226
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7226:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986183,14 +985511,14 @@ pc7263:
 	JLS	pc7406
 	CMPL	CX, $4
 	JNE	pc7304
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7304:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc7333
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986200,11 +985528,11 @@ pc7333:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc7369
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7369:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986213,7 +985541,7 @@ pc7369:
 	MOVL	R11, R8
 	JMP	pc9459
 pc7406:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986222,7 +985550,7 @@ pc7406:
 	MOVL	R11, R8
 	JMP	pc9459
 pc7443:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026040(R9), R11
@@ -986231,7 +985559,7 @@ pc7443:
 	MOVL	R11, R8
 	JMP	pc9459
 pc7480:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026028(R9), R11
@@ -986247,7 +985575,7 @@ pc7517:
 	JLS	pc9213
 	CMPL	CX, $1
 	JNE	pc7562
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7562:
@@ -986256,7 +985584,7 @@ pc7562:
 	JLS	pc8362
 	CMPL	CX, $2
 	JNE	pc7599
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7599:
@@ -986266,7 +985594,7 @@ pc7599:
 	NOP
 	CMPL	CX, $3
 	JNE	pc7637
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7637:
@@ -986276,14 +985604,14 @@ pc7637:
 	JLS	pc7775
 	CMPL	CX, $4
 	JNE	pc7674
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7674:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc7702
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7702:
@@ -986292,11 +985620,11 @@ pc7702:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc7738
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7738:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986312,14 +985640,14 @@ pc7775:
 	JLS	pc7918
 	CMPL	CX, $4
 	JNE	pc7816
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7816:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc7845
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986329,11 +985657,11 @@ pc7845:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc7881
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc7881:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986342,7 +985670,7 @@ pc7881:
 	MOVL	R11, R8
 	JMP	pc9459
 pc7918:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986358,7 +985686,7 @@ pc7955:
 	JLS	pc8325
 	CMPL	CX, $3
 	JNE	pc8005
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986368,14 +985696,14 @@ pc8005:
 	JLS	pc8142
 	CMPL	CX, $4
 	JNE	pc8038
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8038:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc8069
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986385,11 +985713,11 @@ pc8069:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc8105
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8105:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986406,14 +985734,14 @@ pc8142:
 	JLS	pc8287
 	CMPL	CX, $4
 	JNE	pc8186
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8186:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc8214
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8214:
@@ -986422,11 +985750,11 @@ pc8214:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc8250
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8250:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986435,7 +985763,7 @@ pc8250:
 	MOVL	R11, R8
 	JMP	pc9459
 pc8287:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986445,7 +985773,7 @@ pc8287:
 	NOP
 	JMP	pc9459
 pc8325:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026040(R9), R11
@@ -986462,7 +985790,7 @@ pc8362:
 	JLS	pc9176
 	CMPL	CX, $2
 	JNE	pc8414
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8414:
@@ -986471,7 +985799,7 @@ pc8414:
 	JLS	pc8773
 	CMPL	CX, $3
 	JNE	pc8453
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986481,14 +985809,14 @@ pc8453:
 	JLS	pc8590
 	CMPL	CX, $4
 	JNE	pc8486
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8486:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc8517
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986498,11 +985826,11 @@ pc8517:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc8553
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8553:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986519,14 +985847,14 @@ pc8590:
 	JLS	pc8735
 	CMPL	CX, $4
 	JNE	pc8634
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8634:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc8662
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8662:
@@ -986535,11 +985863,11 @@ pc8662:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc8698
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8698:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986548,7 +985876,7 @@ pc8698:
 	MOVL	R11, R8
 	JMP	pc9459
 pc8735:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986566,7 +985894,7 @@ pc8773:
 	NOP
 	CMPL	CX, $3
 	JNE	pc8821
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8821:
@@ -986576,14 +985904,14 @@ pc8821:
 	JLS	pc8959
 	CMPL	CX, $4
 	JNE	pc8858
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8858:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc8886
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8886:
@@ -986592,11 +985920,11 @@ pc8886:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc8922
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc8922:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986612,14 +985940,14 @@ pc8959:
 	JLS	pc9102
 	CMPL	CX, $4
 	JNE	pc9000
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc9000:
 	MOVL	1026068(R9), R8
 	CMPL	R8, R11
 	JLS	pc9029
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	NOP
 	JMP	pc9459
@@ -986629,11 +985957,11 @@ pc9029:
 	LEAL	-1(R15), R15
 	CMPL	R11, R15
 	JLS	pc9065
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	JMP	pc9459
 pc9065:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026064(R9), R11
@@ -986642,7 +985970,7 @@ pc9065:
 	MOVL	R11, R8
 	JMP	pc9459
 pc9102:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026052(R9), R11
@@ -986651,7 +985979,7 @@ pc9102:
 	MOVL	R11, R8
 	JMP	pc9459
 pc9139:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026040(R9), R11
@@ -986660,7 +985988,7 @@ pc9139:
 	MOVL	R11, R8
 	JMP	pc9459
 pc9176:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026028(R9), R11
@@ -986669,7 +985997,7 @@ pc9176:
 	MOVL	R11, R8
 	JMP	pc9459
 pc9213:
-	MOVQ	·_consts+4400(SB), R15
+	MOVQ	·_consts+4384(SB), R15
 	MOVL	(R9)(R15*1), R15
 	SUBL	R8, R11
 	ADDL	1026016(R9), R11
@@ -986708,7 +986036,7 @@ pc9253:
 	MOVQ	32(DX), R9
 	TESTQ	AX, AX
 	JEQ	pc9401
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R8
 	MOVL	AX, R10
 	LEAQ	4(AX), R11
@@ -986721,7 +986049,7 @@ pc9253:
 	CMOVLEQ	R8, R12
 	JMP	pc9412
 pc9401:
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R12
 pc9412:
 	MOVQ	240(DX), R10
@@ -990773,7 +990101,7 @@ pc2352:
 	MOVQ	168(SP), BX
 	CMPQ	R8, BX
 	JNE	pc2479
-	MOVQ	·_consts+6280(SB), R8
+	MOVQ	·_consts+6264(SB), R8
 	MOVBLZX	(DX)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -991585,7 +990913,7 @@ pc779:
 	MOVL	R8, (DX)(R9*1)
 	MOVQ	SI, (DX)(R10*1)
 	MOVL	R8, (DX)(R11*1)
-	MOVQ	·_consts+4480(SB), SI
+	MOVQ	·_consts+4464(SB), SI
 	MOVL	(SI)(DX*1), R8
 	LEAL	1(R8), R9
 	CMPL	R8, $-1
@@ -992692,7 +992020,7 @@ pc1208:
 	MOVQ	280(SP), R8
 	MOVQ	AX, DI
 pc1272:
-	MOVQ	·_consts+4600(SB), R9
+	MOVQ	·_consts+4584(SB), R9
 	MOVL	(SI)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc1590
@@ -992713,7 +992041,7 @@ pc1294:
 	NOP
 	TESTQ	AX, AX
 	JNE	pc1379
-	MOVQ	·_consts+4600(SB), R8
+	MOVQ	·_consts+4584(SB), R8
 	MOVL	(SI)(R8*1), R8
 	MOVL	76(SP), R9
 	CMPL	R8, R9
@@ -992790,7 +992118,7 @@ pc1590:
 	MOVQ	280(SP), R8
 	MOVQ	AX, DI
 pc1646:
-	MOVQ	·_consts+4600(SB), R9
+	MOVQ	·_consts+4584(SB), R9
 	MOVL	(SI)(R9*1), R9
 	BTL	$0, R9
 	NOP
@@ -992943,15 +992271,15 @@ pc2147:
 	MOVQ	l0+8(FP), R11
 	MOVQ	AX, BX
 pc2212:
-	MOVQ	·_consts+4616(SB), R12
+	MOVQ	·_consts+4600(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	JCS	pc2814
 pc2234:
 	MOVL	R12, 80(SP)
-	MOVQ	·_consts+4664(SB), R13
+	MOVQ	·_consts+4648(SB), R13
 	MOVQ	(SI)(R13*1), R13
-	MOVQ	·_consts+4672(SB), R15
+	MOVQ	·_consts+4656(SB), R15
 	MOVL	(SI)(R15*1), R15
 	MOVQ	(SI)(R10*1), AX
 	MOVQ	AX, 184(SP)
@@ -992963,7 +992291,7 @@ pc2234:
 	SHRQ	$6, CX
 	ADDQ	CX, AX
 	MOVQ	AX, 168(SP)
-	MOVQ	·_consts+4680(SB), CX
+	MOVQ	·_consts+4664(SB), CX
 	MOVL	(SI)(CX*1), CX
 	SHRQ	CX, AX
 	MOVQ	R9, CX
@@ -993043,7 +992371,7 @@ pc2585:
 pc2591:
 	XORL	AX, AX
 pc2593:
-	MOVQ	·_consts+4616(SB), R9
+	MOVQ	·_consts+4600(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, R12
 	JNE	pc2141
@@ -993116,7 +992444,7 @@ pc2814:
 	MOVQ	l0+8(FP), R11
 	MOVQ	AX, BX
 pc2878:
-	MOVQ	·_consts+4616(SB), R12
+	MOVQ	·_consts+4600(SB), R12
 	MOVL	(SI)(R12*1), R12
 	BTL	$0, R12
 	JCS	pc2814
@@ -993689,7 +993017,7 @@ pc1359:
 pc1545:
 	TESTQ	R13, R13
 	JEQ	pc1592
-	MOVQ	·_consts+4392(SB), R15
+	MOVQ	·_consts+4376(SB), R15
 	MOVL	(R8)(R15*1), R15
 	MOVL	R13, DI
 	ADDQ	$4, R13
@@ -993701,7 +993029,7 @@ pc1545:
 	CMOVLEQ	R15, R10
 	JMP	pc1603
 pc1592:
-	MOVQ	·_consts+4392(SB), R13
+	MOVQ	·_consts+4376(SB), R13
 	MOVL	(R8)(R13*1), R10
 pc1603:
 	MOVQ	R12, 64(AX)
@@ -993854,7 +993182,7 @@ pc1998:
 pc2163:
 	TESTQ	DX, DX
 	JEQ	pc2210
-	MOVQ	·_consts+4400(SB), R13
+	MOVQ	·_consts+4384(SB), R13
 	MOVL	(R8)(R13*1), R13
 	MOVL	DX, R15
 	ADDQ	$4, DX
@@ -993867,7 +993195,7 @@ pc2163:
 	NOP
 	JMP	pc2221
 pc2210:
-	MOVQ	·_consts+4400(SB), DX
+	MOVQ	·_consts+4384(SB), DX
 	MOVL	(R8)(DX*1), R10
 pc2221:
 	MOVQ	R12, 64(AX)
@@ -993895,7 +993223,7 @@ pc2257:
 	MOVQ	DI, (R8)(R13*1)
 	TESTQ	R15, R15
 	JGE	pc2461
-	MOVQ	·_consts+6288(SB), R15
+	MOVQ	·_consts+6272(SB), R15
 	MOVBLZX	(R8)(R15*1), DI
 	TESTL	DI, DI
 	JNE	pc2461
@@ -997629,7 +996957,7 @@ pc1075:
 	MOVQ	240(AX), R8
 	MOVQ	l0+8(FP), BX
 pc1152:
-	ADDQ	·_consts+6296(SB), R9
+	ADDQ	·_consts+6280(SB), R9
 	MOVQ	(R9), DX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(AX)
@@ -998063,7 +997391,7 @@ pc561:
 	MOVQ	$-111, CX
 	JMP	pc1738
 pc593:
-	MOVQ	·_consts+6296(SB), R10
+	MOVQ	·_consts+6280(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	MOVQ	64(AX), SI
 	LEAQ	-32(SI), R12
@@ -1007372,7 +1006700,7 @@ pc1078:
 	MOVL	$1, DI
 	JMP	pc1267
 pc1093:
-	MOVQ	·_consts+6304(SB), R15
+	MOVQ	·_consts+6288(SB), R15
 	MOVBLZX	(R11)(R15*1), AX
 	TESTL	AX, AX
 	JEQ	pc1119
@@ -1007737,7 +1007065,7 @@ pc512:
 pc534:
 	TESTL	R13, R13
 	JNE	pc561
-	MOVQ	·_consts+6320(SB), R15
+	MOVQ	·_consts+6304(SB), R15
 	MOVBLZX	(R15)(R8*1), R15
 	BTL	$0, R15
 	JCS	pc574
@@ -1008057,7 +1007385,7 @@ pc1790:
 	MOVQ	168(SP), AX
 	JMP	pc1953
 pc1843:
-	MOVQ	·_consts+6312(SB), R8
+	MOVQ	·_consts+6296(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1009222,13 +1008550,13 @@ pc2571:
 	MOVQ	232(SP), R8
 	MOVQ	AX, R9
 pc2634:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(SI)(R10*1), R10
 	BTL	$0, R10
 	NOP
 	JCS	pc3828
 pc2662:
-	MOVQ	·_consts+4648(SB), R11
+	MOVQ	·_consts+4632(SB), R11
 	MOVL	(SI)(R11*1), R11
 	CMPL	R11, R10
 	JNE	pc2568
@@ -1009411,7 +1008739,7 @@ pc3347:
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), R8
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+6328(SB), R8
+	MOVQ	·_consts+6312(SB), R8
 	MOVL	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JEQ	pc3591
@@ -1009547,7 +1008875,7 @@ pc3828:
 	MOVQ	232(SP), R8
 	MOVQ	AX, R9
 pc3890:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(SI)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc3828
@@ -1009771,12 +1009099,12 @@ pc870:
 	MOVQ	AX, R8
 	MOVQ	112(SP), AX
 pc937:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(SI)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc3757
 pc959:
-	MOVQ	·_consts+4648(SB), R11
+	MOVQ	·_consts+4632(SB), R11
 	MOVL	(SI)(R11*1), R11
 	CMPL	R11, R10
 	JNE	pc870
@@ -1009962,7 +1009290,7 @@ pc1661:
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), R9
 	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+6328(SB), R9
+	MOVQ	·_consts+6312(SB), R9
 	MOVL	(SI)(R9*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1010077,12 +1009405,12 @@ pc2094:
 	MOVQ	AX, DI
 	MOVQ	112(SP), AX
 pc2165:
-	MOVQ	·_consts+4648(SB), R8
+	MOVQ	·_consts+4632(SB), R8
 	MOVL	(SI)(R8*1), R8
 	BTL	$0, R8
 	JCS	pc3423
 pc2187:
-	MOVQ	·_consts+4648(SB), R11
+	MOVQ	·_consts+4632(SB), R11
 	MOVL	(SI)(R11*1), R11
 	CMPL	R11, R8
 	JNE	pc2091
@@ -1010266,7 +1009594,7 @@ pc2890:
 	MOVL	DI, DI
 	MOVL	(SI)(DI*1), R9
 	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+6328(SB), R9
+	MOVQ	·_consts+6312(SB), R9
 	MOVL	(SI)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc842
@@ -1010404,7 +1009732,7 @@ pc3423:
 	MOVQ	AX, DI
 	MOVQ	112(SP), AX
 pc3490:
-	MOVQ	·_consts+4648(SB), R8
+	MOVQ	·_consts+4632(SB), R8
 	MOVL	(SI)(R8*1), R8
 	BTL	$0, R8
 	JCS	pc3423
@@ -1010496,7 +1009824,7 @@ pc3757:
 	MOVQ	AX, R8
 	MOVQ	112(SP), AX
 pc3829:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(SI)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc3757
@@ -1010826,7 +1010154,7 @@ pc5105:
 	MOVL	R8, R8
 	MOVL	(SI)(R8*1), R9
 	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+6328(SB), R9
+	MOVQ	·_consts+6312(SB), R9
 	MOVL	(SI)(R9*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1012655,7 +1011983,7 @@ pc2622:
 	MOVQ	R12, (R8)(DI*1)
 	TESTQ	R13, R13
 	JEQ	pc2727
-	MOVQ	·_consts+6336(SB), R12
+	MOVQ	·_consts+6320(SB), R12
 	MOVBLZX	(R8)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc2727
@@ -1013973,7 +1013301,7 @@ pc3008:
 	MOVL	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JGT	pc3163
-	MOVQ	·_consts+5520(SB), R10
+	MOVQ	·_consts+5504(SB), R10
 	MOVBLZX	(R8)(R10*1), R15
 	TESTL	R15, R15
 	JNE	pc3163
@@ -1014010,7 +1013338,7 @@ pc3163:
 	JNE	pc3322
 	JMP	pc3264
 pc3188:
-	MOVQ	·_consts+5512(SB), R9
+	MOVQ	·_consts+5496(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc3264
@@ -1015735,7 +1015063,7 @@ pc1566:
 	CMPL	R11, R12
 	JCC	pc2266
 	MOVL	R12, 100(SP)
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	DECQ	R8
 	MOVQ	272(SP), R9
@@ -1015869,7 +1015197,7 @@ pc2287:
 	MOVQ	168(SP), R9
 	ADDQ	$32, R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4136(SB), R10
+	MOVQ	·_consts+4120(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	DECQ	R8
 	MOVL	(SI)(R9*1), R9
@@ -1016282,7 +1015610,7 @@ pc3934:
 	CMPL	R11, R12
 	JCC	pc4634
 	MOVL	R12, 100(SP)
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	DECQ	R8
 	MOVQ	272(SP), R9
@@ -1016416,7 +1015744,7 @@ pc4655:
 	MOVQ	168(SP), R9
 	ADDQ	$32, R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4136(SB), R10
+	MOVQ	·_consts+4120(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	DECQ	R8
 	MOVL	(SI)(R9*1), R9
@@ -1016823,7 +1016151,7 @@ pc6278:
 	CMPL	R11, R12
 	JCC	pc6988
 	MOVL	R12, 100(SP)
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	DECQ	R8
 	MOVQ	272(SP), R9
@@ -1016958,7 +1016286,7 @@ pc7009:
 	MOVQ	168(SP), R9
 	ADDQ	$32, R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4136(SB), R10
+	MOVQ	·_consts+4120(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	DECQ	R8
 	MOVL	(SI)(R9*1), R9
@@ -1017384,7 +1016712,7 @@ pc8699:
 	CMPL	R11, R12
 	JCC	pc9399
 	MOVL	R12, 100(SP)
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	DECQ	R8
 	MOVQ	272(SP), R9
@@ -1017518,7 +1016846,7 @@ pc9420:
 	MOVQ	168(SP), R9
 	ADDQ	$32, R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4136(SB), R10
+	MOVQ	·_consts+4120(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	DECQ	R8
 	MOVL	(SI)(R9*1), R9
@@ -1017708,7 +1017036,7 @@ pc10159:
 	MOVL	SI, 100(SP)
 	LEAQ	88(BX), SI
 	MOVL	SI, SI
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(R8)(R9*1), BX
 	DECQ	DX
 	MOVL	(R8)(SI*1), SI
@@ -1017843,7 +1017171,7 @@ pc10841:
 	MOVL	SI, SI
 	LEAQ	88(BX), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4136(SB), R10
+	MOVQ	·_consts+4120(SB), R10
 	MOVQ	(R8)(R10*1), BX
 	DECQ	DX
 	MOVL	(R8)(SI*1), SI
@@ -1026805,7 +1026133,7 @@ pc576:
 	MOVL	R10, SI
 	JMP	pc696
 pc586:
-	MOVQ	·_consts+6320(SB), R10
+	MOVQ	·_consts+6304(SB), R10
 	MOVBLZX	(R8)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc610
@@ -1028148,7 +1027476,7 @@ pc576:
 	MOVL	R9, CX
 	JMP	pc698
 pc586:
-	MOVQ	·_consts+6320(SB), R9
+	MOVQ	·_consts+6304(SB), R9
 	MOVBLZX	(DX)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc610
@@ -1040517,7 +1039845,7 @@ pc533:
 	LEAQ	-80(SI), R9
 	MOVQ	R9, 376(SP)
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+6344(SB), R10
+	MOVQ	·_consts+6328(SB), R10
 	MOVL	(R8)(R10*1), R11
 	INCL	R11
 	MOVL	R11, (R8)(R10*1)
@@ -1040741,7 +1040069,7 @@ pc1535:
 	LEAQ	-80(SI), R9
 	MOVQ	R9, 152(SP)
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+6344(SB), R10
+	MOVQ	·_consts+6328(SB), R10
 	MOVL	(R8)(R10*1), R11
 	INCL	R11
 	MOVL	R11, (R8)(R10*1)
@@ -1040920,7 +1040248,7 @@ pc2330:
 	LEAQ	-80(SI), R10
 	MOVQ	R10, 376(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+6344(SB), R11
+	MOVQ	·_consts+6328(SB), R11
 	MOVL	(R8)(R11*1), R12
 	INCL	R12
 	MOVL	R12, (R8)(R11*1)
@@ -1045602,7 +1044930,7 @@ pc632:
 	CMPL	SI, $47
 	JEQ	pc810
 pc649:
-	MOVQ	·_consts+6352(SB), SI
+	MOVQ	·_consts+6336(SB), SI
 	MOVWLZX	(R10)(SI*1), SI
 	MOVL	SI, 148(SP)
 	DECQ	DX
@@ -1048865,7 +1048193,7 @@ pc747:
 	MOVQ	(R9)(R8*1), R8
 	MOVQ	R8, 528(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+6344(SB), R8
+	MOVQ	·_consts+6328(SB), R8
 	MOVL	(R8)(R9*1), CX
 	INCL	CX
 	MOVL	CX, (R9)(R8*1)
@@ -1052503,7 +1051831,7 @@ pc1242:
 	MOVQ	(SI)(R12*1), R12
 	CMPQ	R12, DI
 	JEQ	pc1573
-	MOVQ	·_consts+6360(SB), R9
+	MOVQ	·_consts+6344(SB), R9
 	MOVBLZX	(SI)(R9*1), R12
 	TESTL	R12, R12
 	JEQ	pc1460
@@ -1052824,7 +1052152,7 @@ pc2682:
 	MOVQ	(SI)(R13*1), R8
 	ADDQ	$24, R8
 	MOVL	R8, R8
-	MOVQ	·_consts+6368(SB), R10
+	MOVQ	·_consts+6352(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	MOVQ	(SI)(R8*1), R8
 	MOVQ	R8, 280(SP)
@@ -1056740,7 +1056068,7 @@ pc981:
 	MOVQ	(R10)(R8*1), R10
 	TESTQ	R10, R10
 	JNE	pc1180
-	MOVQ	·_consts+6376(SB), R10
+	MOVQ	·_consts+6360(SB), R10
 	MOVBLZX	(R10)(R8*1), R15
 	TESTL	R15, R15
 	JNE	pc1180
@@ -1057327,7 +1056655,7 @@ pc3365:
 	MOVL	(R11)(SI*1), R11
 	CMPL	R11, R10
 	JEQ	pc3523
-	MOVQ	·_consts+6384(SB), R10
+	MOVQ	·_consts+6368(SB), R10
 	MOVBLZX	(R10)(SI*1), R11
 	TESTL	R11, R11
 	JNE	pc3523
@@ -1057601,7 +1056929,7 @@ pc4502:
 	MOVQ	416(SP), SI
 	MOVQ	AX, BX
 pc4546:
-	MOVQ	·_consts+4600(SB), DI
+	MOVQ	·_consts+4584(SB), DI
 	MOVL	(SI)(DI*1), DI
 	BTL	$0, DI
 	JCS	pc6078
@@ -1057622,7 +1056950,7 @@ pc4566:
 	MOVQ	240(DX), DI
 	TESTQ	AX, AX
 	JNE	pc4657
-	MOVQ	·_consts+4600(SB), R8
+	MOVQ	·_consts+4584(SB), R8
 	MOVL	(SI)(R8*1), R8
 	MOVL	116(SP), R9
 	CMPL	R8, R9
@@ -1057816,12 +1057144,12 @@ pc5298:
 	MOVQ	408(SP), R9
 	MOVQ	AX, DI
 pc5361:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(R9)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc5967
 pc5383:
-	MOVQ	·_consts+4648(SB), R11
+	MOVQ	·_consts+4632(SB), R11
 	MOVL	(R9)(R11*1), R11
 	CMPL	R11, R10
 	JNE	pc5295
@@ -1057984,7 +1057312,7 @@ pc5967:
 	MOVQ	408(SP), R9
 	MOVQ	AX, DI
 pc6032:
-	MOVQ	·_consts+4648(SB), R10
+	MOVQ	·_consts+4632(SB), R10
 	MOVL	(R9)(R10*1), R10
 	BTL	$0, R10
 	JCS	pc5967
@@ -1058009,7 +1057337,7 @@ pc6078:
 	MOVQ	416(SP), SI
 	MOVQ	AX, BX
 pc6113:
-	MOVQ	·_consts+4600(SB), DI
+	MOVQ	·_consts+4584(SB), DI
 	MOVL	(SI)(DI*1), DI
 	BTL	$0, DI
 	JCS	pc6078
@@ -1060019,7 +1059347,7 @@ pc1322:
 	NOP
 	JMP	pc1545
 pc1349:
-	MOVQ	·_consts+6400(SB), R8
+	MOVQ	·_consts+6384(SB), R8
 	MOVBLZX	(R8)(R9*1), R11
 	TESTL	R11, R11
 	JEQ	pc1381
@@ -1060048,7 +1059376,7 @@ pc1381:
 	MOVL	$-5, CX
 	JMP	pc1545
 pc1452:
-	MOVQ	·_consts+6392(SB), R8
+	MOVQ	·_consts+6376(SB), R8
 	MOVBLZX	(R8)(R9*1), R11
 	TESTL	R11, R11
 	JEQ	pc1476
@@ -1064584,9 +1063912,9 @@ pc4720:
 	LEAQ	84(R12), R8
 	MOVL	R8, R8
 	MOVL	(R10)(R8*1), R8
-	MOVQ	·_consts+6408(SB), R9
+	MOVQ	·_consts+6392(SB), R9
 	MOVBLZX	(R10)(R9*1), R9
-	MOVQ	·_consts+6416(SB), R13
+	MOVQ	·_consts+6400(SB), R13
 	MOVBLZX	(R10)(R13*1), R13
 	TESTL	R9, R9
 	MOVL	$3, R9
@@ -1064664,7 +1063992,7 @@ pc5054:
 	LEAQ	92(R12), R8
 	MOVL	R8, R8
 	MOVBLZX	(R10)(R8*1), R8
-	MOVQ	·_consts+6424(SB), R9
+	MOVQ	·_consts+6408(SB), R9
 	MOVBLZX	(R10)(R9*1), R9
 	NOP
 	CMPL	R9, R8
@@ -1064812,7 +1064140,7 @@ pc5665:
 	LEAQ	100(R12), R8
 	MOVL	R8, R8
 	MOVBLZX	(R10)(R8*1), R8
-	MOVQ	·_consts+6432(SB), R9
+	MOVQ	·_consts+6416(SB), R9
 	MOVBLZX	(R10)(R9*1), R9
 	NOP
 	CMPL	R9, R8
@@ -1064882,7 +1064210,7 @@ pc5960:
 	LEAQ	104(R12), R8
 	MOVL	R8, R8
 	MOVL	(R10)(R8*1), R8
-	MOVQ	·_consts+6440(SB), R9
+	MOVQ	·_consts+6424(SB), R9
 	MOVBLZX	(R10)(R9*1), R9
 	CMPL	R8, R9
 	JEQ	pc6297
@@ -1064962,7 +1064290,7 @@ pc6297:
 	LEAQ	108(R12), R8
 	MOVL	R8, R8
 	MOVBLZX	(R10)(R8*1), R8
-	MOVQ	·_consts+6448(SB), R9
+	MOVQ	·_consts+6432(SB), R9
 	MOVBLZX	(R10)(R9*1), R9
 	CMPL	R9, R8
 	JEQ	pc6583
@@ -1066131,7 +1065459,7 @@ pc1304:
 	MOVQ	128(SP), CX
 	MOVQ	SI, R8
 pc1312:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1066721,7 +1066049,7 @@ pc861:
 	MOVQ	168(SP), CX
 	MOVQ	SI, R8
 pc869:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1067917,7 +1067245,7 @@ pc5917:
 	MOVQ	248(SP), CX
 	MOVQ	SI, R8
 pc5928:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1068324,7 +1067652,7 @@ pc7576:
 	MOVQ	248(SP), CX
 	MOVQ	SI, R8
 pc7587:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1070034,7 +1069362,7 @@ pc2444:
 	MOVQ	176(SP), CX
 	MOVQ	SI, R8
 pc2452:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1074045,7 +1073373,7 @@ pc380:
 	ORL	R13, R15
 	ORL	R15, R9
 pc411:
-	MOVQ	·_consts+6464(SB), R13
+	MOVQ	·_consts+6448(SB), R13
 	MOVL	SI, R15
 	ANDL	$3, SI
 	SHLQ	$2, SI
@@ -1075002,7 +1074330,7 @@ pc4222:
 	ORL	R15, R9
 	ORL	R9, R13
 pc4253:
-	MOVQ	·_consts+6464(SB), R15
+	MOVQ	·_consts+6448(SB), R15
 	MOVL	SI, R9
 	ANDL	$3, SI
 	SHLQ	$2, SI
@@ -1076455,7 +1075783,7 @@ pc1829:
 	MOVQ	240(SP), CX
 	MOVQ	SI, R8
 pc1840:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1077448,7 +1076776,7 @@ pc1336:
 	MOVQ	384(SP), CX
 	MOVQ	SI, R8
 pc1347:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1079869,7 +1079197,7 @@ pc1228:
 	MOVQ	128(SP), CX
 	MOVQ	SI, R8
 pc1236:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1082309,7 +1081637,7 @@ pc1282:
 	MOVQ	128(SP), CX
 	MOVQ	SI, R8
 pc1290:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1084617,7 +1083945,7 @@ pc619:
 	XORL	AX, AX
 	JMP	pc1993
 pc626:
-	MOVQ	·_consts+6472(SB), R9
+	MOVQ	·_consts+6456(SB), R9
 	MOVBLZX	(R9)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -1085041,7 +1084369,7 @@ pc2107:
 	MOVL	$2147483648, R9
 	CMPQ	R9, CX
 	JHI	pc2231
-	MOVQ	·_consts+6480(SB), R9
+	MOVQ	·_consts+6464(SB), R9
 	MOVBLZX	(R8)(R9*1), R12
 	TESTL	R12, R12
 	JNE	pc2227
@@ -1085166,7 +1084494,7 @@ pc104:
 	MOVL	$-1026, DX
 	JMP	pc354
 pc279:
-	MOVQ	·_consts+6464(SB), DI
+	MOVQ	·_consts+6448(SB), DI
 	SHRL	$5, SI
 	ANDL	$16, SI
 	MOVL	140(SP), DX
@@ -1085216,7 +1084544,7 @@ pc354:
 	MOVQ	376(SP), BX
 	JMP	pc626
 pc476:
-	MOVQ	·_consts+6488(SB), R11
+	MOVQ	·_consts+6472(SB), R11
 	MOVBLZX	(R11)(R8*1), BX
 	TESTL	BX, BX
 	JEQ	pc502
@@ -1089882,7 +1089210,7 @@ pc1515:
 	MOVQ	240(AX), R8
 	MOVQ	168(SP), CX
 pc1555:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1092199,7 +1091527,7 @@ pc2464:
 	MOVQ	224(SP), BX
 	JMP	pc2591
 pc2516:
-	MOVQ	·_consts+6496(SB), R9
+	MOVQ	·_consts+6480(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2591
@@ -1093255,7 +1092583,7 @@ pc753:
 pc901:
 	TESTQ	CX, CX
 	JEQ	pc946
-	MOVQ	·_consts+4392(SB), DX
+	MOVQ	·_consts+4376(SB), DX
 	MOVL	(R10)(DX*1), DX
 	MOVL	CX, DI
 	ADDQ	$4, CX
@@ -1093267,7 +1092595,7 @@ pc901:
 	CMOVLEQ	DX, R13
 	JMP	pc957
 pc946:
-	MOVQ	·_consts+4392(SB), CX
+	MOVQ	·_consts+4376(SB), CX
 	MOVL	(R10)(CX*1), R13
 pc957:
 	MOVQ	R15, 64(AX)
@@ -1093451,7 +1092779,7 @@ pc1521:
 pc1672:
 	TESTQ	CX, CX
 	JEQ	pc1717
-	MOVQ	·_consts+4400(SB), DX
+	MOVQ	·_consts+4384(SB), DX
 	MOVL	(R10)(DX*1), DX
 	MOVL	CX, DI
 	ADDQ	$4, CX
@@ -1093463,7 +1092791,7 @@ pc1672:
 	CMOVLEQ	DX, R13
 	JMP	pc1728
 pc1717:
-	MOVQ	·_consts+4400(SB), CX
+	MOVQ	·_consts+4384(SB), CX
 	MOVL	(R10)(CX*1), R13
 pc1728:
 	MOVQ	R15, 64(AX)
@@ -1094150,7 +1093478,7 @@ pc4325:
 pc4491:
 	TESTQ	DX, DX
 	JEQ	pc4536
-	MOVQ	·_consts+4392(SB), R8
+	MOVQ	·_consts+4376(SB), R8
 	MOVL	(R10)(R8*1), R8
 	MOVL	DX, DI
 	ADDQ	$4, DX
@@ -1094162,7 +1093490,7 @@ pc4491:
 	CMOVLEQ	R8, R15
 	JMP	pc4547
 pc4536:
-	MOVQ	·_consts+4392(SB), R8
+	MOVQ	·_consts+4376(SB), R8
 	MOVL	(R10)(R8*1), R15
 pc4547:
 	MOVQ	CX, 64(AX)
@@ -1095149,7 +1094477,7 @@ pc124:
 	ADDQ	$-32, SI
 	MOVQ	SI, 152(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R8*1), BX
 	MOVQ	(R10)(R8*1), SI
 	MOVQ	SI, 144(SP)
@@ -1095196,7 +1094524,7 @@ pc461:
 	LEAQ	44(AX), R13
 	MOVL	R13, R13
 	MOVL	R9, (SI)(R13*1)
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, $10
 	JHI	pc915
@@ -1095240,19 +1094568,19 @@ pc683:
 	MOVQ	240(DX), DI
 	TESTQ	AX, AX
 	JEQ	pc902
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, $10
 	JHI	pc811
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	LEAQ	8(AX), R11
 	MOVL	R11, R11
 	MOVQ	R10, (SI)(R11*1)
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	AX, (SI)(R10*1)
 	INCL	R9
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	R9, (SI)(R10*1)
 	JMP	pc877
 pc811:
@@ -1095268,7 +1094596,7 @@ pc811:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+5120(SB), DX
+	MOVQ	·_consts+5104(SB), DX
 	MOVQ	240(AX), DI
 	MOVL	(SI)(DX*1), R9
 	MOVQ	AX, DX
@@ -1095559,7 +1094887,7 @@ pc1991:
 	MOVQ	240(AX), R8
 	MOVQ	280(SP), CX
 pc2034:
-	ADDQ	·_consts+6456(SB), DX
+	ADDQ	·_consts+6440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1096284,7 +1095612,7 @@ pc501:
 	MOVL	$-22, AX
 	JMP	pc2708
 pc592:
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(SI)(R10*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1096637,7 +1095965,7 @@ pc1819:
 pc1935:
 	CMPL	R13, $5
 	JEQ	pc2021
-	MOVQ	·_consts+6504(SB), R9
+	MOVQ	·_consts+6488(SB), R9
 	MOVBLZX	(R9)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc2011
@@ -1098292,7 +1097620,7 @@ pc5686:
 	MOVQ	(SI)(R9*1), R9
 	CMPQ	R9, $413152
 	JEQ	pc5821
-	MOVQ	·_consts+6512(SB), R8
+	MOVQ	·_consts+6496(SB), R8
 	MOVBLZX	(SI)(R8*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1098343,7 +1097671,7 @@ pc5821:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1104(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	MOVQ	·_consts+6520(SB), DX
+	MOVQ	·_consts+6504(SB), DX
 	MOVBLZX	(DX)(CX*1), DX
 	MOVQ	240(AX), SI
 	TESTL	DX, DX
@@ -1098976,7 +1098304,7 @@ pc2250:
 	MOVL	$2147483648, R9
 	CMPQ	SI, R9
 	JCS	pc2364
-	MOVQ	·_consts+5576(SB), R10
+	MOVQ	·_consts+5560(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc2283
@@ -1099316,7 +1098644,7 @@ pc3669:
 pc3718:
 	CMPQ	SI, R9
 	JCS	pc3835
-	MOVQ	·_consts+5576(SB), R10
+	MOVQ	·_consts+5560(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc3746
@@ -1099884,7 +1099212,7 @@ pc749:
 	NOP
 	TESTL	R10, R10
 	JLE	pc907
-	MOVQ	·_consts+5376(SB), R10
+	MOVQ	·_consts+5360(SB), R10
 	MOVBLZX	(R8)(R10*1), R12
 	TESTL	R12, R12
 	JEQ	pc805
@@ -1106195,7 +1105523,7 @@ pc3152:
 	MOVL	R10, (DX)(SI*1)
 	CMPL	R8, $1
 	JNE	pc3187
-	MOVQ	·_consts+6528(SB), SI
+	MOVQ	·_consts+6512(SB), SI
 	INCQ	(DX)(SI*1)
 pc3187:
 	MOVQ	$0, (DX)(DI*1)
@@ -1106290,14 +1105618,14 @@ pc3533:
 	MOVL	R8, R8
 	MOVQ	(DX)(R8*1), R8
 	MOVQ	R8, (DX)(CX*1)
-	MOVQ	·_consts+6536(SB), R8
+	MOVQ	·_consts+6520(SB), R8
 	MOVQ	(DX)(R8*1), R8
 	TESTQ	R8, R8
 	JEQ	pc3595
 	LEAQ	16(R8), R9
 	MOVL	R9, R9
 	MOVL	(DX)(R9*1), R10
-	MOVQ	·_consts+6544(SB), R11
+	MOVQ	·_consts+6528(SB), R11
 	MOVL	(DX)(R11*1), R11
 	CMPL	R11, R10
 	JHI	pc3742
@@ -1106772,7 +1106100,7 @@ pc88:
 	MOVQ	DI, 184(SP)
 	BTL	$1, R12
 	JCC	pc255
-	MOVQ	·_consts+6552(SB), R10
+	MOVQ	·_consts+6536(SB), R10
 	MOVBLZX	(R10)(R8*1), R12
 	TESTL	R12, R12
 	JNE	pc255
@@ -1106985,7 +1106313,7 @@ pc935:
 	JNE	pc973
 	MOVL	$1, (R8)(SI*1)
 pc973:
-	MOVQ	·_consts+6560(SB), SI
+	MOVQ	·_consts+6544(SB), SI
 	ADDQ	$24, DI
 	MOVQ	64(AX), R9
 	LEAQ	-16(R9), R10
@@ -1107348,7 +1106676,7 @@ pc2416:
 	MOVBLZX	(R8)(DX*1), R10
 	BTL	$1, R10
 	JCC	pc2533
-	MOVQ	·_consts+6552(SB), R10
+	MOVQ	·_consts+6536(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc2533
@@ -1107543,11 +1106871,11 @@ pc114:
 	MOVQ	208(SP), R9
 	MOVL	92(SP), R11
 pc319:
-	MOVQ	·_consts+6568(SB), R12
+	MOVQ	·_consts+6552(SB), R12
 	MOVL	(R10)(R12*1), R12
 	CMPL	R12, R11
 	JCC	pc374
-	MOVQ	·_consts+6584(SB), R12
+	MOVQ	·_consts+6568(SB), R12
 	MOVL	(R10)(R12*1), R12
 	TESTL	R12, R12
 	JEQ	pc360
@@ -1107883,7 +1107211,7 @@ pc1513:
 pc1535:
 	MOVL	BX, 80(SP)
 	MOVL	SI, 76(SP)
-	ADDQ	·_consts+6576(SB), R10
+	ADDQ	·_consts+6560(SB), R10
 	MOVQ	CX, (R10)
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1107904,7 +1107232,7 @@ pc1535:
 	MOVL	80(SP), R9
 	TESTL	R9, R9
 	JEQ	pc1625
-	MOVQ	·_consts+6568(SB), CX
+	MOVQ	·_consts+6552(SB), CX
 	MOVL	92(SP), SI
 	MOVL	SI, (DX)(CX*1)
 pc1625:
@@ -1107952,7 +1107280,7 @@ pc1719:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc1807:
-	MOVQ	·_consts+6576(SB), R12
+	MOVQ	·_consts+6560(SB), R12
 	MOVQ	(R10)(R12*1), R12
 	NOP
 	TESTQ	R12, R12
@@ -1107960,7 +1107288,7 @@ pc1807:
 pc1833:
 	MOVQ	R10, 312(SP)
 	MOVQ	R12, 264(SP)
-	MOVQ	·_consts+6576(SB), R13
+	MOVQ	·_consts+6560(SB), R13
 	MOVQ	$0, (R10)(R13*1)
 	MOVQ	R12, SI
 	JMP	pc1875
@@ -1107995,7 +1107323,7 @@ pc1965:
 	TESTQ	R13, R13
 	JNE	pc1869
 	MOVQ	CX, (R10)(R12*1)
-	MOVQ	·_consts+6584(SB), R12
+	MOVQ	·_consts+6568(SB), R12
 	MOVL	(R10)(R12*1), R12
 	CMPL	R12, R15
 	JHI	pc1713
@@ -1108248,7 +1107576,7 @@ pc2924:
 	MOVQ	AX, DX
 	MOVQ	m+0(FP), AX
 pc3001:
-	MOVQ	·_consts+6576(SB), R12
+	MOVQ	·_consts+6560(SB), R12
 	MOVQ	(R10)(R12*1), R12
 	TESTQ	R12, R12
 	JNE	pc3181
@@ -1108284,7 +1107612,7 @@ pc3001:
 	MOVQ	R13, (R10)(SI*1)
 	JMP	pc3285
 pc3181:
-	MOVQ	·_consts+6576(SB), R12
+	MOVQ	·_consts+6560(SB), R12
 	MOVQ	(R10)(R12*1), R12
 	NOP
 	TESTQ	R12, R12
@@ -1108354,7 +1107682,7 @@ pc3508:
 	MOVL	$2, (R10)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	R11, (R10)(CX*1)
-	MOVQ	·_consts+6576(SB), R11
+	MOVQ	·_consts+6560(SB), R11
 	MOVQ	(R10)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc3654
@@ -1108364,7 +1107692,7 @@ pc3508:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn805(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	MOVQ	·_consts+6576(SB), DX
+	MOVQ	·_consts+6560(SB), DX
 	MOVQ	(CX)(DX*1), DX
 	MOVQ	240(AX), BX
 	TESTQ	DX, DX
@@ -1108508,7 +1107836,7 @@ pc131:
 	MOVBLZX	(R9)(R8*1), R10
 	BTL	$1, R10
 	JCC	pc275
-	MOVQ	·_consts+6592(SB), R10
+	MOVQ	·_consts+6576(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JNE	pc275
@@ -1108919,7 +1108247,7 @@ pc1588:
 	MOVBLZX	(R8)(DX*1), R9
 	BTL	$1, R9
 	JCC	pc1711
-	MOVQ	·_consts+6592(SB), R9
+	MOVQ	·_consts+6576(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1711
@@ -1109294,7 +1108622,7 @@ pc1007:
 	MOVL	$4096, SI
 	SHLQ	CX, SI
 	MOVQ	SI, 128(SP)
-	MOVQ	·_consts+4456(SB), SI
+	MOVQ	·_consts+4440(SB), SI
 	MOVQ	(DX)(SI*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -1109412,7 +1108740,7 @@ pc1007:
 	MOVQ	128(SP), R11
 	CMPQ	R10, R11
 	JHI	pc1778
-	MOVQ	·_consts+4896(SB), R10
+	MOVQ	·_consts+4880(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	NOP
 	TESTL	R12, R12
@@ -1109443,7 +1108771,7 @@ pc1778:
 	MOVBLZX	(SI)(R10*1), R10
 	BTL	$1, R10
 	JCC	pc1895
-	MOVQ	·_consts+4904(SB), R10
+	MOVQ	·_consts+4888(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	TESTL	R12, R12
 	JNE	pc1895
@@ -1109485,7 +1108813,7 @@ pc1895:
 	NOTL	R11
 	CMPL	R13, R11
 	JLS	pc2202
-	MOVQ	·_consts+4912(SB), R11
+	MOVQ	·_consts+4896(SB), R11
 	MOVBLZX	(SI)(R11*1), R13
 	NOP
 	TESTL	R13, R13
@@ -1109515,7 +1108843,7 @@ pc1895:
 	MOVL	84(SP), R8
 	JMP	pc2202
 pc2088:
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(SI)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc2199
@@ -1109698,7 +1109026,7 @@ pc2828:
 	MOVQ	CX, 64(AX)
 	JMP	pc4175
 pc2837:
-	MOVQ	·_consts+4456(SB), DX
+	MOVQ	·_consts+4440(SB), DX
 	MOVQ	(BX)(DX*1), BX
 	LEAQ	-1(R11), DX
 	MOVQ	m+0(FP), AX
@@ -1109817,7 +1109145,7 @@ pc2837:
 	MOVQ	192(SP), R11
 	CMPQ	R10, R11
 	JHI	pc3605
-	MOVQ	·_consts+4896(SB), R10
+	MOVQ	·_consts+4880(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	NOP
 	TESTL	R12, R12
@@ -1109848,7 +1109176,7 @@ pc3605:
 	MOVBLZX	(SI)(R10*1), R10
 	BTL	$1, R10
 	JCC	pc3724
-	MOVQ	·_consts+4904(SB), R10
+	MOVQ	·_consts+4888(SB), R10
 	MOVBLZX	(SI)(R10*1), R12
 	TESTL	R12, R12
 	JNE	pc3724
@@ -1109889,7 +1109217,7 @@ pc3724:
 	NOTL	R11
 	CMPL	R13, R11
 	JLS	pc4040
-	MOVQ	·_consts+4912(SB), R11
+	MOVQ	·_consts+4896(SB), R11
 	MOVBLZX	(SI)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc4040
@@ -1109918,7 +1109246,7 @@ pc3724:
 	MOVL	84(SP), R8
 	JMP	pc4040
 pc3919:
-	MOVQ	·_consts+4912(SB), R13
+	MOVQ	·_consts+4896(SB), R13
 	MOVBLZX	(SI)(R13*1), R15
 	NOP
 	TESTL	R15, R15
@@ -1110019,7 +1109347,7 @@ pc118:
 	MOVL	R10, R10
 	MOVL	$1, (R9)(R10*1)
 	MOVL	BX, R10
-	MOVQ	·_consts+6600(SB), R11
+	MOVQ	·_consts+6584(SB), R11
 	MOVL	(R9)(R11*1), R11
 	MOVL	(R10)(R9*1), R12
 	CMPL	DI, R11
@@ -1110027,7 +1109355,7 @@ pc118:
 	CMPL	R12, R11
 	JGE	pc204
 	MOVQ	R10, 328(SP)
-	MOVQ	·_consts+5120(SB), R11
+	MOVQ	·_consts+5104(SB), R11
 	MOVL	(R9)(R11*1), R11
 	NOP
 	CMPL	R11, $10
@@ -1110076,19 +1109404,19 @@ pc303:
 	MOVQ	240(DX), DI
 	TESTQ	AX, AX
 	JEQ	pc538
-	MOVQ	·_consts+5120(SB), R9
+	MOVQ	·_consts+5104(SB), R9
 	MOVL	(SI)(R9*1), R9
 	CMPL	R9, $10
 	JHI	pc427
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	LEAQ	8(AX), R11
 	MOVL	R11, R11
 	MOVQ	R10, (SI)(R11*1)
-	MOVQ	·_consts+5128(SB), R10
+	MOVQ	·_consts+5112(SB), R10
 	MOVQ	AX, (SI)(R10*1)
 	INCL	R9
-	MOVQ	·_consts+5120(SB), R10
+	MOVQ	·_consts+5104(SB), R10
 	MOVL	R9, (SI)(R10*1)
 	JMP	pc493
 pc427:
@@ -1110104,7 +1109432,7 @@ pc427:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+5120(SB), DX
+	MOVQ	·_consts+5104(SB), DX
 	MOVQ	240(AX), DI
 	MOVL	(SI)(DX*1), R9
 	MOVQ	AX, DX
@@ -1110168,10 +1109496,10 @@ pc571:
 	MOVL BX, 4(SP)
 	CALL ·gcasmFwdH_base_I32_div_s(SB)
 	MOVLQSX 8(SP), AX
-	MOVQ	·_consts+6616(SB), CX
+	MOVQ	·_consts+6600(SB), CX
 	MOVQ	336(SP), DX
 	MOVL	(DX)(CX*1), CX
-	MOVQ	·_consts+6600(SB), SI
+	MOVQ	·_consts+6584(SB), SI
 	MOVL	(DX)(SI*1), SI
 	MOVQ	m+0(FP), DI
 	MOVQ	64(DI), R8
@@ -1110287,7 +1109615,7 @@ pc1131:
 	JLT	pc1251
 	LEAL	1(R11), R10
 	MOVW	R10, (DX)(R8*1)
-	MOVQ	·_consts+6608(SB), R12
+	MOVQ	·_consts+6592(SB), R12
 	ADDQ	DX, R12
 	MOVLQSX	(R12), R12
 	MOVWLZX	R10, R13
@@ -1110343,7 +1109671,7 @@ pc1254:
 	MOVQ	232(SP), CX
 	JMP	pc3109
 pc1447:
-	MOVQ	·_consts+6608(SB), R10
+	MOVQ	·_consts+6592(SB), R10
 	ADDQ	R9, R10
 	MOVLQSX	(R10), R10
 	LEAQ	32(CX), R11
@@ -1110353,7 +1109681,7 @@ pc1447:
 	MOVL	R13, R12
 	SHRL	CX, R13
 	MOVQ	R13, (R9)(R11*1)
-	MOVQ	·_consts+6608(SB), R10
+	MOVQ	·_consts+6592(SB), R10
 	ADDQ	R9, R10
 	MOVLQSX	(R10), CX
 	MOVL	$-1, R10
@@ -1110361,7 +1109689,7 @@ pc1447:
 	MOVLQSX	R10, R10
 	NOTQ	R10
 	ANDL	R12, R10
-	MOVQ	·_consts+6600(SB), R11
+	MOVQ	·_consts+6584(SB), R11
 	MOVL	(R9)(R11*1), R11
 	MOVQ	64(AX), DI
 	MOVQ	DI, 200(SP)
@@ -1110419,7 +1109747,7 @@ pc1702:
 	LEAQ	32(DI), SI
 	MOVL	SI, SI
 	MOVQ	(R9)(SI*1), SI
-	MOVQ	·_consts+6608(SB), R8
+	MOVQ	·_consts+6592(SB), R8
 	MOVL	(R9)(R8*1), CX
 	LEAQ	4(DI), R8
 	MOVL	R8, R8
@@ -1112347,7 +1111675,7 @@ pc957:
 pc1123:
 	TESTQ	R15, R15
 	JEQ	pc1183
-	MOVQ	·_consts+4392(SB), R8
+	MOVQ	·_consts+4376(SB), R8
 	MOVL	(R9)(R8*1), R8
 	MOVL	R15, R12
 	ADDQ	$4, R15
@@ -1112363,7 +1111691,7 @@ pc1123:
 pc1183:
 	MOVL	148(SP), R8
 pc1188:
-	MOVQ	·_consts+4392(SB), R15
+	MOVQ	·_consts+4376(SB), R15
 	MOVL	(R9)(R15*1), R11
 pc1199:
 	MOVL	R11, 136(SP)
@@ -1112541,7 +1111869,7 @@ pc1705:
 pc1871:
 	TESTQ	R11, R11
 	JEQ	pc1934
-	MOVQ	·_consts+4400(SB), R12
+	MOVQ	·_consts+4384(SB), R12
 	MOVL	(R9)(R12*1), R12
 	MOVL	R11, SI
 	ADDQ	$4, R11
@@ -1112557,7 +1111885,7 @@ pc1871:
 pc1934:
 	MOVQ	192(SP), R12
 pc1942:
-	MOVQ	·_consts+4400(SB), R11
+	MOVQ	·_consts+4384(SB), R11
 	MOVL	(R9)(R11*1), R15
 pc1953:
 	MOVL	R15, 128(SP)
@@ -1112737,7 +1112065,7 @@ pc2455:
 pc2624:
 	TESTQ	R10, R10
 	JEQ	pc2684
-	MOVQ	·_consts+4392(SB), R15
+	MOVQ	·_consts+4376(SB), R15
 	MOVL	(R9)(R15*1), R15
 	MOVL	R10, R12
 	ADDQ	$4, R10
@@ -1112753,7 +1112081,7 @@ pc2624:
 pc2684:
 	MOVL	128(SP), R15
 pc2689:
-	MOVQ	·_consts+4392(SB), R10
+	MOVQ	·_consts+4376(SB), R10
 	MOVL	(R9)(R10*1), R11
 pc2700:
 	MOVQ	BX, 64(AX)
@@ -1112910,7 +1112238,7 @@ pc3123:
 pc3286:
 	TESTQ	R8, R8
 	JEQ	pc3333
-	MOVQ	·_consts+4400(SB), R13
+	MOVQ	·_consts+4384(SB), R13
 	MOVL	(R9)(R13*1), R13
 	MOVL	R8, DI
 	ADDQ	$4, R8
@@ -1112922,7 +1112250,7 @@ pc3286:
 	CMOVLEQ	R13, R10
 	JMP	pc3344
 pc3333:
-	MOVQ	·_consts+4400(SB), R8
+	MOVQ	·_consts+4384(SB), R8
 	MOVL	(R9)(R8*1), R10
 pc3344:
 	MOVQ	BX, 64(AX)
@@ -1113378,7 +1112706,7 @@ pc649:
 	LEAQ	128(AX), R9
 	MOVL	R9, R9
 	MOVQ	R8, (SI)(R9*1)
-	MOVQ	·_consts+6048(SB), R8
+	MOVQ	·_consts+6032(SB), R8
 	MOVQ	(R8)(SI*1), R8
 	LEAQ	80(AX), R9
 	MOVL	R9, R9
@@ -1113846,7 +1113174,7 @@ pc421:
 	BTL	$11, R10
 	NOP
 	JCS	pc3525
-	MOVQ	·_consts+4160(SB), R11
+	MOVQ	·_consts+4144(SB), R11
 	MOVQ	(R11)(DX*1), R11
 	MOVQ	·_consts+3392(SB), R12
 	MOVL	(DX)(R12*1), R12
@@ -1114177,7 +1113505,7 @@ pc1987:
 	LEAQ	104(R9), R10
 	MOVL	R10, R10
 	MOVQ	$0, (DX)(R10*1)
-	MOVQ	·_consts+6048(SB), R10
+	MOVQ	·_consts+6032(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	LEAQ	96(R9), R11
 	MOVL	R11, R11
@@ -1114874,7 +1114202,7 @@ pc334:
 	MOVL	DI, DI
 	MOVQ	(DI)(SI*1), BX
 	MOVQ	BX, 208(SP)
-	MOVQ	·_consts+6608(SB), DI
+	MOVQ	·_consts+6592(SB), DI
 	ADDQ	DI, SI
 	MOVLQSX	(SI), CX
 	DECQ	DX
@@ -1114903,7 +1114231,7 @@ pc471:
 	JHI	pc543
 	LEAQ	32(AX), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+6608(SB), R10
+	MOVQ	·_consts+6592(SB), R10
 	ADDQ	R8, R10
 	MOVLQSX	(R10), CX
 	MOVQ	(R9)(R8*1), R9
@@ -1115082,7 +1114410,7 @@ pc1105:
 	NOP
 	TESTQ	R12, R12
 	JGE	pc1290
-	MOVQ	·_consts+6632(SB), R12
+	MOVQ	·_consts+6616(SB), R12
 	MOVBLZX	(R8)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc1290
@@ -1115798,7 +1115126,7 @@ pc4137:
 	MOVQ	32(AX), CX
 	MOVQ	240(AX), DI
 pc4184:
-	ADDQ	·_consts+6608(SB), CX
+	ADDQ	·_consts+6592(SB), CX
 	MOVLQSX	(CX), CX
 	LEAQ	-1(DI), DX
 	MOVQ	DX, 240(AX)
@@ -1117743,7 +1117071,7 @@ pc939:
 	XORL	R12, R12
 	JMP	pc1294
 pc1165:
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1118024,7 +1117352,7 @@ pc2213:
 	XORL	CX, CX
 	JMP	pc2370
 pc2229:
-	MOVQ	·_consts+6648(SB), CX
+	MOVQ	·_consts+6632(SB), CX
 	MOVBLZX	(R8)(CX*1), BX
 	TESTL	BX, BX
 	JNE	pc2360
@@ -1118554,7 +1117882,7 @@ pc4402:
 	MOVL	R9, 76(SP)
 	MOVQ	R10, 232(SP)
 	MOVQ	CX, 224(SP)
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(DX)(SI*1), BX
 	LEAQ	-1(R13), DX
 	MOVQ	DX, 240(AX)
@@ -1118877,7 +1118205,7 @@ pc5733:
 	MOVQ	(R8)(R15*1), R10
 	CMPQ	R10, DX
 	JNE	pc6181
-	MOVQ	·_consts+6640(SB), DX
+	MOVQ	·_consts+6624(SB), DX
 	MOVBLZX	(R8)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc5873
@@ -1121140,7 +1120468,7 @@ pc128:
 	CMPQ	DI, $-4095
 	JCS	pc262
 	MOVQ	32(AX), R8
-	ADDQ	·_consts+6656(SB), R8
+	ADDQ	·_consts+6640(SB), R8
 	MOVBLZX	(R8), R9
 	TESTL	R9, R9
 	JEQ	pc212
@@ -1121198,7 +1120526,7 @@ pc356:
 pc370:
 	BTL	$0, R8
 	JCS	pc476
-	MOVQ	·_consts+6664(SB), DX
+	MOVQ	·_consts+6648(SB), DX
 	MOVBLZX	(DX)(R10*1), R12
 	TESTL	R12, R12
 	JNE	pc476
@@ -1121225,7 +1120553,7 @@ pc370:
 pc476:
 	XORL	CX, CX
 pc478:
-	MOVQ	·_consts+6672(SB), DX
+	MOVQ	·_consts+6656(SB), DX
 	MOVL	R8, R12
 	SHLL	$8, R8
 	ANDL	$2048, R8
@@ -1121256,7 +1120584,7 @@ pc478:
 	XORL	DI, DI
 	JMP	pc837
 pc616:
-	MOVQ	·_consts+4512(SB), DX
+	MOVQ	·_consts+4496(SB), DX
 	MOVBLZX	(R10)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc713
@@ -1121450,7 +1120778,7 @@ pc1385:
 	MOVQ	72(DX), R11
 	ADDQ	$1440, R11
 	MOVL	R11, R11
-	MOVQ	·_consts+6680(SB), R12
+	MOVQ	·_consts+6664(SB), R12
 	MOVQ	(SI)(R12*1), BX
 	LEAL	24(R9), R12
 	LEAL	16(R9), R13
@@ -1122682,7 +1122010,7 @@ pc775:
 	ANDL	$1, R9
 	TESTL	R9, R9
 	JEQ	pc1087
-	MOVQ	·_consts+4656(SB), R9
+	MOVQ	·_consts+4640(SB), R9
 	MOVQ	(R9)(R8*1), R8
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1123217,7 +1122545,7 @@ pc2822:
 	ANDL	$1, R9
 	TESTL	R9, R9
 	JEQ	pc3128
-	MOVQ	·_consts+4656(SB), R9
+	MOVQ	·_consts+4640(SB), R9
 	MOVQ	(R9)(R8*1), R8
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1123519,7 +1122847,7 @@ pc3904:
 	ANDL	$1, R9
 	TESTL	R9, R9
 	JEQ	pc4216
-	MOVQ	·_consts+4656(SB), R9
+	MOVQ	·_consts+4640(SB), R9
 	MOVQ	(R9)(R8*1), R8
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1123797,7 +1123125,7 @@ pc4869:
 	ANDL	$1, R9
 	TESTL	R9, R9
 	JEQ	pc5176
-	MOVQ	·_consts+4656(SB), R9
+	MOVQ	·_consts+4640(SB), R9
 	MOVQ	(R9)(R8*1), R8
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1124082,7 +1123410,7 @@ pc5861:
 	ANDL	$1, R8
 	TESTL	R8, R8
 	JEQ	pc6174
-	MOVQ	·_consts+4656(SB), R8
+	MOVQ	·_consts+4640(SB), R8
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(SI), R8
 	MOVQ	R8, 240(CX)
@@ -1124628,7 +1123956,7 @@ pc7941:
 	ANDL	$1, R8
 	TESTL	R8, R8
 	JEQ	pc8254
-	MOVQ	·_consts+4656(SB), R8
+	MOVQ	·_consts+4640(SB), R8
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(SI), R8
 	MOVQ	R8, 240(CX)
@@ -1124942,7 +1124270,7 @@ pc9088:
 	ANDL	$1, R8
 	TESTL	R8, R8
 	JEQ	pc9406
-	MOVQ	·_consts+4656(SB), R8
+	MOVQ	·_consts+4640(SB), R8
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(SI), R8
 	MOVQ	R8, 240(CX)
@@ -1125222,7 +1124550,7 @@ pc10091:
 	ANDL	$1, R8
 	TESTL	R8, R8
 	JEQ	pc10398
-	MOVQ	·_consts+4656(SB), R8
+	MOVQ	·_consts+4640(SB), R8
 	MOVQ	(R8)(DX*1), DX
 	LEAQ	-1(SI), R8
 	MOVQ	R8, 240(CX)
@@ -1125446,7 +1124774,7 @@ pc128:
 	NOP
 	TESTL	R10, R10
 	JEQ	pc362
-	MOVQ	·_consts+6696(SB), R10
+	MOVQ	·_consts+6680(SB), R10
 	MOVBLZX	(R10)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc362
@@ -1125579,7 +1124907,7 @@ pc602:
 	MOVL	(R9)(R11*1), SI
 	JMP	pc973
 pc796:
-	MOVQ	·_consts+6688(SB), R8
+	MOVQ	·_consts+6672(SB), R8
 	MOVBLZX	(R8)(R11*1), R9
 	TESTL	R9, R9
 	JEQ	pc820
@@ -1125722,7 +1125050,7 @@ pc1280:
 	MOVBLZX	(R8)(R11*1), R13
 	BTL	$1, R13
 	JCC	pc1483
-	MOVQ	·_consts+5008(SB), R13
+	MOVQ	·_consts+4992(SB), R13
 	MOVBLZX	(R13)(R11*1), R15
 	TESTL	R15, R15
 	JNE	pc1483
@@ -1126643,7 +1125971,7 @@ pc109:
 	MOVBLZX	(R8)(R10*1), R10
 	BTL	$1, R10
 	JCC	pc267
-	MOVQ	·_consts+5008(SB), R10
+	MOVQ	·_consts+4992(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -1126747,7 +1126075,7 @@ pc325:
 	MOVL	92(SP), DX
 	TESTL	DX, DX
 	JGE	pc813
-	MOVQ	·_consts+6704(SB), DX
+	MOVQ	·_consts+6688(SB), DX
 	MOVBLZX	(DX)(R8*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1126775,7 +1126103,7 @@ pc663:
 	MOVQ	32(AX), R8
 	MOVQ	240(AX), DX
 pc733:
-	MOVQ	·_consts+6712(SB), R9
+	MOVQ	·_consts+6696(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1028
@@ -1126828,7 +1126156,7 @@ pc813:
 	MOVQ	216(SP), DI
 	CMPQ	AX, DI
 	JEQ	pc1019
-	MOVQ	·_consts+6712(SB), R8
+	MOVQ	·_consts+6696(SB), R8
 	MOVBLZX	(DX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc1019
@@ -1127060,14 +1126388,14 @@ pc1720:
 	JMP	pc2054
 pc1875:
 	LEAL	1(CX), DX
-	MOVQ	·_consts+4976(SB), SI
+	MOVQ	·_consts+4960(SB), SI
 	MOVQ	176(SP), BX
 	MOVL	BX, R8
 	MOVLQSX	DX, R9
 	XCHGL	AX, AX
 	MOVQ	272(SP), R10
 	ADDQ	R9, (R10)(SI*1)
-	MOVQ	·_consts+4984(SB), SI
+	MOVQ	·_consts+4968(SB), SI
 	ADDQ	R9, (R10)(SI*1)
 	MOVQ	(R10)(R8*1), SI
 	BTL	$6, SI
@@ -1127656,7 +1126984,7 @@ pc1734:
 	MOVL	R12, 128(SP)
 	JMP	pc4085
 pc1749:
-	MOVQ	·_consts+6720(SB), R12
+	MOVQ	·_consts+6704(SB), R12
 	MOVBLZX	(R12)(R8*1), R13
 	TESTL	R13, R13
 	JEQ	pc1778
@@ -1127750,7 +1127078,7 @@ pc2105:
 	NOP
 	TESTL	R11, R11
 	JEQ	pc2226
-	MOVQ	·_consts+6728(SB), R11
+	MOVQ	·_consts+6712(SB), R11
 	MOVQ	(R11)(R9*1), R8
 	LEAQ	-1(R10), R9
 	MOVQ	R9, 240(DX)
@@ -1127961,7 +1127289,7 @@ pc2705:
 	MOVQ	(R11)(R8*1), R12
 	CMPQ	R12, R10
 	JEQ	pc3067
-	MOVQ	·_consts+6736(SB), R10
+	MOVQ	·_consts+6720(SB), R10
 	MOVBLZX	(R10)(R8*1), R12
 	NOP
 	TESTL	R12, R12
@@ -1128578,7 +1127906,7 @@ pc81:
 	MOVQ	176(SP), R9
 	MOVQ	R11, DX
 pc571:
-	MOVQ	·_consts+6760(SB), SI
+	MOVQ	·_consts+6744(SB), SI
 	MOVQ	(SI)(R8*1), SI
 	LEAQ	224(BX), DI
 	CMPQ	SI, $1566784
@@ -1128636,7 +1127964,7 @@ pc719:
 	MOVL	$-22, BX
 	JMP	pc974
 pc785:
-	MOVQ	·_consts+6752(SB), R9
+	MOVQ	·_consts+6736(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1128665,7 +1127993,7 @@ pc815:
 	MOVL	$-22, BX
 	JMP	pc974
 pc883:
-	MOVQ	·_consts+6744(SB), R9
+	MOVQ	·_consts+6728(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1128699,7 +1128027,7 @@ pc974:
 	MOVL AX, r0+16(FP)
 	RET
 pc996:
-	MOVQ	·_consts+6768(SB), SI
+	MOVQ	·_consts+6752(SB), SI
 	MOVQ	(SI)(R8*1), R10
 	LEAQ	272(BX), R11
 	MOVQ	R11, (R8)(SI*1)
@@ -1129869,7 +1129197,7 @@ pc1305:
 	NOP
 	JMP	pc2358
 pc1317:
-	MOVQ	·_consts+6776(SB), R9
+	MOVQ	·_consts+6760(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1349
@@ -1134232,7 +1133560,7 @@ pc2069:
 	MOVL	(DI)(DX*1), DX
 	TESTL	$520158976, DX
 	JEQ	pc2233
-	MOVQ	·_consts+6784(SB), DX
+	MOVQ	·_consts+6768(SB), DX
 	MOVBLZX	(DI)(DX*1), R8
 	TESTL	R8, R8
 	JNE	pc2233
@@ -1134522,7 +1133850,7 @@ pc3120:
 	MOVL	(DX)(R8*1), R8
 	TESTL	$520158976, R8
 	JEQ	pc3288
-	MOVQ	·_consts+6784(SB), R8
+	MOVQ	·_consts+6768(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1134759,7 +1134087,7 @@ pc4031:
 	MOVQ	240(AX), DI
 	TESTL	$520158976, SI
 	JEQ	pc4160
-	MOVQ	·_consts+6784(SB), R8
+	MOVQ	·_consts+6768(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JNE	pc4160
@@ -1135158,7 +1134486,7 @@ pc686:
 	MOVQ	64(AX), R15
 	LEAQ	-32(R15), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+6792(SB), R9
+	MOVQ	·_consts+6776(SB), R9
 	MOVBLZX	(R8)(R9*1), R9
 	LEAQ	304(R10), R13
 	NOP
@@ -1135226,7 +1134554,7 @@ pc1034:
 	MOVQ	64(AX), R15
 	LEAQ	-32(R15), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+6800(SB), R9
+	MOVQ	·_consts+6784(SB), R9
 	MOVBLZX	(R8)(R9*1), R9
 	LEAQ	320(R10), R13
 	CMPL	R9, $1
@@ -1135525,7 +1134853,7 @@ pc2326:
 	MOVL	SI, (CX)(DX*1)
 	TESTL	SI, SI
 	JGE	pc2476
-	MOVQ	·_consts+6808(SB), R8
+	MOVQ	·_consts+6792(SB), R8
 	MOVBLZX	(R8)(CX*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1135930,7 +1135258,7 @@ pc784:
 	MOVL	R13, 100(SP)
 	TESTL	R15, R15
 	JEQ	pc1003
-	MOVQ	·_consts+6816(SB), R15
+	MOVQ	·_consts+6800(SB), R15
 	MOVBLZX	(R9)(R15*1), DX
 	TESTL	DX, DX
 	JNE	pc1003
@@ -1136452,7 +1135780,7 @@ pc551:
 	MOVB	$0, (R9)(R12*1)
 	MOVL	R8, R13
 	MOVQ	R10, (R9)(R13*1)
-	MOVQ	·_consts+6824(SB), R13
+	MOVQ	·_consts+6808(SB), R13
 	MOVQ	(R9)(R13*1), R13
 	INCL	R13
 	SHRL	$1, R13
@@ -1137639,7 +1136967,7 @@ pc3518:
 	MOVL	DI, DI
 	MOVL	(R9)(DI*1), R8
 	ADDQ	R8, (R9)(CX*1)
-	MOVQ	·_consts+4920(SB), CX
+	MOVQ	·_consts+4904(SB), CX
 	MOVL	(R9)(DI*1), DI
 	SHRL	$9, DI
 	ADDQ	DI, (R9)(CX*1)
@@ -1137648,7 +1136976,7 @@ pc3518:
 	MOVQ	$0, (R9)(CX*1)
 	JMP	pc3683
 pc3638:
-	MOVQ	·_consts+4928(SB), CX
+	MOVQ	·_consts+4912(SB), CX
 	LEAQ	48(AX), R8
 	MOVL	R8, R8
 	MOVL	(R9)(R8*1), R8
@@ -1138246,7 +1137574,7 @@ pc1423:
 	MOVQ	l0+8(FP), R8
 	MOVQ	248(SP), R15
 pc1621:
-	MOVQ	·_consts+6832(SB), R9
+	MOVQ	·_consts+6816(SB), R9
 	MOVQ	(DX)(R9*1), R10
 	MOVQ	(DX)(R15*1), R11
 	MOVQ	R11, (DX)(R9*1)
@@ -1138289,7 +1137617,7 @@ pc1771:
 	MOVL	(DX)(R11*1), R10
 	TESTL	R10, R10
 	JGT	pc1925
-	MOVQ	·_consts+6840(SB), R9
+	MOVQ	·_consts+6824(SB), R9
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2109
@@ -1138328,7 +1137656,7 @@ pc1925:
 	MOVQ	(DX)(R10*1), R10
 	TESTQ	R10, R10
 	JGE	pc2003
-	MOVQ	·_consts+6848(SB), R11
+	MOVQ	·_consts+6832(SB), R11
 	MOVQ	(DX)(R11*1), R11
 	LEAQ	46(R8), R13
 	MOVL	R13, R13
@@ -1138349,7 +1137677,7 @@ pc2006:
 	MOVQ 16(SP), AX
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+6856(SB), CX
+	ADDQ	·_consts+6840(SB), CX
 	MOVQ	(CX), BX
 	DECQ	240(AX)
 	MOVQ	120(SP), CX
@@ -1141345,7 +1140673,7 @@ pc1895:
 	TESTQ	R10, R10
 	JNE	pc2236
 	MOVQ	R9, 264(SP)
-	MOVQ	·_consts+6864(SB), R8
+	MOVQ	·_consts+6848(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1141395,7 +1140723,7 @@ pc2057:
 	MOVQ	DI, SI
 	JMP	pc2236
 pc2167:
-	MOVQ	·_consts+6864(SB), R8
+	MOVQ	·_consts+6848(SB), R8
 	MOVQ	(DI)(R8*1), BX
 	DECQ	SI
 	MOVQ	SI, 240(DX)
@@ -1141419,7 +1140747,7 @@ pc2236:
 	MOVW	DI, (SI)(BX*1)
 	JMP	pc2305
 pc2252:
-	MOVQ	·_consts+6864(SB), R8
+	MOVQ	·_consts+6848(SB), R8
 	MOVQ	(DI)(R8*1), BX
 	DECQ	SI
 	MOVQ	SI, 240(DX)
@@ -1141941,7 +1141269,7 @@ pc4063:
 	TESTQ	R10, R10
 	JNE	pc4378
 	MOVQ	R9, 256(SP)
-	MOVQ	·_consts+6864(SB), R8
+	MOVQ	·_consts+6848(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -1141995,7 +1141323,7 @@ pc4197:
 	MOVQ	R9, R8
 	JMP	pc4378
 pc4306:
-	MOVQ	·_consts+6864(SB), DI
+	MOVQ	·_consts+6848(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1142019,7 +1141347,7 @@ pc4378:
 	MOVW	R10, (DX)(R9*1)
 	JMP	pc4462
 pc4397:
-	MOVQ	·_consts+6864(SB), DI
+	MOVQ	·_consts+6848(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1142194,7 +1141522,7 @@ pc5030:
 	TESTQ	R10, R10
 	JNE	pc5351
 	MOVQ	R9, 256(SP)
-	MOVQ	·_consts+6864(SB), R8
+	MOVQ	·_consts+6848(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -1142246,7 +1141574,7 @@ pc5169:
 	MOVQ	DI, R8
 	JMP	pc5351
 pc5276:
-	MOVQ	·_consts+6864(SB), DI
+	MOVQ	·_consts+6848(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1142270,7 +1141598,7 @@ pc5351:
 	MOVW	R9, (DX)(DI*1)
 	JMP	pc5437
 pc5369:
-	MOVQ	·_consts+6864(SB), DI
+	MOVQ	·_consts+6848(SB), DI
 	MOVQ	(SI)(DI*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1143907,7 +1143235,7 @@ pc2136:
 	MOVQ	240(AX), SI
 	MOVQ	208(SP), R8
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+6872(SB), R8
+	MOVQ	·_consts+6856(SB), R8
 	MOVQ	(R8)(DX*1), R8
 	MOVQ	376(SP), R9
 	MOVQ	R8, (DX)(R9*1)
@@ -1144123,7 +1143451,7 @@ pc3380:
 	ADDQ	$-48, R8
 	MOVQ	R8, 152(SP)
 	MOVQ	R8, 64(CX)
-	ADDQ	·_consts+4552(SB), SI
+	ADDQ	·_consts+4536(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(CX)
@@ -1145780,7 +1145108,7 @@ pc65:
 	MOVQ	DI, 184(SP)
 	LEAQ	-16(DI), R8
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+6880(SB), R9
+	MOVQ	·_consts+6864(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	LEAQ	-32(CX), R10
 	MOVQ	R10, 200(SP)
@@ -1146682,7 +1146010,7 @@ pc63:
 	MOVQ	(R11)(R8*1), R11
 	CMPQ	R11, R10
 	JEQ	pc204
-	MOVQ	·_consts+6888(SB), R10
+	MOVQ	·_consts+6872(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc204
@@ -1146711,7 +1146039,7 @@ pc204:
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R10
 	JEQ	pc303
-	MOVQ	·_consts+6896(SB), R10
+	MOVQ	·_consts+6880(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc303
@@ -1146743,7 +1146071,7 @@ pc303:
 	MOVL	(R8)(R12*1), R13
 	CMPL	R13, R11
 	JEQ	pc489
-	MOVQ	·_consts+6904(SB), R11
+	MOVQ	·_consts+6888(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	NOP
 	TESTL	R13, R13
@@ -1146787,7 +1146115,7 @@ pc489:
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R10
 	JEQ	pc588
-	MOVQ	·_consts+6888(SB), R10
+	MOVQ	·_consts+6872(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc588
@@ -1146816,7 +1146144,7 @@ pc588:
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R10
 	JEQ	pc690
-	MOVQ	·_consts+6896(SB), R10
+	MOVQ	·_consts+6880(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc690
@@ -1146848,7 +1146176,7 @@ pc690:
 	MOVL	(R8)(R12*1), R13
 	CMPL	R13, R11
 	JEQ	pc879
-	MOVQ	·_consts+6904(SB), R11
+	MOVQ	·_consts+6888(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc879
@@ -1146892,7 +1146220,7 @@ pc879:
 	NOP
 	CMPQ	R11, R10
 	JEQ	pc984
-	MOVQ	·_consts+6888(SB), R10
+	MOVQ	·_consts+6872(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc984
@@ -1146921,7 +1146249,7 @@ pc984:
 	MOVQ	(R8)(R11*1), R11
 	CMPQ	R11, R10
 	JEQ	pc1086
-	MOVQ	·_consts+6896(SB), R10
+	MOVQ	·_consts+6880(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JNE	pc1086
@@ -1146954,7 +1146282,7 @@ pc1086:
 	NOP
 	CMPL	R13, R11
 	JEQ	pc1266
-	MOVQ	·_consts+6904(SB), R11
+	MOVQ	·_consts+6888(SB), R11
 	MOVBLZX	(R8)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc1266
@@ -1150120,7 +1149448,7 @@ TEXT ·Fn6969(SB), $208-28
 	MOVQ	m+0(FP), AX
 pc81:
 	MOVQ	32(AX), R8
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(R9)(R8*1), R9
 	LEAQ	288(BX), R10
 	MOVL	R10, R10
@@ -1154228,10 +1153556,10 @@ pc2250:
 	MOVQ	360(SP), DX
 	JMP	pc2479
 pc2321:
-	MOVQ	·_consts+4976(SB), CX
+	MOVQ	·_consts+4960(SB), CX
 	MOVQ	360(SP), DX
 	INCQ	(DX)(CX*1)
-	MOVQ	·_consts+4984(SB), CX
+	MOVQ	·_consts+4968(SB), CX
 	INCQ	(DX)(CX*1)
 	MOVQ	136(SP), BX
 	MOVL	BX, CX
@@ -1157132,7 +1156460,7 @@ pc828:
 	INCQ	CX
 	JMP	pc873
 pc840:
-	MOVQ	·_consts+6912(SB), SI
+	MOVQ	·_consts+6896(SB), SI
 	ADDL	R13, SI
 	MOVBLZX	(DX)(SI*1), SI
 	MOVL	CX, R11
@@ -1168122,7 +1167450,7 @@ pc6555:
 	XORL	AX, AX
 	JMP	pc3638
 pc6573:
-	MOVQ	·_consts+4192(SB), DX
+	MOVQ	·_consts+4176(SB), DX
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(AX), DX
 	MOVQ	m+0(FP), AX
@@ -1168403,7 +1167731,7 @@ pc7709:
 	MOVL	R15, 136(SP)
 	JMP	pc8131
 pc7739:
-	MOVQ	·_consts+4192(SB), DX
+	MOVQ	·_consts+4176(SB), DX
 	MOVQ	(CX)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -1173132,7 +1172460,7 @@ pc716:
 	MOVQ	$456936, (DX)(DI*1)
 	LEAQ	8(AX), DI
 	MOVQ	DI, 248(SP)
-	MOVQ	·_consts+6872(SB), R8
+	MOVQ	·_consts+6856(SB), R8
 	MOVQ	(R8)(DX*1), R8
 	LEAQ	40(AX), R9
 	MOVL	R9, R9
@@ -1175613,7 +1174941,7 @@ pc2844:
 pc2861:
 	TESTQ	AX, AX
 	JEQ	pc2933
-	MOVQ	·_consts+6048(SB), R9
+	MOVQ	·_consts+6032(SB), R9
 	MOVQ	200(SP), BX
 	LEAQ	528(BX), R10
 	MOVL	R10, R11
@@ -1179454,7 +1178782,7 @@ pc178:
 	MOVQ	$0, (R8)(R9*1)
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R10, (R8)(R9*1)
-	MOVQ	·_consts+6920(SB), R9
+	MOVQ	·_consts+6904(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	TESTQ	R9, R9
 	MOVQ	$-22, R10
@@ -1179501,7 +1178829,7 @@ pc382:
 	MOVQ	$0, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R10, (SI)(R9*1)
-	MOVQ	·_consts+6920(SB), R9
+	MOVQ	·_consts+6904(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	TESTQ	R9, R9
 	MOVQ	$-22, R10
@@ -1179547,7 +1178875,7 @@ pc576:
 	XORL	AX, AX
 	JMP	pc971
 pc606:
-	MOVQ	·_consts+6928(SB), R9
+	MOVQ	·_consts+6912(SB), R9
 	MOVL	(SI)(R9*1), R9
 	TESTL	R9, R9
 	JNE	pc645
@@ -1179563,7 +1178891,7 @@ pc645:
 	MOVQ	$0, (SI)(R9*1)
 	MOVQ	·_consts+368(SB), R9
 	MOVQ	R10, (SI)(R9*1)
-	MOVQ	·_consts+6920(SB), R9
+	MOVQ	·_consts+6904(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	TESTQ	R9, R9
 	MOVQ	$-22, R10
@@ -1180053,7 +1179381,7 @@ pc421:
 pc603:
 	MOVQ	SI, 152(SP)
 	MOVQ	R12, 144(SP)
-	MOVQ	·_consts+4552(SB), DX
+	MOVQ	·_consts+4536(SB), DX
 	MOVQ	(R9)(DX*1), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1181890,7 +1181218,7 @@ pc1515:
 	TESTQ	DX, DX
 	JLE	pc1778
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+6048(SB), DI
+	MOVQ	·_consts+6032(SB), DI
 	MOVQ	176(SP), R8
 	ADDQ	$528, R8
 	MOVL	R8, R9
@@ -1182180,7 +1181508,7 @@ pc777:
 	MOVQ	168(SP), R9
 	MOVQ	R9, 64(AX)
 pc936:
-	ADDQ	·_consts+4456(SB), DX
+	ADDQ	·_consts+4440(SB), DX
 	MOVQ	(DX), BX
 	LEAQ	-1(R8), DX
 	MOVQ	DX, 240(AX)
@@ -1182264,7 +1181592,7 @@ pc1009:
 	MOVBLZX	(R8)(DX*1), R9
 	ORL	$16, R9
 	MOVB	R9B, (DX)(R8*1)
-	MOVQ	·_consts+6872(SB), R8
+	MOVQ	·_consts+6856(SB), R8
 	MOVQ	(R8)(DX*1), R8
 	LEAQ	32(BX), R9
 	MOVL	R9, R9
@@ -1182509,7 +1181837,7 @@ pc1991:
 	NOP
 	JMP	pc2510
 pc2309:
-	MOVQ	·_consts+6936(SB), R10
+	MOVQ	·_consts+6920(SB), R10
 	MOVQ	(SI)(R10*1), BX
 	DECQ	R8
 	MOVQ	R8, 240(DX)
@@ -1190064,7 +1189392,7 @@ pc104:
 	JNE	pc3039
 	LEAQ	4(CX), R8
 	MOVL	R8, R8
-	MOVQ	·_consts+4456(SB), R9
+	MOVQ	·_consts+4440(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	DECQ	DX
 	MOVL	(R8)(SI*1), SI
@@ -1190081,7 +1189409,7 @@ pc104:
 	MOVQ	AX, 120(SP)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+4456(SB), DX
+	ADDQ	·_consts+4440(SB), DX
 	MOVQ	(DX), BX
 	DECQ	240(AX)
 	MOVL	$3264, CX
@@ -1190842,7 +1190170,7 @@ pc526:
 	MOVQ	152(SP), R11
 	ORQ	$4, (DX)(R11*1)
 	MOVQ	(DX)(R8*1), R11
-	MOVQ	·_consts+6944(SB), R12
+	MOVQ	·_consts+6928(SB), R12
 	MOVQ	(DX)(R12*1), R12
 	CMPQ	R12, R11
 	JNE	pc1812
@@ -1190879,7 +1190207,7 @@ pc629:
 	MOVQ	(DX)(R12*1), R12
 	CMPQ	R12, $7377
 	JEQ	pc779
-	MOVQ	·_consts+6952(SB), R12
+	MOVQ	·_consts+6936(SB), R12
 	MOVBLZX	(DX)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc779
@@ -1190978,7 +1190306,7 @@ pc1027:
 	MOVBLZX	(DX)(R13*1), R13
 	TESTL	$56, R13
 	JNE	pc1418
-	MOVQ	·_consts+6960(SB), R9
+	MOVQ	·_consts+6944(SB), R9
 	MOVBLZX	(DX)(R9*1), R12
 	TESTL	R12, R12
 	JEQ	pc1221
@@ -1191316,7 +1190644,7 @@ pc2245:
 	MOVQ	152(SP), R11
 	ORQ	$4, (DX)(R11*1)
 	MOVQ	(DX)(R8*1), R11
-	MOVQ	·_consts+6944(SB), R12
+	MOVQ	·_consts+6928(SB), R12
 	MOVQ	(DX)(R12*1), R12
 	NOP
 	CMPQ	R12, R11
@@ -1191353,7 +1190681,7 @@ pc2345:
 	MOVQ	(DX)(R12*1), R12
 	CMPQ	R12, $7377
 	JEQ	pc2499
-	MOVQ	·_consts+6952(SB), R12
+	MOVQ	·_consts+6936(SB), R12
 	MOVBLZX	(DX)(R12*1), R13
 	NOP
 	TESTL	R13, R13
@@ -1191451,7 +1190779,7 @@ pc2739:
 	NOP
 	TESTL	$56, R13
 	JNE	pc3141
-	MOVQ	·_consts+6960(SB), R9
+	MOVQ	·_consts+6944(SB), R9
 	MOVBLZX	(DX)(R9*1), R12
 	NOP
 	TESTL	R12, R12
@@ -1199658,37 +1198986,41 @@ pc2081:
 	MOVL CX, 12(SP)
 	MOVL DI, 16(SP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVQ	·_consts+6968(SB), DX
+	MOVQ	·_consts+6952(SB), DX
 	MOVQ	360(SP), SI
 	MOVL	$32, (SI)(DX*1)
-	MOVQ	·_consts+6976(SB), DX
+	MOVQ	·_consts+6960(SB), DX
 	MOVQ	$6620516960021240235, R8
 	MOVQ	R8, (SI)(DX*1)
-	MOVQ	·_consts+6984(SB), DX
+	MOVQ	·_consts+6968(SB), DX
 	MOVQ	$-7276294671082564993, R9
 	MOVQ	R9, (SI)(DX*1)
-	MOVQ	·_consts+6992(SB), DX
+	MOVQ	·_consts+6976(SB), DX
 	MOVQ	$-6534734903820487822, R10
 	MOVQ	R10, (SI)(DX*1)
-	MOVQ	·_consts+7000(SB), DX
+	MOVQ	·_consts+6984(SB), DX
 	MOVQ	$-4942790177966209465, R11
 	MOVQ	R11, (SI)(DX*1)
 	MOVL	168(SP), DX
 	MOVQ	(DX)(SI*1), R12
-	MOVQ	·_consts+7008(SB), R13
+	MOVQ	·_consts+6992(SB), R13
 	MOVQ	R12, (SI)(R13*1)
 	MOVL	172(SP), R12
 	MOVQ	(R12)(SI*1), R13
-	MOVQ	·_consts+7016(SB), R15
+	MOVQ	·_consts+7000(SB), R15
 	MOVQ	R13, (SI)(R15*1)
 	MOVL	176(SP), R13
 	MOVQ	(R13)(SI*1), R15
-	MOVQ	·_consts+7024(SB), AX
+	MOVQ	·_consts+7008(SB), AX
 	MOVQ	R15, (SI)(AX*1)
 	MOVL	180(SP), R15
 	MOVQ	(R15)(SI*1), AX
-	MOVQ	·_consts+7032(SB), CX
+	MOVQ	·_consts+7016(SB), CX
 	MOVQ	AX, (SI)(CX*1)
+	MOVQ	·_consts+7024(SB), AX
+	MOVQ	$0, (SI)(AX*1)
+	MOVQ	·_consts+7032(SB), AX
+	MOVQ	$0, (SI)(AX*1)
 	MOVQ	·_consts+7040(SB), AX
 	MOVQ	$0, (SI)(AX*1)
 	MOVQ	·_consts+7048(SB), AX
@@ -1199697,14 +1199029,10 @@ pc2081:
 	MOVQ	$0, (SI)(AX*1)
 	MOVQ	·_consts+7064(SB), AX
 	MOVQ	$0, (SI)(AX*1)
-	MOVQ	·_consts+7072(SB), AX
-	MOVQ	$0, (SI)(AX*1)
-	MOVQ	·_consts+7080(SB), AX
-	MOVQ	$0, (SI)(AX*1)
 	MOVQ	·_consts+368(SB), AX
 	MOVQ	240(SP), R11
 	MOVQ	R11, (SI)(AX*1)
-	MOVQ	·_consts+7088(SB), R11
+	MOVQ	·_consts+7072(SB), R11
 	MOVL	$64, (SI)(R11*1)
 	MOVQ	$0, (SI)(R15*1)
 	MOVQ	$0, (SI)(R13*1)
@@ -1200005,7 +1199333,7 @@ TEXT ·Fn7658(SB), $280-20
 	MOVQ	m+0(FP), AX
 pc107:
 	MOVQ	32(AX), SI
-	MOVQ	·_consts+7096(SB), R8
+	MOVQ	·_consts+7080(SB), R8
 	MOVBLZX	(SI)(R8*1), R9
 	NOP
 	CMPL	DI, R9
@@ -1200044,15 +1199372,15 @@ pc107:
 	MOVQ	(SI)(DX*1), SI
 	TESTL	$251658240, R9
 	JEQ	pc509
-	MOVQ	·_consts+7104(SB), R9
+	MOVQ	·_consts+7088(SB), R9
 	MOVQ	(DX)(R9*1), R9
 	XORQ	AX, R9
-	MOVQ	·_consts+7112(SB), R10
+	MOVQ	·_consts+7096(SB), R10
 	MOVQ	(R10)(DX*1), R11
 	ADDQ	R9, R11
-	MOVQ	·_consts+7120(SB), R12
+	MOVQ	·_consts+7104(SB), R12
 	MOVQ	(DX)(R12*1), R12
-	MOVQ	·_consts+7128(SB), R13
+	MOVQ	·_consts+7112(SB), R13
 	MOVQ	(DX)(R13*1), R13
 	ADDQ	R12, R13
 	MOVL	84(SP), R15
@@ -1200099,15 +1199427,15 @@ pc107:
 	NOP
 	NOP
 	MOVQ	AX, (DX)(R10*1)
-	MOVQ	·_consts+7120(SB), R10
+	MOVQ	·_consts+7104(SB), R10
 	NOP
 	MOVQ	BX, (DX)(R10*1)
-	MOVQ	·_consts+7104(SB), R10
+	MOVQ	·_consts+7088(SB), R10
 	NOP
 	NOP
 	NOP
 	MOVQ	R9, (DX)(R10*1)
-	MOVQ	·_consts+7128(SB), R9
+	MOVQ	·_consts+7112(SB), R9
 	MOVQ	R15, (DX)(R9*1)
 	MOVQ	176(SP), R13
 	JMP	pc1578
@@ -1200376,16 +1199704,16 @@ pc1578:
 	MOVL	(DX)(R9*1), R9
 	CMPL	R9, $1
 	JHI	pc1997
-	MOVQ	·_consts+7136(SB), R9
+	MOVQ	·_consts+7120(SB), R9
 	MOVQ	(R9)(DX*1), R10
 	MOVQ	SI, (DX)(R9*1)
-	MOVQ	·_consts+7144(SB), R9
+	MOVQ	·_consts+7128(SB), R9
 	MOVQ	(R9)(DX*1), R11
 	SUBQ	R10, SI
 	MOVQ	SI, (DX)(R9*1)
 	MOVQ	SI, R9
 	SUBQ	R11, SI
-	MOVQ	·_consts+7152(SB), R10
+	MOVQ	·_consts+7136(SB), R10
 	MOVQ	(R10)(DX*1), R11
 	MOVQ	SI, (DX)(R10*1)
 	MOVQ	R9, R10
@@ -1200460,7 +1199788,7 @@ pc1864:
 	MOVQ	BX, 112(SP)
 	MOVQ	R8, 104(SP)
 	MOVQ	R9, 96(SP)
-	MOVQ	·_consts+7168(SB), SI
+	MOVQ	·_consts+7152(SB), SI
 	MOVL	(DX)(SI*1), SI
 	NOP
 	JMP	pc2019
@@ -1200473,7 +1199801,7 @@ pc1954:
 pc1967:
 	XORL	AX, AX
 pc1969:
-	MOVQ	·_consts+7160(SB), BX
+	MOVQ	·_consts+7144(SB), BX
 	ADDL	AX, (DX)(BX*1)
 	JMP	pc1997
 pc1981:
@@ -1200510,7 +1199838,7 @@ pc2019:
 	MOVQ	AX, DI
 pc2088:
 	LEAL	(SI)(BX*1), R10
-	MOVQ	·_consts+7168(SB), R11
+	MOVQ	·_consts+7152(SB), R11
 	MOVL	(DX)(R11*1), R12
 	MOVL	R12, 80(SP)
 	CMPL	R10, $256
@@ -1200567,7 +1199895,7 @@ pc2324:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5792(SB), CX
+	ADDQ	·_consts+5776(SB), CX
 	MOVQ	(CX), CX
 	MOVQ	240(AX), DX
 	TESTQ	CX, CX
@@ -1200630,7 +1199958,7 @@ pc2420:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+7176(SB), SI
+	MOVQ	·_consts+7160(SB), SI
 	MOVL	(SI)(DX*1), SI
 	MOVQ	240(AX), R8
 	TESTL	SI, SI
@@ -1200943,7 +1200271,7 @@ pc1157:
 	NOP
 	JMP	pc2132
 pc1189:
-	MOVQ	·_consts+7168(SB), R9
+	MOVQ	·_consts+7152(SB), R9
 	MOVL	(R8)(R9*1), R9
 	ADDL	$8, SI
 	MOVL	R9, (R8)(SI*1)
@@ -1201031,12 +1200359,12 @@ pc1515:
 	MOVQ	176(SP), BX
 	LEAQ	-80(BX), R10
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+5792(SB), R11
+	MOVQ	·_consts+5776(SB), R11
 	MOVQ	(R11)(SI*1), R11
 	TESTQ	R11, R11
 	JEQ	pc1746
 	MOVQ	R10, 136(SP)
-	MOVQ	·_consts+7184(SB), R12
+	MOVQ	·_consts+7168(SB), R12
 	MOVBLZX	(SI)(R12*1), SI
 	CMPL	SI, $1
 	JEQ	pc1580
@@ -1201056,7 +1200384,7 @@ pc1580:
 	CMPQ	AX, $120
 	JLT	pc1658
 	MOVQ	32(CX), SI
-	ADDQ	·_consts+7184(SB), SI
+	ADDQ	·_consts+7168(SB), SI
 	MOVB	$0, (SI)
 	MOVQ	128(SP), R11
 	MOVQ	DX, R8
@@ -1201126,19 +1200454,19 @@ pc1746:
 	MOVQ	R9, (DX)(SI*1)
 	MOVL	124(SP), SI
 	MOVQ	(SI)(DX*1), R9
-	MOVQ	·_consts+7192(SB), R10
+	MOVQ	·_consts+7176(SB), R10
 	MOVQ	R9, (DX)(R10*1)
 	MOVL	120(SP), R9
 	MOVQ	(R9)(DX*1), R10
-	MOVQ	·_consts+7200(SB), R11
+	MOVQ	·_consts+7184(SB), R11
 	MOVQ	R10, (DX)(R11*1)
 	MOVL	116(SP), R10
 	MOVQ	(R10)(DX*1), R11
-	MOVQ	·_consts+7208(SB), R12
+	MOVQ	·_consts+7192(SB), R12
 	MOVQ	R11, (DX)(R12*1)
 	MOVQ	456(SP), R11
 	MOVQ	(R11)(DX*1), R12
-	MOVQ	·_consts+7216(SB), R13
+	MOVQ	·_consts+7200(SB), R13
 	MOVQ	R12, (DX)(R13*1)
 	MOVQ	·_consts+3288(SB), R12
 	MOVL	(DX)(R12*1), R12
@@ -1201295,7 +1200623,7 @@ pc2528:
 	MOVQ	R8, 336(SP)
 	MOVQ	R9, 328(SP)
 	MOVQ	CX, 464(SP)
-	MOVQ	·_consts+7168(SB), DI
+	MOVQ	·_consts+7152(SB), DI
 	MOVL	(CX)(DI*1), DI
 	CMPQ	BX, $256
 	MOVL	$256, R10
@@ -1201351,7 +1200679,7 @@ pc2770:
 	MOVQ	AX, SI
 pc2848:
 	LEAL	(DI)(R11*1), R10
-	MOVQ	·_consts+7168(SB), R12
+	MOVQ	·_consts+7152(SB), R12
 	MOVL	(CX)(R12*1), R13
 	MOVL	R13, 92(SP)
 	CMPL	R10, $256
@@ -1201412,7 +1200740,7 @@ pc3096:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5792(SB), CX
+	ADDQ	·_consts+5776(SB), CX
 	MOVQ	(CX), CX
 	MOVQ	240(AX), DX
 	TESTQ	CX, CX
@@ -1201474,7 +1200802,7 @@ pc3189:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+7176(SB), SI
+	MOVQ	·_consts+7160(SB), SI
 	MOVL	(DX)(SI*1), SI
 	MOVQ	240(AX), R8
 	TESTL	SI, SI
@@ -1201927,7 +1201255,7 @@ pc5191:
 	MOVQ	R9, 200(SP)
 	MOVQ	CX, 192(SP)
 	MOVQ	SI, 464(SP)
-	MOVQ	·_consts+7168(SB), R10
+	MOVQ	·_consts+7152(SB), R10
 	MOVL	(SI)(R10*1), R10
 	CMPQ	R9, $256
 	MOVL	$256, R11
@@ -1201992,7 +1201320,7 @@ pc5431:
 pc5519:
 	LEAL	(R10)(R9*1), R11
 	MOVL	R11, 80(SP)
-	MOVQ	·_consts+7168(SB), R13
+	MOVQ	·_consts+7152(SB), R13
 	MOVL	(SI)(R13*1), R15
 	MOVL	R15, 84(SP)
 	CMPL	R11, $256
@@ -1202056,7 +1201384,7 @@ pc5784:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5792(SB), CX
+	ADDQ	·_consts+5776(SB), CX
 	MOVQ	(CX), CX
 	MOVQ	240(AX), DX
 	TESTQ	CX, CX
@@ -1202118,7 +1201446,7 @@ pc5880:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+7176(SB), SI
+	MOVQ	·_consts+7160(SB), SI
 	MOVL	(DX)(SI*1), SI
 	MOVQ	240(AX), R8
 	TESTL	SI, SI
@@ -1202787,7 +1202115,7 @@ pc1973:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R10
 	MOVQ	R10, 64(CX)
-	MOVQ	·_consts+7224(SB), R11
+	MOVQ	·_consts+7208(SB), R11
 	MOVQ	(R11)(DX*1), R11
 	SHRQ	$4, R11
 	ANDL	$1, R11
@@ -1203439,7 +1202767,7 @@ pc2200:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R10
 	MOVQ	R10, 64(CX)
-	MOVQ	·_consts+7224(SB), R11
+	MOVQ	·_consts+7208(SB), R11
 	MOVQ	(DX)(R11*1), R11
 	SHRQ	$4, R11
 	ANDL	$1, R11
@@ -1203782,7 +1203110,7 @@ pc3529:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(CX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(DX)(R12*1), R12
 	SHRQ	$4, R12
 	ANDL	$1, R12
@@ -1204043,7 +1203371,7 @@ pc4544:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(CX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(DX)(R12*1), R12
 	SHRQ	$4, R12
 	ANDL	$1, R12
@@ -1204245,7 +1203573,7 @@ pc150:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R13
 	MOVQ	R13, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R11)(R15*1), R15
 	SHRQ	$4, R15
 	ANDL	$1, R15
@@ -1205052,7 +1204380,7 @@ pc3325:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R12
 	MOVQ	R12, 64(CX)
-	MOVQ	·_consts+7224(SB), R13
+	MOVQ	·_consts+7208(SB), R13
 	MOVQ	(SI)(R13*1), R13
 	SHRQ	$4, R13
 	ANDL	$1, R13
@@ -1205341,7 +1204669,7 @@ pc381:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7224(SB), R10
+	MOVQ	·_consts+7208(SB), R10
 	MOVQ	(R12)(R10*1), R10
 	SHRQ	$4, R10
 	ANDL	$1, R10
@@ -1205737,7 +1205065,7 @@ pc1551:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), DX
 	MOVQ	DX, 64(AX)
-	MOVQ	·_consts+7224(SB), R11
+	MOVQ	·_consts+7208(SB), R11
 	MOVQ	(R9)(R11*1), R11
 	SHRQ	$4, R11
 	ANDL	$1, R11
@@ -1205831,7 +1205159,7 @@ pc2250:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), DX
 	MOVQ	DX, 64(AX)
-	MOVQ	·_consts+7224(SB), R10
+	MOVQ	·_consts+7208(SB), R10
 	MOVQ	(CX)(R10*1), R10
 	SHRQ	$4, R10
 	ANDL	$1, R10
@@ -1205912,7 +1205240,7 @@ pc2581:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(R10)(R12*1), R12
 	SHRQ	$4, R12
 	ANDL	$1, R12
@@ -1206235,7 +1205563,7 @@ pc806:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R13
 	MOVQ	R13, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R15)(R10*1), R15
 	SHRQ	$4, R15
 	ANDL	$1, R15
@@ -1206716,7 +1206044,7 @@ pc1284:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R13
 	MOVQ	R13, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R15)(R10*1), R15
 	SHRQ	$4, R15
 	ANDL	$1, R15
@@ -1206866,7 +1206194,7 @@ pc403:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R10
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	SHRQ	$7, R15
 	ANDL	$1, R15
@@ -1206952,7 +1206280,7 @@ pc766:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R10
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+7224(SB), CX
+	MOVQ	·_consts+7208(SB), CX
 	MOVQ	(R9)(CX*1), CX
 	SHRQ	$7, CX
 	ANDL	$1, CX
@@ -1207186,7 +1206514,7 @@ pc1697:
 	MOVL	SI, 124(SP)
 	CMPQ	R13, R8
 	JEQ	pc1832
-	MOVQ	·_consts+7232(SB), R13
+	MOVQ	·_consts+7216(SB), R13
 	MOVBLZX	(R9)(R13*1), DI
 	TESTL	DI, DI
 	JNE	pc1832
@@ -1207324,7 +1206652,7 @@ pc2244:
 	NOP
 	CMPQ	R13, R8
 	JEQ	pc2396
-	MOVQ	·_consts+7232(SB), R13
+	MOVQ	·_consts+7216(SB), R13
 	MOVBLZX	(R9)(R13*1), DI
 	TESTL	DI, DI
 	JNE	pc2396
@@ -1207463,7 +1206791,7 @@ pc2820:
 	NOP
 	CMPQ	R13, R11
 	JEQ	pc2972
-	MOVQ	·_consts+7232(SB), R13
+	MOVQ	·_consts+7216(SB), R13
 	MOVBLZX	(R9)(R13*1), DI
 	TESTL	DI, DI
 	JNE	pc2972
@@ -1207572,7 +1206900,7 @@ pc3307:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), BX
 	MOVQ	BX, 64(AX)
-	MOVQ	·_consts+7224(SB), R13
+	MOVQ	·_consts+7208(SB), R13
 	MOVQ	(R9)(R13*1), R13
 	SHRQ	$7, R13
 	ANDL	$1, R13
@@ -1207661,7 +1206989,7 @@ pc3675:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	SHRQ	$7, R15
 	ANDL	$1, R15
@@ -1209188,7 +1208516,7 @@ pc274:
 pc325:
 	MOVQ	R13, 272(SP)
 	MOVQ	R15, 248(SP)
-	MOVQ	·_consts+4456(SB), DX
+	MOVQ	·_consts+4440(SB), DX
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	(R8)(R9*1), SI
@@ -1209215,7 +1208543,7 @@ pc325:
 	JMP	pc1904
 pc441:
 	MOVQ	AX, 160(SP)
-	MOVQ	·_consts+6872(SB), DI
+	MOVQ	·_consts+6856(SB), DI
 	MOVQ	(DI)(SI*1), DI
 	LEAQ	32(AX), R9
 	MOVL	R9, R9
@@ -1209293,7 +1208621,7 @@ pc670:
 	LEAQ	88(BX), SI
 	MOVL	SI, SI
 	MOVQ	$1575000, (DX)(SI*1)
-	MOVQ	·_consts+7240(SB), SI
+	MOVQ	·_consts+7224(SB), SI
 	MOVQ	(SI)(DX*1), SI
 	LEAQ	360(BX), R8
 	MOVL	R8, R8
@@ -1209378,7 +1208706,7 @@ pc1097:
 	MOVQ	64(DX), R12
 	LEAQ	-32(R12), R13
 	MOVQ	R13, 64(DX)
-	MOVQ	·_consts+7224(SB), AX
+	MOVQ	·_consts+7208(SB), AX
 	MOVQ	(AX)(SI*1), AX
 	SHRQ	$2, AX
 	ANDL	$1, AX
@@ -1210097,7 +1209425,7 @@ pc3798:
 	LEAQ	-112(BX), SI
 	MOVQ	SI, 176(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+7248(SB), DI
+	MOVQ	·_consts+7232(SB), DI
 	MOVWLZX	(DI)(CX*1), DI
 	LEAL	104(SI), R8
 	LEAL	96(SI), R9
@@ -1210119,7 +1209447,7 @@ pc3798:
 	MOVQ	(CX)(DX*1), DX
 	MOVQ	DX, 168(SP)
 	MOVW	DI, (CX)(R8*1)
-	MOVQ	·_consts+7256(SB), DX
+	MOVQ	·_consts+7240(SB), DX
 	MOVQ	(DX)(CX*1), DX
 	MOVQ	DX, (CX)(R9*1)
 	MOVQ	$0, (CX)(R10*1)
@@ -1210225,7 +1209553,7 @@ pc4282:
 pc4537:
 	MOVQ	l0+8(FP), CX
 	LEAQ	48(CX), SI
-	MOVQ	·_consts+7264(SB), DI
+	MOVQ	·_consts+7248(SB), DI
 	MOVQ	(DI)(DX*1), R9
 	MOVQ	SI, (DX)(DI*1)
 	ADDQ	$56, CX
@@ -1210651,7 +1209979,7 @@ pc6046:
 	LEAQ	-112(BX), SI
 	MOVQ	SI, 176(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+7248(SB), DI
+	MOVQ	·_consts+7232(SB), DI
 	MOVWLZX	(DI)(CX*1), DI
 	LEAL	104(SI), R8
 	LEAL	96(SI), R9
@@ -1210673,7 +1210001,7 @@ pc6046:
 	MOVQ	(CX)(DX*1), DX
 	MOVQ	DX, 168(SP)
 	MOVW	DI, (CX)(R8*1)
-	MOVQ	·_consts+7256(SB), DX
+	MOVQ	·_consts+7240(SB), DX
 	MOVQ	(DX)(CX*1), DX
 	MOVQ	DX, (CX)(R9*1)
 	MOVQ	$0, (CX)(R10*1)
@@ -1210778,7 +1210106,7 @@ pc6519:
 	MOVQ	32(AX), DX
 	MOVQ	240(AX), R8
 pc6776:
-	MOVQ	·_consts+7264(SB), CX
+	MOVQ	·_consts+7248(SB), CX
 	MOVQ	(CX)(DX*1), SI
 	MOVQ	l0+8(FP), DI
 	LEAQ	48(DI), R9
@@ -1211910,7 +1211238,7 @@ pc129:
 	MOVQ	R9, 224(SP)
 	LEAQ	-16(R9), R10
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+7272(SB), R11
+	MOVQ	·_consts+7256(SB), R11
 	MOVQ	(R11)(R8*1), R11
 	TESTQ	R11, R11
 	JNE	pc274
@@ -1212033,11 +1211361,11 @@ pc565:
 	MOVQ	(R8)(R15*1), R15
 	TESTQ	R15, R15
 	JEQ	pc1277
-	MOVQ	·_consts+7280(SB), R15
+	MOVQ	·_consts+7264(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	TESTQ	R15, R15
 	JEQ	pc869
-	MOVQ	·_consts+7288(SB), R15
+	MOVQ	·_consts+7272(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	NOP
 	TESTQ	R15, R15
@@ -1212097,11 +1211425,11 @@ pc869:
 	NOP
 	JMP	pc1277
 pc997:
-	MOVQ	·_consts+7280(SB), R15
+	MOVQ	·_consts+7264(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	TESTQ	R15, R15
 	JEQ	pc1157
-	MOVQ	·_consts+7288(SB), R15
+	MOVQ	·_consts+7272(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	TESTQ	R15, R15
 	JNE	pc1277
@@ -1212391,7 +1211719,7 @@ pc2202:
 	MOVL	$-12, AX
 	JMP	pc4862
 pc2251:
-	MOVQ	·_consts+7296(SB), R10
+	MOVQ	·_consts+7280(SB), R10
 	MOVQ	(R10)(SI*1), R11
 	LEAQ	1(R11), R12
 	MOVQ	R12, (SI)(R10*1)
@@ -1213310,7 +1212638,7 @@ pc928:
 	MOVBLZX	(DX)(SI*1), SI
 	BTL	$2, SI
 	JCS	pc1181
-	MOVQ	·_consts+7304(SB), R13
+	MOVQ	·_consts+7288(SB), R13
 	MOVBLZX	(DX)(R13*1), R15
 	TESTL	R15, R15
 	JEQ	pc1072
@@ -1213535,7 +1212863,7 @@ pc1814:
 	MOVQ	SI, 272(SP)
 	JMP	pc3482
 pc2032:
-	MOVQ	·_consts+7304(SB), R12
+	MOVQ	·_consts+7288(SB), R12
 	MOVBLZX	(DX)(R12*1), R13
 	NOP
 	TESTL	R13, R13
@@ -1213598,7 +1212926,7 @@ pc2187:
 	ADDQ	$-16, R9
 	MOVQ	R9, 144(SP)
 	MOVQ	R9, 64(DX)
-	ADDQ	·_consts+4456(SB), SI
+	ADDQ	·_consts+4440(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1213621,7 +1212949,7 @@ pc2187:
 	JMP	pc3058
 pc2353:
 	MOVQ	AX, 136(SP)
-	MOVQ	·_consts+6872(SB), DI
+	MOVQ	·_consts+6856(SB), DI
 	MOVQ	(DI)(SI*1), DI
 	LEAQ	32(AX), R9
 	MOVL	R9, R9
@@ -1213717,7 +1213045,7 @@ pc2752:
 	LEAQ	368(BX), SI
 	MOVL	SI, SI
 	MOVQ	$1574944, (DX)(SI*1)
-	MOVQ	·_consts+7240(SB), SI
+	MOVQ	·_consts+7224(SB), SI
 	MOVQ	(SI)(DX*1), SI
 	LEAQ	360(BX), R9
 	MOVL	R9, R9
@@ -1219042,7 +1218370,7 @@ pc2385:
 	MOVQ	216(SP), R12
 	JMP	pc2505
 pc2395:
-	MOVQ	·_consts+7312(SB), R10
+	MOVQ	·_consts+7296(SB), R10
 	MOVBLZX	(R8)(R10*1), R15
 	TESTL	R15, R15
 	JNE	pc2505
@@ -1225970,7 +1225298,7 @@ pc6640:
 	MOVL	CX, 136(SP)
 	CMPQ	R13, R10
 	JEQ	pc6791
-	MOVQ	·_consts+7232(SB), R13
+	MOVQ	·_consts+7216(SB), R13
 	MOVBLZX	(R8)(R13*1), SI
 	TESTL	SI, SI
 	JNE	pc6791
@@ -1226109,7 +1225437,7 @@ pc7200:
 	MOVL	CX, 136(SP)
 	CMPQ	R13, R11
 	JEQ	pc7351
-	MOVQ	·_consts+7232(SB), R13
+	MOVQ	·_consts+7216(SB), R13
 	MOVBLZX	(R8)(R13*1), SI
 	TESTL	SI, SI
 	JNE	pc7351
@@ -1230033,7 +1229361,7 @@ pc2041:
 	MOVQ	64(R8), DX
 	LEAQ	-32(DX), R11
 	MOVQ	R11, 64(R8)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(R9)(R12*1), R12
 	SHRQ	$2, R12
 	ANDL	$1, R12
@@ -1230083,7 +1229411,7 @@ pc2248:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7224(SB), R10
+	MOVQ	·_consts+7208(SB), R10
 	MOVQ	(CX)(R10*1), R10
 	SHRQ	$2, R10
 	ANDL	$1, R10
@@ -1230305,7 +1229633,7 @@ pc3144:
 	MOVQ	72(SI), R10
 	MOVL	AX, R15
 	MOVQ	R10, (CX)(R15*1)
-	MOVQ	·_consts+7320(SB), R10
+	MOVQ	·_consts+7304(SB), R10
 	MOVQ	(CX)(R10*1), R15
 	INCQ	R15
 	MOVQ	R15, (CX)(R10*1)
@@ -1230314,7 +1229642,7 @@ pc3144:
 	MOVW	$0, (CX)(R10*1)
 	MOVL	$0, (CX)(R11*1)
 	MOVQ	R15, (CX)(R12*1)
-	MOVQ	·_consts+7328(SB), R10
+	MOVQ	·_consts+7312(SB), R10
 	MOVL	(CX)(R10*1), R10
 	LEAQ	-42(R8), R11
 	MOVL	R11, R11
@@ -1230345,7 +1229673,7 @@ pc3418:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), DX
 	MOVQ	DX, 64(AX)
-	MOVQ	·_consts+7224(SB), SI
+	MOVQ	·_consts+7208(SB), SI
 	MOVQ	(CX)(SI*1), SI
 	SHRQ	$2, SI
 	ANDL	$1, SI
@@ -1233034,7 +1232362,7 @@ pc692:
 pc736:
 	TESTQ	R11, R11
 	JNE	pc853
-	MOVQ	·_consts+7336(SB), R11
+	MOVQ	·_consts+7320(SB), R11
 	MOVL	(R8)(R11*1), R12
 	LEAL	1(R12), R13
 	MOVL	R13, (R8)(R11*1)
@@ -1233099,7 +1232427,7 @@ pc853:
 	MOVQ	(R8)(R12*1), SI
 	BTL	$0, BX
 	JCC	pc1145
-	MOVQ	·_consts+5288(SB), R15
+	MOVQ	·_consts+5272(SB), R15
 	MOVBLZX	(R8)(R15*1), BX
 	NOP
 	TESTL	BX, BX
@@ -1233409,7 +1232737,7 @@ pc2289:
 	MOVQ	(R8)(R12*1), SI
 	BTL	$0, BX
 	JCC	pc2483
-	MOVQ	·_consts+5288(SB), R15
+	MOVQ	·_consts+5272(SB), R15
 	MOVBLZX	(R8)(R15*1), BX
 	TESTL	BX, BX
 	JNE	pc2703
@@ -1235043,7 +1234371,7 @@ pc5524:
 	NOP
 	JMP	pc1223
 pc5573:
-	MOVQ	·_consts+7336(SB), DX
+	MOVQ	·_consts+7320(SB), DX
 	MOVL	(R11)(DX*1), SI
 	LEAL	1(SI), DI
 	MOVL	DI, (R11)(DX*1)
@@ -1235350,7 +1234678,7 @@ pc441:
 	NOP
 	TESTL	AX, AX
 	JNE	pc1424
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R10), SI
 	MOVL	132(SP), R8
@@ -1235517,7 +1234845,7 @@ pc1132:
 	MOVBLZX	(R8)(R9*1), R9
 	BTL	$0, R9
 	JCC	pc1254
-	MOVQ	·_consts+4168(SB), R9
+	MOVQ	·_consts+4152(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc1190
@@ -1235869,7 +1235197,7 @@ pc2272:
 	JMP	pc3287
 pc2379:
 	MOVL	AX, 120(SP)
-	MOVQ	·_consts+5168(SB), R9
+	MOVQ	·_consts+5152(SB), R9
 	MOVQ	(R9)(SI*1), BX
 	NOP
 	CMPQ	BX, $-4096
@@ -1235886,7 +1235214,7 @@ pc2421:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn3277(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	ADDQ	·_consts+5176(SB), CX
+	ADDQ	·_consts+5160(SB), CX
 	MOVQ	(CX), CX
 	DECQ	240(AX)
 	MOVQ	200(SP), BX
@@ -1236027,7 +1235355,7 @@ pc2993:
 	BTL	$0, R10
 	NOP
 	JCC	pc3124
-	MOVQ	·_consts+4168(SB), R10
+	MOVQ	·_consts+4152(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc3036
@@ -1236574,7 +1235902,7 @@ pc991:
 	MOVBLZX	(R8)(R10*1), R10
 	BTL	$2, R10
 	JCS	pc1143
-	MOVQ	·_consts+7304(SB), R10
+	MOVQ	·_consts+7288(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	NOP
 	TESTL	R11, R11
@@ -1236619,7 +1235947,7 @@ pc1143:
 	MOVQ	R12, 160(SP)
 	JMP	pc5935
 pc1206:
-	MOVQ	·_consts+7344(SB), R10
+	MOVQ	·_consts+7328(SB), R10
 	MOVBLZX	(R8)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc1241
@@ -1239683,7 +1239011,7 @@ pc945:
 	NOP
 	CMPL	R10, $268435456
 	JCS	pc1076
-	MOVQ	·_consts+7352(SB), R10
+	MOVQ	·_consts+7336(SB), R10
 	MOVBLZX	(SI)(R10*1), R11
 	TESTL	R11, R11
 	JEQ	pc997
@@ -1240227,7 +1239555,7 @@ pc3016:
 	MOVQ	AX, R10
 	MOVQ	224(SP), AX
 pc3141:
-	MOVQ	·_consts+7336(SB), R12
+	MOVQ	·_consts+7320(SB), R12
 	MOVL	(SI)(R12*1), R13
 	LEAL	1(R13), R15
 	MOVL	R15, (SI)(R12*1)
@@ -1240665,7 +1239993,7 @@ pc565:
 pc603:
 	XORL	R9, R9
 pc606:
-	MOVQ	·_consts+7360(SB), R11
+	MOVQ	·_consts+7344(SB), R11
 	MOVL	(R11)(SI*1), R11
 	IMUL3L	$1000, R11, R11
 	MOVQ	200(SP), R12
@@ -1240812,7 +1240140,7 @@ pc1139:
 	MOVQ	64(DX), R8
 	LEAQ	-32(R8), DI
 	MOVQ	DI, 64(DX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	SHRQ	$5, R15
 	ANDL	$1, R15
@@ -1240943,7 +1240271,7 @@ pc1688:
 	MOVQ	64(DX), R8
 	LEAQ	-32(R8), R10
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7224(SB), DI
+	MOVQ	·_consts+7208(SB), DI
 	MOVQ	(R9)(DI*1), DI
 	SHRQ	$5, DI
 	ANDL	$1, DI
@@ -1241012,7 +1240340,7 @@ pc1995:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R12
 	MOVQ	R12, 64(AX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(R11)(R15*1), R15
 	SHRQ	$5, R15
 	ANDL	$1, R15
@@ -1241113,7 +1240441,7 @@ pc2356:
 	MOVQ	64(DX), R8
 	LEAQ	-32(R8), R15
 	MOVQ	R15, 64(DX)
-	MOVQ	·_consts+7224(SB), AX
+	MOVQ	·_consts+7208(SB), AX
 	MOVQ	(R9)(AX*1), AX
 	SHRQ	$5, AX
 	ANDL	$1, AX
@@ -1241163,7 +1240491,7 @@ pc2640:
 	MOVL	(R9)(R11*1), R8
 	CMPL	R8, CX
 	JEQ	pc3074
-	MOVQ	·_consts+7368(SB), R8
+	MOVQ	·_consts+7352(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc3074
@@ -1241893,7 +1241221,7 @@ pc2361:
 	MOVQ	64(DX), R8
 	LEAQ	-32(R8), R12
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+7224(SB), R13
+	MOVQ	·_consts+7208(SB), R13
 	MOVQ	(R9)(R13*1), R13
 	ANDL	$1, R13
 	TESTL	R13, R13
@@ -1242571,7 +1241899,7 @@ pc809:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(CX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(DX)(R12*1), R12
 	SHRQ	$5, R12
 	ANDL	$1, R12
@@ -1242884,7 +1242212,7 @@ pc1977:
 	XORL	AX, AX
 	JMP	pc2501
 pc2079:
-	MOVQ	·_consts+7376(SB), R8
+	MOVQ	·_consts+7360(SB), R8
 	MOVBLZX	(DX)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc2103
@@ -1243083,7 +1242411,7 @@ pc2757:
 	MOVQ	64(DX), R11
 	LEAQ	-32(R11), R12
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+7224(SB), R13
+	MOVQ	·_consts+7208(SB), R13
 	MOVQ	(SI)(R13*1), R13
 	ANDL	$1, R13
 	NOP
@@ -1245016,7 +1244344,7 @@ pc549:
 	MOVQ	SI, (R8)(R13*1)
 	TESTQ	R15, R15
 	JGE	pc693
-	MOVQ	·_consts+7384(SB), R13
+	MOVQ	·_consts+7368(SB), R13
 	MOVBLZX	(R8)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc693
@@ -1245229,7 +1244557,7 @@ pc1376:
 	MOVQ	64(CX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(CX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(R12)(DX*1), R12
 	SHRQ	$2, R12
 	ANDL	$1, R12
@@ -1245849,7 +1245177,7 @@ pc1633:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7224(SB), R10
+	MOVQ	·_consts+7208(SB), R10
 	MOVQ	(DX)(R10*1), R10
 	SHRQ	$4, R10
 	ANDL	$1, R10
@@ -1246121,7 +1245449,7 @@ pc2677:
 	MOVQ	R11, 208(SP)
 	LEAQ	-32(R11), R12
 	MOVQ	R12, 64(DX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVQ	(SI)(R15*1), R15
 	SHRQ	$4, R15
 	ANDL	$1, R15
@@ -1246608,7 +1245936,7 @@ pc4787:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(R10)(R12*1), R12
 	SHRQ	$4, R12
 	ANDL	$1, R12
@@ -1247015,7 +1246343,7 @@ pc553:
 pc581:
 	MOVL	R15, 84(SP)
 	MOVQ	R12, 112(SP)
-	MOVQ	·_consts+7360(SB), R10
+	MOVQ	·_consts+7344(SB), R10
 	MOVL	(R9)(R10*1), R10
 	IMUL3L	$1000, R10, R10
 	MOVQ	104(SP), R13
@@ -1247547,7 +1246875,7 @@ pc310:
 	NOP
 	TESTQ	R13, R13
 	JEQ	pc561
-	MOVQ	·_consts+7392(SB), R13
+	MOVQ	·_consts+7376(SB), R13
 	MOVBLZX	(R9)(R13*1), R15
 	TESTL	R15, R15
 	JNE	pc561
@@ -1248223,7 +1247551,7 @@ pc151:
 	MOVQ	$0, (SI)(R8*1)
 	MOVQ	72(AX), R11
 	MOVQ	R11, (SI)(R12*1)
-	MOVQ	·_consts+7320(SB), R11
+	MOVQ	·_consts+7304(SB), R11
 	MOVQ	(R11)(SI*1), R12
 	INCQ	R12
 	MOVQ	R12, (SI)(R11*1)
@@ -1248232,7 +1247560,7 @@ pc151:
 	MOVW	$0, (SI)(R11*1)
 	MOVL	$0, (SI)(DI*1)
 	MOVQ	R12, (SI)(R8*1)
-	MOVQ	·_consts+7328(SB), DI
+	MOVQ	·_consts+7312(SB), DI
 	MOVL	(DI)(SI*1), DI
 	LEAQ	-42(R10), R8
 	MOVL	R8, R8
@@ -1249667,7 +1248995,7 @@ pc738:
 	NOP
 	CMPL	SI, $4
 	JCS	pc1103
-	MOVQ	·_consts+7400(SB), R13
+	MOVQ	·_consts+7384(SB), R13
 	MOVBLZX	(R8)(R13*1), SI
 	TESTL	SI, SI
 	JEQ	pc805
@@ -1249774,7 +1249102,7 @@ pc1103:
 	NOP
 	TESTQ	R13, R13
 	JNE	pc1452
-	MOVQ	·_consts+7408(SB), R13
+	MOVQ	·_consts+7392(SB), R13
 	MOVBLZX	(R8)(R13*1), SI
 	TESTL	SI, SI
 	JEQ	pc1157
@@ -1250017,12 +1249345,12 @@ pc1990:
 	MOVQ	64(DX), CX
 	LEAQ	-32(CX), R11
 	MOVQ	R11, 64(DX)
-	MOVQ	·_consts+7416(SB), R12
+	MOVQ	·_consts+7400(SB), R12
 	MOVQ	(R12)(SI*1), R12
 	NOP
 	TESTQ	R12, R12
 	JEQ	pc2327
-	MOVQ	·_consts+7424(SB), R12
+	MOVQ	·_consts+7408(SB), R12
 	MOVQ	(R12)(SI*1), R12
 	TESTQ	R12, R12
 	JEQ	pc2327
@@ -1250217,7 +1249545,7 @@ pc81:
 	MOVW	$0, (R9)(R12*1)
 	LEAL	15(R11), R12
 	MOVB	$0, (R9)(R12*1)
-	MOVQ	·_consts+7440(SB), R12
+	MOVQ	·_consts+7424(SB), R12
 	MOVL	(R12)(R9*1), R12
 	LEAL	8(R11), R13
 	MOVL	R12, (R9)(R13*1)
@@ -1250283,7 +1249611,7 @@ pc285:
 	MOVQ	64(AX), R8
 	LEAQ	-32(R8), R11
 	MOVQ	R11, 64(AX)
-	MOVQ	·_consts+7224(SB), R12
+	MOVQ	·_consts+7208(SB), R12
 	MOVQ	(R12)(R9*1), R12
 	SHRQ	$5, R12
 	ANDL	$1, R12
@@ -1250513,7 +1249841,7 @@ pc1202:
 pc1236:
 	XORL	R9, R9
 pc1239:
-	MOVQ	·_consts+7360(SB), R11
+	MOVQ	·_consts+7344(SB), R11
 	MOVL	(R11)(SI*1), R11
 	IMUL3L	$1000, R11, R11
 	MOVQ	128(SP), R12
@@ -1250946,14 +1250274,14 @@ pc641:
 	MOVQ	$0, (DX)(R9*1)
 	MOVQ	72(AX), R10
 	MOVQ	R10, (DX)(DI*1)
-	MOVQ	·_consts+7320(SB), DI
+	MOVQ	·_consts+7304(SB), DI
 	MOVQ	(DX)(DI*1), R10
 	INCQ	R10
 	MOVQ	R10, (DX)(DI*1)
 	MOVW	$0, (DX)(BX*1)
 	MOVL	$0, (DX)(R8*1)
 	MOVQ	R10, (DX)(R9*1)
-	MOVQ	·_consts+7328(SB), DI
+	MOVQ	·_consts+7312(SB), DI
 	MOVL	(DX)(DI*1), DI
 	MOVW	DI, (DX)(CX*1)
 	MOVQ	R13, (DX)(R15*1)
@@ -1252560,7 +1251888,7 @@ pc184:
 	LEAQ	-48(R9), R11
 	MOVQ	R11, 104(SP)
 	MOVQ	R11, 64(DX)
-	MOVQ	·_consts+7224(SB), R15
+	MOVQ	·_consts+7208(SB), R15
 	MOVBLZX	(R15)(SI*1), R15
 	MOVL	(R8)(SI*1), CX
 	MOVL	CX, 84(SP)
@@ -1252577,7 +1251905,7 @@ pc184:
 	MOVQ	(SI)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc794
-	MOVQ	·_consts+7448(SB), R8
+	MOVQ	·_consts+7432(SB), R8
 	MOVBLZX	(R8)(SI*1), R12
 	TESTL	R12, R12
 	JNE	pc794
@@ -1253643,7 +1252971,7 @@ pc2580:
 	MOVL	SI, SI
 	LEAQ	128(R13), R9
 	MOVL	R9, R9
-	MOVQ	·_consts+4552(SB), R10
+	MOVQ	·_consts+4536(SB), R10
 	MOVQ	(R10)(R8*1), BX
 	DECQ	DX
 	MOVL	(SI)(R8*1), SI
@@ -1253684,7 +1253012,7 @@ pc2736:
 	MOVL	(R11)(SI*1), R11
 	CMPL	R11, R10
 	JNE	pc2871
-	MOVQ	·_consts+7456(SB), R9
+	MOVQ	·_consts+7440(SB), R9
 	MOVBLZX	(R9)(SI*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1259166,7 +1258494,7 @@ pc2286:
 pc2528:
 	LEAQ	12(BX), R12
 	MOVL	R12, R12
-	MOVQ	·_consts+7296(SB), R11
+	MOVQ	·_consts+7280(SB), R11
 	MOVQ	(R11)(R8*1), R13
 	MOVL	R9, DX
 	ADDQ	R13, DX
@@ -1259854,7 +1259182,7 @@ pc817:
 	MOVQ	R13, (R8)(R11*1)
 	TESTQ	R12, R12
 	JGE	pc1206
-	MOVQ	·_consts+7464(SB), R11
+	MOVQ	·_consts+7448(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc1206
@@ -1259909,11 +1259237,11 @@ pc1206:
 	MOVQ	BX, 264(SP)
 	MOVL	108(SP), R8
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+7472(SB), R9
+	MOVQ	·_consts+7456(SB), R9
 	MOVL	(SI)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc1416
-	MOVQ	·_consts+7480(SB), R9
+	MOVQ	·_consts+7464(SB), R9
 	MOVL	(SI)(R9*1), R10
 	LEAL	1(R10), R11
 	MOVL	R11, (SI)(R9*1)
@@ -1260740,7 +1260068,7 @@ pc4433:
 	MOVQ	R13, (R8)(R11*1)
 	TESTQ	R12, R12
 	JGE	pc4822
-	MOVQ	·_consts+7464(SB), R11
+	MOVQ	·_consts+7448(SB), R11
 	MOVBLZX	(R8)(R11*1), R12
 	TESTL	R12, R12
 	JNE	pc4822
@@ -1260795,11 +1260123,11 @@ pc4822:
 	MOVQ	BX, 264(SP)
 	MOVL	108(SP), R8
 	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+7472(SB), R9
+	MOVQ	·_consts+7456(SB), R9
 	MOVL	(SI)(R9*1), R9
 	TESTL	R9, R9
 	JEQ	pc5032
-	MOVQ	·_consts+7480(SB), R9
+	MOVQ	·_consts+7464(SB), R9
 	MOVL	(SI)(R9*1), R10
 	LEAL	1(R10), R11
 	MOVL	R11, (SI)(R9*1)
@@ -1262651,7 +1261979,7 @@ pc210:
 	TESTQ	R8, R8
 	JNE	pc934
 pc219:
-	MOVQ	·_consts+4456(SB), SI
+	MOVQ	·_consts+4440(SB), SI
 	MOVQ	(SI)(DX*1), DX
 	LEAQ	-1(BX), SI
 	MOVQ	SI, 240(AX)
@@ -1262758,7 +1262086,7 @@ pc461:
 	LEAQ	56(BX), DI
 	MOVL	DI, DI
 	MOVQ	$567024, (SI)(DI*1)
-	MOVQ	·_consts+6880(SB), DI
+	MOVQ	·_consts+6864(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	LEAQ	48(BX), R8
 	MOVL	R8, R8
@@ -1262856,7 +1262184,7 @@ pc1012:
 	JNE	pc1227
 	MOVQ	224(SP), CX
 	MOVQ	CX, 64(DX)
-	MOVQ	·_consts+7488(SB), R9
+	MOVQ	·_consts+7472(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	NOP
 	TESTQ	R9, R9
@@ -1262864,7 +1262192,7 @@ pc1012:
 	MOVL	$-19, AX
 	JMP	pc2113
 pc1071:
-	MOVQ	·_consts+6880(SB), R10
+	MOVQ	·_consts+6864(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	TESTQ	R10, R10
 	JNE	pc1097
@@ -1262879,7 +1262207,7 @@ pc1097:
 	MOVQ	$0, (R8)(R12*1)
 	LEAL	16(CX), R13
 	MOVQ	$0, (R8)(R13*1)
-	MOVQ	·_consts+6880(SB), R15
+	MOVQ	·_consts+6864(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	MOVL	R15, AX
 	MOVQ	(R8)(AX*1), AX
@@ -1263064,18 +1262392,18 @@ pc1932:
 	MOVL	R13, R13
 	MOVQ	(R8)(R13*1), DI
 	MOVQ	$1576296, (R8)(R13*1)
-	MOVQ	·_consts+7496(SB), R13
+	MOVQ	·_consts+7480(SB), R13
 	MOVQ	DI, (R8)(R13*1)
-	MOVQ	·_consts+7504(SB), R13
+	MOVQ	·_consts+7488(SB), R13
 	ADDQ	$72, R15
 	MOVQ	R15, (R8)(R13*1)
 	MOVL	DI, R13
 	MOVQ	$1576296, (R8)(R13*1)
-	MOVQ	·_consts+7512(SB), R13
+	MOVQ	·_consts+7496(SB), R13
 	MOVQ	(R8)(R13*1), R13
 	TESTQ	R13, R13
 	JEQ	pc2729
-	MOVQ	·_consts+6880(SB), R13
+	MOVQ	·_consts+6864(SB), R13
 	MOVQ	(R8)(R13*1), R13
 	TESTQ	R13, R13
 	JEQ	pc2067
@@ -1263103,7 +1262431,7 @@ pc2113:
 	MOVQ	BX, 64(DX)
 	TESTL	AX, AX
 	JEQ	pc2178
-	MOVQ	·_consts+6880(SB), CX
+	MOVQ	·_consts+6864(SB), CX
 	MOVQ	(R8)(CX*1), CX
 	TESTQ	CX, CX
 	JEQ	pc1227
@@ -1263353,7 +1262681,7 @@ pc2997:
 pc3145:
 	TESTQ	BX, BX
 	JEQ	pc3269
-	MOVQ	·_consts+7512(SB), DI
+	MOVQ	·_consts+7496(SB), DI
 	ADDQ	DI, SI
 	MOVLQSX	(SI), SI
 	LEAQ	-1(DX), DI
@@ -1265632,7 +1264960,7 @@ pc4657:
 	MOVQ	(R9)(R12*1), R13
 	TESTQ	R13, R13
 	JEQ	pc4743
-	MOVQ	·_consts+7520(SB), R15
+	MOVQ	·_consts+7504(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	TESTQ	R15, R15
 	JEQ	pc4739
@@ -1266017,7 +1265345,7 @@ pc80:
 	ADDQ	$-16, R8
 	MOVQ	R8, 488(SP)
 	MOVQ	R8, 64(AX)
-	ADDQ	·_consts+4456(SB), SI
+	ADDQ	·_consts+4440(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1266088,7 +1265416,7 @@ pc177:
 	LEAQ	56(DI), R9
 	MOVL	R9, R9
 	MOVQ	$565856, (SI)(R9*1)
-	MOVQ	·_consts+7520(SB), R10
+	MOVQ	·_consts+7504(SB), R10
 	MOVQ	(SI)(R10*1), R10
 	LEAQ	48(DI), R11
 	MOVL	R11, R11
@@ -1266191,7 +1265519,7 @@ pc808:
 	MOVQ	l0+8(FP), R8
 	TESTQ	R8, R8
 	JEQ	pc891
-	MOVQ	·_consts+7520(SB), R9
+	MOVQ	·_consts+7504(SB), R9
 	MOVQ	(CX)(R9*1), R9
 	TESTQ	R9, R9
 	JEQ	pc884
@@ -1266473,7 +1265801,7 @@ pc1842:
 	ADDQ	$-16, SI
 	MOVQ	SI, 360(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(CX)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1266643,7 +1265971,7 @@ pc2618:
 	ADDQ	$-16, R9
 	MOVQ	R9, 328(SP)
 	MOVQ	R9, 64(DX)
-	MOVQ	·_consts+4192(SB), R9
+	MOVQ	·_consts+4176(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1266843,7 +1266171,7 @@ pc3326:
 	LEAQ	176(R9), R12
 	MOVL	R12, R12
 	MOVQ	R11, (SI)(R12*1)
-	MOVQ	·_consts+7520(SB), R11
+	MOVQ	·_consts+7504(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	TESTQ	R11, R11
 	JNE	pc3540
@@ -1267091,7 +1266419,7 @@ pc4404:
 	MOVQ	m+0(FP), DX
 	JMP	pc8378
 pc4508:
-	MOVQ	·_consts+7520(SB), R8
+	MOVQ	·_consts+7504(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	TESTQ	R8, R8
 	JNE	pc4564
@@ -1267234,7 +1266562,7 @@ pc5037:
 	MOVQ	400(SP), R9
 	MOVQ	l0+8(FP), R12
 pc5108:
-	MOVQ	·_consts+7520(SB), R8
+	MOVQ	·_consts+7504(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -1267526,7 +1266854,7 @@ pc6227:
 	TESTL	AX, AX
 	JEQ	pc6292
 	MOVL	AX, 140(SP)
-	MOVQ	·_consts+7520(SB), R8
+	MOVQ	·_consts+7504(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	TESTQ	R8, R8
 	JEQ	pc6592
@@ -1267608,7 +1266936,7 @@ pc6389:
 	MOVQ	592(SP), R10
 	MOVQ	l0+8(FP), R12
 pc6592:
-	MOVQ	·_consts+7520(SB), R8
+	MOVQ	·_consts+7504(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	TESTQ	R8, R8
 	JEQ	pc4702
@@ -1267895,7 +1267223,7 @@ pc7711:
 pc7756:
 	MOVL	$-22, SI
 pc7761:
-	MOVQ	·_consts+7520(SB), R8
+	MOVQ	·_consts+7504(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	NOP
 	TESTQ	R8, R8
@@ -1268094,7 +1267422,7 @@ pc116:
 	XORL	R11, R11
 	JMP	pc709
 pc152:
-	MOVQ	·_consts+7520(SB), R12
+	MOVQ	·_consts+7504(SB), R12
 	MOVQ	(R9)(R12*1), R12
 	TESTQ	R12, R12
 	JNE	pc176
@@ -1268237,7 +1267565,7 @@ pc709:
 	XORL	CX, CX
 	JMP	pc1613
 pc742:
-	MOVQ	·_consts+7520(SB), R15
+	MOVQ	·_consts+7504(SB), R15
 	MOVQ	(R9)(R15*1), R15
 	TESTQ	R15, R15
 	JNE	pc765
@@ -1268605,7 +1267933,7 @@ pc2271:
 	JCC	pc2856
 	ORQ	$2, R15
 	MOVQ	R15, (R9)(SI*1)
-	MOVQ	·_consts+7528(SB), SI
+	MOVQ	·_consts+7512(SB), SI
 	MOVBLZX	(R9)(SI*1), SI
 	CMPL	SI, $1
 	JNE	pc2749
@@ -1268923,7 +1268251,7 @@ pc3634:
 	MOVQ	CX, R11
 pc3691:
 	JEQ	pc3739
-	MOVQ	·_consts+7520(SB), R10
+	MOVQ	·_consts+7504(SB), R10
 	MOVQ	(R9)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc3739
@@ -1272917,7 +1272245,7 @@ pc710:
 	TESTQ	R15, R15
 	JEQ	pc905
 	MOVQ	R15, 192(SP)
-	MOVQ	·_consts+7536(SB), AX
+	MOVQ	·_consts+7520(SB), AX
 	MOVQ	(AX)(R13*1), AX
 	MOVQ	AX, 184(SP)
 	MOVQ	AX, DX
@@ -1274370,7 +1273698,7 @@ pc610:
 	TESTQ	R12, R12
 	JEQ	pc662
 	MOVQ	R12, 152(SP)
-	MOVQ	·_consts+7536(SB), R11
+	MOVQ	·_consts+7520(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	MOVQ	R11, 144(SP)
 	MOVQ	R11, DI
@@ -1274455,7 +1273783,7 @@ pc934:
 	JNE	pc842
 	JMP	pc1277
 pc970:
-	MOVQ	·_consts+4552(SB), DX
+	MOVQ	·_consts+4536(SB), DX
 	MOVQ	(SI)(DX*1), BX
 	LEAQ	-1(R10), DX
 	MOVQ	DX, 240(CX)
@@ -1275199,7 +1274527,7 @@ pc359:
 	JMP	pc720
 pc471:
 	MOVL	BX, 120(SP)
-	MOVQ	·_consts+4552(SB), SI
+	MOVQ	·_consts+4536(SB), SI
 	MOVQ	(SI)(CX*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1275279,7 +1274607,7 @@ pc720:
 	MOVQ	240(AX), DX
 	MOVQ	344(SP), SI
 	MOVQ	SI, 64(AX)
-	ADDQ	·_consts+7544(SB), CX
+	ADDQ	·_consts+7528(SB), CX
 	MOVL	148(SP), DI
 	MOVL	DI, (CX)
 	TESTL	DI, DI
@@ -1275305,7 +1274633,7 @@ pc720:
 	TESTL	AX, AX
 	JEQ	pc1049
 	MOVL	AX, 144(SP)
-	MOVQ	·_consts+7544(SB), R8
+	MOVQ	·_consts+7528(SB), R8
 	MOVQ	72(BX), R10
 	MOVQ	11345656(DX), R11
 	MOVL	(DX)(R8*1), R8
@@ -1275430,7 +1274758,7 @@ pc1118:
 	MOVL	$512, R10
 	CMOVLNE	SI, R10
 	MOVL	R10, (R8)(DX*1)
-	MOVQ	·_consts+4136(SB), DX
+	MOVQ	·_consts+4120(SB), DX
 	MOVQ	(DX)(R8*1), BX
 	MOVQ	m+0(FP), AX
 	MOVQ	R9, 240(AX)
@@ -1275543,7 +1274871,7 @@ pc1667:
 	CMPQ	AX, $-4095
 	JCC	pc2831
 	MOVQ	R8, 368(SP)
-	MOVQ	·_consts+7544(SB), R10
+	MOVQ	·_consts+7528(SB), R10
 	MOVL	(SI)(R10*1), R10
 	MOVL	AX, R11
 	MOVL	R10, (SI)(R11*1)
@@ -1275611,7 +1274939,7 @@ pc1667:
 	MOVQ	$18014398509481984, R15
 	CMPQ	R15, R11
 	JHI	pc2378
-	MOVQ	·_consts+7552(SB), SI
+	MOVQ	·_consts+7536(SB), SI
 	MOVBLZX	(SI)(DX*1), DI
 	TESTL	DI, DI
 	JEQ	pc2259
@@ -1275678,11 +1275006,11 @@ pc2378:
 	LEAQ	64(R10), R8
 	MOVL	R8, R8
 	DECQ	SI
-	MOVQ	·_consts+7560(SB), R9
+	MOVQ	·_consts+7544(SB), R9
 	MOVWLZX	(DX)(R9*1), R9
 	LEAL	24(R11), R10
 	MOVW	R9, (DX)(R10*1)
-	MOVQ	·_consts+7568(SB), R9
+	MOVQ	·_consts+7552(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	LEAL	16(R11), R10
 	MOVQ	R9, (DX)(R10*1)
@@ -1275832,7 +1275160,7 @@ pc3162:
 	MOVQ	AX, SI
 	JMP	pc3209
 pc3189:
-	MOVQ	·_consts+7576(SB), R8
+	MOVQ	·_consts+7560(SB), R8
 	INCL	(DX)(R8*1)
 	MOVQ	DX, AX
 	MOVQ	SI, DX
@@ -1276899,7 +1276227,7 @@ pc1872:
 	JNE	pc1075
 	JMP	pc387
 pc1902:
-	MOVQ	·_consts+7584(SB), DX
+	MOVQ	·_consts+7568(SB), DX
 	MOVBLZX	(DX)(R10*1), R8
 	TESTL	R8, R8
 	JEQ	pc1945
@@ -1276965,7 +1276293,7 @@ pc72:
 	ADDL	$40, DX
 	MOVQ	280(SP), SI
 	MOVL	$2560, (SI)(DX*1)
-	MOVQ	·_consts+4456(SB), DX
+	MOVQ	·_consts+4440(SB), DX
 	MOVQ	(DX)(SI*1), BX
 	MOVQ	248(SP), DX
 	DECQ	DX
@@ -1277108,7 +1276436,7 @@ pc725:
 	MOVQ	CX, 208(SP)
 	MOVL	CX, SI
 	MOVQ	$572992, (R9)(SI*1)
-	MOVQ	·_consts+7592(SB), SI
+	MOVQ	·_consts+7576(SB), SI
 	MOVL	(R9)(SI*1), SI
 	LEAQ	328(BX), DI
 	MOVL	DI, DI
@@ -1277178,7 +1276506,7 @@ pc1074:
 	MOVQ	(R11)(SI*1), R12
 	MOVL	R9, R9
 	MOVQ	R12, (SI)(R9*1)
-	MOVQ	·_consts+7600(SB), R12
+	MOVQ	·_consts+7584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	TESTL	R12, R12
 	JNE	pc1130
@@ -1277222,7 +1276550,7 @@ pc1130:
 	LEAQ	72(AX), R8
 	MOVL	R8, R8
 	MOVQ	$573128, (SI)(R8*1)
-	MOVQ	·_consts+7600(SB), R8
+	MOVQ	·_consts+7584(SB), R8
 	ADDQ	SI, R8
 	MOVLQSX	(R8), CX
 	LEAQ	8(AX), R8
@@ -1277523,7 +1276851,7 @@ pc2496:
 	MOVQ	CX, 208(SP)
 	MOVL	CX, SI
 	MOVQ	$572992, (R9)(SI*1)
-	MOVQ	·_consts+7592(SB), SI
+	MOVQ	·_consts+7576(SB), SI
 	MOVL	(R9)(SI*1), SI
 	LEAQ	328(BX), DI
 	MOVL	DI, DI
@@ -1277592,7 +1276920,7 @@ pc2844:
 	MOVQ	(R11)(SI*1), R12
 	MOVL	R9, R9
 	MOVQ	R12, (SI)(R9*1)
-	MOVQ	·_consts+7600(SB), R12
+	MOVQ	·_consts+7584(SB), R12
 	MOVL	(SI)(R12*1), R12
 	TESTL	R12, R12
 	JNE	pc2900
@@ -1277636,7 +1276964,7 @@ pc2900:
 	LEAQ	72(AX), R8
 	MOVL	R8, R8
 	MOVQ	$573128, (SI)(R8*1)
-	MOVQ	·_consts+7600(SB), R8
+	MOVQ	·_consts+7584(SB), R8
 	ADDQ	SI, R8
 	MOVLQSX	(R8), CX
 	LEAQ	8(AX), R8
@@ -1279373,7 +1278701,7 @@ pc274:
 	MOVQ	R9, 456(SP)
 	JMP	pc6749
 pc351:
-	MOVQ	·_consts+7608(SB), SI
+	MOVQ	·_consts+7592(SB), SI
 	MOVBLZX	(SI)(R9*1), DI
 	TESTL	DI, DI
 	JEQ	pc377
@@ -1279673,7 +1279001,7 @@ pc1671:
 	MOVL	$2147483648, DX
 	CMPQ	R12, DX
 	JCS	pc1787
-	MOVQ	·_consts+5576(SB), R8
+	MOVQ	·_consts+5560(SB), R8
 	MOVBLZX	(R9)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -1279973,7 +1279301,7 @@ pc2916:
 pc2949:
 	CMPQ	R12, DX
 	JCS	pc3065
-	MOVQ	·_consts+5576(SB), R8
+	MOVQ	·_consts+5560(SB), R8
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JEQ	pc2984
@@ -1282521,7 +1281849,7 @@ pc4124:
 	ADDQ	$24, DI
 	MOVL	DI, DI
 	MOVL	$0, (DX)(DI*1)
-	MOVQ	·_consts+7600(SB), DI
+	MOVQ	·_consts+7584(SB), DI
 	MOVL	(DX)(DI*1), DI
 	TESTL	DI, DI
 	JNE	pc4185
@@ -1283222,7 +1282550,7 @@ pc6479:
 pc6762:
 	MOVQ	288(SP), DI
 	MOVL	$0, (DX)(DI*1)
-	MOVQ	·_consts+7600(SB), DI
+	MOVQ	·_consts+7584(SB), DI
 	MOVL	(DX)(DI*1), DI
 	TESTL	DI, DI
 	JNE	pc6817
@@ -1284359,7 +1283687,7 @@ pc2405:
 	NOP
 	TESTL	R15, R15
 	JNE	pc2578
-	MOVQ	·_consts+7616(SB), R15
+	MOVQ	·_consts+7600(SB), R15
 	MOVBLZX	(CX)(R15*1), SI
 	TESTL	SI, SI
 	JNE	pc2578
@@ -1284449,7 +1283777,7 @@ pc2679:
 	MOVL	DI, (CX)(DX*1)
 	TESTL	DI, DI
 	JGE	pc2978
-	MOVQ	·_consts+6808(SB), R9
+	MOVQ	·_consts+6792(SB), R9
 	MOVBLZX	(R9)(CX*1), R10
 	TESTL	R10, R10
 	JNE	pc3062
@@ -1284814,14 +1284142,14 @@ pc4150:
 	MOVQ	(CX)(R15*1), BX
 	LEAQ	8(BX), R8
 	MOVL	R8, R8
-	MOVQ	·_consts+7624(SB), R15
+	MOVQ	·_consts+7608(SB), R15
 	MOVQ	(CX)(R15*1), R15
 	LEAL	72(R13), R10
 	LEAL	64(R13), DI
 	MOVQ	(CX)(R8*1), R8
 	MOVQ	R8, 120(SP)
 	MOVQ	R15, (CX)(R10*1)
-	MOVQ	·_consts+7632(SB), R10
+	MOVQ	·_consts+7616(SB), R10
 	MOVQ	(CX)(R10*1), R10
 	MOVQ	R10, (CX)(DI*1)
 	MOVQ	$18014398509481984, DI
@@ -1284831,7 +1284159,7 @@ pc4150:
 	MOVQ	R11, CX
 	JMP	pc4470
 pc4301:
-	MOVQ	·_consts+7552(SB), DI
+	MOVQ	·_consts+7536(SB), DI
 	MOVBLZX	(CX)(DI*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1285346,7 +1284674,7 @@ pc149:
 	TESTL	AX, AX
 	JEQ	pc715
 	MOVQ	32(BX), R8
-	MOVQ	·_consts+7640(SB), R9
+	MOVQ	·_consts+7624(SB), R9
 	MOVB	$0, (R8)(R9*1)
 	MOVQ	72(BX), R9
 	MOVQ	11348984(R8), R10
@@ -1285366,7 +1284694,7 @@ pc149:
 	MOVQ	240(AX), DX
 	MOVQ	AX, BX
 pc353:
-	MOVQ	·_consts+7648(SB), R9
+	MOVQ	·_consts+7632(SB), R9
 	MOVL	(R8)(R9*1), R9
 	CMPL	R9, $1
 	JEQ	pc506
@@ -1285376,7 +1284704,7 @@ pc353:
 	CMPL	R9, $2
 	JHI	pc453
 	MOVQ	R8, 456(SP)
-	MOVQ	·_consts+7656(SB), R9
+	MOVQ	·_consts+7640(SB), R9
 	MOVL	(R8)(R9*1), R9
 	MOVL	1579744(R8), R10
 	MOVQ	1579736(R8), R11
@@ -1285437,7 +1284765,7 @@ pc546:
 	MOVQ	240(BX), DX
 	MOVL	92(SP), AX
 pc629:
-	ADDQ	·_consts+7680(SB), R8
+	ADDQ	·_consts+7664(SB), R8
 	MOVL	(R8), CX
 	DECQ	DX
 	MOVQ	DX, 240(BX)
@@ -1285550,12 +1284878,12 @@ pc1078:
 pc1088:
 	TESTQ	R12, R12
 	JEQ	pc1919
-	MOVQ	·_consts+7648(SB), R9
+	MOVQ	·_consts+7632(SB), R9
 	MOVL	(R8)(R9*1), R9
 	CMPL	R9, $3
 	JNE	pc1504
 	MOVQ	R12, 344(SP)
-	MOVQ	·_consts+7664(SB), R9
+	MOVQ	·_consts+7648(SB), R9
 	MOVL	(R8)(R9*1), R9
 	BTL	$0, R9
 	JCS	pc2149
@@ -1286067,7 +1285395,7 @@ pc2988:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), BX
 	MOVQ	32(BX), DX
-	MOVQ	·_consts+7672(SB), CX
+	MOVQ	·_consts+7656(SB), CX
 	MOVQ	(CX)(DX*1), SI
 	MOVQ	344(SP), DI
 	ADDQ	$88, DI
@@ -1286198,14 +1285526,14 @@ pc3594:
 	MOVQ	200(SP), DX
 	MOVQ	CX, SI
 	SUBQ	DX, CX
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	184(SP), BX
 	MOVL	BX, DI
 	MOVLQSX	CX, R8
 	XCHGL	AX, AX
 	MOVQ	464(SP), R9
 	ADDQ	R8, (R9)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	ADDQ	R8, (R9)(DX*1)
 	MOVQ	(R9)(DI*1), DX
 	BTL	$6, DX
@@ -1286269,7 +1285597,7 @@ pc3886:
 	MOVQ	32(BX), R8
 	MOVQ	352(SP), CX
 	LEAL	32(CX), DX
-	MOVQ	·_consts+7672(SB), SI
+	MOVQ	·_consts+7656(SB), SI
 	MOVQ	(SI)(R8*1), DI
 	SUBQ	(R8)(DX*1), DI
 	MOVQ	240(BX), DX
@@ -1286390,14 +1285718,14 @@ pc4437:
 	MOVQ	296(SP), DX
 	MOVQ	CX, SI
 	SUBQ	DX, CX
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	280(SP), BX
 	MOVL	BX, DI
 	MOVLQSX	CX, R8
 	XCHGL	AX, AX
 	MOVQ	464(SP), R9
 	ADDQ	R8, (R9)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	ADDQ	R8, (R9)(DX*1)
 	MOVQ	(R9)(DI*1), DX
 	BTL	$6, DX
@@ -1286642,7 +1285970,7 @@ pc87:
 	MOVQ	64(AX), DI
 	LEAQ	-32(DI), R8
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+7688(SB), R9
+	MOVQ	·_consts+7672(SB), R9
 	MOVQ	(R9)(SI*1), R9
 	TESTL	BX, BX
 	JEQ	pc133
@@ -1286653,14 +1285981,14 @@ pc87:
 pc133:
 	MOVQ	72(AX), R10
 	LEAQ	1504(R10), R11
-	MOVQ	·_consts+7664(SB), R12
-	MOVQ	·_consts+7696(SB), R13
+	MOVQ	·_consts+7648(SB), R12
+	MOVQ	·_consts+7680(SB), R13
 	MOVQ	(R13)(SI*1), R13
 	MOVL	R11, R11
 	MOVQ	(R11)(SI*1), R15
 	MOVL	(R12)(SI*1), R12
 	MOVQ	R13, (SI)(R11*1)
-	MOVQ	·_consts+7704(SB), R13
+	MOVQ	·_consts+7688(SB), R13
 	MOVBLZX	(R13)(SI*1), R13
 	NOP
 	TESTL	R13, R13
@@ -1288622,9 +1287950,9 @@ pc216:
 	MOVL	$-12, CX
 	JMP	pc808
 pc248:
-	MOVQ	·_consts+7712(SB), R13
+	MOVQ	·_consts+7696(SB), R13
 	SHRQ	$12, R12
-	MOVQ	·_consts+7672(SB), R15
+	MOVQ	·_consts+7656(SB), R15
 	MOVQ	(R8)(R15*1), R15
 	MOVQ	(R13)(R8*1), R8
 	LEAQ	(R12)(R15*1), R13
@@ -1288804,7 +1288132,7 @@ pc925:
 	ADDQ	$8, BX
 	MOVL	BX, BX
 	MOVL	AX, (R10)(BX*1)
-	MOVQ	·_consts+7672(SB), BX
+	MOVQ	·_consts+7656(SB), BX
 	ADDQ	CX, (R10)(BX*1)
 	MOVQ	DX, AX
 	MOVQ	208(SP), R9
@@ -1288945,14 +1288273,14 @@ pc1513:
 	MOVQ	184(SP), DX
 	MOVQ	CX, SI
 	SUBQ	DX, CX
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	168(SP), BX
 	MOVL	BX, DI
 	MOVLQSX	CX, R8
 	XCHGL	AX, AX
 	MOVQ	280(SP), R9
 	ADDQ	R8, (R9)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	ADDQ	R8, (R9)(DX*1)
 	MOVQ	(R9)(DI*1), DX
 	BTL	$6, DX
@@ -1289154,7 +1288482,7 @@ pc214:
 	NOP
 	JMP	pc1740
 pc261:
-	MOVQ	·_consts+7720(SB), R11
+	MOVQ	·_consts+7704(SB), R11
 	MOVL	(R9)(R11*1), R11
 	CMPL	R11, $4095
 	JHI	pc1342
@@ -1289185,7 +1288513,7 @@ pc261:
 	MOVQ	R11, (R8)(R9*1)
 	TESTQ	R10, R10
 	JGE	pc496
-	MOVQ	·_consts+7728(SB), R9
+	MOVQ	·_consts+7712(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc496
@@ -1289420,7 +1288748,7 @@ pc1232:
 pc1295:
 	MOVQ	136(SP), AX
 pc1300:
-	MOVQ	·_consts+7720(SB), CX
+	MOVQ	·_consts+7704(SB), CX
 	INCL	(SI)(CX*1)
 	MOVQ	DI, 240(DX)
 	MOVQ AX, r0+48(FP)
@@ -1289622,7 +1288950,7 @@ pc1946:
 	MOVQ	(R9)(R8*1), SI
 	MOVQ	$0, (R8)(R10*1)
 	MOVQ	$0, (R8)(CX*1)
-	MOVQ	·_consts+7672(SB), CX
+	MOVQ	·_consts+7656(SB), CX
 	SUBQ	SI, (R8)(CX*1)
 	MOVQ	R11, R9
 	MOVL	108(SP), AX
@@ -1289744,14 +1289072,14 @@ pc2566:
 	MOVQ	192(SP), DX
 	MOVQ	CX, SI
 	SUBQ	DX, CX
-	MOVQ	·_consts+4976(SB), DX
+	MOVQ	·_consts+4960(SB), DX
 	MOVQ	176(SP), BX
 	MOVL	BX, DI
 	MOVLQSX	CX, R8
 	XCHGL	AX, AX
 	MOVQ	264(SP), R9
 	ADDQ	R8, (R9)(DX*1)
-	MOVQ	·_consts+4984(SB), DX
+	MOVQ	·_consts+4968(SB), DX
 	ADDQ	R8, (R9)(DX*1)
 	MOVQ	(R9)(DI*1), DX
 	BTL	$6, DX
@@ -1291000,7 +1290328,7 @@ pc88:
 	LEAQ	24(BX), DI
 	MOVL	DI, DI
 	MOVQ	DI, 280(SP)
-	MOVQ	·_consts+7736(SB), R9
+	MOVQ	·_consts+7720(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	ADDQ	$8, R9
 	MOVL	R9, R9
@@ -1291150,14 +1290478,14 @@ pc901:
 	LEAQ	120(AX), R9
 	MOVL	R9, R9
 	MOVW	R11, (R8)(R9*1)
-	MOVQ	·_consts+7744(SB), R9
+	MOVQ	·_consts+7728(SB), R9
 	MOVQ	(R8)(R9*1), R10
 	INCQ	R10
 	MOVQ	R10, (R8)(R9*1)
 	LEAQ	56(AX), R9
 	MOVL	R9, R9
 	MOVQ	R10, (R8)(R9*1)
-	MOVQ	·_consts+7736(SB), R9
+	MOVQ	·_consts+7720(SB), R9
 	MOVQ	64(CX), R10
 	MOVQ	R10, 200(SP)
 	LEAQ	-32(R10), R11
@@ -1291168,7 +1290496,7 @@ pc901:
 	ANDL	$61440, R12
 	CMPL	R12, $16384
 	JNE	pc1159
-	MOVQ	·_consts+4512(SB), R9
+	MOVQ	·_consts+4496(SB), R9
 	MOVBLZX	(R8)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc1147
@@ -1291586,7 +1290914,7 @@ pc2659:
 	MOVQ	144(SP), AX
 	MOVQ	m+0(FP), DX
 pc2791:
-	MOVQ	·_consts+7752(SB), CX
+	MOVQ	·_consts+7736(SB), CX
 	MOVQ	(SI)(CX*1), CX
 	LEAQ	88(AX), R8
 	LEAQ	8(CX), R9
@@ -1291597,7 +1290925,7 @@ pc2791:
 	MOVQ	$1579832, (SI)(R9*1)
 	MOVL	R8, R9
 	MOVQ	CX, (SI)(R9*1)
-	MOVQ	·_consts+7752(SB), CX
+	MOVQ	·_consts+7736(SB), CX
 	MOVQ	R8, (SI)(CX*1)
 	MOVQ	11349016(SI), CX
 	CMPQ	72(DX), CX
@@ -1291985,7 +1291313,7 @@ pc357:
 	MOVQ	R15, (R9)(R11*1)
 	TESTQ	R13, R13
 	JGE	pc532
-	MOVQ	·_consts+7760(SB), R11
+	MOVQ	·_consts+7744(SB), R11
 	MOVBLZX	(R11)(R9*1), R13
 	TESTL	R13, R13
 	JNE	pc532
@@ -1292261,7 +1291589,7 @@ pc1541:
 	MOVQ	BX, (R9)(R13*1)
 	TESTQ	CX, CX
 	JGE	pc1733
-	MOVQ	·_consts+7760(SB), R13
+	MOVQ	·_consts+7744(SB), R13
 	MOVBLZX	(R9)(R13*1), CX
 	TESTL	CX, CX
 	JNE	pc1733
@@ -1292489,7 +1291817,7 @@ pc2533:
 	MOVQ	CX, (R9)(R12*1)
 	TESTQ	R13, R13
 	JGE	pc2712
-	MOVQ	·_consts+7760(SB), R12
+	MOVQ	·_consts+7744(SB), R12
 	MOVBLZX	(R9)(R12*1), R13
 	TESTL	R13, R13
 	JNE	pc2712
@@ -1293091,7 +1292419,7 @@ pc4735:
 	MOVQ	R15, (R9)(R11*1)
 	TESTQ	R13, R13
 	JGE	pc4914
-	MOVQ	·_consts+7760(SB), R11
+	MOVQ	·_consts+7744(SB), R11
 	MOVBLZX	(R9)(R11*1), R13
 	TESTL	R13, R13
 	JNE	pc4914
@@ -1294819,7 +1294147,7 @@ pc2571:
 	MOVL	$2147483648, R9
 	CMPQ	R8, R9
 	JCS	pc2760
-	MOVQ	·_consts+4632(SB), R8
+	MOVQ	·_consts+4616(SB), R8
 	MOVBLZX	(R8)(SI*1), R9
 	TESTL	R9, R9
 	JEQ	pc2662
@@ -1295385,7 +1294713,7 @@ pc4679:
 	NOP
 	TESTQ	R10, R10
 	JNE	pc4974
-	MOVQ	·_consts+7336(SB), R10
+	MOVQ	·_consts+7320(SB), R10
 	MOVL	(R10)(SI*1), R11
 	LEAL	1(R11), R12
 	MOVL	R12, (SI)(R10*1)
@@ -1295431,7 +1294759,7 @@ pc4960:
 	MOVL	$11349048, R10
 pc4974:
 	MOVQ	R10, 256(SP)
-	ADDQ	·_consts+4192(SB), SI
+	ADDQ	·_consts+4176(SB), SI
 	MOVQ	(SI), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1295732,7 +1295060,7 @@ pc6167:
 	MOVBLZX	(R8)(R10*1), R10
 	BTL	$0, R10
 	JCC	pc6262
-	MOVQ	·_consts+4168(SB), R9
+	MOVQ	·_consts+4152(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc6367
@@ -1295938,7 +1295266,7 @@ pc6859:
 	MOVL	$2147483648, R9
 	CMPQ	R8, R9
 	JCS	pc7048
-	MOVQ	·_consts+4632(SB), R8
+	MOVQ	·_consts+4616(SB), R8
 	MOVBLZX	(R8)(SI*1), R9
 	TESTL	R9, R9
 	JEQ	pc6950
@@ -1304035,7 +1303363,7 @@ pc4334:
 	LEAQ	-64(R8), R12
 	MOVQ	(R10)(R11*1), R13
 	MOVQ	R12, 64(AX)
-	MOVQ	·_consts+7768(SB), R15
+	MOVQ	·_consts+7752(SB), R15
 	MOVBLZX	(R15)(R10*1), BX
 	TESTL	BX, BX
 	JNE	pc4582
@@ -1305166,7 +1304494,7 @@ pc224:
 	TESTL	R10, R10
 	JNE	pc348
 	MOVQ	72(AX), R9
-	MOVQ	·_consts+7776(SB), R10
+	MOVQ	·_consts+7760(SB), R10
 	MOVQ	(DI)(R10*1), DI
 	CMPQ	DI, R9
 	JEQ	pc285
@@ -1305401,7 +1304729,7 @@ pc1084:
 	XORL	R8, R8
 pc1211:
 	MOVQ	72(AX), DX
-	ADDQ	·_consts+7776(SB), CX
+	ADDQ	·_consts+7760(SB), CX
 	CMPQ	(CX), DX
 	JEQ	pc1268
 	LEAQ	-1(DI), CX
@@ -1305885,7 +1305213,7 @@ pc3084:
 	XORL	R8, R8
 pc3211:
 	MOVQ	72(AX), DX
-	ADDQ	·_consts+7776(SB), CX
+	ADDQ	·_consts+7760(SB), CX
 	CMPQ	(CX), DX
 	JEQ	pc3263
 	LEAQ	-1(DI), CX
@@ -1307319,11 +1306647,11 @@ pc2633:
 	MOVQ	(SI)(CX*1), DI
 	MOVQ	DI, 136(SP)
 	MOVQ	$0, (SI)(CX*1)
-	MOVQ	·_consts+7784(SB), CX
+	MOVQ	·_consts+7768(SB), CX
 	MOVQ	(SI)(CX*1), CX
 	MOVL	BX, DI
 	MOVQ	CX, (SI)(DI*1)
-	MOVQ	·_consts+7784(SB), CX
+	MOVQ	·_consts+7768(SB), CX
 	MOVQ	BX, (SI)(CX*1)
 	LEAQ	-1(R9), CX
 	MOVQ	CX, 240(DX)
@@ -1307541,17 +1306869,17 @@ pc3485:
 	MOVQ	(SI)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc3582
-	MOVQ	·_consts+7808(SB), R11
+	MOVQ	·_consts+7792(SB), R11
 	MOVL	(SI)(R11*1), R11
 	TESTL	R11, R11
 	JLE	pc3714
-	MOVQ	·_consts+7816(SB), R11
+	MOVQ	·_consts+7800(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	CMPQ	R11, R10
 	JNE	pc3714
 pc3582:
 	LEAQ	8(DI), CX
-	MOVQ	·_consts+7792(SB), R8
+	MOVQ	·_consts+7776(SB), R8
 	MOVQ	(SI)(R8*1), R10
 	MOVQ	CX, (SI)(R8*1)
 	LEAQ	16(DI), R8
@@ -1307564,7 +1306892,7 @@ pc3582:
 	LEAQ	40(DI), CX
 	MOVL	CX, CX
 	MOVL	$0, (SI)(CX*1)
-	MOVQ	·_consts+7800(SB), CX
+	MOVQ	·_consts+7784(SB), CX
 	MOVBLZX	(SI)(CX*1), CX
 	TESTL	CX, CX
 	JNE	pc3776
@@ -1307674,16 +1307002,16 @@ pc3981:
 	MOVQ	(SI)(R10*1), R10
 	TESTQ	R10, R10
 	JEQ	pc4078
-	MOVQ	·_consts+7808(SB), R11
+	MOVQ	·_consts+7792(SB), R11
 	MOVL	(SI)(R11*1), R11
 	TESTL	R11, R11
 	JLE	pc4206
-	MOVQ	·_consts+7816(SB), R11
+	MOVQ	·_consts+7800(SB), R11
 	MOVQ	(SI)(R11*1), R11
 	CMPQ	R11, R10
 	JNE	pc4206
 pc4078:
-	MOVQ	·_consts+7792(SB), CX
+	MOVQ	·_consts+7776(SB), CX
 	MOVQ	(SI)(CX*1), R8
 	LEAQ	8(DI), R10
 	MOVQ	R10, (SI)(CX*1)
@@ -1307697,7 +1307025,7 @@ pc4078:
 	LEAQ	40(DI), CX
 	MOVL	CX, CX
 	MOVL	$0, (SI)(CX*1)
-	MOVQ	·_consts+7800(SB), CX
+	MOVQ	·_consts+7784(SB), CX
 	MOVBLZX	(SI)(CX*1), CX
 	TESTL	CX, CX
 	JNE	pc4266
@@ -1308659,7 +1307987,7 @@ pc1634:
 	TESTL	AX, AX
 	JNE	pc1911
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc1911
@@ -1308937,7 +1308265,7 @@ pc2720:
 	TESTL	AX, AX
 	JNE	pc2992
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc2992
@@ -1309313,7 +1308641,7 @@ pc4177:
 	TESTL	AX, AX
 	JNE	pc4494
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7824(SB), R9
+	MOVQ	·_consts+7808(SB), R9
 	MOVBLZX	(R9)(R8*1), R10
 	TESTL	R10, R10
 	JNE	pc4494
@@ -1310974,7 +1310302,7 @@ pc1494:
 	NOP
 	JMP	pc1837
 pc1669:
-	MOVQ	·_consts+7832(SB), R8
+	MOVQ	·_consts+7816(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc1721
@@ -1311139,7 +1310467,7 @@ pc2206:
 	NOP
 	JMP	pc2522
 pc2373:
-	MOVQ	·_consts+7832(SB), R8
+	MOVQ	·_consts+7816(SB), R8
 	MOVBLZX	(R8)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc2414
@@ -1312218,7 +1311546,7 @@ pc6730:
 	XORL	R8, R8
 pc6859:
 	MOVQ	72(AX), DX
-	ADDQ	·_consts+7776(SB), CX
+	ADDQ	·_consts+7760(SB), CX
 	CMPQ	(CX), DX
 	JEQ	pc6911
 	LEAQ	-1(DI), CX
@@ -1312358,7 +1311686,7 @@ pc88:
 	ADDQ	$-64, R8
 	MOVQ	R8, 136(SP)
 	MOVQ	R8, 64(AX)
-	ADDQ	·_consts+7840(SB), SI
+	ADDQ	·_consts+7824(SB), SI
 	MOVQ	(SI), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1312573,7 +1311901,7 @@ pc965:
 	MOVQ	128(SP), BX
 	LEAQ	176(BX), DX
 	MOVQ	DX, 152(SP)
-	MOVQ	·_consts+6872(SB), R9
+	MOVQ	·_consts+6856(SB), R9
 	MOVQ	(R9)(DI*1), R9
 	LEAQ	208(BX), R10
 	MOVL	R10, R10
@@ -1313122,7 +1312450,7 @@ pc3207:
 pc3221:
 	LEAQ	176(AX), BX
 	MOVQ	BX, 152(SP)
-	MOVQ	·_consts+6872(SB), R8
+	MOVQ	·_consts+6856(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	LEAQ	208(AX), R9
 	MOVL	R9, R9
@@ -1313671,7 +1312999,7 @@ pc5457:
 pc5471:
 	LEAQ	176(AX), BX
 	MOVQ	BX, 152(SP)
-	MOVQ	·_consts+6872(SB), R8
+	MOVQ	·_consts+6856(SB), R8
 	MOVQ	(DI)(R8*1), R8
 	LEAQ	208(AX), R9
 	MOVL	R9, R9
@@ -1313971,11 +1313299,11 @@ pc65:
 	MOVQ	CX, 280(SP)
 	LEAQ	-16(CX), SI
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+7848(SB), DI
+	MOVQ	·_consts+7832(SB), DI
 	MOVBLZX	(DX)(DI*1), DI
 	TESTL	DI, DI
 	JEQ	pc205
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	MOVL	SI, R8
 	MOVQ	DI, (DX)(R8*1)
@@ -1314012,7 +1313340,7 @@ pc205:
 	TESTL	AX, AX
 	JNE	pc324
 	MOVQ	32(CX), R8
-	MOVQ	·_consts+7520(SB), R9
+	MOVQ	·_consts+7504(SB), R9
 	MOVQ	(R8)(R9*1), R9
 	TESTQ	R9, R9
 	JEQ	pc317
@@ -1314163,7 +1313491,7 @@ pc542:
 	NOP
 	JMP	pc920
 pc834:
-	MOVQ	·_consts+6936(SB), R8
+	MOVQ	·_consts+6920(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(R10), DX
 	MOVQ	DX, 240(AX)
@@ -1314352,7 +1313680,7 @@ pc1617:
 	TESTQ	R11, R11
 	JNE	pc2348
 pc1626:
-	MOVQ	·_consts+4456(SB), SI
+	MOVQ	·_consts+4440(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	LEAQ	-1(R9), SI
 	MOVQ	SI, 240(DX)
@@ -1314458,7 +1313786,7 @@ pc1872:
 	LEAQ	56(BX), DI
 	MOVL	DI, DI
 	MOVQ	$567024, (SI)(DI*1)
-	MOVQ	·_consts+6880(SB), DI
+	MOVQ	·_consts+6864(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	LEAQ	48(BX), R8
 	MOVL	R8, R8
@@ -1314557,7 +1313885,7 @@ pc2433:
 	JNE	pc3187
 	MOVQ	312(SP), R10
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7848(SB), R11
+	MOVQ	·_consts+7832(SB), R11
 	MOVBLZX	(R8)(R11*1), R11
 	TESTL	R11, R11
 	JEQ	pc2492
@@ -1314629,7 +1313957,7 @@ pc2492:
 	MOVQ	DI, DX
 pc2798:
 	MOVQ	1584672(DX), DI
-	MOVQ	·_consts+7856(SB), R8
+	MOVQ	·_consts+7840(SB), R8
 	MOVQ	(DX)(R8*1), R8
 	MOVQ	312(SP), R9
 	MOVL	R9, R10
@@ -1314688,7 +1314016,7 @@ pc3019:
 	MOVQ	584(SP), R8
 	MOVL	R8, R8
 	MOVQ	DI, (DX)(R8*1)
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	MOVQ	312(SP), R8
 	LEAL	16(R8), R9
@@ -1314776,7 +1314104,7 @@ pc3392:
 	MOVL	152(SP), AX
 	MOVQ	m+0(FP), DX
 pc3410:
-	MOVQ	·_consts+7520(SB), R10
+	MOVQ	·_consts+7504(SB), R10
 	MOVQ	(R8)(R10*1), R10
 	NOP
 	TESTQ	R10, R10
@@ -1314794,7 +1314122,7 @@ pc3469:
 	MOVQ	DX, CX
 	MOVQ	R9, DX
 pc3475:
-	MOVQ	·_consts+7520(SB), SI
+	MOVQ	·_consts+7504(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	NOP
 	TESTQ	SI, SI
@@ -1314882,7 +1314210,7 @@ pc3776:
 	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn8375(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+7520(SB), SI
+	MOVQ	·_consts+7504(SB), SI
 	MOVQ	(DX)(SI*1), SI
 	MOVQ	240(AX), DI
 	TESTQ	SI, SI
@@ -1315304,7 +1314632,7 @@ pc5425:
 	TESTQ	DX, DX
 	JEQ	pc5618
 	MOVQ	DX, 464(SP)
-	MOVQ	·_consts+6936(SB), R8
+	MOVQ	·_consts+6920(SB), R8
 	MOVQ	(CX)(R8*1), BX
 	LEAQ	96(DX), R8
 	MOVL	R8, R8
@@ -1315465,7 +1314793,7 @@ pc6042:
 	MOVQ	$599808, 11351408(DX)
 	MOVQ	$35184570269696, R8
 	MOVQ	R8, 11351432(DX)
-	MOVQ	·_consts+6936(SB), R8
+	MOVQ	·_consts+6920(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -1315605,7 +1314933,7 @@ pc6692:
 	JNE	pc9483
 	LEAQ	-64(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7848(SB), R10
+	MOVQ	·_consts+7832(SB), R10
 	MOVBLZX	(DX)(R10*1), R10
 	TESTL	R10, R10
 	JEQ	pc6747
@@ -1315677,7 +1315005,7 @@ pc6747:
 	MOVQ	DI, DX
 pc7054:
 	MOVQ	1581824(DX), DI
-	MOVQ	·_consts+7856(SB), R8
+	MOVQ	·_consts+7840(SB), R8
 	MOVQ	(DX)(R8*1), R8
 	MOVQ	200(SP), R9
 	MOVL	R9, R10
@@ -1315734,7 +1315062,7 @@ pc7276:
 	MOVQ	560(SP), R8
 	MOVL	R8, R8
 	MOVQ	DI, (DX)(R8*1)
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	MOVQ	200(SP), R8
 	LEAL	16(R8), R9
@@ -1315778,7 +1315106,7 @@ pc7431:
 	MOVQ 32(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), R8
-	MOVQ	·_consts+7864(SB), R9
+	MOVQ	·_consts+7848(SB), R9
 	MOVQ	240(DX), R10
 	MOVQ	AX, (R8)(R9*1)
 	TESTQ	AX, AX
@@ -1315791,7 +1315119,7 @@ pc7503:
 	ADDQ	$-16, CX
 	MOVQ	CX, 64(DX)
 	MOVQ	1581824(R8), SI
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	(R8)(DI*1), DI
 	MOVL	CX, R9
 	MOVQ	DI, (R8)(R9*1)
@@ -1315868,7 +1315196,7 @@ pc7789:
 	MOVQ	584(SP), R9
 	MOVL	$588560, CX
 pc7857:
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	MOVL	R9, R8
 	MOVQ	DI, (DX)(R8*1)
@@ -1315900,28 +1315228,28 @@ pc7963:
 	JNE	pc8941
 	MOVQ	312(SP), CX
 	MOVQ	CX, 64(DX)
-	MOVQ	·_consts+7848(SB), DI
+	MOVQ	·_consts+7832(SB), DI
 	MOVBLZX	(R8)(DI*1), DI
 	TESTL	DI, DI
 	JEQ	pc8021
 	MOVL	$-19, AX
 	JMP	pc8521
 pc8021:
-	MOVQ	·_consts+7872(SB), CX
+	MOVQ	·_consts+7856(SB), CX
 	MOVQ	$4449, (R8)(CX*1)
-	MOVQ	·_consts+7880(SB), CX
+	MOVQ	·_consts+7864(SB), CX
 	MOVQ	$4448, (R8)(CX*1)
-	MOVQ	·_consts+7888(SB), CX
+	MOVQ	·_consts+7872(SB), CX
 	MOVQ	$593152, (R8)(CX*1)
-	MOVQ	·_consts+7896(SB), CX
+	MOVQ	·_consts+7880(SB), CX
 	MOVQ	(R8)(CX*1), CX
-	MOVQ	·_consts+7904(SB), SI
+	MOVQ	·_consts+7888(SB), SI
 	MOVQ	CX, (R8)(SI*1)
-	MOVQ	·_consts+7912(SB), CX
+	MOVQ	·_consts+7896(SB), CX
 	MOVQ	$0, (R8)(CX*1)
-	MOVQ	·_consts+7920(SB), CX
+	MOVQ	·_consts+7904(SB), CX
 	MOVQ	(R8)(CX*1), CX
-	MOVQ	·_consts+7928(SB), SI
+	MOVQ	·_consts+7912(SB), SI
 	MOVQ	CX, (R8)(SI*1)
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -1315933,8 +1315261,8 @@ pc8021:
 	MOVLQSX 16(SP), AX
 	MOVQ	m+0(FP), CX
 	MOVQ	32(CX), DX
-	MOVQ	·_consts+7896(SB), SI
-	MOVQ	·_consts+7856(SB), DI
+	MOVQ	·_consts+7880(SB), SI
+	MOVQ	·_consts+7840(SB), DI
 	MOVQ	240(CX), R8
 	MOVQ	(DX)(SI*1), SI
 	MOVQ	(DX)(DI*1), DI
@@ -1316022,7 +1315350,7 @@ pc8521:
 	TESTL	AX, AX
 	JEQ	pc8866
 	MOVL	AX, 168(SP)
-	ADDQ	·_consts+7864(SB), R8
+	ADDQ	·_consts+7848(SB), R8
 	MOVQ	(R8), BX
 	LEAQ	-1(R10), CX
 	MOVQ	CX, 240(DX)
@@ -1316038,7 +1315366,7 @@ pc8521:
 	ADDQ	$-16, SI
 	MOVQ	SI, 64(AX)
 	MOVQ	1581824(CX), DI
-	MOVQ	·_consts+7856(SB), R8
+	MOVQ	·_consts+7840(SB), R8
 	MOVQ	(CX)(R8*1), R8
 	MOVL	SI, R9
 	MOVQ	R8, (CX)(R9*1)
@@ -1316174,7 +1315502,7 @@ pc9103:
 	MOVL	164(SP), AX
 	MOVQ	m+0(FP), DX
 pc9156:
-	MOVQ	·_consts+6936(SB), SI
+	MOVQ	·_consts+6920(SB), SI
 	MOVQ	(R8)(SI*1), BX
 	MOVL	11351432(R8), CX
 	MOVL	11351436(R8), DI
@@ -1316262,7 +1315590,7 @@ pc9483:
 	ADDQ	$-16, CX
 	MOVQ	CX, 64(AX)
 	MOVQ	1584672(DX), DI
-	MOVQ	·_consts+7856(SB), R8
+	MOVQ	·_consts+7840(SB), R8
 	MOVQ	(DX)(R8*1), R8
 	MOVL	CX, R9
 	MOVQ	R8, (DX)(R9*1)
@@ -1316335,7 +1315663,7 @@ pc9759:
 	MOVQ	AX, DX
 	MOVL	160(SP), AX
 pc9818:
-	MOVQ	·_consts+6880(SB), CX
+	MOVQ	·_consts+6864(SB), CX
 	MOVQ	(R8)(CX*1), CX
 	TESTQ	CX, CX
 	JEQ	pc3187
@@ -1317678,7 +1317006,7 @@ pc947:
 	MOVL	R11, 156(SP)
 	MOVQ	R12, 224(SP)
 	MOVQ	R13, 216(SP)
-	MOVQ	·_consts+4136(SB), R9
+	MOVQ	·_consts+4120(SB), R9
 	MOVQ	(R8)(R9*1), BX
 	DECQ	SI
 	MOVQ	SI, 240(DX)
@@ -1325937,7 +1325265,7 @@ pc81:
 	MOVBLZX	(R8)(SI*1), R8
 	BTL	$1, R8
 	JCS	pc2255
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1326165,7 +1325493,7 @@ pc796:
 	JCS	pc2069
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	ADDQ	·_consts+4552(SB), DX
+	ADDQ	·_consts+4536(SB), DX
 	MOVQ	(DX), BX
 	DECQ	240(AX)
 	MOVL	$3520, CX
@@ -1326578,7 +1325906,7 @@ pc2432:
 	LEAQ	2(R12), R15
 	MOVL	R15, R15
 	MOVBLZX	(SI)(R15*1), R15
-	MOVQ	·_consts+7944(SB), CX
+	MOVQ	·_consts+7928(SB), CX
 	ADDL	R15, CX
 	MOVBLZX	(SI)(CX*1), CX
 	CMPL	CX, R8
@@ -1327973,14 +1327301,14 @@ pc97:
 	MOVQ	R12, 288(SP)
 	MOVQ	R13, 280(SP)
 	MOVL	R9, 108(SP)
-	MOVQ	·_consts+7952(SB), R15
+	MOVQ	·_consts+7936(SB), R15
 	MOVL	(SI)(R15*1), R15
 	MOVQ	·_consts+368(SB), R12
 	SUBQ	DI, BX
 	MOVQ	BX, 144(SP)
 	MOVQ	(SI)(R12*1), DI
 	MOVQ	$0, (SI)(R12*1)
-	MOVQ	·_consts+7960(SB), R12
+	MOVQ	·_consts+7944(SB), R12
 	MOVQ	(SI)(R12*1), R12
 	LEAQ	(R12)(BX*1), R12
 	LEAQ	64(R12), R12
@@ -1327992,9 +1327320,9 @@ pc97:
 pc319:
 	MOVQ	·_consts+368(SB), R8
 	MOVQ	DI, (SI)(R8*1)
-	MOVQ	·_consts+7960(SB), R8
+	MOVQ	·_consts+7944(SB), R8
 	MOVQ	R12, (SI)(R8*1)
-	MOVQ	·_consts+4552(SB), R8
+	MOVQ	·_consts+4536(SB), R8
 	MOVQ	(R8)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1328263,7 +1327591,7 @@ pc1354:
 	MOVQ	$0, (SI)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DI, (SI)(BX*1)
-	MOVQ	·_consts+7960(SB), BX
+	MOVQ	·_consts+7944(SB), BX
 	MOVQ	(SI)(BX*1), DI
 	MOVQ	144(SP), R9
 	MOVQ	DI, R10
@@ -1328707,7 +1328035,7 @@ pc81:
 	MOVQ	64(DX), BX
 	LEAQ	-16(BX), R10
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7520(SB), R11
+	MOVQ	·_consts+7504(SB), R11
 	MOVQ	(R11)(R8*1), R11
 	TESTQ	R11, R11
 	JEQ	pc313
@@ -1328944,7 +1328272,7 @@ pc1062:
 	MOVQ	AX, DX
 	MOVQ	144(SP), R9
 pc1204:
-	MOVQ	·_consts+7968(SB), R10
+	MOVQ	·_consts+7952(SB), R10
 	MOVBLZX	(R8)(R10*1), R10
 	CMPL	R10, $1
 	JEQ	pc1235
@@ -1330116,7 +1329444,7 @@ pc3337:
 	MOVQ	$0, (CX)(DI*1)
 	MOVQ	·_consts+368(SB), DI
 	MOVQ	R8, (CX)(DI*1)
-	MOVQ	·_consts+7960(SB), DI
+	MOVQ	·_consts+7944(SB), DI
 	MOVQ	(DI)(CX*1), R8
 	MOVQ	R8, R9
 	SUBQ	SI, R8
@@ -1333616,15 +1332944,15 @@ pc833:
 	TESTL	R12, R12
 	JEQ	pc891
 	MOVQ	SI, 360(SP)
-	MOVQ	·_consts+7976(SB), R13
+	MOVQ	·_consts+7960(SB), R13
 	MOVL	$1, (SI)(R13*1)
 	LEAQ	1(R11), R13
 	MOVL	$1, AX
 	JMP	pc1188
 pc891:
-	MOVQ	·_consts+7976(SB), CX
+	MOVQ	·_consts+7960(SB), CX
 	MOVL	$0, (SI)(CX*1)
-	MOVQ	·_consts+7984(SB), CX
+	MOVQ	·_consts+7968(SB), CX
 	MOVQ	(SI)(CX*1), BX
 	LEAQ	-1(R9), CX
 	MOVQ	CX, 240(DX)
@@ -1333634,7 +1332962,7 @@ pc891:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	MOVQ	·_consts+7984(SB), DX
+	MOVQ	·_consts+7968(SB), DX
 	MOVQ	240(AX), SI
 	MOVQ	$0, (CX)(DX*1)
 	JMP	pc1058
@@ -1333724,12 +1333052,12 @@ pc1280:
 	JMP	pc1317
 pc1297:
 	INCL	AX
-	MOVQ	·_consts+7976(SB), R9
+	MOVQ	·_consts+7960(SB), R9
 	MOVL	AX, (SI)(R9*1)
 	NOP
 	JMP	pc1174
 pc1317:
-	MOVQ	·_consts+7984(SB), R9
+	MOVQ	·_consts+7968(SB), R9
 	MOVQ	(SI)(R9*1), SI
 	TESTQ	SI, SI
 	JEQ	pc1404
@@ -1333742,10 +1333070,10 @@ pc1317:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
-	MOVQ	·_consts+7984(SB), DX
+	MOVQ	·_consts+7968(SB), DX
 	MOVQ	240(AX), BX
 	MOVQ	$0, (CX)(DX*1)
-	MOVQ	·_consts+7976(SB), DX
+	MOVQ	·_consts+7960(SB), DX
 	MOVL	(CX)(DX*1), CX
 	MOVQ	AX, DX
 	MOVL	CX, AX
@@ -1333764,7 +1333092,7 @@ pc1404:
 	MOVQ 24(SP), AX
 	MOVQ	m+0(FP), DX
 	MOVQ	32(DX), SI
-	MOVQ	·_consts+7984(SB), DI
+	MOVQ	·_consts+7968(SB), DI
 	MOVQ	240(DX), R8
 	MOVQ	AX, (SI)(DI*1)
 	TESTQ	AX, AX
@@ -1333776,7 +1333104,7 @@ pc1404:
 	XORL	CX, CX
 	JMP	pc1660
 pc1496:
-	MOVQ	·_consts+7976(SB), CX
+	MOVQ	·_consts+7960(SB), CX
 	MOVL	$0, (SI)(CX*1)
 	MOVQ	11351496(SI), CX
 	CMPQ	72(DX), CX
@@ -1334131,7 +1333459,7 @@ pc2800:
 	NOP
 	JMP	pc2398
 pc2821:
-	MOVQ	·_consts+7984(SB), R8
+	MOVQ	·_consts+7968(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	MOVQ	304(SP), R9
 	LEAQ	(R8)(R9*8), R8
@@ -1334153,7 +1333481,7 @@ pc2821:
 	NOP
 	JMP	pc3059
 pc2917:
-	MOVQ	·_consts+7976(SB), DI
+	MOVQ	·_consts+7960(SB), DI
 	MOVL	(SI)(DI*1), R9
 	CMPQ	CX, R9
 	JCS	pc2949
@@ -1334572,7 +1333900,7 @@ pc62:
 	MOVQ	$0, (DX)(R9*1)
 	MOVQ	R8, (DX)(R10*1)
 	MOVQ	R8, (DX)(R11*1)
-	MOVQ	·_consts+7992(SB), R9
+	MOVQ	·_consts+7976(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	NOP
 	CMPQ	R9, $1585960
@@ -1334674,7 +1334002,7 @@ pc257:
 	MOVQ	216(SP), R11
 	MOVQ	144(SP), R12
 pc581:
-	MOVQ	·_consts+8000(SB), R9
+	MOVQ	·_consts+7984(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	CMPQ	R9, $1585976
 	JEQ	pc1029
@@ -1334777,7 +1334105,7 @@ pc695:
 	MOVQ	144(SP), R12
 	MOVQ	R15, BX
 pc1029:
-	MOVQ	·_consts+8008(SB), R9
+	MOVQ	·_consts+7992(SB), R9
 	MOVQ	(R9)(DX*1), R9
 	CMPQ	R9, $1586016
 	JEQ	pc1474
@@ -1334879,7 +1334207,7 @@ pc1137:
 	MOVQ	144(SP), R12
 	MOVQ	R15, BX
 pc1474:
-	MOVQ	·_consts+8016(SB), R9
+	MOVQ	·_consts+8000(SB), R9
 	MOVL	(R9)(DX*1), R9
 	TESTL	R9, R9
 	JEQ	pc1510
@@ -1335101,7 +1334429,7 @@ pc2205:
 	NOP
 	CMPL	SI, $1
 	JNE	pc2365
-	MOVQ	·_consts+8024(SB), SI
+	MOVQ	·_consts+8008(SB), SI
 	MOVQ	(CX)(SI*1), CX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(AX)
@@ -1335118,7 +1334446,7 @@ pc2205:
 	MOVQ	240(AX), SI
 	JMP	pc2424
 pc2365:
-	MOVQ	·_consts+8032(SB), SI
+	MOVQ	·_consts+8016(SB), SI
 	MOVQ	(CX)(SI*1), CX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(AX)
@@ -1335188,7 +1334516,7 @@ pc2498:
 	LEAQ	24(DX), DX
 	CMPL	R8, $1
 	JNE	pc2662
-	MOVQ	·_consts+8024(SB), SI
+	MOVQ	·_consts+8008(SB), SI
 	MOVQ	(CX)(SI*1), CX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(AX)
@@ -1335205,7 +1334533,7 @@ pc2498:
 	MOVQ	240(AX), SI
 	JMP	pc2716
 pc2662:
-	MOVQ	·_consts+8032(SB), SI
+	MOVQ	·_consts+8016(SB), SI
 	MOVQ	(CX)(SI*1), CX
 	LEAQ	-1(DI), SI
 	MOVQ	SI, 240(AX)
@@ -1337943,7 +1337271,7 @@ pc2163:
 	MOVBLZX	(SI)(R9*1), R8
 	MOVL	R8, 216(SP)
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3072, CX
@@ -1338252,7 +1337580,7 @@ pc3509:
 	MOVL	(SI)(R9*1), R9
 	MOVL	R9, 144(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -1339103,7 +1338431,7 @@ pc6978:
 	MOVBLZX	(SI)(R9*1), R8
 	MOVL	R8, 216(SP)
 	MOVQ	R10, 64(AX)
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3072, CX
@@ -1339410,7 +1338738,7 @@ pc8309:
 	MOVL	(SI)(R9*1), R9
 	MOVL	R9, 144(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -1341297,7 +1340625,7 @@ pc6336:
 	MOVWLZX	(SI)(R12*1), R8
 	MOVW	R8, 130(SP)
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3072, CX
@@ -1341877,7 +1341205,7 @@ pc608:
 	JEQ	pc1994
 	JMP	pc3551
 pc671:
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(R8)(R9*1), BX
 	DECQ	SI
 	MOVQ	432(SP), R9
@@ -1341911,7 +1341239,7 @@ pc671:
 	MOVL	(R9)(SI*1), R9
 	MOVL	R9, 164(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -1342647,7 +1341975,7 @@ pc3583:
 	JEQ	pc5200
 	JMP	pc6757
 pc3871:
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	DECQ	SI
 	MOVQ	432(SP), R8
@@ -1342680,7 +1342008,7 @@ pc3871:
 	MOVL	(R9)(SI*1), R9
 	MOVL	R9, 164(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -1344462,7 +1343790,7 @@ pc2540:
 	ADDQ	$-16, R8
 	MOVQ	R8, 168(SP)
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+7936(SB), R8
+	MOVQ	·_consts+7920(SB), R8
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(AX)
@@ -1344797,7 +1344125,7 @@ pc104:
 	MOVWLZX	(R12)(SI*1), SI
 	MOVW	SI, 130(SP)
 	MOVQ	R8, 64(AX)
-	MOVQ	·_consts+7936(SB), SI
+	MOVQ	·_consts+7920(SB), SI
 	MOVQ	(R12)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3072, CX
@@ -1345099,7 +1344427,7 @@ pc1556:
 	LEAQ	-96(R13), SI
 	MOVQ	SI, 352(SP)
 	MOVQ	SI, 64(AX)
-	MOVQ	·_consts+7936(SB), SI
+	MOVQ	·_consts+7920(SB), SI
 	MOVQ	(R12)(SI*1), BX
 	DECQ	DX
 	MOVQ	DX, 240(AX)
@@ -1345414,7 +1344742,7 @@ pc2845:
 	MOVL	(SI)(R9*1), R9
 	MOVL	R9, 136(SP)
 	MOVQ	R10, 64(DX)
-	MOVQ	·_consts+7936(SB), R9
+	MOVQ	·_consts+7920(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	MOVQ	R8, 240(DX)
 	MOVQ	DX, AX
@@ -1345740,7 +1345068,7 @@ pc4286:
 	MOVL	(R12)(SI*1), SI
 	MOVL	SI, 176(SP)
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+7936(SB), SI
+	MOVQ	·_consts+7920(SB), SI
 	MOVQ	(R12)(SI*1), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3072, CX
@@ -1346850,7 +1346178,7 @@ pc970:
 	MOVL	116(SP), R10
 	TESTL	R10, R10
 	JEQ	pc1248
-	MOVQ	·_consts+8040(SB), R13
+	MOVQ	·_consts+8024(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc1248
@@ -1347048,7 +1346376,7 @@ pc1791:
 	NOP
 	TESTL	R9, R9
 	JEQ	pc2053
-	MOVQ	·_consts+8040(SB), R12
+	MOVQ	·_consts+8024(SB), R12
 	MOVBLZX	(R12)(SI*1), R13
 	TESTL	R13, R13
 	JNE	pc2053
@@ -1347128,7 +1346456,7 @@ pc2105:
 	ADDQ	$16, R8
 	MOVL	R8, R8
 	MOVL	R9, (SI)(R8*1)
-	MOVQ	·_consts+5792(SB), R8
+	MOVQ	·_consts+5776(SB), R8
 	MOVQ	(SI)(R8*1), R8
 	LEAQ	16(DI), R9
 	MOVL	R9, R9
@@ -1347349,7 +1346677,7 @@ pc2993:
 	MOVL	116(SP), R10
 	TESTL	R10, R10
 	JEQ	pc3264
-	MOVQ	·_consts+8040(SB), R13
+	MOVQ	·_consts+8024(SB), R13
 	MOVBLZX	(R13)(SI*1), R15
 	TESTL	R15, R15
 	JNE	pc3264
@@ -1357228,7 +1356556,7 @@ pc807:
 	MOVL	DI, DI
 	LEAQ	520(BX), R9
 	MOVQ	R9, (DX)(DI*1)
-	MOVQ	·_consts+6872(SB), DI
+	MOVQ	·_consts+6856(SB), DI
 	MOVQ	(DX)(DI*1), DI
 	ADDQ	$160, R8
 	MOVL	R8, R8
@@ -1357550,7 +1356878,7 @@ pc2152:
 	JMP	pc2362
 pc2271:
 	MOVQ	R10, 328(SP)
-	MOVQ	·_consts+6936(SB), R8
+	MOVQ	·_consts+6920(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(R9), DX
 	MOVQ	DX, 240(AX)
@@ -1357694,7 +1357022,7 @@ pc2801:
 	TESTL	DI, DI
 	JEQ	pc3318
 	MOVL	AX, 120(SP)
-	MOVQ	·_consts+6936(SB), DI
+	MOVQ	·_consts+6920(SB), DI
 	MOVQ	(SI)(DI*1), DI
 	MOVQ	DI, 208(SP)
 	MOVQ	232(SP), R8
@@ -1359205,7 +1358533,7 @@ pc65:
 	ADDQ	$-16, R8
 	MOVQ	R8, 160(SP)
 	MOVQ	R8, 64(CX)
-	MOVQ	·_consts+7840(SB), R8
+	MOVQ	·_consts+7824(SB), R8
 	MOVQ	(DX)(R8*1), BX
 	LEAQ	-1(SI), DX
 	MOVQ	DX, 240(CX)
@@ -1359231,7 +1358559,7 @@ pc236:
 	LEAQ	980(AX), R9
 	MOVL	R9, R9
 	MOVL	$10, (SI)(R9*1)
-	MOVQ	·_consts+4192(SB), R9
+	MOVQ	·_consts+4176(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1359317,7 +1358645,7 @@ pc389:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
 	MOVQ	240(AX), DX
-	MOVQ	·_consts+8048(SB), SI
+	MOVQ	·_consts+8032(SB), SI
 	MOVL	(CX)(SI*1), DI
 	INCL	DI
 	MOVL	DI, (CX)(SI*1)
@@ -1359375,7 +1358703,7 @@ pc827:
 	ADDQ	$-16, R9
 	MOVQ	R9, 256(SP)
 	MOVQ	R9, 64(DX)
-	MOVQ	·_consts+7840(SB), R9
+	MOVQ	·_consts+7824(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1359400,7 +1358728,7 @@ pc926:
 	LEAQ	980(AX), R9
 	MOVL	R9, R9
 	MOVL	$10, (SI)(R9*1)
-	MOVQ	·_consts+4192(SB), R9
+	MOVQ	·_consts+4176(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1359487,7 +1358815,7 @@ pc1087:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
 	MOVQ	240(AX), DX
-	MOVQ	·_consts+8048(SB), SI
+	MOVQ	·_consts+8032(SB), SI
 	MOVL	(CX)(SI*1), DI
 	INCL	DI
 	MOVL	DI, (CX)(SI*1)
@@ -1359545,7 +1358873,7 @@ pc1546:
 	ADDQ	$-16, R9
 	MOVQ	R9, 200(SP)
 	MOVQ	R9, 64(DX)
-	MOVQ	·_consts+7840(SB), R9
+	MOVQ	·_consts+7824(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1359570,7 +1358898,7 @@ pc1645:
 	LEAQ	980(AX), R9
 	MOVL	R9, R9
 	MOVL	$10, (SI)(R9*1)
-	MOVQ	·_consts+4192(SB), R9
+	MOVQ	·_consts+4176(SB), R9
 	MOVQ	(SI)(R9*1), BX
 	LEAQ	-1(R8), SI
 	MOVQ	SI, 240(DX)
@@ -1359655,7 +1358983,7 @@ pc1800:
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), CX
 	MOVQ	240(AX), DX
-	MOVQ	·_consts+8048(SB), SI
+	MOVQ	·_consts+8032(SB), SI
 	MOVL	(CX)(SI*1), DI
 	INCL	DI
 	MOVL	DI, (CX)(SI*1)
@@ -1359722,11 +1359050,11 @@ pc2125:
 	MOVL	$1, AX
 	JMP	pc3803
 pc2324:
+	MOVQ	·_consts+8040(SB), R9
+	MOVQ	$0, (SI)(R9*1)
+	MOVQ	·_consts+8048(SB), R9
+	MOVQ	$0, (SI)(R9*1)
 	MOVQ	·_consts+8056(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8064(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8072(SB), R9
 	MOVQ	$0, (SI)(R9*1)
 	LEAQ	992(DI), R9
 	MOVL	R9, R9
@@ -1359835,11 +1359163,11 @@ pc2691:
 	MOVL AX, r0+8(FP)
 	RET
 pc2750:
+	MOVQ	·_consts+8040(SB), R9
+	MOVQ	$0, (SI)(R9*1)
+	MOVQ	·_consts+8048(SB), R9
+	MOVQ	$0, (SI)(R9*1)
 	MOVQ	·_consts+8056(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8064(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8072(SB), R9
 	MOVQ	$0, (SI)(R9*1)
 	MOVQ	216(SP), DI
 	TESTQ	DI, DI
@@ -1359959,11 +1359287,11 @@ pc3156:
 	MOVL AX, r0+8(FP)
 	RET
 pc3218:
+	MOVQ	·_consts+8040(SB), R9
+	MOVQ	$0, (SI)(R9*1)
+	MOVQ	·_consts+8048(SB), R9
+	MOVQ	$0, (SI)(R9*1)
 	MOVQ	·_consts+8056(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8064(SB), R9
-	MOVQ	$0, (SI)(R9*1)
-	MOVQ	·_consts+8072(SB), R9
 	MOVQ	$0, (SI)(R9*1)
 	MOVQ	280(SP), DI
 	TESTQ	DI, DI
@@ -1360398,7 +1359726,7 @@ pc4922:
 	JMP	pc5451
 pc5061:
 	MOVQ	R13, 288(SP)
-	MOVQ	·_consts+7840(SB), R8
+	MOVQ	·_consts+7824(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -1360507,7 +1359835,7 @@ pc5451:
 	MOVL	$0, (SI)(R12*1)
 	JMP	pc5897
 pc5542:
-	MOVQ	·_consts+7840(SB), R8
+	MOVQ	·_consts+7824(SB), R8
 	MOVQ	(SI)(R8*1), BX
 	LEAQ	-1(R10), SI
 	MOVQ	SI, 240(DX)
@@ -1360752,11 +1360080,11 @@ pc6479:
 	MOVQ	216(SP), R9
 pc6605:
 	MOVQ	CX, 64(DX)
-	MOVQ	·_consts+8056(SB), R11
+	MOVQ	·_consts+8040(SB), R11
 	MOVQ	BX, (SI)(R11*1)
-	MOVQ	·_consts+8072(SB), R11
+	MOVQ	·_consts+8056(SB), R11
 	MOVQ	R9, (SI)(R11*1)
-	MOVQ	·_consts+8064(SB), R9
+	MOVQ	·_consts+8048(SB), R9
 	MOVQ	280(SP), R11
 	MOVQ	R11, (SI)(R9*1)
 	LEAQ	-1(R10), R9
@@ -1360782,11 +1360110,11 @@ pc6605:
 	JEQ	pc7346
 	MOVL	AX, 116(SP)
 	MOVQ	32(DX), SI
+	MOVQ	·_consts+8040(SB), R8
+	MOVQ	$0, (SI)(R8*1)
+	MOVQ	·_consts+8048(SB), R8
+	MOVQ	$0, (SI)(R8*1)
 	MOVQ	·_consts+8056(SB), R8
-	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+8064(SB), R8
-	MOVQ	$0, (SI)(R8*1)
-	MOVQ	·_consts+8072(SB), R8
 	MOVQ	$0, (SI)(R8*1)
 	MOVQ	280(SP), DI
 	LEAQ	992(DI), R8
@@ -1360973,15 +1360301,15 @@ pc7346:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+8056(SB), SI
+	MOVQ	·_consts+8040(SB), SI
 	MOVQ	280(SP), DI
 	LEAQ	992(DI), R8
 	MOVL	R8, R8
 	MOVQ	240(AX), R9
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8064(SB), SI
+	MOVQ	·_consts+8048(SB), SI
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8072(SB), SI
+	MOVQ	·_consts+8056(SB), SI
 	MOVQ	$0, (DX)(SI*1)
 	MOVBLZX	(R8)(DX*1), SI
 	NOP
@@ -1361237,15 +1360565,15 @@ pc8396:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+8056(SB), SI
+	MOVQ	·_consts+8040(SB), SI
 	MOVQ	216(SP), DI
 	LEAQ	992(DI), R8
 	MOVL	R8, R8
 	MOVQ	240(AX), R9
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8064(SB), SI
+	MOVQ	·_consts+8048(SB), SI
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8072(SB), SI
+	MOVQ	·_consts+8056(SB), SI
 	MOVQ	$0, (DX)(SI*1)
 	MOVBLZX	(R8)(DX*1), SI
 	NOP
@@ -1361516,15 +1360844,15 @@ pc9446:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+8056(SB), SI
+	MOVQ	·_consts+8040(SB), SI
 	MOVQ	168(SP), DI
 	LEAQ	992(DI), R8
 	MOVL	R8, R8
 	MOVQ	240(AX), R9
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8064(SB), SI
+	MOVQ	·_consts+8048(SB), SI
 	MOVQ	$0, (DX)(SI*1)
-	MOVQ	·_consts+8072(SB), SI
+	MOVQ	·_consts+8056(SB), SI
 	MOVQ	$0, (DX)(SI*1)
 	MOVBLZX	(R8)(DX*1), SI
 	CMPL	SI, $1
@@ -1366117,7 +1365445,7 @@ pc757:
 	MOVL	$-14, CX
 	JMP	pc6026
 pc767:
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc846
@@ -1366202,7 +1365530,7 @@ pc1069:
 	DIVL	R13
 	TESTL	R12, R12
 	JGE	pc1189
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc1176
@@ -1366517,7 +1365845,7 @@ pc2405:
 	MOVL	$-14, CX
 	JMP	pc5822
 pc2415:
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1366596,7 +1365924,7 @@ pc2694:
 	DIVL	SI
 	TESTL	R15, R15
 	JGE	pc2811
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2801
@@ -1367047,7 +1366375,7 @@ pc4599:
 	NOP
 	JMP	pc5616
 pc4613:
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(DX)(CX*1), R8
 	TESTL	R8, R8
 	JNE	pc4683
@@ -1367125,7 +1366453,7 @@ pc4883:
 	DIVL	R8
 	TESTL	R9, R9
 	JGE	pc4997
-	MOVQ	·_consts+8080(SB), DX
+	MOVQ	·_consts+8064(SB), DX
 	MOVBLZX	(DX)(CX*1), R8
 	TESTL	R8, R8
 	JNE	pc4983
@@ -1369399,7 +1368727,7 @@ pc113:
 	BTL	$2, R12
 	NOP
 	JCC	pc305
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc295
@@ -1369626,7 +1368954,7 @@ pc1156:
 	ANDL	$3, DX
 	CMPL	DX, $1
 	JEQ	pc1329
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	CMPL	DX, $2
 	JLT	pc1322
@@ -1369672,7 +1369000,7 @@ pc1329:
 	NOP
 	CMPL	DI, DX
 	JLS	pc1509
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	CMPL	DX, $2
 	JLT	pc1501
@@ -1369723,7 +1369051,7 @@ pc1509:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc1735
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(DI)(DX*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1370006,7 +1369334,7 @@ pc2820:
 	ANDL	$3, DI
 	CMPL	DI, $1
 	JEQ	pc3017
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(SI)(DI*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1370058,7 +1369386,7 @@ pc3017:
 	NOP
 	CMPL	R9, DI
 	JLS	pc3228
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(SI)(DI*1), DI
 	CMPL	DI, $2
 	JGE	pc3080
@@ -1370114,7 +1369442,7 @@ pc3228:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc3463
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(DI)(DX*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1370188,7 +1369516,7 @@ pc3565:
 	BTL	$6, R15
 	NOP
 	JCC	pc3727
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc3717
@@ -1370226,7 +1369554,7 @@ pc3727:
 	BTL	$8, R15
 	NOP
 	JCC	pc3887
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc3877
@@ -1370454,7 +1369782,7 @@ pc4740:
 	ANDL	$3, DX
 	CMPL	DX, $1
 	JEQ	pc4913
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	CMPL	DX, $2
 	JLT	pc4906
@@ -1370500,7 +1369828,7 @@ pc4913:
 	NOP
 	CMPL	DI, DX
 	JLS	pc5093
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	CMPL	DX, $2
 	JLT	pc5085
@@ -1370551,7 +1369879,7 @@ pc5093:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc5319
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(DI)(DX*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1370835,7 +1370163,7 @@ pc6404:
 	ANDL	$3, DI
 	CMPL	DI, $1
 	JEQ	pc6601
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(SI)(DI*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1370887,7 +1370215,7 @@ pc6601:
 	NOP
 	CMPL	R9, DI
 	JLS	pc6812
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(SI)(DI*1), DI
 	CMPL	DI, $2
 	JGE	pc6664
@@ -1370943,7 +1370271,7 @@ pc6812:
 	MOVQ	240(CX), SI
 	TESTL	AX, AX
 	JNE	pc7047
-	MOVQ	·_consts+8088(SB), DI
+	MOVQ	·_consts+8072(SB), DI
 	MOVL	(DI)(DX*1), DI
 	NOP
 	CMPL	DI, $2
@@ -1371013,7 +1370341,7 @@ pc7134:
 pc7149:
 	CMPL	R13, $2
 	JNE	pc7292
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc7282
@@ -1371046,7 +1370374,7 @@ pc7282:
 	MOVL	$-22, CX
 	JMP	pc7470
 pc7292:
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(R8)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc7465
@@ -1371470,7 +1370798,7 @@ pc1104:
 	MOVL	124(SP), R12
 	MOVQ	248(SP), R15
 pc1219:
-	MOVQ	·_consts+8088(SB), R11
+	MOVQ	·_consts+8072(SB), R11
 	MOVL	(R9)(R11*1), R11
 	CMPL	R11, $5
 	JLT	pc1423
@@ -1371965,7 +1371293,7 @@ pc96:
 	MOVQ	R8, 128(SP)
 	LEAQ	-64(R8), R9
 	MOVQ	R9, 64(AX)
-	MOVQ	·_consts+8096(SB), R10
+	MOVQ	·_consts+8080(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	LEAL	24(R9), R11
 	LEAL	56(R9), R12
@@ -1371976,13 +1371304,13 @@ pc96:
 	MOVQ	R10, (DX)(R8*1)
 	MOVQ	$718528, (DX)(R11*1)
 	MOVQ	CX, (DX)(R12*1)
-	MOVQ	·_consts+8104(SB), R10
+	MOVQ	·_consts+8088(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	MOVQ	R10, (DX)(R13*1)
-	MOVQ	·_consts+8112(SB), R10
+	MOVQ	·_consts+8096(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	MOVQ	R10, (DX)(R15*1)
-	MOVQ	·_consts+8120(SB), R10
+	MOVQ	·_consts+8104(SB), R10
 	MOVQ	(R10)(DX*1), R10
 	MOVQ	R10, (DX)(SI*1)
 	MOVL	DI, (DX)(R8*1)
@@ -1372420,7 +1371748,7 @@ pc212:
 	MOVQ	(R9)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc389
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc377
@@ -1372472,7 +1371800,7 @@ pc421:
 	NOP
 	TESTQ	R13, R13
 	JNE	pc600
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc590
@@ -1372514,7 +1371842,7 @@ pc600:
 	MOVL	(R9)(R15*1), R15
 	CMPL	R15, R12
 	JHI	pc766
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc756
@@ -1372563,7 +1371891,7 @@ pc766:
 	XCHGL	AX, AX
 	BTQ	SI, R15
 	JCS	pc957
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc947
@@ -1372605,7 +1371933,7 @@ pc957:
 	MOVQ	(R9)(R13*1), R13
 	TESTQ	R13, R13
 	JNE	pc1125
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	NOP
 	TESTL	SI, SI
@@ -1372674,7 +1372002,7 @@ pc1125:
 	MOVL	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JEQ	pc1425
-	MOVQ	·_consts+8088(SB), R10
+	MOVQ	·_consts+8072(SB), R10
 	MOVL	(SI)(R10*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1372729,7 +1372057,7 @@ pc1425:
 	MOVBLZX	(SI)(R8*1), R8
 	BTL	$1, R8
 	JCC	pc1586
-	MOVQ	·_consts+8088(SB), R8
+	MOVQ	·_consts+8072(SB), R8
 	MOVL	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JLE	pc1576
@@ -1372816,7 +1372144,7 @@ pc1586:
 	MOVQ	AX, CX
 	MOVQ	120(SP), DI
 pc1802:
-	MOVQ	·_consts+8088(SB), R8
+	MOVQ	·_consts+8072(SB), R8
 	MOVL	(R8)(SI*1), R8
 	CMPL	R8, $2
 	JLT	pc1966
@@ -1372881,7 +1372209,7 @@ pc2005:
 	MOVQ	(R9)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc2181
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc2170
@@ -1372933,7 +1372261,7 @@ pc2213:
 	NOP
 	TESTQ	R13, R13
 	JNE	pc2392
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc2382
@@ -1372975,7 +1372303,7 @@ pc2392:
 	MOVL	(R9)(R15*1), R15
 	CMPL	R15, R12
 	JHI	pc2558
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc2548
@@ -1373024,7 +1372352,7 @@ pc2558:
 	XCHGL	AX, AX
 	BTQ	SI, R15
 	JCS	pc2749
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	TESTL	SI, SI
 	JLE	pc2739
@@ -1373066,7 +1372394,7 @@ pc2749:
 	MOVQ	(R9)(R13*1), R13
 	TESTQ	R13, R13
 	JNE	pc2917
-	MOVQ	·_consts+8128(SB), SI
+	MOVQ	·_consts+8112(SB), SI
 	MOVL	(R9)(SI*1), SI
 	NOP
 	TESTL	SI, SI
@@ -1373135,7 +1372463,7 @@ pc2917:
 	MOVL	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JEQ	pc3217
-	MOVQ	·_consts+8088(SB), R10
+	MOVQ	·_consts+8072(SB), R10
 	MOVL	(SI)(R10*1), R10
 	NOP
 	TESTL	R10, R10
@@ -1373190,7 +1372518,7 @@ pc3217:
 	MOVBLZX	(SI)(R8*1), R8
 	BTL	$1, R8
 	JCC	pc3378
-	MOVQ	·_consts+8088(SB), R8
+	MOVQ	·_consts+8072(SB), R8
 	MOVL	(SI)(R8*1), R8
 	TESTL	R8, R8
 	JLE	pc3368
@@ -1373277,7 +1372605,7 @@ pc3378:
 	MOVQ	AX, CX
 	MOVQ	120(SP), DI
 pc3590:
-	MOVQ	·_consts+8088(SB), R8
+	MOVQ	·_consts+8072(SB), R8
 	MOVL	(R8)(SI*1), R8
 	CMPL	R8, $2
 	JLT	pc3754
@@ -1373393,7 +1372721,7 @@ pc97:
 	MOVQ	(R11)(DI*1), R8
 	BTL	$3, R8
 	JCS	pc335
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc325
@@ -1373474,7 +1372802,7 @@ pc543:
 	MOVL	(DI)(R12*1), R12
 	CMPL	R12, $1
 	JEQ	pc791
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc716
@@ -1373531,7 +1372859,7 @@ pc791:
 	MOVQ	(DI)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc1095
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JGT	pc902
@@ -1373759,7 +1373087,7 @@ pc1637:
 	NOP
 	CMPQ	DX, R13
 	JLS	pc1997
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JGT	pc1800
@@ -1373861,7 +1373189,7 @@ pc1997:
 	MOVQ	112(SP), R9
 	MOVQ	128(SP), R10
 pc2140:
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DX)(DI*1), DX
 	CMPL	DX, $3
 	JLT	pc2309
@@ -1373954,7 +1373282,7 @@ pc2316:
 pc2511:
 	TESTL	AX, AX
 	JNE	pc2701
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	CMPL	DX, $3
 	JLT	pc2699
@@ -1374006,7 +1373334,7 @@ pc2701:
 	MOVQ	R10, SI
 	JMP	pc5316
 pc2719:
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc2841
@@ -1374075,7 +1373403,7 @@ pc3001:
 	MOVL	(DI)(R12*1), R12
 	CMPL	R12, $1
 	JEQ	pc3254
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	NOP
 	TESTL	DX, DX
@@ -1374133,7 +1373461,7 @@ pc3254:
 	MOVQ	(DI)(R12*1), R12
 	TESTQ	R12, R12
 	JEQ	pc3558
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JGT	pc3365
@@ -1374361,7 +1373689,7 @@ pc4101:
 	NOP
 	CMPQ	DX, R13
 	JLS	pc4461
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JGT	pc4264
@@ -1374463,7 +1373791,7 @@ pc4461:
 	MOVQ	112(SP), R9
 	MOVQ	128(SP), R10
 pc4604:
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DX)(DI*1), DX
 	CMPL	DX, $3
 	JLT	pc4773
@@ -1374556,7 +1373884,7 @@ pc4780:
 pc4975:
 	TESTL	AX, AX
 	JNE	pc5165
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	CMPL	DX, $3
 	JLT	pc5163
@@ -1374608,7 +1373936,7 @@ pc5165:
 	MOVQ	R10, SI
 	JMP	pc5316
 pc5183:
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DI)(DX*1), DX
 	TESTL	DX, DX
 	JLE	pc5311
@@ -1374783,7 +1374111,7 @@ pc329:
 	XORL	$8, SI
 	MOVQ	240(AX), DI
 	MOVW	SI, (CX)(DX*1)
-	MOVQ	·_consts+8088(SB), DX
+	MOVQ	·_consts+8072(SB), DX
 	MOVL	(DX)(CX*1), DX
 	CMPL	DX, $3
 	JLT	pc591
@@ -1374834,7 +1374162,7 @@ pc591:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), DX
-	MOVQ	·_consts+8088(SB), R8
+	MOVQ	·_consts+8072(SB), R8
 	MOVL	(R8)(DX*1), R8
 	MOVQ	240(AX), R9
 	CMPL	R8, $3
@@ -1376781,7 +1376109,7 @@ pc706:
 	DECQ	DX
 	NOP
 	MOVQ	SI, 64(AX)
-	ADDQ	·_consts+4552(SB), R8
+	ADDQ	·_consts+4536(SB), R8
 	MOVQ	(R8), BX
 	MOVQ	DX, 240(AX)
 	MOVL	$3264, CX
@@ -1377027,7 +1376355,7 @@ pc1584:
 	MOVQ	272(SP), R9
 	MOVQ	R9, 64(AX)
 pc1719:
-	MOVQ	·_consts+8136(SB), R11
+	MOVQ	·_consts+8120(SB), R11
 	MOVL	(R11)(DX*1), R11
 	TESTL	R11, R11
 	JNE	pc2956
@@ -1377157,7 +1376485,7 @@ pc1935:
 	MOVL	$-16, CX
 	JMP	pc2328
 pc2239:
-	MOVQ	·_consts+6936(SB), R8
+	MOVQ	·_consts+6920(SB), R8
 	MOVQ	(R8)(DX*1), BX
 	LEAQ	-1(R11), DX
 	MOVQ	DX, 240(AX)
@@ -1377844,7 +1377172,7 @@ pc1098:
 	MOVB	$0, (R8)(R13*1)
 	LEAL	24(R9), R13
 	MOVL	$0, (R8)(R13*1)
-	MOVQ	·_consts+8144(SB), R13
+	MOVQ	·_consts+8128(SB), R13
 	MOVL	(R8)(R13*1), R13
 	TESTL	R13, R13
 	JLE	pc2498
@@ -1377946,7 +1377274,7 @@ pc1549:
 pc1571:
 	TESTL	R13, R13
 	JEQ	pc1627
-	MOVQ	·_consts+8144(SB), CX
+	MOVQ	·_consts+8128(SB), CX
 	MOVL	(R8)(CX*1), R13
 	MOVQ	R11, CX
 	MOVQ	392(SP), SI
@@ -1379628,7 +1378956,7 @@ pc1607:
 pc1640:
 	TESTL	DX, DX
 	JGE	pc1740
-	MOVQ	·_consts+8152(SB), DX
+	MOVQ	·_consts+8136(SB), DX
 	MOVBLZX	(R9)(DX*1), R11
 	TESTL	R11, R11
 	JEQ	pc1671
@@ -1379732,7 +1379060,7 @@ pc132:
 	CMPL	DI, $131072
 	JHI	pc636
 	MOVQ	R10, 272(SP)
-	MOVQ	·_consts+8160(SB), R12
+	MOVQ	·_consts+8144(SB), R12
 	ADDQ	R8, R12
 	MOVLQSX	(R12), R12
 	LEAQ	272(R11), R13
@@ -1379869,7 +1379197,7 @@ pc727:
 	NOP
 	CMPQ	R10, R11
 	JCS	pc844
-	MOVQ	·_consts+8152(SB), R10
+	MOVQ	·_consts+8136(SB), R10
 	MOVBLZX	(R10)(R8*1), R11
 	TESTL	R11, R11
 	JEQ	pc773
@@ -1380215,7 +1379543,7 @@ pc2090:
 	MOVQ	248(SP), R13
 	MOVQ	$-9223372036854775801, R15
 pc2190:
-	MOVQ	·_consts+8168(SB), R9
+	MOVQ	·_consts+8152(SB), R9
 	MOVQ	(R9)(R8*1), R9
 	NOP
 	TESTQ	R9, R9
@@ -1380421,7 +1379749,7 @@ pc3069:
 	ORL	R11, (R8)(R10*1)
 	JMP	pc3519
 pc3134:
-	MOVQ	·_consts+4192(SB), SI
+	MOVQ	·_consts+4176(SB), SI
 	MOVQ	(R8)(SI*1), SI
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(DX)
@@ -1381162,7 +1380490,7 @@ pc1504:
 	MOVQ	AX, DX
 	MOVL	92(SP), R11
 pc1605:
-	MOVQ	·_consts+8176(SB), R9
+	MOVQ	·_consts+8160(SB), R9
 	MOVQ	(SI)(R9*1), R9
 	CMPQ	R9, $1591200
 	JEQ	pc1651
@@ -1381372,7 +1380700,7 @@ pc2325:
 	MOVQ	240(AX), BX
 	MOVQ	AX, DX
 pc2427:
-	ADDQ	·_consts+4456(SB), SI
+	ADDQ	·_consts+4440(SB), SI
 	MOVQ	(SI), SI
 	LEAQ	-1(BX), R8
 	MOVQ	R8, 240(DX)
@@ -1382190,7 +1381518,7 @@ pc458:
 	TESTQ	DI, DI
 	JNE	pc2037
 pc471:
-	MOVQ	·_consts+8184(SB), DI
+	MOVQ	·_consts+8168(SB), DI
 	MOVQ	(DI)(DX*1), DI
 	CMPQ	DI, $1591216
 	JNE	pc1800
@@ -1388876,7 +1388204,7 @@ pc625:
 	LEAL	-10(R11), R15
 	CMPL	R15, $-10
 	JHI	pc766
-	MOVQ	·_consts+8192(SB), DX
+	MOVQ	·_consts+8176(SB), DX
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc677
@@ -1389835,7 +1389163,7 @@ pc347:
 	INCL	(DX)(BX*1)
 	JMP	pc583
 pc407:
-	MOVQ	·_consts+8200(SB), R8
+	MOVQ	·_consts+8184(SB), R8
 	MOVBLZX	(DX)(R8*1), R9
 	TESTL	R9, R9
 	JNE	pc583
@@ -1389861,7 +1389189,7 @@ pc407:
 	MOVQ	R8, DX
 	JMP	pc583
 pc496:
-	MOVQ	·_consts+8208(SB), R8
+	MOVQ	·_consts+8192(SB), R8
 	MOVBLZX	(DX)(R8*1), R9
 	NOP
 	TESTL	R9, R9
@@ -1389907,7 +1389235,7 @@ pc613:
 	MOVQ	(DX)(R9*1), DX
 	TESTQ	DX, DX
 	JNE	pc737
-	MOVQ	·_consts+8216(SB), DX
+	MOVQ	·_consts+8200(SB), DX
 	MOVBLZX	(DX)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc689
@@ -1389972,7 +1389300,7 @@ pc806:
 	NOP
 	JMP	pc1039
 pc869:
-	MOVQ	·_consts+8200(SB), DX
+	MOVQ	·_consts+8184(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1039
@@ -1389997,7 +1389325,7 @@ pc869:
 	MOVQ	l0+8(FP), BX
 	JMP	pc1039
 pc957:
-	MOVQ	·_consts+8208(SB), DX
+	MOVQ	·_consts+8192(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1039
@@ -1390036,7 +1389364,7 @@ pc1066:
 	LEAL	-10(R11), R12
 	CMPL	R12, $-10
 	JHI	pc1226
-	MOVQ	·_consts+8192(SB), DX
+	MOVQ	·_consts+8176(SB), DX
 	MOVBLZX	(DX)(R9*1), DX
 	TESTL	DX, DX
 	JNE	pc1188
@@ -1390172,7 +1389500,7 @@ pc1517:
 	INCL	(R9)(DX*1)
 	JMP	pc1737
 pc1567:
-	MOVQ	·_consts+8200(SB), DX
+	MOVQ	·_consts+8184(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1737
@@ -1390197,7 +1389525,7 @@ pc1567:
 	MOVQ	l0+8(FP), BX
 	JMP	pc1737
 pc1655:
-	MOVQ	·_consts+8208(SB), DX
+	MOVQ	·_consts+8192(SB), DX
 	MOVBLZX	(R9)(DX*1), R10
 	TESTL	R10, R10
 	JNE	pc1737
@@ -1401014,7 +1400342,7 @@ pc3875:
 	MOVQ	$-14, BX
 	JMP	pc3689
 pc3900:
-	MOVQ	·_consts+8232(SB), R9
+	MOVQ	·_consts+8216(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc3929
@@ -1402294,7 +1401622,7 @@ pc3419:
 	MOVQ	$-14, BX
 	JMP	pc3807
 pc3444:
-	MOVQ	·_consts+8232(SB), R9
+	MOVQ	·_consts+8216(SB), R9
 	MOVBLZX	(R8)(R9*1), R10
 	TESTL	R10, R10
 	JEQ	pc3473
@@ -1403583,7 +1402911,7 @@ pc1314:
 	MOVL	$1, CX
 	JMP	pc1355
 pc1336:
-	MOVQ	·_consts+8240(SB), R12
+	MOVQ	·_consts+8224(SB), R12
 	MOVL	CX, CX
 	SHLQ	$2, CX
 	ADDL	R12, CX
@@ -1411812,7 +1411140,7 @@ pc1925:
 	MOVBLZX	(R9)(SI*1), R9
 	BTL	$0, R9
 	JCC	pc2045
-	MOVQ	·_consts+4168(SB), R9
+	MOVQ	·_consts+4152(SB), R9
 	MOVBLZX	(R9)(SI*1), R10
 	TESTL	R10, R10
 	JNE	pc2184
@@ -1411879,7 +1411207,7 @@ pc2184:
 	MOVBLZX	(SI)(R9*1), R9
 	BTL	$0, R9
 	JCC	pc2276
-	MOVQ	·_consts+4168(SB), R9
+	MOVQ	·_consts+4152(SB), R9
 	MOVBLZX	(SI)(R9*1), R10
 	TESTL	R10, R10
 	JNE	pc2390
@@ -1413126,7 +1412454,7 @@ pc2885:
 	MOVQ	224(SP), R10
 	JMP	pc3409
 pc3065:
-	MOVQ	·_consts+8248(SB), R9
+	MOVQ	·_consts+8232(SB), R9
 	MOVBLZX	(SI)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc3152
@@ -1413153,7 +1412481,7 @@ pc3152:
 	MOVL	$-95, AX
 	JMP	pc3409
 pc3162:
-	MOVQ	·_consts+8248(SB), R9
+	MOVQ	·_consts+8232(SB), R9
 	MOVBLZX	(SI)(R9*1), R11
 	TESTL	R11, R11
 	JNE	pc3249
@@ -1413815,7 +1413143,7 @@ pc1331:
 	MOVQ	(R10)(R8*1), R8
 	TESTQ	R12, R12
 	JNE	pc1456
-	MOVQ	·_consts+8256(SB), R8
+	MOVQ	·_consts+8240(SB), R8
 	MOVBLZX	(R10)(R8*1), R11
 	NOP
 	TESTL	R11, R11
@@ -1417399,7 +1416727,7 @@ pc85:
 	MOVL	R10, (R9)(CX*1)
 	MOVQ	·_consts+368(SB), CX
 	MOVQ	DX, (R9)(CX*1)
-	MOVQ	·_consts+8264(SB), CX
+	MOVQ	·_consts+8248(SB), CX
 	MOVL	(CX)(R9*1), CX
 	CMPL	CX, R10
 	JGT	pc272
@@ -1417563,7 +1416891,7 @@ pc738:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	CMPL	DX, SI
@@ -1417612,7 +1416940,7 @@ pc940:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1417707,7 +1417035,7 @@ pc1298:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1417787,7 +1417115,7 @@ pc1584:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	CMPL	DX, SI
@@ -1417856,7 +1417184,7 @@ pc1799:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1417954,7 +1417282,7 @@ pc2177:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1418046,7 +1417374,7 @@ pc2603:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	CMPL	DX, SI
@@ -1418122,7 +1417450,7 @@ pc2810:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1418211,7 +1417539,7 @@ pc3224:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1418287,7 +1417615,7 @@ pc3489:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	CMPL	DX, SI
@@ -1418331,7 +1417659,7 @@ pc3719:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP
@@ -1418406,7 +1417734,7 @@ pc3897:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	CMPL	DX, SI
@@ -1418450,7 +1417778,7 @@ pc4199:
 	MOVL	SI, (R9)(BX*1)
 	MOVQ	·_consts+368(SB), BX
 	MOVQ	DX, (R9)(BX*1)
-	MOVQ	·_consts+8264(SB), DX
+	MOVQ	·_consts+8248(SB), DX
 	MOVL	(R9)(DX*1), DX
 	NEGL	DX
 	NOP

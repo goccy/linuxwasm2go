@@ -626193,7 +626193,7 @@ pc2014:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -626711,7 +626711,7 @@ pc3806:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -627275,7 +627275,7 @@ pc5790:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -627793,7 +627793,7 @@ pc7582:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -628357,7 +628357,7 @@ pc9566:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -628875,7 +628875,7 @@ pc11358:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -661662,7 +661662,7 @@ pc593:
 	MOVQ BX, 8(SP)
 	MOVQ CX, 16(SP)
 	MOVQ DI, 24(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVQ	m+0(FP), DX
 	MOVQ	240(DX), SI
 	MOVQ	DX, AX
@@ -834216,7 +834216,7 @@ pc2785:
 	MOVQ	DX, AX
 	NOP
 	MOVQ AX, 0(SP)
-	CALL github·com∕goccy∕linuxwasm2go∕p4·Fn15318(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15318(SB)
 	MOVQ	m+0(FP), AX
 	MOVQ	32(AX), R9
 	MOVQ	240(AX), SI

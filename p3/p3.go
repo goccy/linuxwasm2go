@@ -310,4 +310,5 @@ func InitElemSeg_3_1(m *base.Module) {
 	m.T0[7521] = Fn13928
 	m.T0[7526] = Fn13936
 	m.T0[7581] = Fn14041
+	m.T0[8625] = Fn15481
 }

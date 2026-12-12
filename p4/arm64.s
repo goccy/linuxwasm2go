@@ -938,7 +938,7 @@ pc1148:
 	MOVD	R8, R9
 	CMP	$11, R9
 	BLS	pc1268
-	MOVD	·_consts+8272(SB), R8
+	MOVD	·_consts+8256(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1260
 	MOVD	$1, R7
@@ -975,7 +975,7 @@ pc1288:
 	SUB	$2, R8, R9
 	CMPW	$8, R9
 	BHI	pc1392
-	MOVD	·_consts+8272(SB), R8
+	MOVD	·_consts+8256(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1384
 	MOVD	$1, R7
@@ -1251,12 +1251,12 @@ TEXT ·Fn10025(SB), $16-28
 	MOVWU	R4, R4
 	MOVD	$3264, R5
 	MOVW	R5, (R0)(R4)
-	MOVD	·_consts+8280(SB), R4
+	MOVD	·_consts+8264(SB), R4
 	MOVW	(R0)(R4), R4
 	ADD	$212, R2, R5
 	MOVWU	R5, R5
 	MOVW	R4, (R0)(R5)
-	MOVD	·_consts+8288(SB), R4
+	MOVD	·_consts+8272(SB), R4
 	MOVW	(R0)(R4), R4
 	ADD	$18, R2, R5
 	MOVWU	R5, R5
@@ -1380,7 +1380,7 @@ pc440:
 	ADD	$204, R2, R1
 	MOVWU	R1, R1
 	MOVW	ZR, (R0)(R1)
-	MOVD	·_consts+8296(SB), R1
+	MOVD	·_consts+8280(SB), R1
 	MOVW	(R0)(R1), R1
 	ADD	$448, R2, R5
 	MOVWU	R5, R5
@@ -2684,7 +2684,7 @@ pc72:
 	MOVBU	(R6)(R13), R13
 	NOP
 	TBZ	$2, R13, pc256
-	MOVD	·_consts+8304(SB), R8
+	MOVD	·_consts+8288(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc232
 	MOVD	$1, R7
@@ -3319,7 +3319,7 @@ pc840:
 	MOVD	200(RSP), R2
 	JMP	pc2604
 pc864:
-	MOVD	·_consts+8312(SB), R5
+	MOVD	·_consts+8296(SB), R5
 	MOVBU	(R10)(R5), R6
 	CBNZW	R6, pc2584
 	MOVD	$1, R6
@@ -4151,7 +4151,7 @@ pc864:
 	MOVW	R17, (R10)(R16)
 	JMP	pc1176
 pc940:
-	MOVD	·_consts+8328(SB), R16
+	MOVD	·_consts+8312(SB), R16
 	MOVBU	(R10)(R16), R17
 	CBNZW	R17, pc1176
 	MOVD	$1, R5
@@ -4185,7 +4185,7 @@ pc940:
 	MOVD	200(RSP), R15
 	JMP	pc1176
 pc1060:
-	MOVD	·_consts+8320(SB), R16
+	MOVD	·_consts+8304(SB), R16
 	MOVBU	(R10)(R16), R17
 	CBNZW	R17, pc1176
 	MOVD	$1, R5
@@ -5526,7 +5526,7 @@ pc304:
 	MOVD	ZR, R13
 	JMP	pc1044
 pc384:
-	MOVD	·_consts+8336(SB), R8
+	MOVD	·_consts+8320(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc408
 	MOVD	ZR, R1
@@ -6391,7 +6391,7 @@ pc120:
 	MOVW	432(R6), R4
 	CMPW	$1, R4
 	BEQ	pc288
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6453,7 +6453,7 @@ pc288:
 	MOVD	240(R3), R5
 	JMP	pc2088
 pc352:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6515,7 +6515,7 @@ pc480:
 	MOVW	(R6)(R4), R9
 	CMPW	$1, R9
 	BEQ	pc692
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6580,7 +6580,7 @@ pc692:
 	MOVD	240(R3), R5
 	JMP	pc2088
 pc768:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6636,7 +6636,7 @@ pc896:
 	MOVW	(R6)(R4), R9
 	CMPW	$1, R9
 	BEQ	pc1084
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6701,7 +6701,7 @@ pc1084:
 	MOVD	240(R3), R5
 	JMP	pc2088
 pc1160:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6754,7 +6754,7 @@ pc1288:
 	MOVW	(R6)(R4), R9
 	CMPW	$1, R9
 	BEQ	pc1464
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6819,7 +6819,7 @@ pc1464:
 	MOVD	240(R3), R5
 	JMP	pc2088
 pc1540:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -6884,7 +6884,7 @@ pc1668:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc1880
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -6949,7 +6949,7 @@ pc1880:
 	MOVD	240(R3), R5
 	JMP	pc2088
 pc1952:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -8497,7 +8497,7 @@ pc732:
 	MOVD	$-12, R1
 	JMP	pc856
 pc752:
-	MOVD	·_consts+8352(SB), R8
+	MOVD	·_consts+8336(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc776
 	MOVD	$-22, R1
@@ -8656,7 +8656,7 @@ pc1184:
 	MOVD	160(RSP), R5
 	JMP	pc1504
 pc1324:
-	MOVD	·_consts+8360(SB), R8
+	MOVD	·_consts+8344(SB), R8
 	MOVBU	(R6)(R8), R10
 	CBNZW	R10, pc1440
 	MOVD	R14, 192(RSP)
@@ -9365,7 +9365,7 @@ pc84:
 	MOVD	64(R0), R9
 	SUB	$80, R9, R6
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+8368(SB), R10
+	MOVD	·_consts+8352(SB), R10
 	ADD	$24, R2, R11
 	MOVWU	R11, R11
 	SUB	$72, R9, R12
@@ -9666,7 +9666,7 @@ pc1132:
 	MOVW	R19, (R8)(R12)
 	JMP	pc1460
 pc1192:
-	MOVD	·_consts+8328(SB), R12
+	MOVD	·_consts+8312(SB), R12
 	MOVBU	(R8)(R12), R19
 	CBNZW	R19, pc1460
 	MOVD	$1, R5
@@ -9704,7 +9704,7 @@ pc1192:
 	MOVD	360(RSP), R23
 	JMP	pc1460
 pc1328:
-	MOVD	·_consts+8320(SB), R12
+	MOVD	·_consts+8304(SB), R12
 	MOVBU	(R8)(R12), R19
 	CBNZW	R19, pc1460
 	MOVD	$1, R5
@@ -9937,7 +9937,7 @@ pc2104:
 	MOVD	$-90, R3
 	JMP	pc300
 pc2116:
-	MOVD	·_consts+8376(SB), R5
+	MOVD	·_consts+8360(SB), R5
 	MOVBU	(R8)(R5), R6
 	CBZW	R6, pc2160
 	MOVD	l0+8(FP), R1
@@ -10186,7 +10186,7 @@ pc2932:
 	MOVW	R24, (R8)(R9)
 	JMP	pc3300
 pc2992:
-	MOVD	·_consts+8328(SB), R9
+	MOVD	·_consts+8312(SB), R9
 	MOVBU	(R8)(R9), R24
 	CBNZW	R24, pc3300
 	MOVD	$1, R5
@@ -10229,7 +10229,7 @@ pc2992:
 	MOVD	272(RSP), R26
 	JMP	pc3300
 pc3148:
-	MOVD	·_consts+8320(SB), R9
+	MOVD	·_consts+8304(SB), R9
 	MOVBU	(R8)(R9), R24
 	CBNZW	R24, pc3300
 	MOVD	$1, R5
@@ -11506,9 +11506,9 @@ pc56:
 	MOVD	R8, 520(RSP)
 	MOVD	R3, (R5)(R8)
 	MOVD	72(R0), R9
-	MOVD	·_consts+7776(SB), R10
+	MOVD	·_consts+7760(SB), R10
 	MOVD	R9, (R5)(R10)
-	MOVD	·_consts+4728(SB), R9
+	MOVD	·_consts+4712(SB), R9
 	MOVD	(R5)(R9), R10
 	MOVD	R10, 376(RSP)
 	MOVD	ZR, (R5)(R9)
@@ -11703,7 +11703,7 @@ pc676:
 	MOVD	R11, R1
 	MOVD	432(RSP), R3
 pc832:
-	MOVD	·_consts+8384(SB), R11
+	MOVD	·_consts+8368(SB), R11
 	MOVD	(R5)(R11), R11
 	MOVD	R11, 424(RSP)
 	MOVD	ZR, 11362560(R5)
@@ -12043,7 +12043,7 @@ pc2024:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn1292(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R1
-	MOVD	·_consts+8392(SB), R2
+	MOVD	·_consts+8376(SB), R2
 	MOVD	240(R0), R3
 	MOVD	(R1)(R2), R4
 	MOVD	ZR, (R1)(R2)
@@ -12057,7 +12057,7 @@ pc2076:
 	CMP	R5, R4
 	BNE	pc2136
 pc2096:
-	MOVD	·_consts+7776(SB), R2
+	MOVD	·_consts+7760(SB), R2
 	MOVD	ZR, (R1)(R2)
 	MOVD	456(RSP), R1
 	MOVD	R1, 64(R0)
@@ -12206,7 +12206,7 @@ pc2564:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	R2, 536(RSP)
-	MOVD	·_consts+8392(SB), R3
+	MOVD	·_consts+8376(SB), R3
 	MOVD	240(R0), R4
 	MOVD	168(RSP), R5
 	ADD	$16, R5, R5
@@ -12232,7 +12232,7 @@ pc2640:
 pc2676:
 	MOVWU	R5, R4
 	MOVD	R3, (R2)(R4)
-	MOVD	·_consts+8392(SB), R4
+	MOVD	·_consts+8376(SB), R4
 	MOVD	(R2)(R4), R6
 	CMP	R6, R3
 	CSEL	EQ, R5, R6, R3
@@ -12300,7 +12300,7 @@ pc2872:
 	BNE	pc2816
 	JMP	pc2984
 pc2904:
-	MOVD	·_consts+5136(SB), R6
+	MOVD	·_consts+5120(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc2984
 	MOVD	$1, R7
@@ -12357,7 +12357,7 @@ pc3040:
 	MOVD	m+0(FP), R0
 pc3088:
 	MOVWU	R4, R4
-	MOVD	·_consts+8400(SB), R6
+	MOVD	·_consts+8384(SB), R6
 	MOVD	(R1)(R6), R6
 	SUB	$1, R3, R3
 	MOVD	(R1)(R4), R4
@@ -12525,7 +12525,7 @@ pc3616:
 	MOVB	R15, 115(RSP)
 	CMP	R12, R13
 	BEQ	pc3748
-	MOVD	·_consts+7232(SB), R13
+	MOVD	·_consts+7216(SB), R13
 	MOVBU	(R5)(R13), R16
 	CBNZW	R16, pc3748
 	MOVD	R12, 192(RSP)
@@ -13496,7 +13496,7 @@ pc1596:
 	CMPW	$1, R9
 	BNE	pc1684
 	MOVD	R5, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R0, R9
 	MOVD	R9, 200(RSP)
 	MOVD	(R5)(R7), R7
@@ -13955,7 +13955,7 @@ pc3100:
 	CMPW	$1, R9
 	BNE	pc3188
 	MOVD	R5, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R0, R9
 	MOVD	R9, 200(RSP)
 	MOVD	(R5)(R7), R7
@@ -14048,14 +14048,14 @@ pc3428:
 pc3472:
 	MOVWU	R9, R6
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R5)(R6), R10
 	CMP	R10, R7
 	CSEL	EQ, R9, R10, R11
 	MOVD	R11, (R5)(R6)
 	BNE	pc3420
 	CBNZ	R7, pc3832
-	MOVD	·_consts+4736(SB), R6
+	MOVD	·_consts+4720(SB), R6
 	MOVD	64(R4), R7
 	SUB	$16, R7, R9
 	MOVD	(R5)(R6), R2
@@ -14179,14 +14179,14 @@ pc3876:
 pc3920:
 	MOVWU	R9, R6
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R5)(R6), R10
 	CMP	R10, R7
 	CSEL	EQ, R9, R10, R11
 	MOVD	R11, (R5)(R6)
 	BNE	pc3868
 	CBNZ	R7, pc4280
-	MOVD	·_consts+4736(SB), R6
+	MOVD	·_consts+4720(SB), R6
 	MOVD	64(R4), R7
 	SUB	$16, R7, R9
 	MOVD	(R5)(R6), R2
@@ -14581,7 +14581,7 @@ pc1020:
 	CMPW	$1, R8
 	BNE	pc1112
 	MOVD	R4, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R6, R6
 	MOVD	R6, 192(RSP)
 	MOVD	(R4)(R7), R7
@@ -14640,7 +14640,7 @@ pc1152:
 	CMPW	$1, R8
 	BNE	pc1312
 	MOVD	R4, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R5, R5
 	MOVD	R5, 192(RSP)
 	MOVD	(R4)(R7), R7
@@ -14716,7 +14716,7 @@ pc1408:
 	CMPW	$1, R8
 	BNE	pc1580
 	MOVD	R4, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R5, R5
 	MOVD	R5, 192(RSP)
 	MOVD	(R4)(R7), R7
@@ -14794,7 +14794,7 @@ pc1688:
 	CMPW	$1, R8
 	BNE	pc1852
 	MOVD	R4, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R5, R5
 	MOVD	R5, 192(RSP)
 	MOVD	(R4)(R7), R7
@@ -14911,7 +14911,7 @@ pc2116:
 	CMPW	$1, R8
 	BNE	pc2268
 	MOVD	R4, 352(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R5, R5
 	MOVD	R5, 192(RSP)
 	MOVD	(R4)(R7), R7
@@ -14957,14 +14957,14 @@ pc2344:
 pc2380:
 	MOVWU	R5, R6
 	MOVD	R7, (R4)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R4)(R6), R8
 	CMP	R8, R7
 	CSEL	EQ, R5, R8, R9
 	MOVD	R9, (R4)(R6)
 	BNE	pc2336
 	CBNZ	R7, pc2732
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	64(R0), R6
 	SUB	$16, R6, R7
 	MOVD	(R4)(R5), R2
@@ -15088,14 +15088,14 @@ pc2788:
 pc2824:
 	MOVWU	R5, R6
 	MOVD	R7, (R4)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R4)(R6), R8
 	CMP	R8, R7
 	CSEL	EQ, R5, R8, R9
 	MOVD	R9, (R4)(R6)
 	BNE	pc2780
 	CBNZ	R7, pc3176
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	64(R0), R6
 	SUB	$16, R6, R7
 	MOVD	(R4)(R5), R2
@@ -15214,14 +15214,14 @@ pc3216:
 pc3252:
 	MOVWU	R5, R6
 	MOVD	R7, (R4)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R4)(R6), R8
 	CMP	R8, R7
 	CSEL	EQ, R5, R8, R9
 	MOVD	R9, (R4)(R6)
 	BNE	pc3208
 	CBNZ	R7, pc3604
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	64(R0), R6
 	SUB	$16, R6, R7
 	MOVD	(R4)(R5), R2
@@ -15339,14 +15339,14 @@ pc3640:
 pc3676:
 	MOVWU	R5, R6
 	MOVD	R7, (R4)(R6)
-	MOVD	·_consts+4728(SB), R6
+	MOVD	·_consts+4712(SB), R6
 	MOVD	(R4)(R6), R8
 	CMP	R8, R7
 	CSEL	EQ, R5, R8, R9
 	MOVD	R9, (R4)(R6)
 	BNE	pc3632
 	CBNZ	R7, pc4028
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	64(R0), R6
 	SUB	$16, R6, R7
 	MOVD	(R4)(R5), R2
@@ -15463,14 +15463,14 @@ pc4060:
 pc4100:
 	MOVWU	R6, R5
 	MOVD	R7, (R4)(R5)
-	MOVD	·_consts+4728(SB), R5
+	MOVD	·_consts+4712(SB), R5
 	MOVD	(R4)(R5), R8
 	CMP	R8, R7
 	CSEL	EQ, R6, R8, R9
 	MOVD	R9, (R4)(R5)
 	BNE	pc4052
 	CBNZ	R7, pc4464
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	64(R3), R6
 	SUB	$16, R6, R7
 	MOVD	(R4)(R5), R2
@@ -17397,7 +17397,7 @@ pc64:
 	MOVD	11367488(R6), R9
 	CMP	$7, R9
 	BHI	pc212
-	MOVD	·_consts+8408(SB), R9
+	MOVD	·_consts+8392(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc212
 	MOVD	$1, R8
@@ -17489,7 +17489,7 @@ pc364:
 	MOVD	11367488(R3), R8
 	CMP	$7, R8
 	BHI	pc548
-	MOVD	·_consts+7832(SB), R8
+	MOVD	·_consts+7816(SB), R8
 	MOVBU	(R3)(R8), R9
 	CBNZW	R9, pc548
 	MOVD	R5, 152(RSP)
@@ -17754,7 +17754,7 @@ pc1284:
 	MOVD	(R6)(R11), R11
 	CMP	$7, R12
 	BHI	pc1460
-	MOVD	·_consts+7824(SB), R12
+	MOVD	·_consts+7808(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc1460
 	MOVD	R11, 120(RSP)
@@ -17897,7 +17897,7 @@ pc128:
 	MOVD	11367488(R8), R11
 	CMP	$7, R11
 	BHI	pc360
-	MOVD	·_consts+7832(SB), R11
+	MOVD	·_consts+7816(SB), R11
 	MOVBU	(R8)(R11), R13
 	CBNZW	R13, pc360
 	MOVD	$1, R7
@@ -18822,7 +18822,7 @@ pc356:
 	MOVD	m+0(FP), R0
 pc424:
 	MOVWU	R6, R9
-	MOVD	·_consts+8432(SB), R10
+	MOVD	·_consts+8416(SB), R10
 	MOVW	(R4)(R10), R10
 	MOVD	(R4)(R9), R9
 	CMPW	$0, R10
@@ -18938,7 +18938,7 @@ pc756:
 	MOVD	m+0(FP), R0
 pc820:
 	MOVWU	R8, R11
-	MOVD	·_consts+8416(SB), R12
+	MOVD	·_consts+8400(SB), R12
 	MOVW	(R4)(R12), R12
 	MOVD	(R4)(R11), R13
 	CMPW	$0, R12
@@ -18946,7 +18946,7 @@ pc820:
 	MOVD	R13, R2
 	JMP	pc1000
 pc856:
-	MOVD	·_consts+8424(SB), R12
+	MOVD	·_consts+8408(SB), R12
 	MOVW	(R4)(R12), R12
 	CBNZW	R12, pc880
 	MOVD	R13, R2
@@ -19322,7 +19322,7 @@ pc992:
 	MOVD	104(RSP), R7
 pc1120:
 	MOVD	R3, 240(RSP)
-	MOVD	·_consts+8440(SB), R16
+	MOVD	·_consts+8424(SB), R16
 	MOVD	(R6)(R16), R16
 	MOVWU	R16, R17
 	MOVD	(R6)(R17), R19
@@ -20101,7 +20101,7 @@ pc1516:
 	MOVWU	R10, R10
 	MOVBU	(R30)(R10), R10
 	TBZ	$5, R10, pc1640
-	MOVD	·_consts+8448(SB), R10
+	MOVD	·_consts+8432(SB), R10
 	MOVBU	(R30)(R10), R11
 	CBNZW	R11, pc1640
 	MOVD	$1, R5
@@ -21444,7 +21444,7 @@ pc192:
 	MOVD	ZR, R1
 	JMP	pc2780
 pc264:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R8)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -22235,7 +22235,7 @@ pc88:
 	MOVD	11367488(R6), R9
 	CMP	$7, R9
 	BHI	pc248
-	MOVD	·_consts+8456(SB), R9
+	MOVD	·_consts+8440(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc248
 	MOVD	$1, R8
@@ -22294,7 +22294,7 @@ pc248:
 	MOVD	11367488(R6), R11
 	CMP	$7, R11
 	BHI	pc476
-	MOVD	·_consts+8464(SB), R11
+	MOVD	·_consts+8448(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc476
 	MOVD	$1, R8
@@ -22359,7 +22359,7 @@ pc560:
 	MOVD	(R6)(R10), R10
 	CMP	$7, R11
 	BHI	pc696
-	MOVD	·_consts+7824(SB), R11
+	MOVD	·_consts+7808(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc696
 	MOVD	R10, 152(RSP)
@@ -22481,7 +22481,7 @@ pc832:
 	MOVD	160(RSP), R0
 	JMP	pc1128
 pc1000:
-	MOVD	·_consts+7824(SB), R8
+	MOVD	·_consts+7808(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc1024
 	MOVD	160(RSP), R0
@@ -22734,7 +22734,7 @@ pc96:
 	MOVD	11367488(R11), R15
 	CMP	$7, R15
 	BHI	pc320
-	MOVD	·_consts+7832(SB), R15
+	MOVD	·_consts+7816(SB), R15
 	MOVBU	(R11)(R15), R17
 	CBNZW	R17, pc320
 	MOVW	R16, 156(RSP)
@@ -22867,7 +22867,7 @@ pc552:
 	MOVD	(R11)(R5), R5
 	CMP	$7, R6
 	BHI	pc736
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R11)(R6), R7
 	CBNZW	R7, pc736
 	MOVD	R5, 184(RSP)
@@ -22946,7 +22946,7 @@ pc832:
 	MOVD	(R11)(R5), R5
 	CMP	$7, R6
 	BHI	pc1004
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R11)(R6), R7
 	CBNZW	R7, pc1004
 	MOVD	R5, 176(RSP)
@@ -23044,7 +23044,7 @@ pc1128:
 	MOVD	(R11)(R5), R5
 	CMP	$7, R6
 	BHI	pc1328
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R11)(R6), R7
 	CBNZW	R7, pc1328
 	MOVD	R5, 168(RSP)
@@ -23149,7 +23149,7 @@ pc80:
 	MOVD	11367488(R6), R8
 	CMP	$7, R8
 	BHI	pc268
-	MOVD	·_consts+7832(SB), R8
+	MOVD	·_consts+7816(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc268
 	MOVD	R4, 176(RSP)
@@ -23221,7 +23221,7 @@ pc364:
 	MOVD	(R6)(R9), R11
 	CMP	$7, R10
 	BHI	pc532
-	MOVD	·_consts+7824(SB), R10
+	MOVD	·_consts+7808(SB), R10
 	MOVBU	(R6)(R10), R12
 	CBNZW	R12, pc532
 	MOVD	R11, 112(RSP)
@@ -23362,7 +23362,7 @@ pc664:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1024
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc1024
 	MOVD	$1, R7
@@ -23506,7 +23506,7 @@ pc1296:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1528
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc1528
 	MOVD	$1, R7
@@ -23610,7 +23610,7 @@ pc1644:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1876
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc1876
 	MOVD	$1, R7
@@ -23754,7 +23754,7 @@ pc2148:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc2380
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc2380
 	MOVD	$1, R7
@@ -23851,7 +23851,7 @@ pc2544:
 	MOVD	(R6)(R9), R11
 	CMP	$7, R10
 	BHI	pc2712
-	MOVD	·_consts+7824(SB), R10
+	MOVD	·_consts+7808(SB), R10
 	MOVBU	(R6)(R10), R12
 	CBNZW	R12, pc2712
 	MOVD	R11, 112(RSP)
@@ -23992,7 +23992,7 @@ pc2844:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3204
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc3204
 	MOVD	$1, R7
@@ -24136,7 +24136,7 @@ pc3476:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3708
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc3708
 	MOVD	$1, R7
@@ -24240,7 +24240,7 @@ pc3824:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc4056
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc4056
 	MOVD	$1, R7
@@ -24384,7 +24384,7 @@ pc4328:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc4560
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc4560
 	MOVD	$1, R7
@@ -24550,7 +24550,7 @@ pc68:
 	MOVD	R8, 288(RSP)
 	CMP	$7, R9
 	BHI	pc220
-	MOVD	·_consts+8472(SB), R9
+	MOVD	·_consts+8456(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc220
 	MOVD	$1, R8
@@ -24864,7 +24864,7 @@ pc1208:
 	MOVD	R4, 200(RSP)
 	JMP	pc1512
 pc1264:
-	MOVD	·_consts+6720(SB), R8
+	MOVD	·_consts+6704(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc1288
 	MOVD	$-86, R1
@@ -25412,7 +25412,7 @@ pc364:
 	MOVD	11367488(R6), R8
 	CMP	$7, R8
 	BHI	pc484
-	MOVD	·_consts+8480(SB), R8
+	MOVD	·_consts+8464(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc484
 	MOVD	$1, R9
@@ -25577,7 +25577,7 @@ pc944:
 	MOVBU	(R4)(R8), R9
 	CMPW	$6, R9
 	BLO	pc1088
-	MOVD	·_consts+8488(SB), R10
+	MOVD	·_consts+8472(SB), R10
 	MOVBU	(R4)(R10), R11
 	CBNZW	R11, pc1076
 	MOVD	R6, 168(RSP)
@@ -25612,7 +25612,7 @@ pc1076:
 	MOVD	$747668, R9
 	JMP	pc1112
 pc1088:
-	MOVD	·_consts+8496(SB), R10
+	MOVD	·_consts+8480(SB), R10
 	MOVWU	R9, R9
 	ADD	R9<<3, R10, R9
 	MOVWU	R9, R9
@@ -26472,7 +26472,7 @@ pc52:
 	MOVW	R12, (R5)(R11)
 	MOVD	·_consts+368(SB), R11
 	MOVD	ZR, (R5)(R11)
-	MOVD	·_consts+8504(SB), R11
+	MOVD	·_consts+8488(SB), R11
 	MOVD	(R5)(R11), R11
 	MOVD	$1631512, R12
 	CMP	R12, R11
@@ -26481,7 +26481,7 @@ pc196:
 	MOVD	·_consts+368(SB), R11
 	MOVD	$1, R12
 	MOVD	R12, (R5)(R11)
-	MOVD	·_consts+8520(SB), R11
+	MOVD	·_consts+8504(SB), R11
 	MOVD	(R5)(R11), R11
 	MOVD	$1631440, R12
 	CMP	R12, R11
@@ -26684,7 +26684,7 @@ pc912:
 	MOVD	(R5)(R13), R15
 	CMPW	$2, R14
 	BNE	pc1052
-	MOVD	·_consts+8528(SB), R14
+	MOVD	·_consts+8512(SB), R14
 	MOVW	(R5)(R14), R16
 	SUB	$1, R16, R16
 	MOVW	R16, (R5)(R14)
@@ -26743,7 +26743,7 @@ pc1128:
 	MOVD	(R5)(R13), R15
 	CMPW	$2, R14
 	BNE	pc1268
-	MOVD	·_consts+8512(SB), R14
+	MOVD	·_consts+8496(SB), R14
 	MOVW	(R5)(R14), R16
 	SUB	$1, R16, R16
 	MOVW	R16, (R5)(R14)
@@ -26915,7 +26915,7 @@ pc508:
 	MOVD	(R2)(R7), R5
 	CMP	$7, R4
 	BHI	pc716
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc716
 	MOVD	R5, 176(RSP)
@@ -27115,7 +27115,7 @@ pc56:
 	MOVD	64(R0), R4
 	SUB	$112, R4, R2
 	MOVD	R2, 64(R0)
-	MOVD	·_consts+8536(SB), R5
+	MOVD	·_consts+8520(SB), R5
 	MOVBU	(R3)(R5), R5
 	CBNZW	R5, pc1268
 	MOVD	R4, 248(RSP)
@@ -27128,7 +27128,7 @@ pc56:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8552(SB), R4
+	MOVD	·_consts+8536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -27163,7 +27163,7 @@ pc212:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8552(SB), R4
+	MOVD	·_consts+8536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -27188,11 +27188,11 @@ pc212:
 	MOVW	140(RSP), R1
 pc324:
 	CBNZW	R1, pc3928
-	MOVD	·_consts+8560(SB), R4
+	MOVD	·_consts+8544(SB), R4
 	MOVW	(R5)(R4), R4
 	CMPW	$1, R4
 	BNE	pc376
-	MOVD	·_consts+8568(SB), R4
+	MOVD	·_consts+8552(SB), R4
 	MOVD	(R5)(R4), R6
 	CBNZ	R6, pc376
 	MOVD	$786008, R6
@@ -27232,7 +27232,7 @@ pc376:
 pc508:
 	CBNZ	R8, pc1136
 pc512:
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R5)(R4), R1
 	SUB	$1, R2, R4
 	MOVD	R4, 240(R0)
@@ -27337,7 +27337,7 @@ pc712:
 	MOVWU	R5, R5
 	MOVD	$567024, R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+6880(SB), R5
+	MOVD	·_consts+6864(SB), R5
 	MOVD	(R4)(R5), R5
 	ADD	$48, R1, R6
 	MOVWU	R6, R6
@@ -27529,7 +27529,7 @@ pc1464:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8552(SB), R4
+	MOVD	·_consts+8536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -27557,7 +27557,7 @@ pc1464:
 	MOVD	R3, R2
 	JMP	pc3928
 pc1644:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -27571,7 +27571,7 @@ pc1644:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R4
 	MOVD	32(R4), R5
-	MOVD	·_consts+8576(SB), R6
+	MOVD	·_consts+8560(SB), R6
 	MOVD	240(R4), R7
 	MOVD	R0, (R5)(R6)
 	CBNZ	R0, pc1716
@@ -27581,36 +27581,36 @@ pc1644:
 pc1716:
 	MOVD	R5, 368(RSP)
 	MOVD	R7, 336(RSP)
-	MOVD	·_consts+8584(SB), R6
+	MOVD	·_consts+8568(SB), R6
 	MOVD	$1631424, R7
 	MOVD	R7, (R5)(R6)
+	MOVD	·_consts+8496(SB), R6
+	MOVW	ZR, (R5)(R6)
+	MOVD	·_consts+8576(SB), R6
+	MOVD	$1631512, R8
+	MOVD	R8, (R5)(R6)
+	MOVD	·_consts+8488(SB), R6
+	MOVD	R8, (R5)(R6)
 	MOVD	·_consts+8512(SB), R6
 	MOVW	ZR, (R5)(R6)
-	MOVD	·_consts+8592(SB), R6
-	MOVD	$1631512, R8
+	MOVD	·_consts+8584(SB), R6
+	MOVD	$1631440, R8
 	MOVD	R8, (R5)(R6)
 	MOVD	·_consts+8504(SB), R6
 	MOVD	R8, (R5)(R6)
-	MOVD	·_consts+8528(SB), R6
-	MOVW	ZR, (R5)(R6)
-	MOVD	·_consts+8600(SB), R6
-	MOVD	$1631440, R8
-	MOVD	R8, (R5)(R6)
-	MOVD	·_consts+8520(SB), R6
-	MOVD	R8, (R5)(R6)
-	MOVD	·_consts+8608(SB), R6
+	MOVD	·_consts+8592(SB), R6
 	MOVD	$1631480, R8
 	MOVD	R8, (R5)(R6)
-	MOVD	·_consts+8616(SB), R6
+	MOVD	·_consts+8600(SB), R6
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+8624(SB), R6
+	MOVD	·_consts+8608(SB), R6
 	MOVD	$5289, R8
 	MOVD	R8, (R5)(R6)
-	MOVD	·_consts+7792(SB), R6
+	MOVD	·_consts+7776(SB), R6
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+8632(SB), R6
+	MOVD	·_consts+8616(SB), R6
 	MOVD	ZR, (R5)(R6)
-	MOVD	·_consts+8640(SB), R6
+	MOVD	·_consts+8624(SB), R6
 	MOVD	ZR, (R5)(R6)
 	MOVD	$1631608, R6
 	STP	(R6, R6), 1631608(R5)
@@ -27640,16 +27640,16 @@ pc1716:
 	STP	(R6, R6), 1631800(R5)
 	MOVD	ZR, 1631600(R5)
 	STPW	(ZR, ZR), 1631816(R5)
-	MOVD	·_consts+8648(SB), R6
+	MOVD	·_consts+8632(SB), R6
 	MOVD	$1631544, R7
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+8656(SB), R6
+	MOVD	·_consts+8640(SB), R6
 	MOVD	$5290, R8
 	MOVD	R8, (R5)(R6)
-	LDP	·_consts+8664(SB), (R6, R8)
+	LDP	·_consts+8648(SB), (R6, R8)
 	MOVW	(R5)(R6), R6
 	MOVW	R6, (R5)(R8)
-	MOVD	·_consts+8680(SB), R6
+	MOVD	·_consts+8664(SB), R6
 	MOVD	R7, (R5)(R6)
 	MOVD	248(RSP), R5
 	SUB	$80, R5, R1
@@ -28007,7 +28007,7 @@ pc3420:
 	MOVD	R6, R2
 	JMP	pc3928
 pc3432:
-	MOVD	·_consts+8544(SB), R7
+	MOVD	·_consts+8528(SB), R7
 	MOVD	296(RSP), R8
 	MOVD	R8, (R5)(R7)
 	SUB	$1, R6, R5
@@ -28024,7 +28024,7 @@ pc3432:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R4
 	MOVD	32(R4), R5
-	MOVD	·_consts+8440(SB), R6
+	MOVD	·_consts+8424(SB), R6
 	MOVD	240(R4), R7
 	MOVD	R0, (R5)(R6)
 	CBNZ	R0, pc3516
@@ -28032,7 +28032,7 @@ pc3432:
 	MOVD	R7, R2
 	JMP	pc3928
 pc3516:
-	MOVD	·_consts+7808(SB), R2
+	MOVD	·_consts+7792(SB), R2
 	MOVW	(R5)(R2), R2
 	CMPW	$0, R2
 	BLE	pc3576
@@ -28049,7 +28049,7 @@ pc3516:
 	MOVD	240(R0), R7
 	MOVD	R0, R4
 pc3576:
-	MOVD	·_consts+8536(SB), R2
+	MOVD	·_consts+8520(SB), R2
 	MOVD	$1, R3
 	MOVB	R3, (R5)(R2)
 	SUB	$1, R7, R2
@@ -28075,7 +28075,7 @@ pc3576:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3712
 	MOVD	32(R2), R4
-	MOVD	·_consts+8552(SB), R5
+	MOVD	·_consts+8536(SB), R5
 	MOVD	(R4)(R5), R6
 	MOVD	$1592840, R7
 	CMP	R7, R6
@@ -28119,7 +28119,7 @@ pc3760:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3876
 	MOVD	32(R2), R4
-	MOVD	·_consts+8552(SB), R5
+	MOVD	·_consts+8536(SB), R5
 	MOVD	(R4)(R5), R6
 	MOVD	$1592840, R7
 	CMP	R7, R6
@@ -28142,7 +28142,7 @@ pc3876:
 	MOVD	R2, R5
 	MOVD	R3, R2
 pc3928:
-	MOVD	·_consts+8544(SB), R6
+	MOVD	·_consts+8528(SB), R6
 	MOVD	(R5)(R6), R1
 	CBZ	R1, pc4076
 	MOVD	R1, 232(RSP)
@@ -28171,7 +28171,7 @@ pc3928:
 	BNE	pc4252
 	MOVD	R6, 224(RSP)
 	MOVW	R8, 128(RSP)
-	MOVD	·_consts+8688(SB), R3
+	MOVD	·_consts+8672(SB), R3
 	MOVD	(R5)(R3), R3
 	MOVD	R3, 216(RSP)
 	MOVWU	R3, R4
@@ -28504,7 +28504,7 @@ pc5140:
 	MOVD	R5, R4
 	MOVD	R2, R5
 pc5152:
-	MOVD	·_consts+8544(SB), R1
+	MOVD	·_consts+8528(SB), R1
 	MOVD	ZR, (R4)(R1)
 	MOVD	R3, R7
 	MOVD	R5, R8
@@ -28688,7 +28688,7 @@ pc52:
 	SUB	$160, R5, R6
 	MOVD	R6, 64(R0)
 	MOVD	·_consts+640(SB), R6
-	MOVD	·_consts+8696(SB), R7
+	MOVD	·_consts+8680(SB), R7
 	MOVW	(R4)(R7), R7
 	MOVD	(R4)(R6), R6
 	MOVD	R6, 128(RSP)
@@ -28718,7 +28718,7 @@ pc156:
 	MOVW R2, 20(RSP)
 	MOVW R3, 24(RSP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVD	·_consts+8704(SB), R4
+	MOVD	·_consts+8688(SB), R4
 	MOVD	160(RSP), R5
 	SUB	$136, R5, R6
 	SUB	$128, R5, R7
@@ -28780,17 +28780,17 @@ pc340:
 	MOVD	R0, R1
 	MOVD	m+0(FP), R0
 pc412:
-	MOVD	·_consts+7800(SB), R3
+	MOVD	·_consts+7784(SB), R3
 	MOVD	$1, R15
 	MOVB	R15, (R12)(R3)
 	MOVD	·_consts+368(SB), R3
 	MOVD	ZR, (R12)(R3)
-	MOVD	·_consts+8584(SB), R3
+	MOVD	·_consts+8568(SB), R3
 	MOVD	(R12)(R3), R3
 	MOVD	$1631424, R16
 	CMP	R16, R3
 	BEQ	pc556
-	MOVD	·_consts+7792(SB), R17
+	MOVD	·_consts+7776(SB), R17
 	MOVD	(R12)(R17), R17
 	MOVD	(R12)(R8), R19
 	ADD	$8, R3, R20
@@ -28802,10 +28802,10 @@ pc412:
 	ADD	$8, R19, R3
 	MOVWU	R3, R3
 	MOVD	R17, (R12)(R3)
-	MOVD	·_consts+8584(SB), R3
+	MOVD	·_consts+8568(SB), R3
 	MOVD	$1631424, R17
 	MOVD	R17, (R12)(R3)
-	MOVD	·_consts+7792(SB), R3
+	MOVD	·_consts+7776(SB), R3
 	MOVD	R17, (R12)(R3)
 	JMP	pc564
 pc556:
@@ -28860,7 +28860,7 @@ pc660:
 	MOVD	R0, R1
 	MOVD	m+0(FP), R0
 pc756:
-	MOVD	·_consts+8440(SB), R3
+	MOVD	·_consts+8424(SB), R3
 	MOVD	(R12)(R3), R3
 	MOVWU	R3, R20
 	MOVD	(R12)(R20), R21
@@ -29017,15 +29017,15 @@ pc1328:
 	MOVD	(R12)(R11), R3
 	CMP	R9, R3
 	BNE	pc1464
-	MOVD	·_consts+7800(SB), R3
+	MOVD	·_consts+7784(SB), R3
 	MOVB	ZR, (R12)(R3)
-	MOVD	·_consts+8584(SB), R3
+	MOVD	·_consts+8568(SB), R3
 	MOVD	(R12)(R3), R3
 	CMP	R16, R3
 	BNE	pc340
 	JMP	pc1760
 pc1376:
-	MOVD	·_consts+8712(SB), R0
+	MOVD	·_consts+8696(SB), R0
 	MOVW	(R4)(R0), R2
 	ADD	$1, R2, R2
 	MOVW	R2, (R4)(R0)
@@ -29047,11 +29047,11 @@ pc1376:
 pc1464:
 	MOVD	·_consts+368(SB), R2
 	MOVD	ZR, (R12)(R2)
-	MOVD	·_consts+8584(SB), R2
+	MOVD	·_consts+8568(SB), R2
 	MOVD	(R12)(R2), R2
 	CMP	R16, R2
 	BEQ	pc1568
-	MOVD	·_consts+7792(SB), R3
+	MOVD	·_consts+7776(SB), R3
 	MOVD	(R12)(R3), R3
 	MOVD	(R12)(R7), R4
 	ADD	$8, R2, R15
@@ -29061,9 +29061,9 @@ pc1464:
 	MOVD	R2, (R12)(R4)
 	MOVWU	R3, R2
 	MOVD	R6, (R12)(R2)
-	MOVD	·_consts+8584(SB), R2
+	MOVD	·_consts+8568(SB), R2
 	MOVD	R17, (R12)(R2)
-	MOVD	·_consts+7792(SB), R2
+	MOVD	·_consts+7776(SB), R2
 	MOVD	R17, (R12)(R2)
 	MOVD	R3, (R12)(R7)
 pc1568:
@@ -29084,13 +29084,13 @@ pc1620:
 	MOVD	(R12)(R8), R2
 	CMP	R6, R2
 	BEQ	pc1692
-	MOVD	·_consts+8584(SB), R3
+	MOVD	·_consts+8568(SB), R3
 	MOVD	(R12)(R3), R3
 	MOVD	(R12)(R7), R4
 	ADD	$8, R2, R6
 	MOVWU	R6, R6
 	MOVD	R17, (R12)(R6)
-	MOVD	·_consts+8584(SB), R6
+	MOVD	·_consts+8568(SB), R6
 	MOVD	R2, (R12)(R6)
 	MOVWU	R4, R2
 	MOVD	R3, (R12)(R2)
@@ -29098,7 +29098,7 @@ pc1620:
 	MOVWU	R2, R2
 	MOVD	R4, (R12)(R2)
 pc1692:
-	MOVD	·_consts+8584(SB), R2
+	MOVD	·_consts+8568(SB), R2
 	MOVD	(R12)(R2), R2
 	CMP	R16, R2
 	BEQ	pc1736
@@ -29108,7 +29108,7 @@ pc1692:
 	MOVW	R3, (R12)(R2)
 	JMP	pc1748
 pc1736:
-	MOVD	·_consts+7800(SB), R2
+	MOVD	·_consts+7784(SB), R2
 	MOVB	ZR, (R12)(R2)
 pc1748:
 	MOVD	·_consts+368(SB), R2
@@ -29159,25 +29159,25 @@ pc120:
 	MOVWU	R2, R5
 	MOVD	(R4)(R5), R6
 	CBNZ	R6, pc84
-	MOVD	·_consts+7784(SB), R6
+	MOVD	·_consts+7768(SB), R6
 	MOVD	(R4)(R6), R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+7784(SB), R5
+	MOVD	·_consts+7768(SB), R5
 	MOVD	ZR, (R4)(R5)
-	MOVD	·_consts+8720(SB), R5
+	MOVD	·_consts+8704(SB), R5
 	MOVD	(R4)(R5), R5
 	CBZ	R5, pc228
-	MOVD	·_consts+8608(SB), R6
+	MOVD	·_consts+8592(SB), R6
 	MOVD	(R4)(R6), R6
 	MOVWU	R6, R6
 	MOVD	R5, (R4)(R6)
-	MOVD	·_consts+8608(SB), R5
+	MOVD	·_consts+8592(SB), R5
 	MOVD	$1631480, R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+8720(SB), R5
+	MOVD	·_consts+8704(SB), R5
 	MOVD	ZR, (R4)(R5)
 pc228:
-	MOVD	·_consts+8584(SB), R5
+	MOVD	·_consts+8568(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVD	$1631424, R6
 	CMP	R6, R5
@@ -29210,7 +29210,7 @@ pc352:
 	MOVD	·_consts+368(SB), R3
 	MOVD	$1, R5
 	MOVD	R5, (R4)(R3)
-	MOVD	·_consts+8520(SB), R3
+	MOVD	·_consts+8504(SB), R3
 	MOVD	(R4)(R3), R3
 	MOVD	$1631440, R5
 	CMP	R5, R3
@@ -29234,7 +29234,7 @@ pc412:
 	MOVD	R0, R1
 	MOVD	m+0(FP), R0
 pc448:
-	MOVD	·_consts+8528(SB), R2
+	MOVD	·_consts+8512(SB), R2
 	MOVW	(R4)(R2), R5
 	SUB	$1, R5, R5
 	MOVW	R5, (R4)(R2)
@@ -29353,7 +29353,7 @@ pc872:
 	SUB	$1, R4, R4
 	MOVW	R4, (R2)(R3)
 pc884:
-	MOVD	·_consts+8520(SB), R3
+	MOVD	·_consts+8504(SB), R3
 	MOVD	(R2)(R3), R3
 	MOVD	$1631440, R4
 	CMP	R4, R3
@@ -29400,7 +29400,7 @@ pc1052:
 	MOVD	R2, 176(RSP)
 	JMP	pc1536
 pc1084:
-	MOVD	·_consts+8440(SB), R3
+	MOVD	·_consts+8424(SB), R3
 	MOVD	(R4)(R3), R3
 	MOVWU	R3, R5
 	MOVD	(R4)(R5), R6
@@ -29413,7 +29413,7 @@ pc1124:
 	MOVD	·_consts+1056(SB), R3
 	MOVBU	(R4)(R3), R3
 	TBNZ	$0, R3, pc1180
-	MOVD	·_consts+8440(SB), R3
+	MOVD	·_consts+8424(SB), R3
 	MOVD	(R4)(R3), R3
 	MOVWU	R3, R5
 	MOVD	(R4)(R5), R6
@@ -29726,16 +29726,16 @@ pc2228:
 	MOVWU	R11, R11
 	MOVD	(R4)(R11), R11
 	CBZ	R11, pc2296
-	MOVD	·_consts+7808(SB), R12
+	MOVD	·_consts+7792(SB), R12
 	MOVW	(R4)(R12), R12
 	CMPW	$0, R12
 	BLE	pc2480
-	MOVD	·_consts+7816(SB), R12
+	MOVD	·_consts+7800(SB), R12
 	MOVD	(R4)(R12), R12
 	CMP	R11, R12
 	BNE	pc2480
 pc2296:
-	MOVD	·_consts+7792(SB), R9
+	MOVD	·_consts+7776(SB), R9
 	MOVD	(R4)(R9), R10
 	MOVD	R5, (R4)(R9)
 	MOVD	R10, (R4)(R7)
@@ -29746,7 +29746,7 @@ pc2296:
 	ADD	$32, R5, R5
 	MOVWU	R5, R5
 	MOVW	ZR, (R4)(R5)
-	MOVD	·_consts+7800(SB), R5
+	MOVD	·_consts+7784(SB), R5
 	MOVBU	(R4)(R5), R5
 	CBNZW	R5, pc2540
 	MOVD	·_consts+688(SB), R5
@@ -29795,7 +29795,7 @@ pc2480:
 	MOVD	$1631424, R6
 	MOVD	$1631424, R7
 pc2540:
-	MOVD	·_consts+8584(SB), R5
+	MOVD	·_consts+8568(SB), R5
 	MOVD	(R4)(R5), R5
 	CMP	R6, R5
 	BNE	pc2080
@@ -29870,7 +29870,7 @@ pc256:
 	MOVW	R3, 116(RSP)
 	CMPW	R9, R3
 	BLE	pc500
-	MOVD	·_consts+8728(SB), R11
+	MOVD	·_consts+8712(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc500
 	MOVD	$1, R4
@@ -30215,7 +30215,7 @@ pc1512:
 	MOVD	(R6)(R9), R9
 	CMP	R4, R9
 	BEQ	pc1676
-	MOVD	·_consts+8744(SB), R4
+	MOVD	·_consts+8728(SB), R4
 	MOVBU	(R6)(R4), R9
 	CBNZW	R9, pc1376
 	MOVD	$1, R3
@@ -30517,16 +30517,16 @@ pc2508:
 	MOVWU	R9, R9
 	MOVD	(R6)(R9), R9
 	CBZ	R9, pc2604
-	MOVD	·_consts+7808(SB), R11
+	MOVD	·_consts+7792(SB), R11
 	MOVW	(R6)(R11), R11
 	CMPW	$0, R11
 	BLE	pc2800
-	MOVD	·_consts+7816(SB), R11
+	MOVD	·_consts+7800(SB), R11
 	MOVD	(R6)(R11), R11
 	CMP	R9, R11
 	BNE	pc2800
 pc2604:
-	MOVD	·_consts+7792(SB), R2
+	MOVD	·_consts+7776(SB), R2
 	MOVD	(R6)(R2), R4
 	ADD	$8, R1, R9
 	MOVD	R9, (R6)(R2)
@@ -30541,7 +30541,7 @@ pc2604:
 	ADD	$40, R1, R2
 	MOVWU	R2, R2
 	MOVW	ZR, (R6)(R2)
-	MOVD	·_consts+7800(SB), R2
+	MOVD	·_consts+7784(SB), R2
 	MOVBU	(R6)(R2), R2
 	CBNZW	R2, pc2860
 	MOVD	·_consts+688(SB), R2
@@ -30620,7 +30620,7 @@ pc2880:
 	MOVD	m+0(FP), R0
 pc2944:
 	TBNZ	$0, R11, pc3044
-	MOVD	·_consts+8736(SB), R12
+	MOVD	·_consts+8720(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc3044
 	MOVD	$1, R7
@@ -30724,7 +30724,7 @@ pc3216:
 	MOVD	m+0(FP), R0
 pc3276:
 	TBNZ	$0, R9, pc3372
-	MOVD	·_consts+8736(SB), R11
+	MOVD	·_consts+8720(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc3372
 	MOVD	$1, R7
@@ -31227,7 +31227,7 @@ pc1488:
 	MOVD	11367488(R6), R12
 	CMP	$7, R12
 	BHI	pc1624
-	MOVD	·_consts+8760(SB), R12
+	MOVD	·_consts+8744(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc1624
 	MOVD	$1, R8
@@ -31537,7 +31537,7 @@ pc2544:
 pc2576:
 	MOVD	384(RSP), R8
 pc2580:
-	MOVD	·_consts+8752(SB), R9
+	MOVD	·_consts+8736(SB), R9
 	SUB	R8, R7, R7
 	MOVD	(R5)(R9), R9
 	ADD	$64, R7, R7
@@ -33972,7 +33972,7 @@ pc1036:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc1256
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34039,7 +34039,7 @@ pc1256:
 	MOVD	240(R3), R5
 	JMP	pc2688
 pc1336:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34096,7 +34096,7 @@ pc1468:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc1660
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34163,7 +34163,7 @@ pc1660:
 	MOVD	240(R3), R5
 	JMP	pc2688
 pc1740:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34217,7 +34217,7 @@ pc1872:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc2052
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34284,7 +34284,7 @@ pc2052:
 	MOVD	240(R3), R5
 	JMP	pc2688
 pc2132:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34351,7 +34351,7 @@ pc2264:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc2480
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -34416,7 +34416,7 @@ pc2480:
 	MOVD	240(R3), R5
 	JMP	pc2688
 pc2552:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -34638,7 +34638,7 @@ pc3212:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc3432
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34705,7 +34705,7 @@ pc3432:
 	MOVD	240(R3), R5
 	JMP	pc4864
 pc3512:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34762,7 +34762,7 @@ pc3644:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc3836
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34829,7 +34829,7 @@ pc3836:
 	MOVD	240(R3), R5
 	JMP	pc4864
 pc3916:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34883,7 +34883,7 @@ pc4048:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc4228
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -34950,7 +34950,7 @@ pc4228:
 	MOVD	240(R3), R5
 	JMP	pc4864
 pc4308:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35017,7 +35017,7 @@ pc4440:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc4656
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -35082,7 +35082,7 @@ pc4656:
 	MOVD	240(R3), R5
 	JMP	pc4864
 pc4728:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -35559,7 +35559,7 @@ pc6204:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc6424
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35626,7 +35626,7 @@ pc6424:
 	MOVD	240(R3), R5
 	JMP	pc7856
 pc6504:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35683,7 +35683,7 @@ pc6636:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc6828
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35750,7 +35750,7 @@ pc6828:
 	MOVD	240(R3), R5
 	JMP	pc7856
 pc6908:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35804,7 +35804,7 @@ pc7040:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc7220
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35871,7 +35871,7 @@ pc7220:
 	MOVD	240(R3), R5
 	JMP	pc7856
 pc7300:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -35938,7 +35938,7 @@ pc7432:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc7648
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -36003,7 +36003,7 @@ pc7648:
 	MOVD	240(R3), R5
 	JMP	pc7856
 pc7720:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -36444,7 +36444,7 @@ pc9068:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc9288
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36511,7 +36511,7 @@ pc9288:
 	MOVD	240(R3), R5
 	JMP	pc10720
 pc9368:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36568,7 +36568,7 @@ pc9500:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc9692
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36635,7 +36635,7 @@ pc9692:
 	MOVD	240(R3), R5
 	JMP	pc10720
 pc9772:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36689,7 +36689,7 @@ pc9904:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc10084
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36756,7 +36756,7 @@ pc10084:
 	MOVD	240(R3), R5
 	JMP	pc10720
 pc10164:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -36823,7 +36823,7 @@ pc10296:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc10512
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -36888,7 +36888,7 @@ pc10512:
 	MOVD	240(R3), R5
 	JMP	pc10720
 pc10584:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -37110,7 +37110,7 @@ pc11244:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc11464
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37177,7 +37177,7 @@ pc11464:
 	MOVD	240(R3), R5
 	JMP	pc12896
 pc11544:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37234,7 +37234,7 @@ pc11676:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc11868
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37301,7 +37301,7 @@ pc11868:
 	MOVD	240(R3), R5
 	JMP	pc12896
 pc11948:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37355,7 +37355,7 @@ pc12080:
 	MOVW	(R5)(R8), R9
 	CMPW	$1, R9
 	BEQ	pc12260
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37422,7 +37422,7 @@ pc12260:
 	MOVD	240(R3), R5
 	JMP	pc12896
 pc12340:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -37489,7 +37489,7 @@ pc12472:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc12688
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -37554,7 +37554,7 @@ pc12688:
 	MOVD	240(R3), R5
 	JMP	pc12896
 pc12760:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -38120,7 +38120,7 @@ pc14472:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc14688
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38185,7 +38185,7 @@ pc14688:
 	MOVD	240(R3), R5
 	JMP	pc16084
 pc14764:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38241,7 +38241,7 @@ pc14892:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc15080
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38306,7 +38306,7 @@ pc15080:
 	MOVD	240(R3), R5
 	JMP	pc16084
 pc15156:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38359,7 +38359,7 @@ pc15284:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc15460
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38424,7 +38424,7 @@ pc15460:
 	MOVD	240(R3), R5
 	JMP	pc16084
 pc15536:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38489,7 +38489,7 @@ pc15664:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc15876
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -38554,7 +38554,7 @@ pc15876:
 	MOVD	240(R3), R5
 	JMP	pc16084
 pc15948:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -38933,7 +38933,7 @@ pc17088:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc17304
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -38998,7 +38998,7 @@ pc17304:
 	MOVD	240(R3), R5
 	JMP	pc18700
 pc17380:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -39054,7 +39054,7 @@ pc17508:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc17696
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -39119,7 +39119,7 @@ pc17696:
 	MOVD	240(R3), R5
 	JMP	pc18700
 pc17772:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -39172,7 +39172,7 @@ pc17900:
 	MOVW	(R2)(R6), R7
 	CMPW	$1, R7
 	BEQ	pc18076
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -39237,7 +39237,7 @@ pc18076:
 	MOVD	240(R3), R5
 	JMP	pc18700
 pc18152:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -39302,7 +39302,7 @@ pc18280:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc18492
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -39367,7 +39367,7 @@ pc18492:
 	MOVD	240(R3), R5
 	JMP	pc18700
 pc18564:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -39771,7 +39771,7 @@ pc604:
 	MOVD	ZR, R2
 	JMP	pc1268
 pc644:
-	MOVD	·_consts+8768(SB), R7
+	MOVD	·_consts+8752(SB), R7
 	SUB	$84, R1, R8
 	MOVWU	R8, R8
 	MOVD	64(R0), R9
@@ -49190,7 +49190,7 @@ pc636:
 	MOVD	(R7)(R10), R12
 	MOVD	R12, 248(RSP)
 	CBNZ	R12, pc716
-	MOVD	·_consts+4552(SB), R5
+	MOVD	·_consts+4536(SB), R5
 	MOVD	(R7)(R5), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -50583,7 +50583,7 @@ pc980:
 	RET	(R30)
 pc1000:
 	MOVD	R8, 144(RSP)
-	MOVD	·_consts+8776(SB), R9
+	MOVD	·_consts+8760(SB), R9
 	MOVD	(R4)(R9), R9
 	MOVD	$1595872, R10
 	CMP	R10, R9
@@ -51116,7 +51116,7 @@ pc224:
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
 	CBNZ	R8, pc264
-	MOVD	·_consts+8784(SB), R11
+	MOVD	·_consts+8768(SB), R11
 	MOVD	(R6)(R11), R8
 pc264:
 	MOVW	R12, R11
@@ -51130,7 +51130,7 @@ pc264:
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc352
 pc304:
-	MOVD	·_consts+8784(SB), R8
+	MOVD	·_consts+8768(SB), R8
 	MOVD	(R6)(R8), R8
 	ADD	R11<<3, R8, R8
 	MOVWU	R8, R8
@@ -51279,7 +51279,7 @@ pc780:
 	MOVWU	R9, R9
 	MOVD	(R6)(R9), R9
 	CBNZ	R9, pc820
-	MOVD	·_consts+8784(SB), R11
+	MOVD	·_consts+8768(SB), R11
 	MOVD	(R6)(R11), R9
 pc820:
 	MOVW	R12, R11
@@ -51292,7 +51292,7 @@ pc820:
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc924
 pc856:
-	MOVD	·_consts+8784(SB), R4
+	MOVD	·_consts+8768(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	R11<<3, R4, R4
 	MOVWU	R4, R4
@@ -51377,7 +51377,7 @@ pc1164:
 	MOVWU	R4, R4
 	MOVD	(R6)(R4), R4
 	CBNZ	R4, pc1196
-	MOVD	·_consts+8784(SB), R8
+	MOVD	·_consts+8768(SB), R8
 	MOVD	(R6)(R8), R4
 pc1196:
 	ADD	R11<<3, R4, R4
@@ -51903,7 +51903,7 @@ pc796:
 	CMPW	$1, R9
 	BNE	pc880
 	MOVD	R6, 464(RSP)
-	MOVD	·_consts+4728(SB), R8
+	MOVD	·_consts+4712(SB), R8
 	ADD	$64, R7, R7
 	MOVD	R7, 360(RSP)
 	MOVD	(R6)(R8), R8
@@ -52378,7 +52378,7 @@ pc2340:
 	CMPW	$1, R7
 	BNE	pc2464
 	MOVD	R4, 448(RSP)
-	MOVD	·_consts+4728(SB), R5
+	MOVD	·_consts+4712(SB), R5
 	ADD	$64, R2, R6
 	MOVD	R6, 224(RSP)
 	MOVD	(R4)(R5), R5
@@ -52437,14 +52437,14 @@ pc2580:
 pc2616:
 	MOVWU	R6, R7
 	MOVD	R5, (R4)(R7)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	MOVD	(R4)(R7), R8
 	CMP	R8, R5
 	CSEL	EQ, R6, R8, R9
 	MOVD	R9, (R4)(R7)
 	BNE	pc2576
 	CBNZ	R5, pc2704
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	(R4)(R5), R2
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R0)
@@ -52676,14 +52676,14 @@ pc3380:
 pc3420:
 	MOVWU	R7, R5
 	MOVD	R8, (R6)(R5)
-	MOVD	·_consts+4728(SB), R5
+	MOVD	·_consts+4712(SB), R5
 	MOVD	(R6)(R5), R9
 	CMP	R9, R8
 	CSEL	EQ, R7, R9, R10
 	MOVD	R10, (R6)(R5)
 	BNE	pc3372
 	CBNZ	R8, pc3508
-	MOVD	·_consts+4736(SB), R5
+	MOVD	·_consts+4720(SB), R5
 	MOVD	(R6)(R5), R2
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R4)
@@ -53637,7 +53637,7 @@ pc2712:
 	MOVD	320(RSP), R9
 	JMP	pc3048
 pc2844:
-	MOVD	·_consts+4728(SB), R11
+	MOVD	·_consts+4712(SB), R11
 	ADD	$64, R10, R10
 	MOVD	R10, 192(RSP)
 	MOVD	(R1)(R11), R11
@@ -53667,14 +53667,14 @@ pc2872:
 pc2936:
 	MOVWU	R10, R12
 	MOVD	R11, (R1)(R12)
-	MOVD	·_consts+4728(SB), R12
+	MOVD	·_consts+4712(SB), R12
 	MOVD	(R1)(R12), R13
 	CMP	R13, R11
 	CSEL	EQ, R10, R13, R14
 	MOVD	R14, (R1)(R12)
 	BNE	pc2868
 	CBNZ	R11, pc3048
-	MOVD	·_consts+4736(SB), R4
+	MOVD	·_consts+4720(SB), R4
 	MOVD	(R1)(R4), R2
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -54570,7 +54570,7 @@ pc1012:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1200
-	MOVD	·_consts+8792(SB), R7
+	MOVD	·_consts+8776(SB), R7
 	MOVBU	(R3)(R7), R8
 	CBNZW	R8, pc1200
 	MOVD	$1, R5
@@ -55086,7 +55086,7 @@ pc700:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc880
-	MOVD	·_consts+8792(SB), R9
+	MOVD	·_consts+8776(SB), R9
 	MOVBU	(R3)(R9), R10
 	CBNZW	R10, pc880
 	MOVD	$1, R5
@@ -56719,7 +56719,7 @@ pc920:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1096
-	MOVD	·_consts+8792(SB), R8
+	MOVD	·_consts+8776(SB), R8
 	MOVBU	(R3)(R8), R9
 	CBNZW	R9, pc1096
 	MOVD	$1, R5
@@ -57981,7 +57981,7 @@ pc2224:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc2400
-	MOVD	·_consts+8792(SB), R5
+	MOVD	·_consts+8776(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc2400
 	MOVD	$1, R6
@@ -58651,7 +58651,7 @@ pc1692:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1888
-	MOVD	·_consts+8792(SB), R10
+	MOVD	·_consts+8776(SB), R10
 	MOVBU	(R3)(R10), R11
 	CBNZW	R11, pc1888
 	MOVD	$1, R5
@@ -58736,7 +58736,7 @@ pc2016:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc2188
-	MOVD	·_consts+8792(SB), R10
+	MOVD	·_consts+8776(SB), R10
 	MOVBU	(R3)(R10), R11
 	CBNZW	R11, pc2188
 	MOVD	$1, R5
@@ -59563,7 +59563,7 @@ pc68:
 	MOVD	R8, (R6)(R10)
 	MOVD	R8, (R6)(R11)
 	CBZW	R1, pc160
-	MOVD	·_consts+8816(SB), R12
+	MOVD	·_consts+8800(SB), R12
 	MOVD	(R6)(R12), R12
 	SUB	R12, R9, R9
 	CMN	$100, R9
@@ -59574,21 +59574,21 @@ pc68:
 pc160:
 	ADD	$100, R9, R9
 pc164:
-	MOVD	·_consts+8816(SB), R12
+	MOVD	·_consts+8800(SB), R12
 	MOVD	R9, (R6)(R12)
 pc176:
-	MOVD	·_consts+8800(SB), R9
+	MOVD	·_consts+8784(SB), R9
 	MOVD	(R6)(R9), R12
 	AND	$-2, R12, R12
 	MOVD	R12, (R6)(R9)
 	MOVD	·_consts+368(SB), R9
 	MOVD	ZR, (R6)(R9)
-	MOVD	·_consts+8808(SB), R9
+	MOVD	·_consts+8792(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVD	$1596016, R12
 	CMP	R12, R9
 	BEQ	pc324
-	MOVD	·_consts+8824(SB), R13
+	MOVD	·_consts+8808(SB), R13
 	MOVD	(R6)(R13), R13
 	MOVD	(R6)(R11), R14
 	ADD	$8, R9, R15
@@ -59600,10 +59600,10 @@ pc176:
 	ADD	$8, R14, R9
 	MOVWU	R9, R9
 	MOVD	R13, (R6)(R9)
-	MOVD	·_consts+8808(SB), R9
+	MOVD	·_consts+8792(SB), R9
 	MOVD	$1596016, R13
 	MOVD	R13, (R6)(R9)
-	MOVD	·_consts+8824(SB), R9
+	MOVD	·_consts+8808(SB), R9
 	MOVD	R13, (R6)(R9)
 	JMP	pc332
 pc324:
@@ -59625,13 +59625,13 @@ pc380:
 	MOVD	(R6)(R11), R9
 	CMP	R8, R9
 	BEQ	pc460
-	MOVD	·_consts+8808(SB), R14
+	MOVD	·_consts+8792(SB), R14
 	MOVD	(R6)(R14), R14
 	MOVD	(R6)(R10), R15
 	ADD	$8, R9, R16
 	MOVWU	R16, R16
 	MOVD	R13, (R6)(R16)
-	MOVD	·_consts+8808(SB), R13
+	MOVD	·_consts+8792(SB), R13
 	MOVD	R9, (R6)(R13)
 	MOVWU	R15, R9
 	MOVD	R14, (R6)(R9)
@@ -59641,17 +59641,17 @@ pc380:
 	MOVD	R8, (R6)(R11)
 	MOVD	R8, (R6)(R10)
 pc460:
-	MOVD	·_consts+8808(SB), R8
+	MOVD	·_consts+8792(SB), R8
 	MOVD	(R6)(R8), R8
 	CMP	R12, R8
 	BEQ	pc1108
 	MOVD	·_consts+640(SB), R8
-	MOVD	·_consts+8800(SB), R9
+	MOVD	·_consts+8784(SB), R9
 	MOVD	(R6)(R8), R8
 	MOVD	(R6)(R9), R9
 	TBNZ	$0, R9, pc1108
-	MOVD	·_consts+8816(SB), R10
-	MOVD	·_consts+5792(SB), R11
+	MOVD	·_consts+8800(SB), R10
+	MOVD	·_consts+5776(SB), R11
 	MOVD	(R6)(R10), R10
 	MOVD	(R6)(R11), R2
 	TBNZ	$0, R9, pc824
@@ -60088,7 +60088,7 @@ pc2060:
 	MOVD	R6, R9
 	MOVD	R3, R6
 pc2160:
-	MOVD	·_consts+8824(SB), R17
+	MOVD	·_consts+8808(SB), R17
 	MOVD	(R6)(R17), R19
 	MOVD	R9, (R6)(R17)
 	MOVD	R19, (R6)(R15)
@@ -60228,7 +60228,7 @@ pc2652:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc2808
-	MOVD	·_consts+8832(SB), R5
+	MOVD	·_consts+8816(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc2808
 	MOVD	$1, R6
@@ -60460,7 +60460,7 @@ pc3440:
 	MOVD	R4, R3
 	JMP	pc3692
 pc3536:
-	MOVD	·_consts+7832(SB), R5
+	MOVD	·_consts+7816(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBZW	R6, pc3584
 	MOVD	R2, R0
@@ -60531,7 +60531,7 @@ pc3692:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3900
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc3900
 	MOVD	$1, R7
@@ -60855,7 +60855,7 @@ pc476:
 	MOVD	(R6)(R9), R7
 	CMP	R8, R7
 	BNE	pc668
-	MOVD	·_consts+8824(SB), R7
+	MOVD	·_consts+8808(SB), R7
 	MOVD	(R6)(R7), R11
 	MOVD	R8, (R6)(R7)
 	ADD	$1216, R1, R7
@@ -60901,7 +60901,7 @@ pc684:
 	CBZW	R2, pc1060
 pc688:
 	MOVD	·_consts+640(SB), R7
-	MOVD	·_consts+8800(SB), R8
+	MOVD	·_consts+8784(SB), R8
 	MOVD	(R6)(R7), R7
 	MOVD	(R6)(R8), R9
 	TBNZ	$0, R9, pc1060
@@ -60912,14 +60912,14 @@ pc688:
 	MOVD	ZR, R7
 	JMP	pc764
 pc740:
-	MOVD	·_consts+8816(SB), R8
+	MOVD	·_consts+8800(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	R7, R8, R7
 	CMP	$100, R7
 	CSEL	LS, R7, ZR, R7
 pc764:
-	MOVD	·_consts+5792(SB), R8
-	MOVD	·_consts+8800(SB), R9
+	MOVD	·_consts+5776(SB), R8
+	MOVD	·_consts+8784(SB), R9
 	MOVD	(R6)(R8), R2
 	MOVD	(R6)(R9), R8
 	TBNZ	$0, R8, pc1076
@@ -61258,7 +61258,7 @@ pc340:
 	ADD	R14, R17, R17
 	CMP	R17, R12
 	BEQ	pc660
-	MOVD	·_consts+8360(SB), R12
+	MOVD	·_consts+8344(SB), R12
 	MOVBU	(R6)(R12), R17
 	CBNZW	R17, pc592
 	MOVD	$1, R7
@@ -61343,7 +61343,7 @@ pc660:
 	MOVD	256(RSP), R6
 	JMP	pc996
 pc752:
-	MOVD	·_consts+8360(SB), R12
+	MOVD	·_consts+8344(SB), R12
 	MOVBU	(R6)(R12), R17
 	CBNZW	R17, pc888
 	MOVD	$1, R7
@@ -61623,7 +61623,7 @@ pc1636:
 	ADD	R11, R17, R17
 	CMP	R17, R9
 	BEQ	pc1972
-	MOVD	·_consts+8360(SB), R9
+	MOVD	·_consts+8344(SB), R9
 	MOVBU	(R6)(R9), R16
 	CBNZW	R16, pc1904
 	MOVD	$1, R8
@@ -61696,7 +61696,7 @@ pc1972:
 	MOVD	256(RSP), R6
 	JMP	pc2264
 pc2040:
-	MOVD	·_consts+8360(SB), R9
+	MOVD	·_consts+8344(SB), R9
 	MOVBU	(R6)(R9), R12
 	CBNZW	R12, pc2148
 	MOVD	$1, R8
@@ -62093,7 +62093,7 @@ pc3388:
 	ADD	R8, R14, R14
 	CMP	R14, R13
 	BEQ	pc3708
-	MOVD	·_consts+8360(SB), R13
+	MOVD	·_consts+8344(SB), R13
 	MOVBU	(R4)(R13), R14
 	CBNZW	R14, pc3640
 	MOVD	$1, R6
@@ -62169,7 +62169,7 @@ pc3708:
 	MOVD	256(RSP), R4
 	JMP	pc4012
 pc3784:
-	MOVD	·_consts+8360(SB), R9
+	MOVD	·_consts+8344(SB), R9
 	MOVBU	(R4)(R9), R13
 	CBNZW	R13, pc3896
 	MOVD	$1, R6
@@ -62447,7 +62447,7 @@ pc4656:
 	ADD	R11, R17, R17
 	CMP	R17, R9
 	BEQ	pc4996
-	MOVD	·_consts+8360(SB), R9
+	MOVD	·_consts+8344(SB), R9
 	MOVBU	(R6)(R9), R16
 	CBNZW	R16, pc4928
 	MOVD	$1, R8
@@ -62520,7 +62520,7 @@ pc4996:
 	MOVD	256(RSP), R6
 	JMP	pc5288
 pc5064:
-	MOVD	·_consts+8360(SB), R9
+	MOVD	·_consts+8344(SB), R9
 	MOVBU	(R6)(R9), R12
 	CBNZW	R12, pc5172
 	MOVD	$1, R8
@@ -62855,7 +62855,7 @@ pc6192:
 	MOVD R0, r0+48(FP)
 	RET	(R30)
 pc6320:
-	MOVD	·_consts+8840(SB), R7
+	MOVD	·_consts+8824(SB), R7
 	MOVBU	(R6)(R7), R9
 	CBNZW	R9, pc6424
 	MOVD	$1, R8
@@ -64496,7 +64496,7 @@ pc1372:
 	MOVD	184(RSP), R10
 	JMP	pc1776
 pc1548:
-	MOVD	·_consts+8848(SB), R15
+	MOVD	·_consts+8832(SB), R15
 	MOVBU	(R5)(R15), R17
 	CBNZW	R17, pc1664
 	MOVD	R8, 208(RSP)
@@ -64768,7 +64768,7 @@ pc2292:
 	MOVD	232(RSP), R11
 	JMP	pc2784
 pc2484:
-	MOVD	·_consts+8848(SB), R17
+	MOVD	·_consts+8832(SB), R17
 	MOVBU	(R6)(R17), R20
 	CBNZW	R20, pc2616
 	MOVD	R12, 208(RSP)
@@ -66597,7 +66597,7 @@ pc488:
 	ADD	R13, R14, R13
 	SUB	R13, R9, R9
 	TBZ	$31, R9, pc612
-	MOVD	·_consts+8856(SB), R13
+	MOVD	·_consts+8840(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc612
 	MOVW	R9, 128(RSP)
@@ -68739,7 +68739,7 @@ pc88:
 	JMP	pc5156
 pc120:
 	MOVD	R6, 128(RSP)
-	MOVD	·_consts+8864(SB), R9
+	MOVD	·_consts+8848(SB), R9
 	SUB	$8, R6, R10
 	MOVWU	R10, R10
 	SUB	$16, R6, R11
@@ -71184,7 +71184,7 @@ pc64:
 	CBZW	R10, pc296
 	CMPW	$3, R10
 	BHI	pc276
-	MOVD	·_consts+8872(SB), R10
+	MOVD	·_consts+8856(SB), R10
 	MOVBU	(R6)(R10), R13
 	CBNZW	R13, pc264
 	MOVD	$1, R7
@@ -71421,7 +71421,7 @@ pc892:
 	AND	$4294967295, R10, R10
 	JMP	pc1096
 pc988:
-	MOVD	·_consts+8872(SB), R8
+	MOVD	·_consts+8856(SB), R8
 	MOVBU	(R6)(R8), R10
 	CBNZW	R10, pc1080
 	MOVD	$1, R7
@@ -72332,7 +72332,7 @@ pc288:
 	MOVD R0, r0+24(FP)
 	RET	(R30)
 pc312:
-	MOVD	·_consts+8864(SB), R1
+	MOVD	·_consts+8848(SB), R1
 	MOVD	(R4)(R1), R1
 	CBZ	R1, pc340
 	MOVD	$769056, R1
@@ -72350,7 +72350,7 @@ pc340:
 	JMP	pc452
 pc372:
 	MOVD	32(R1), R3
-	MOVD	·_consts+8864(SB), R4
+	MOVD	·_consts+8848(SB), R4
 	MOVD	(R3)(R4), R5
 	CMP	$0, R5
 	CSEL	EQ, R0, R5, R6
@@ -72410,7 +72410,7 @@ pc604:
 	MOVD R0, r0+24(FP)
 	RET	(R30)
 pc628:
-	MOVD	·_consts+8864(SB), R1
+	MOVD	·_consts+8848(SB), R1
 	MOVD	(R4)(R1), R1
 	CBZ	R1, pc656
 	MOVD	$769232, R1
@@ -72428,7 +72428,7 @@ pc656:
 	JMP	pc768
 pc688:
 	MOVD	32(R1), R3
-	MOVD	·_consts+8864(SB), R4
+	MOVD	·_consts+8848(SB), R4
 	MOVD	(R3)(R4), R5
 	CMP	$0, R5
 	CSEL	EQ, R0, R5, R6
@@ -74123,7 +74123,7 @@ pc64:
 	JMP	pc540
 pc80:
 	AND	$24, R5, R10
-	MOVD	·_consts+8880(SB), R11
+	MOVD	·_consts+8864(SB), R11
 	UBFX	$3, R10, $29, R12
 	ADD	R12<<2, R11, R11
 	MOVWU	R11, R11
@@ -74833,7 +74833,7 @@ pc292:
 	MOVW R0, r0+40(FP)
 	RET	(R30)
 pc308:
-	MOVD	·_consts+7840(SB), R4
+	MOVD	·_consts+7824(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -75577,7 +75577,7 @@ pc376:
 	CMPW	$1, R14
 	BEQ	pc548
 pc420:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R8)(R3), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -75780,7 +75780,7 @@ pc1076:
 	MOVH	R17, (R8)(R16)
 	JMP	pc1136
 pc1108:
-	MOVD	·_consts+8888(SB), R17
+	MOVD	·_consts+8872(SB), R17
 	MOVW	(R8)(R17), R19
 	ADD	$1, R19, R19
 	MOVW	R19, (R8)(R17)
@@ -75824,7 +75824,7 @@ pc1244:
 	MOVD	R10, 256(RSP)
 	MOVD	R22, 176(RSP)
 	MOVD	R20, 248(RSP)
-	MOVD	·_consts+8896(SB), R21
+	MOVD	·_consts+8880(SB), R21
 	MOVW	(R8)(R21), R21
 	CMPW	$0, R21
 	BGT	pc1392
@@ -75985,7 +75985,7 @@ pc1732:
 	MOVD	288(RSP), R6
 pc1876:
 	MOVH	ZR, (R4)(R6)
-	MOVD	·_consts+8888(SB), R6
+	MOVD	·_consts+8872(SB), R6
 	MOVW	(R4)(R6), R7
 	SUB	$1, R7, R7
 	MOVW	R7, (R4)(R6)
@@ -80692,7 +80692,7 @@ pc204:
 	MOVD	R0, R1
 	JMP	pc360
 pc272:
-	MOVD	·_consts+8904(SB), R11
+	MOVD	·_consts+8888(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBZW	R12, pc296
 	MOVD	ZR, R1
@@ -80793,7 +80793,7 @@ pc584:
 	MOVD	328(RSP), R6
 	MOVD	(R6)(R5), R5
 	CBNZ	R5, pc708
-	MOVD	·_consts+8912(SB), R5
+	MOVD	·_consts+8896(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc640
 	MOVD	m+0(FP), R0
@@ -81045,7 +81045,7 @@ pc1452:
 	MOVD	$10272, R5
 	JMP	pc2104
 pc1476:
-	MOVD	·_consts+4688(SB), R5
+	MOVD	·_consts+4672(SB), R5
 	MOVW	(R4)(R5), R5
 	MOVD	m+0(FP), R8
 	MOVD	72(R8), R9
@@ -81061,7 +81061,7 @@ pc1476:
 pc1532:
 	MOVW	R5, 108(RSP)
 	AND	$15, R5, R9
-	MOVD	·_consts+4696(SB), R10
+	MOVD	·_consts+4680(SB), R10
 	MOVW	(R4)(R10), R10
 	CMPW	$10, R9
 	CSET	EQ, R9
@@ -81342,7 +81342,7 @@ pc2440:
 	MOVD	(R4)(R11), R11
 	MOVD	R11, 152(RSP)
 	TBZ	$0, R6, pc2552
-	MOVD	·_consts+8904(SB), R12
+	MOVD	·_consts+8888(SB), R12
 	MOVBU	(R4)(R12), R13
 	CBZW	R13, pc2484
 	MOVD	ZR, R2
@@ -81411,7 +81411,7 @@ gcasmdivd2636:
 	MOVD	328(RSP), R6
 	MOVD	(R6)(R5), R5
 	CBNZ	R5, pc2780
-	MOVD	·_consts+8912(SB), R5
+	MOVD	·_consts+8896(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc2712
 	MOVD	m+0(FP), R0
@@ -81471,7 +81471,7 @@ pc2844:
 	BNE	pc3096
 	MOVD	168(RSP), R2
 	TBZ	$0, R2, pc2948
-	MOVD	·_consts+8904(SB), R5
+	MOVD	·_consts+8888(SB), R5
 	MOVBU	(R4)(R5), R6
 	CBZW	R6, pc2892
 	MOVD	ZR, R2
@@ -87331,7 +87331,7 @@ pc240:
 	MOVD	R2, R3
 	JMP	pc344
 pc304:
-	MOVD	·_consts+8920(SB), R5
+	MOVD	·_consts+8904(SB), R5
 	MOVD	(R4)(R5), R3
 	MOVD	ZR, R2
 pc320:
@@ -87434,82 +87434,82 @@ pc604:
 	MOVD	(R4)(R2), R2
 	CMP	R1, R2
 	BNE	pc1156
-	MOVD	·_consts+8920(SB), R1
+	MOVD	·_consts+8904(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365104, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8928(SB), R1
+	MOVD	·_consts+8912(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365120, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8936(SB), R1
+	MOVD	·_consts+8920(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365136, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8944(SB), R1
+	MOVD	·_consts+8928(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365152, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8952(SB), R1
+	MOVD	·_consts+8936(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365168, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8960(SB), R1
+	MOVD	·_consts+8944(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365184, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8968(SB), R1
+	MOVD	·_consts+8952(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365200, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8976(SB), R1
+	MOVD	·_consts+8960(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365216, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8984(SB), R1
+	MOVD	·_consts+8968(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365232, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+8992(SB), R1
+	MOVD	·_consts+8976(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365248, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9000(SB), R1
+	MOVD	·_consts+8984(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365264, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9008(SB), R1
+	MOVD	·_consts+8992(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365280, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9016(SB), R1
+	MOVD	·_consts+9000(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365296, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9024(SB), R1
+	MOVD	·_consts+9008(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365312, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9032(SB), R1
+	MOVD	·_consts+9016(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365328, R2
 	CMP	R2, R1
 	BNE	pc1116
-	MOVD	·_consts+9040(SB), R1
+	MOVD	·_consts+9024(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	$11365344, R2
 	CMP	R2, R1
@@ -88849,7 +88849,7 @@ pc280:
 	CMPW	$1, R11
 	BEQ	pc452
 pc324:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -89285,7 +89285,7 @@ pc1752:
 	MOVD	$1598600, R9
 	JMP	pc2256
 pc1832:
-	MOVD	·_consts+9048(SB), R3
+	MOVD	·_consts+9032(SB), R3
 	MOVD	(R6)(R3), R3
 	CBZ	R3, pc2080
 	SUB	$1, R5, R4
@@ -89646,7 +89646,7 @@ pc3092:
 	CMPW	$1, R12
 	BEQ	pc3260
 pc3136:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -90074,11 +90074,11 @@ pc284:
 	MOVW	R13, (R2)(R12)
 pc296:
 	MOVW	R13, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	(R2)(R6), R6
 	MOVWU	R9, R10
 	MOVD	R6, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	R9, (R2)(R6)
 	MOVW	(R2)(R5), R6
 	CBNZW	R6, pc104
@@ -90155,11 +90155,11 @@ pc576:
 	MOVW	R13, (R2)(R12)
 pc588:
 	MOVW	R13, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	(R2)(R6), R6
 	MOVWU	R9, R10
 	MOVD	R6, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	R9, (R2)(R6)
 	MOVW	(R2)(R5), R6
 	CBNZW	R6, pc396
@@ -90250,11 +90250,11 @@ pc924:
 	MOVW	R13, (R2)(R12)
 pc936:
 	MOVW	R13, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	(R2)(R6), R6
 	MOVWU	R9, R10
 	MOVD	R6, (R2)(R10)
-	MOVD	·_consts+9056(SB), R6
+	MOVD	·_consts+9040(SB), R6
 	MOVD	R9, (R2)(R6)
 	MOVW	(R2)(R5), R6
 	CBNZW	R6, pc744
@@ -91351,11 +91351,11 @@ pc1284:
 	ADD	$152, R7, R2
 	MOVWU	R2, R5
 	MOVD	ZR, (R3)(R5)
-	MOVD	·_consts+8608(SB), R5
+	MOVD	·_consts+8592(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVWU	R5, R5
 	MOVD	R7, (R3)(R5)
-	MOVD	·_consts+8608(SB), R5
+	MOVD	·_consts+8592(SB), R5
 	MOVD	R2, (R3)(R5)
 	SUB	$1, R4, R2
 	MOVD	R2, 240(R0)
@@ -92572,7 +92572,7 @@ pc876:
 	MOVD	(R6)(R17), R17
 	TSTW	$251658240, R19
 	BEQ	pc1072
-	MOVD	·_consts+9064(SB), R19
+	MOVD	·_consts+9048(SB), R19
 	MOVBU	(R6)(R19), R20
 	CBNZW	R20, pc1072
 	MOVD	R16, 120(RSP)
@@ -92741,7 +92741,7 @@ pc60:
 	MOVD	32(R0), R5
 	ADD	$192, R3, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+9072(SB), R7
+	MOVD	·_consts+9056(SB), R7
 	ADD	$126, R3, R8
 	MOVWU	R8, R8
 	MOVBU	(R5)(R8), R8
@@ -92774,7 +92774,7 @@ pc156:
 	CSEL	HS, R9, ZR, R7
 	ORR	R7, R8, R8
 	CBNZW	R8, pc1056
-	MOVD	·_consts+9080(SB), R7
+	MOVD	·_consts+9064(SB), R7
 	ADD	$88, R3, R8
 	MOVWU	R8, R8
 	ADD	$129, R3, R9
@@ -92858,36 +92858,36 @@ pc440:
 	MOVD	168(RSP), R6
 	MOVD	160(RSP), R10
 pc508:
-	MOVD	·_consts+9088(SB), R4
+	MOVD	·_consts+9072(SB), R4
 	MOVD	(R5)(R4), R4
 	ADD	$64, R3, R7
 	MOVWU	R7, R7
 	MOVD	R4, (R5)(R7)
-	MOVD	·_consts+9096(SB), R4
+	MOVD	·_consts+9080(SB), R4
 	MOVD	(R5)(R4), R4
 	ADD	$56, R3, R7
 	MOVWU	R7, R7
 	MOVD	R4, (R5)(R7)
-	MOVD	·_consts+9104(SB), R4
+	MOVD	·_consts+9088(SB), R4
 	MOVD	(R5)(R4), R4
 	ADD	$48, R3, R7
 	MOVWU	R7, R7
 	MOVD	R4, (R5)(R7)
-	MOVD	·_consts+9112(SB), R4
+	MOVD	·_consts+9096(SB), R4
 	MOVD	(R5)(R4), R4
 	ADD	$40, R3, R7
 	MOVWU	R7, R7
 	MOVD	R4, (R5)(R7)
-	MOVD	·_consts+9120(SB), R4
+	MOVD	·_consts+9104(SB), R4
 	MOVHU	(R5)(R4), R4
 	ADD	$160, R3, R7
 	MOVWU	R7, R7
 	MOVH	R4, (R5)(R7)
-	MOVD	·_consts+9128(SB), R4
+	MOVD	·_consts+9112(SB), R4
 	MOVHU	(R5)(R4), R4
 	MOVD	R4, R7
 	TBZ	$12, R7, pc696
-	MOVD	·_consts+9136(SB), R7
+	MOVD	·_consts+9120(SB), R7
 	MOVHU	(R5)(R7), R7
 	MOVD	$61439, R8
 	AND	R8, R4, R4
@@ -92903,7 +92903,7 @@ pc696:
 	MOVWU	R4, R4
 	MOVW	ZR, (R5)(R4)
 pc708:
-	MOVD	·_consts+9072(SB), R4
+	MOVD	·_consts+9056(SB), R4
 	MOVW	(R5)(R4), R2
 	MOVD	(R5)(R10), R4
 	ADD	$112, R3, R7
@@ -92919,7 +92919,7 @@ pc708:
 	CMP	R4, R7
 	BHI	pc1024
 	MOVD	R5, 176(RSP)
-	MOVD	·_consts+9072(SB), R4
+	MOVD	·_consts+9056(SB), R4
 	MOVWU	(R5)(R4), R4
 	MOVD	R4, R7
 	CBZ	R7, pc840
@@ -92947,7 +92947,7 @@ pc840:
 	BNE	pc2508
 	ADD	$132, R3, R4
 	MOVWU	R4, R4
-	MOVD	·_consts+9072(SB), R7
+	MOVD	·_consts+9056(SB), R7
 	MOVW	(R5)(R7), R7
 	MOVW	(R5)(R4), R8
 	MOVD	(R5)(R10), R9
@@ -93019,7 +93019,7 @@ pc1056:
 	MOVD	32(R5), R6
 	MOVD	240(R5), R7
 	TBNZ	$31, R0, pc1972
-	MOVD	·_consts+9080(SB), R8
+	MOVD	·_consts+9064(SB), R8
 	MOVD	l2+24(FP), R1
 	ADD	$88, R1, R9
 	MOVWU	R9, R9
@@ -93104,36 +93104,36 @@ pc1348:
 	MOVD	l2+24(FP), R1
 	MOVD	R0, R5
 pc1416:
-	MOVD	·_consts+9088(SB), R4
+	MOVD	·_consts+9072(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	$64, R1, R8
 	MOVWU	R8, R8
 	MOVD	R4, (R6)(R8)
-	MOVD	·_consts+9096(SB), R4
+	MOVD	·_consts+9080(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	$56, R1, R8
 	MOVWU	R8, R8
 	MOVD	R4, (R6)(R8)
-	MOVD	·_consts+9104(SB), R4
+	MOVD	·_consts+9088(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	$48, R1, R8
 	MOVWU	R8, R8
 	MOVD	R4, (R6)(R8)
-	MOVD	·_consts+9112(SB), R4
+	MOVD	·_consts+9096(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	$40, R1, R8
 	MOVWU	R8, R8
 	MOVD	R4, (R6)(R8)
-	MOVD	·_consts+9120(SB), R4
+	MOVD	·_consts+9104(SB), R4
 	MOVHU	(R6)(R4), R4
 	ADD	$160, R1, R8
 	MOVWU	R8, R8
 	MOVH	R4, (R6)(R8)
-	MOVD	·_consts+9128(SB), R4
+	MOVD	·_consts+9112(SB), R4
 	MOVHU	(R6)(R4), R4
 	MOVD	R4, R8
 	TBZ	$12, R8, pc1604
-	MOVD	·_consts+9136(SB), R8
+	MOVD	·_consts+9120(SB), R8
 	MOVHU	(R6)(R8), R8
 	MOVD	$61439, R9
 	AND	R9, R4, R4
@@ -93149,7 +93149,7 @@ pc1604:
 	MOVWU	R4, R4
 	MOVW	ZR, (R6)(R4)
 pc1616:
-	MOVD	·_consts+9072(SB), R4
+	MOVD	·_consts+9056(SB), R4
 	MOVW	(R6)(R4), R2
 	MOVD	160(RSP), R4
 	MOVD	(R6)(R4), R8
@@ -93167,7 +93167,7 @@ pc1616:
 	CMP	R8, R10
 	BHI	pc1940
 	MOVD	R6, 176(RSP)
-	MOVD	·_consts+9072(SB), R8
+	MOVD	·_consts+9056(SB), R8
 	MOVWU	(R6)(R8), R3
 	MOVD	R3, R8
 	CBZ	R8, pc1756
@@ -93195,7 +93195,7 @@ pc1756:
 	BNE	pc2112
 	ADD	$132, R1, R3
 	MOVWU	R3, R3
-	MOVD	·_consts+9072(SB), R8
+	MOVD	·_consts+9056(SB), R8
 	MOVW	(R6)(R8), R8
 	MOVW	(R6)(R3), R10
 	MOVD	(R6)(R4), R11
@@ -93298,7 +93298,7 @@ pc2112:
 	ADD	$174, R1, R4
 	MOVWU	R4, R4
 	MOVH	R3, (R6)(R4)
-	MOVD	·_consts+9144(SB), R3
+	MOVD	·_consts+9128(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R5)
@@ -93410,7 +93410,7 @@ pc2508:
 	ADD	$174, R3, R6
 	MOVWU	R6, R6
 	MOVH	R4, (R5)(R6)
-	MOVD	·_consts+9144(SB), R4
+	MOVD	·_consts+9128(SB), R4
 	MOVD	(R5)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -93538,7 +93538,7 @@ pc80:
 	MOVD	64(R0), R6
 	SUB	$80, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	CBNZ	R8, pc264
 	SUB	$64, R6, R3
@@ -93592,7 +93592,7 @@ pc280:
 	MOVWU	R2, R2
 	MOVD	R2, 184(RSP)
 	MOVD	ZR, (R5)(R2)
-	MOVD	·_consts+9160(SB), R2
+	MOVD	·_consts+9144(SB), R2
 	MOVD	(R5)(R2), R2
 	ADD	$8, R2, R2
 	MOVWU	R2, R2
@@ -93612,7 +93612,7 @@ pc280:
 	MOVD	$-12, R0
 	JMP	pc556
 pc368:
-	MOVD	·_consts+4480(SB), R6
+	MOVD	·_consts+4464(SB), R6
 	MOVW	(R3)(R6), R7
 	MOVWU	R0, R8
 	ADD	$56, R0, R9
@@ -93841,7 +93841,7 @@ pc1084:
 	MOVD	R8, (R5)(R7)
 	MOVD	·_consts+368(SB), R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+9168(SB), R7
+	MOVD	·_consts+9152(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc1676
 	MOVD	144(RSP), R7
@@ -93887,7 +93887,7 @@ pc1084:
 	MOVWU	R8, R8
 	MOVD	$2, R9
 	MOVW	R9, (R5)(R8)
-	MOVD	·_consts+9168(SB), R9
+	MOVD	·_consts+9152(SB), R9
 	MOVW	(R5)(R9), R9
 	CBZW	R9, pc2160
 	MOVD	R12, 184(RSP)
@@ -93985,7 +93985,7 @@ pc1660:
 pc1676:
 	MOVW	l1+16(FP), R7
 	UBFIZ	$8, R7, $32, R8
-	MOVD	·_consts+9152(SB), R9
+	MOVD	·_consts+9136(SB), R9
 	MOVD	(R5)(R9), R9
 	MOVWU	R7, R7
 	SUB	R7<<5, R8, R7
@@ -93999,14 +93999,14 @@ pc1676:
 	MOVWU	R8, R8
 	MOVW	108(RSP), R9
 	MOVW	R9, (R5)(R8)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	R8, R7, R8
 	ADD	$160, R8, R8
 	MOVWU	R8, R8
 	MOVD	120(RSP), R9
 	MOVD	R9, (R5)(R8)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	R8, R7, R8
 	ADD	$184, R8, R8
@@ -94014,7 +94014,7 @@ pc1676:
 	MOVD	ZR, (R5)(R8)
 	MOVD	l2+24(FP), R0
 	CBZ	R0, pc1972
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$16, R0, R9
 	MOVWU	R9, R9
@@ -94023,7 +94023,7 @@ pc1676:
 	ADD	$192, R8, R8
 	MOVWU	R8, R8
 	MOVD	R9, (R5)(R8)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$24, R0, R9
 	MOVWU	R9, R9
@@ -94032,7 +94032,7 @@ pc1676:
 	ADD	$200, R8, R8
 	MOVWU	R8, R8
 	MOVD	R9, (R5)(R8)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$32, R0, R9
 	MOVWU	R9, R9
@@ -94041,7 +94041,7 @@ pc1676:
 	ADD	$208, R8, R8
 	MOVWU	R8, R8
 	MOVD	R9, (R5)(R8)
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$4, R0, R9
 	MOVWU	R9, R9
@@ -94051,7 +94051,7 @@ pc1676:
 	MOVWU	R8, R8
 	MOVW	R9, (R5)(R8)
 pc1972:
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	R8, R7, R7
 	ADD	$216, R7, R7
@@ -94070,7 +94070,7 @@ pc2008:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R5
-	MOVD	·_consts+9152(SB), R2
+	MOVD	·_consts+9136(SB), R2
 	MOVD	(R5)(R2), R2
 	MOVD	160(RSP), R3
 	ADD	R2, R3, R2
@@ -94161,7 +94161,7 @@ pc2304:
 	MOVD	168(RSP), R2
 	MOVD	$2, R4
 	MOVW	R4, (R1)(R2)
-	MOVD	·_consts+9168(SB), R4
+	MOVD	·_consts+9152(SB), R4
 	MOVW	(R1)(R4), R4
 	CBNZW	R4, pc2240
 	MOVD	128(RSP), R6
@@ -94206,7 +94206,7 @@ pc72:
 	MOVD	R6, 64(R0)
 	ADD	$476, R1, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+9152(SB), R8
+	MOVD	·_consts+9136(SB), R8
 	MOVD	72(R0), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
@@ -94883,7 +94883,7 @@ pc144:
 	MOVD	152(RSP), R7
 	MOVD	216(RSP), R8
 pc200:
-	MOVD	·_consts+9152(SB), R9
+	MOVD	·_consts+9136(SB), R9
 	MOVD	(R6)(R9), R9
 	ADD	$476, R1, R10
 	MOVWU	R10, R10
@@ -95667,7 +95667,7 @@ pc384:
 	CMPW	$20, R14
 	BHI	pc484
 	AND	$255, R13, R13
-	MOVD	·_consts+9176(SB), R14
+	MOVD	·_consts+9160(SB), R14
 	ADD	R13<<2, R14, R13
 	MOVWU	R13, R13
 	MOVW	(R6)(R13), R13
@@ -97831,7 +97831,7 @@ pc148:
 	MOVW	(R8)(R13), R13
 	SUB	R13, R12, R12
 pc176:
-	MOVD	·_consts+9184(SB), R13
+	MOVD	·_consts+9168(SB), R13
 	MOVW	(R8)(R13), R13
 	ADD	$23, R13, R14
 	AND	$-4, R14, R14
@@ -97842,7 +97842,7 @@ pc176:
 	MOVD	R11, 360(RSP)
 	MOVW	R13, 120(RSP)
 	MOVW	R14, 132(RSP)
-	MOVD	·_consts+9192(SB), R3
+	MOVD	·_consts+9176(SB), R3
 	MOVW	(R8)(R3), R3
 	MOVW	R3, 116(RSP)
 	SUB	$1, R7, R3
@@ -97911,7 +97911,7 @@ pc440:
 	MOVWU	R5, R5
 	MOVW	l5+40(FP), R6
 	MOVB	R6, (R4)(R5)
-	MOVD	·_consts+9200(SB), R5
+	MOVD	·_consts+9184(SB), R5
 	MOVW	(R4)(R5), R5
 	ADD	$18, R0, R6
 	MOVWU	R6, R6
@@ -100608,7 +100608,7 @@ pc5116:
 	MOVD	$2147483648, R12
 	CMP	R12, R11
 	BLO	pc5240
-	MOVD	·_consts+5576(SB), R11
+	MOVD	·_consts+5560(SB), R11
 	MOVBU	(R6)(R11), R13
 	CBZW	R13, pc5152
 	MOVD	ZR, R15
@@ -100925,7 +100925,7 @@ pc6156:
 pc6204:
 	CMP	R12, R11
 	BLO	pc6324
-	MOVD	·_consts+5576(SB), R11
+	MOVD	·_consts+5560(SB), R11
 	MOVBU	(R6)(R11), R13
 	CBZW	R13, pc6236
 	MOVD	ZR, R16
@@ -101393,7 +101393,7 @@ pc172:
 	MOVW	(R7)(R12), R12
 	SUB	R12, R11, R11
 pc200:
-	MOVD	·_consts+9184(SB), R12
+	MOVD	·_consts+9168(SB), R12
 	MOVW	(R7)(R12), R12
 	ADD	$23, R12, R13
 	AND	$-4, R13, R13
@@ -101417,7 +101417,7 @@ pc200:
 	MOVWU	R3, R3
 	MOVW	(R7)(R3), R3
 	MOVW	R3, 104(RSP)
-	MOVD	·_consts+9192(SB), R3
+	MOVD	·_consts+9176(SB), R3
 	MOVW	(R7)(R3), R3
 	MOVW	R3, 100(RSP)
 	SUB	$1, R6, R3
@@ -101485,7 +101485,7 @@ pc512:
 	MOVWU	R5, R5
 	MOVD	$10, R6
 	MOVB	R6, (R4)(R5)
-	MOVD	·_consts+9200(SB), R5
+	MOVD	·_consts+9184(SB), R5
 	MOVW	(R4)(R5), R5
 	ADD	$18, R0, R6
 	MOVWU	R6, R6
@@ -105127,7 +105127,7 @@ pc372:
 	ADD	$1912, R11, R4
 	MOVWU	R4, R4
 	MOVD	(R5)(R4), R4
-	MOVD	·_consts+9208(SB), R7
+	MOVD	·_consts+9192(SB), R7
 	MOVWU	(R5)(R7), R7
 	ADD	R7<<3, R4, R4
 	MOVWU	R4, R4
@@ -106491,12 +106491,12 @@ pc152:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc196:
-	MOVD	·_consts+9216(SB), R6
+	MOVD	·_consts+9200(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc2188
 pc212:
-	MOVD	·_consts+9232(SB), R7
-	LDP	·_consts+9216(SB), (R8, R9)
+	MOVD	·_consts+9216(SB), R7
+	LDP	·_consts+9200(SB), (R8, R9)
 	MOVW	(R5)(R8), R8
 	MOVD	(R5)(R9), R9
 	MOVWU	(R5)(R7), R7
@@ -107053,7 +107053,7 @@ pc2188:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc2228:
-	MOVD	·_consts+9216(SB), R6
+	MOVD	·_consts+9200(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc2188
 	JMP	pc212
@@ -107120,12 +107120,12 @@ pc180:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc224:
-	MOVD	·_consts+9216(SB), R7
+	MOVD	·_consts+9200(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc2432
 pc240:
-	MOVD	·_consts+9232(SB), R8
-	LDP	·_consts+9216(SB), (R9, R10)
+	MOVD	·_consts+9216(SB), R8
+	LDP	·_consts+9200(SB), (R9, R10)
 	MOVW	(R5)(R9), R9
 	MOVD	(R5)(R10), R10
 	MOVWU	(R5)(R8), R8
@@ -107143,7 +107143,7 @@ pc240:
 	SUB	$16, R7, R11
 	MOVWU	R11, R11
 	MOVD	ZR, (R5)(R11)
-	MOVD	·_consts+9240(SB), R12
+	MOVD	·_consts+9224(SB), R12
 	MOVW	(R5)(R12), R12
 	CMPW	$0, R12
 	BLE	pc564
@@ -107210,10 +107210,10 @@ pc452:
 	MOVD	160(RSP), R10
 	MOVD	176(RSP), R11
 pc564:
-	MOVD	·_consts+9248(SB), R12
+	MOVD	·_consts+9232(SB), R12
 	MOVD	(R5)(R12), R12
 	MOVD	R12, (R5)(R11)
-	MOVD	·_consts+9256(SB), R11
+	MOVD	·_consts+9240(SB), R11
 	MOVD	(R5)(R11), R11
 	ADD	$552, R6, R12
 	MOVWU	R12, R12
@@ -107743,7 +107743,7 @@ pc2432:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc2472:
-	MOVD	·_consts+9216(SB), R7
+	MOVD	·_consts+9200(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc2432
 	JMP	pc240
@@ -107782,7 +107782,7 @@ pc92:
 	ADD	$1912, R1, R9
 	MOVWU	R9, R9
 	MOVD	(R6)(R9), R9
-	MOVD	·_consts+9264(SB), R10
+	MOVD	·_consts+9248(SB), R10
 	MOVWU	(R6)(R10), R10
 	ADD	R10<<3, R9, R9
 	MOVWU	R9, R9
@@ -107792,7 +107792,7 @@ pc92:
 	MOVW	(R6)(R9), R10
 	ADD	$1, R10, R10
 	MOVW	R10, (R6)(R9)
-	MOVD	·_consts+9272(SB), R11
+	MOVD	·_consts+9256(SB), R11
 	MOVW	(R6)(R11), R11
 	CMPW	R10, R11
 	BHS	pc204
@@ -107801,7 +107801,7 @@ pc92:
 	MOVD	ZR, R11
 	JMP	pc1452
 pc204:
-	MOVD	·_consts+9280(SB), R8
+	MOVD	·_consts+9264(SB), R8
 	MOVD	64(R0), R10
 	SUB	$32, R10, R11
 	SUB	$8, R10, R12
@@ -108191,12 +108191,12 @@ pc1528:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc1592:
-	MOVD	·_consts+9216(SB), R12
+	MOVD	·_consts+9200(SB), R12
 	MOVW	(R6)(R12), R12
 	TBNZ	$0, R12, pc3944
 pc1608:
-	MOVD	·_consts+9232(SB), R13
-	LDP	·_consts+9216(SB), (R14, R15)
+	MOVD	·_consts+9216(SB), R13
+	LDP	·_consts+9200(SB), (R14, R15)
 	MOVW	(R6)(R14), R14
 	MOVD	(R6)(R15), R15
 	MOVW	(R6)(R13), R13
@@ -108566,7 +108566,7 @@ pc2836:
 	MOVD	$1, R10
 pc2900:
 	CBNZW	R10, pc204
-	MOVD	·_consts+9288(SB), R3
+	MOVD	·_consts+9272(SB), R3
 	MOVBU	(R6)(R3), R4
 	CBNZW	R4, pc2928
 	MOVD	$1, R4
@@ -108883,7 +108883,7 @@ pc3944:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc4008:
-	MOVD	·_consts+9216(SB), R12
+	MOVD	·_consts+9200(SB), R12
 	MOVW	(R6)(R12), R12
 	TBNZ	$0, R12, pc3944
 	JMP	pc1608
@@ -110197,7 +110197,7 @@ pc308:
 	MOVD	m+0(FP), R4
 	MOVW	104(RSP), R7
 pc464:
-	MOVD	·_consts+9232(SB), R8
+	MOVD	·_consts+9216(SB), R8
 	MOVW	(R6)(R8), R8
 	MOVW	100(RSP), R9
 	CMPW	R9, R8
@@ -110209,7 +110209,7 @@ pc464:
 	MOVW	(R6)(R8), R10
 	ADD	$512, R10, R10
 	MOVW	R10, (R6)(R8)
-	MOVD	·_consts+9296(SB), R8
+	MOVD	·_consts+9280(SB), R8
 	MOVD	$1, R10
 	MOVB	R10, (R6)(R8)
 	MOVD	$1024, R1
@@ -110267,11 +110267,11 @@ pc652:
 pc708:
 	CMPW	$8, R1
 	BNE	pc648
-	MOVD	·_consts+9216(SB), R8
+	MOVD	·_consts+9200(SB), R8
 	MOVW	(R6)(R8), R11
 	ADD	$1, R11, R11
 	MOVW	R11, (R6)(R8)
-	LDP	·_consts+9224(SB), (R8, R11)
+	LDP	·_consts+9208(SB), (R8, R11)
 	MOVD	(R6)(R8), R8
 	MOVW	(R6)(R11), R11
 	CBZW	R11, pc768
@@ -110279,15 +110279,15 @@ pc708:
 	JMP	pc1284
 pc768:
 	MOVD	R8, 152(RSP)
-	MOVD	·_consts+9232(SB), R7
-	MOVW	R9, (R6)(R7)
-	MOVD	·_consts+9224(SB), R7
-	MOVD	R0, (R6)(R7)
 	MOVD	·_consts+9216(SB), R7
+	MOVW	R9, (R6)(R7)
+	MOVD	·_consts+9208(SB), R7
+	MOVD	R0, (R6)(R7)
+	MOVD	·_consts+9200(SB), R7
 	MOVW	(R6)(R7), R9
 	ADD	$1, R9, R9
 	MOVW	R9, (R6)(R7)
-	MOVD	·_consts+9296(SB), R7
+	MOVD	·_consts+9280(SB), R7
 	MOVB	ZR, (R6)(R7)
 	MOVD	72(R4), R7
 	ADD	$8, R7, R7
@@ -110383,7 +110383,7 @@ pc1100:
 	MOVD	152(RSP), R8
 pc1188:
 	MOVD	72(R4), R2
-	MOVD	·_consts+7776(SB), R3
+	MOVD	·_consts+7760(SB), R3
 	MOVD	(R6)(R3), R3
 	CMP	R2, R3
 	BEQ	pc1248
@@ -110510,7 +110510,7 @@ pc1552:
 	MOVD	R17, 64(R4)
 	MOVD	ZR, (R6)(R19)
 	MOVD	ZR, (R6)(R20)
-	MOVD	·_consts+9240(SB), R17
+	MOVD	·_consts+9224(SB), R17
 	MOVW	(R6)(R17), R17
 	CMPW	$0, R17
 	BLE	pc1872
@@ -110579,10 +110579,10 @@ pc1808:
 	MOVD	R3, R4
 pc1872:
 	ADD	$16, R13, R17
-	MOVD	·_consts+9248(SB), R21
+	MOVD	·_consts+9232(SB), R21
 	MOVD	(R6)(R21), R21
 	MOVD	R21, (R6)(R20)
-	MOVD	·_consts+9256(SB), R20
+	MOVD	·_consts+9240(SB), R20
 	MOVD	(R6)(R20), R20
 	ADD	$552, R8, R8
 	MOVWU	R8, R8
@@ -110649,14 +110649,14 @@ pc2016:
 	MOVWU	R10, R10
 	MOVD	R7, (R5)(R10)
 pc2104:
-	MOVD	·_consts+9224(SB), R7
+	MOVD	·_consts+9208(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVD	120(RSP), R10
 	ADD	R10<<3, R7, R11
 	MOVWU	R11, R11
 	MOVD	(R5)(R11), R11
 	TBZ	$0, R11, pc1388
-	MOVD	·_consts+9232(SB), R10
+	MOVD	·_consts+9216(SB), R10
 	MOVW	(R5)(R10), R11
 	MOVD	R9, R0
 	MOVW	112(RSP), R1
@@ -110885,7 +110885,7 @@ pc684:
 	MOVD	R9, 64(R7)
 	MOVD	ZR, (R4)(R10)
 	MOVD	ZR, (R4)(R11)
-	MOVD	·_consts+9240(SB), R9
+	MOVD	·_consts+9224(SB), R9
 	MOVW	(R4)(R9), R9
 	CMPW	$0, R9
 	BLE	pc956
@@ -110942,10 +110942,10 @@ pc932:
 	MOVD	R5, R8
 	MOVD	120(RSP), R5
 pc956:
-	MOVD	·_consts+9248(SB), R9
+	MOVD	·_consts+9232(SB), R9
 	MOVD	(R4)(R9), R9
 	MOVD	R9, (R4)(R11)
-	MOVD	·_consts+9256(SB), R9
+	MOVD	·_consts+9240(SB), R9
 	MOVD	(R4)(R9), R9
 	ADD	$552, R5, R11
 	MOVWU	R11, R11
@@ -111295,7 +111295,7 @@ pc2016:
 	MOVD	R9, 64(R7)
 	MOVD	ZR, (R4)(R10)
 	MOVD	ZR, (R4)(R11)
-	MOVD	·_consts+9240(SB), R9
+	MOVD	·_consts+9224(SB), R9
 	MOVW	(R4)(R9), R9
 	CMPW	$0, R9
 	BLE	pc2288
@@ -111352,10 +111352,10 @@ pc2264:
 	MOVD	R5, R8
 	MOVD	120(RSP), R5
 pc2288:
-	MOVD	·_consts+9248(SB), R9
+	MOVD	·_consts+9232(SB), R9
 	MOVD	(R4)(R9), R9
 	MOVD	R9, (R4)(R11)
-	MOVD	·_consts+9256(SB), R9
+	MOVD	·_consts+9240(SB), R9
 	MOVD	(R4)(R9), R9
 	ADD	$552, R5, R11
 	MOVWU	R11, R11
@@ -111657,7 +111657,7 @@ pc68:
 	MOVWU	R5, R5
 	MOVD	R5, 320(RSP)
 	MOVD	(R4)(R5), R5
-	MOVD	·_consts+9264(SB), R6
+	MOVD	·_consts+9248(SB), R6
 	MOVWU	(R4)(R6), R6
 	ADD	R6<<3, R5, R5
 	MOVWU	R5, R5
@@ -111862,7 +111862,7 @@ pc804:
 pc852:
 	MOVD	320(RSP), R4
 	MOVD	(R6)(R4), R4
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R6)(R8), R8
 	ADD	R8<<3, R4, R4
 	MOVWU	R4, R4
@@ -111895,7 +111895,7 @@ pc852:
 	MOVD	$-12, R0
 	JMP	pc1204
 pc972:
-	MOVD	·_consts+9304(SB), R3
+	MOVD	·_consts+9288(SB), R3
 	MOVBU	(R5)(R3), R3
 	MOVD	296(RSP), R7
 	MOVWU	R7, R7
@@ -111946,7 +111946,7 @@ pc972:
 	MOVD	ZR, R0
 pc1204:
 	TBNZ	$31, R0, pc1464
-	MOVD	·_consts+9312(SB), R3
+	MOVD	·_consts+9296(SB), R3
 	MOVBU	(R5)(R3), R3
 	CMPW	$1, R3
 	BEQ	pc1236
@@ -112019,7 +112019,7 @@ pc1448:
 pc1464:
 	MOVD	320(RSP), R2
 	MOVD	(R5)(R2), R2
-	MOVD	·_consts+9264(SB), R3
+	MOVD	·_consts+9248(SB), R3
 	MOVWU	(R5)(R3), R3
 	ADD	R3<<3, R2, R2
 	MOVWU	R2, R2
@@ -112142,7 +112142,7 @@ pc1816:
 	MOVD	m+0(FP), R0
 pc1876:
 	ADD	$1872, R3, R8
-	MOVD	·_consts+9264(SB), R9
+	MOVD	·_consts+9248(SB), R9
 	MOVWU	(R1)(R9), R9
 	SUB	$24, R6, R10
 	MOVWU	R10, R10
@@ -112154,7 +112154,7 @@ pc1876:
 	MOVD	(R1)(R9), R9
 	MOVD	R11, (R1)(R10)
 	MOVD	(R1)(R8), R8
-	MOVD	·_consts+9264(SB), R10
+	MOVD	·_consts+9248(SB), R10
 	MOVWU	(R1)(R10), R10
 	ADD	R10<<3, R8, R8
 	MOVWU	R8, R8
@@ -112325,7 +112325,7 @@ pc72:
 	MOVD	64(R0), R6
 	SUB	$16, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+9320(SB), R7
+	MOVD	·_consts+9304(SB), R7
 	MOVW	(R5)(R7), R7
 	CMPW	$0, R7
 	BLE	pc772
@@ -112444,7 +112444,7 @@ pc176:
 	MOVD	(R4)(R6), R6
 	MOVD	·_consts+368(SB), R7
 	MOVD	R6, (R4)(R7)
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -112521,7 +112521,7 @@ pc772:
 	ADD	$28, R2, R3
 	MOVWU	R3, R3
 	MOVD	(R5)(R3), R3
-	LDP	·_consts+9328(SB), (R7, R8)
+	LDP	·_consts+9312(SB), (R7, R8)
 	MOVD	(R5)(R7), R7
 	ADD	$20, R2, R2
 	MOVWU	R2, R2
@@ -112542,7 +112542,7 @@ pc772:
 	EOR	R7@>51, R8, R7
 	ADD	R10, R7, R10
 	EOR	R7@>47, R10, R7
-	MOVD	·_consts+9344(SB), R11
+	MOVD	·_consts+9328(SB), R11
 	MOVWU	(R5)(R11), R5
 	ROR	$32, R8, R8
 	ADD	R9, R8, R8
@@ -112721,14 +112721,14 @@ TEXT ·Fn11228(SB), $288-32
 	MOVD	m+0(FP), R0
 pc80:
 	MOVD	32(R0), R5
-	MOVD	·_consts+9352(SB), R6
+	MOVD	·_consts+9336(SB), R6
 	MOVD	(R5)(R6), R6
 	CBZ	R6, pc832
 	MOVD	64(R0), R6
 	MOVD	R6, 184(RSP)
 	SUB	$16, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+9360(SB), R7
+	MOVD	·_consts+9344(SB), R7
 	MOVW	(R5)(R7), R7
 	CMPW	$0, R7
 	BLE	pc804
@@ -112846,7 +112846,7 @@ pc204:
 	MOVD	(R4)(R6), R6
 	MOVD	·_consts+368(SB), R7
 	MOVD	R6, (R4)(R7)
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -112908,7 +112908,7 @@ pc780:
 	MOVD	184(RSP), R6
 pc804:
 	MOVD	R5, 272(RSP)
-	MOVD	·_consts+9368(SB), R7
+	MOVD	·_consts+9352(SB), R7
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 124(RSP)
 	MOVD	ZR, R8
@@ -113183,10 +113183,10 @@ pc1468:
 	SUB	R8, R10, R7
 pc1564:
 	NOP
-	MOVD	·_consts+9376(SB), R8
+	MOVD	·_consts+9360(SB), R8
 	MOVW	(R5)(R8), R8
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+9352(SB), R6
+	MOVD	·_consts+9336(SB), R6
 	MOVD	(R5)(R6), R6
 	HINT	$0
 	HINT	$0
@@ -118020,25 +118020,25 @@ pc84:
 	MOVD	ZR, (R8)(R15)
 	MOVD	ZR, (R8)(R16)
 	MOVW	ZR, (R8)(R17)
-	MOVD	·_consts+9384(SB), R9
+	MOVD	·_consts+9368(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R19)
-	MOVD	·_consts+9392(SB), R9
+	MOVD	·_consts+9376(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R20)
-	MOVD	·_consts+9400(SB), R9
+	MOVD	·_consts+9384(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R21)
-	MOVD	·_consts+9408(SB), R9
+	MOVD	·_consts+9392(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R22)
-	MOVD	·_consts+9416(SB), R9
+	MOVD	·_consts+9400(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R23)
-	MOVD	·_consts+9424(SB), R9
+	MOVD	·_consts+9408(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R24)
-	MOVD	·_consts+9432(SB), R9
+	MOVD	·_consts+9416(SB), R9
 	MOVD	(R8)(R9), R9
 	MOVD	R9, (R8)(R25)
 	MOVD	R7, 240(R0)
@@ -118460,37 +118460,37 @@ pc1848:
 	MOVD	R4, R7
 	JMP	pc4720
 pc1868:
-	MOVD	·_consts+9440(SB), R5
+	MOVD	·_consts+9424(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$56, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9448(SB), R5
+	MOVD	·_consts+9432(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$64, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9456(SB), R5
+	MOVD	·_consts+9440(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$72, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9464(SB), R5
+	MOVD	·_consts+9448(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$80, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9472(SB), R5
+	MOVD	·_consts+9456(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$88, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9480(SB), R5
+	MOVD	·_consts+9464(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$96, R9, R6
 	MOVWU	R6, R6
 	MOVD	R5, (R8)(R6)
-	MOVD	·_consts+9488(SB), R5
+	MOVD	·_consts+9472(SB), R5
 	MOVD	(R8)(R5), R5
 	SUB	$104, R9, R6
 	MOVWU	R6, R6
@@ -118609,7 +118609,7 @@ pc2328:
 	ADD	$1912, R1, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+9264(SB), R9
+	MOVD	·_consts+9248(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -118633,7 +118633,7 @@ pc2436:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R3
 	MOVD	32(R3), R4
-	MOVD	·_consts+9496(SB), R5
+	MOVD	·_consts+9480(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVWU	R0, R6
 	ADD	R6<<3, R5, R5
@@ -118793,7 +118793,7 @@ pc2992:
 	MOVW	(R6)(R8), R8
 	MOVW	R8, 128(RSP)
 	MOVD	R10, 64(R4)
-	MOVD	·_consts+9504(SB), R10
+	MOVD	·_consts+9488(SB), R10
 	MOVW	(R6)(R10), R10
 	CMPW	$0, R10
 	BLE	pc3232
@@ -119095,7 +119095,7 @@ pc4052:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R6)(R7), R7
-	MOVD	·_consts+9208(SB), R8
+	MOVD	·_consts+9192(SB), R8
 	MOVWU	(R6)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120039,7 +120039,7 @@ pc352:
 	ADD	$1912, R3, R3
 	MOVWU	R3, R3
 	MOVD	(R8)(R3), R3
-	MOVD	·_consts+9264(SB), R4
+	MOVD	·_consts+9248(SB), R4
 	MOVWU	(R8)(R4), R4
 	ADD	R4<<3, R3, R3
 	MOVWU	R3, R3
@@ -120094,7 +120094,7 @@ pc620:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120156,7 +120156,7 @@ pc820:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120218,7 +120218,7 @@ pc1020:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120279,7 +120279,7 @@ pc1216:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120367,7 +120367,7 @@ pc1448:
 	ADD	$1912, R3, R3
 	MOVWU	R3, R3
 	MOVD	(R8)(R3), R3
-	MOVD	·_consts+9264(SB), R4
+	MOVD	·_consts+9248(SB), R4
 	MOVWU	(R8)(R4), R4
 	ADD	R4<<3, R3, R3
 	MOVWU	R3, R3
@@ -120422,7 +120422,7 @@ pc1708:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120484,7 +120484,7 @@ pc1908:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120546,7 +120546,7 @@ pc2108:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120607,7 +120607,7 @@ pc2304:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -120724,7 +120724,7 @@ pc2620:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 132(RSP)
 	MOVD	R9, 64(R3)
-	MOVD	·_consts+9512(SB), R9
+	MOVD	·_consts+9496(SB), R9
 	MOVW	(R5)(R9), R9
 	CMPW	$0, R9
 	BLE	pc2892
@@ -121366,7 +121366,7 @@ pc4624:
 	ADD	$1912, R3, R3
 	MOVWU	R3, R3
 	MOVD	(R8)(R3), R3
-	MOVD	·_consts+9264(SB), R4
+	MOVD	·_consts+9248(SB), R4
 	MOVWU	(R8)(R4), R4
 	ADD	R4<<3, R3, R3
 	MOVWU	R3, R3
@@ -121421,7 +121421,7 @@ pc4884:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121483,7 +121483,7 @@ pc5084:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121545,7 +121545,7 @@ pc5284:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121606,7 +121606,7 @@ pc5480:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121690,7 +121690,7 @@ pc5696:
 	ADD	$1912, R3, R3
 	MOVWU	R3, R3
 	MOVD	(R8)(R3), R3
-	MOVD	·_consts+9264(SB), R4
+	MOVD	·_consts+9248(SB), R4
 	MOVWU	(R8)(R4), R4
 	ADD	R4<<3, R3, R3
 	MOVWU	R3, R3
@@ -121745,7 +121745,7 @@ pc5956:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121807,7 +121807,7 @@ pc6156:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121869,7 +121869,7 @@ pc6356:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -121930,7 +121930,7 @@ pc6552:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9264(SB), R8
+	MOVD	·_consts+9248(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -122047,7 +122047,7 @@ pc6868:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 132(RSP)
 	MOVD	R9, 64(R3)
-	MOVD	·_consts+9512(SB), R9
+	MOVD	·_consts+9496(SB), R9
 	MOVW	(R5)(R9), R9
 	CMPW	$0, R9
 	BLE	pc7140
@@ -125036,7 +125036,7 @@ pc1224:
 	MOVD	$1, R1
 	JMP	pc1440
 pc1260:
-	MOVD	·_consts+9520(SB), R8
+	MOVD	·_consts+9504(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1412
 	MOVD	$1, R7
@@ -125315,7 +125315,7 @@ pc80:
 	CSEL	NE, R14, R15, R14
 	TSTW	R13, R14
 	BEQ	pc216
-	MOVD	·_consts+9528(SB), R5
+	MOVD	·_consts+9512(SB), R5
 	MOVBU	(R10)(R5), R6
 	CBNZW	R6, pc208
 	MOVD	$1, R6
@@ -128073,7 +128073,7 @@ pc76:
 	ADD	$1912, R1, R9
 	MOVWU	R9, R9
 	MOVD	(R7)(R9), R9
-	LDP	·_consts+9536(SB), (R10, R11)
+	LDP	·_consts+9520(SB), (R10, R11)
 	MOVWU	(R7)(R10), R10
 	ADD	R10<<3, R9, R9
 	MOVWU	R9, R9
@@ -128096,7 +128096,7 @@ pc76:
 	MOVD	ZR, R4
 	JMP	pc384
 pc192:
-	MOVD	·_consts+9560(SB), R5
+	MOVD	·_consts+9544(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBZW	R8, pc216
 	MOVD	$-22, R1
@@ -128121,7 +128121,7 @@ pc216:
 	MOVD	$-22, R0
 	JMP	pc348
 pc272:
-	MOVD	·_consts+9552(SB), R5
+	MOVD	·_consts+9536(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBZW	R8, pc296
 	MOVD	$-95, R1
@@ -128177,7 +128177,7 @@ pc384:
 pc444:
 	LSL	$3, R4, R9
 	ADD	R9<<3, R9, R9
-	MOVD	·_consts+9576(SB), R11
+	MOVD	·_consts+9560(SB), R11
 	ADD	R9, R11, R9
 	MOVWU	R9, R9
 	MOVW	(R7)(R9), R9
@@ -128324,7 +128324,7 @@ pc936:
 	MOVD	R8, R6
 	JMP	pc348
 pc952:
-	MOVD	·_consts+9568(SB), R5
+	MOVD	·_consts+9552(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBZW	R8, pc976
 	MOVD	$-22, R1
@@ -128354,7 +128354,7 @@ pc1032:
 	MOVWU	R5, R5
 	MOVD	(R7)(R5), R5
 	CBNZ	R5, pc1148
-	MOVD	·_consts+9584(SB), R5
+	MOVD	·_consts+9568(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBZW	R8, pc1076
 	MOVD	$-95, R2
@@ -129233,7 +129233,7 @@ pc572:
 	ADD	$1912, R3, R3
 	MOVWU	R3, R3
 	MOVD	(R5)(R3), R3
-	MOVD	·_consts+9600(SB), R7
+	MOVD	·_consts+9584(SB), R7
 	MOVWU	(R5)(R7), R7
 	ADD	R7<<3, R3, R3
 	MOVWU	R3, R3
@@ -129368,7 +129368,7 @@ pc1060:
 	CMNW	$256, R14
 	BNE	pc1276
 	CBNZW	R5, pc1292
-	MOVD	·_consts+9592(SB), R5
+	MOVD	·_consts+9576(SB), R5
 	MOVBU	(R4)(R5), R14
 	CBNZW	R14, pc1580
 	MOVD	$1, R6
@@ -129592,7 +129592,7 @@ pc84:
 	ADD	$1912, R8, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -129654,7 +129654,7 @@ pc340:
 	SUB	$1, R8, R9
 	MOVW	R9, (R6)(R7)
 	CBNZW	R8, pc448
-	MOVD	·_consts+9608(SB), R7
+	MOVD	·_consts+9592(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc396
 	MOVD	R5, 240(R0)
@@ -129713,7 +129713,7 @@ pc556:
 	SUB	$1, R9, R10
 	MOVW	R10, (R6)(R8)
 	CBNZW	R9, pc668
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc668
 	MOVD	$1, R7
@@ -129792,7 +129792,7 @@ pc844:
 	ADD	$1912, R7, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -130081,7 +130081,7 @@ pc1788:
 	ADD	$1912, R7, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -130353,7 +130353,7 @@ pc2668:
 	SUB	$1, R8, R9
 	MOVW	R9, (R6)(R7)
 	CBNZW	R8, pc2776
-	MOVD	·_consts+9608(SB), R7
+	MOVD	·_consts+9592(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc2724
 	MOVD	R5, 240(R0)
@@ -130818,7 +130818,7 @@ pc1148:
 	MOVD	ZR, R2
 	JMP	pc1304
 pc1156:
-	MOVD	·_consts+9616(SB), R7
+	MOVD	·_consts+9600(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1236
 	MOVD	$1, R8
@@ -131415,7 +131415,7 @@ pc688:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R4)(R7), R7
-	MOVD	·_consts+9600(SB), R11
+	MOVD	·_consts+9584(SB), R11
 	MOVWU	(R4)(R11), R11
 	ADD	R11<<3, R7, R7
 	MOVWU	R7, R7
@@ -133386,7 +133386,7 @@ pc468:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R1)(R7), R7
-	MOVD	·_consts+9600(SB), R8
+	MOVD	·_consts+9584(SB), R8
 	MOVWU	(R1)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -133521,7 +133521,7 @@ pc84:
 	ADD	$1912, R9, R13
 	MOVWU	R13, R13
 	MOVD	(R6)(R13), R14
-	MOVD	·_consts+9600(SB), R15
+	MOVD	·_consts+9584(SB), R15
 	MOVWU	(R6)(R15), R15
 	ADD	R15<<3, R14, R14
 	MOVWU	R14, R14
@@ -133552,37 +133552,37 @@ pc320:
 	MOVD	$-22, R1
 	JMP	pc568
 pc328:
-	MOVD	·_consts+9624(SB), R8
+	MOVD	·_consts+9608(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9632(SB), R8
+	MOVD	·_consts+9616(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$16, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9640(SB), R8
+	MOVD	·_consts+9624(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$24, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9648(SB), R8
+	MOVD	·_consts+9632(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$32, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9656(SB), R8
+	MOVD	·_consts+9640(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$40, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9664(SB), R8
+	MOVD	·_consts+9648(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$48, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9672(SB), R8
+	MOVD	·_consts+9656(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$56, R7, R9
 	MOVWU	R9, R9
@@ -133956,7 +133956,7 @@ pc1636:
 	MOVW	(R13)(R5), R3
 	MOVD	368(RSP), R5
 	MOVD	(R13)(R5), R5
-	MOVD	·_consts+9208(SB), R6
+	MOVD	·_consts+9192(SB), R6
 	MOVWU	(R13)(R6), R6
 	ADD	R6<<3, R5, R5
 	MOVWU	R5, R5
@@ -134253,7 +134253,7 @@ TEXT ·Fn11413(SB), $96-40
 	MOVD	m+0(FP), R0
 pc64:
 	MOVD	32(R0), R5
-	MOVD	·_consts+4192(SB), R6
+	MOVD	·_consts+4176(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -134348,7 +134348,7 @@ pc372:
 	ADD	$1912, R9, R8
 	MOVWU	R8, R8
 	MOVD	(R1)(R8), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R1)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -134491,7 +134491,7 @@ pc84:
 	ADD	$1912, R13, R20
 	MOVWU	R20, R20
 	MOVD	(R6)(R20), R20
-	MOVD	·_consts+9600(SB), R21
+	MOVD	·_consts+9584(SB), R21
 	MOVWU	(R6)(R21), R21
 	ADD	R21<<3, R20, R20
 	MOVWU	R20, R20
@@ -134644,7 +134644,7 @@ pc772:
 	ADD	$1912, R13, R7
 	MOVWU	R7, R7
 	MOVD	(R6)(R7), R7
-	MOVD	·_consts+9208(SB), R8
+	MOVD	·_consts+9192(SB), R8
 	MOVWU	(R6)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -135498,7 +135498,7 @@ pc76:
 	ADD	$1912, R21, R22
 	MOVWU	R22, R22
 	MOVD	(R14)(R22), R22
-	MOVD	·_consts+9600(SB), R23
+	MOVD	·_consts+9584(SB), R23
 	MOVWU	(R14)(R23), R23
 	ADD	R23<<3, R22, R22
 	MOVWU	R22, R22
@@ -137078,7 +137078,7 @@ pc752:
 	ADD	$1912, R13, R11
 	MOVWU	R11, R11
 	MOVD	(R1)(R11), R11
-	MOVD	·_consts+9600(SB), R12
+	MOVD	·_consts+9584(SB), R12
 	MOVWU	(R1)(R12), R12
 	ADD	R12<<3, R11, R11
 	MOVWU	R11, R11
@@ -137223,7 +137223,7 @@ pc244:
 	ADD	$1912, R9, R19
 	MOVWU	R19, R19
 	MOVD	(R6)(R19), R19
-	MOVD	·_consts+9600(SB), R20
+	MOVD	·_consts+9584(SB), R20
 	MOVWU	(R6)(R20), R20
 	ADD	R20<<3, R19, R19
 	MOVWU	R19, R19
@@ -137813,7 +137813,7 @@ pc2196:
 	ADD	$1912, R5, R5
 	MOVWU	R5, R5
 	MOVD	(R7)(R5), R5
-	MOVD	·_consts+9208(SB), R9
+	MOVD	·_consts+9192(SB), R9
 	MOVWU	(R7)(R9), R9
 	ADD	R9<<3, R5, R5
 	MOVWU	R5, R5
@@ -137897,7 +137897,7 @@ pc72:
 	ADD	$1912, R13, R14
 	MOVWU	R14, R14
 	MOVD	(R7)(R14), R14
-	MOVD	·_consts+9600(SB), R15
+	MOVD	·_consts+9584(SB), R15
 	MOVWU	(R7)(R15), R15
 	ADD	R15<<3, R14, R14
 	MOVWU	R14, R14
@@ -138254,7 +138254,7 @@ pc84:
 	ADD	$1912, R10, R24
 	MOVWU	R24, R24
 	MOVD	(R5)(R24), R24
-	MOVD	·_consts+9600(SB), R25
+	MOVD	·_consts+9584(SB), R25
 	MOVWU	(R5)(R25), R25
 	ADD	R25<<3, R24, R24
 	MOVWU	R24, R24
@@ -138834,7 +138834,7 @@ pc2152:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc2324
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc2324
 	MOVD	$1, R9
@@ -139055,7 +139055,7 @@ pc72:
 	MOVWU	R7, R7
 	MOVD	R7, 192(RSP)
 	MOVD	(R6)(R7), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -139067,7 +139067,7 @@ pc72:
 	MOVD	(R6)(R8), R8
 	CMPW	$12, R10
 	BEQ	pc232
-	MOVD	·_consts+9680(SB), R10
+	MOVD	·_consts+9664(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc232
 	MOVD	R8, 136(RSP)
@@ -139126,7 +139126,7 @@ pc336:
 	CMP	R12, R13
 	BNE	pc700
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139222,7 +139222,7 @@ pc700:
 	CMPW	R13, R14
 	BEQ	pc1080
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139320,7 +139320,7 @@ pc1096:
 	CMP	R13, R14
 	BEQ	pc1464
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139415,7 +139415,7 @@ pc1464:
 	CMPW	R13, R15
 	BEQ	pc1824
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139503,7 +139503,7 @@ pc1824:
 	CMPW	$123, R13
 	BLS	pc2172
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139593,7 +139593,7 @@ pc2172:
 	MOVW	(R6)(R15), R15
 	CMPW	$1, R15
 	BEQ	pc2632
-	MOVD	·_consts+9688(SB), R8
+	MOVD	·_consts+9672(SB), R8
 	MOVBU	(R6)(R8), R12
 	CBNZW	R12, pc2304
 	MOVD	$1, R7
@@ -139623,7 +139623,7 @@ pc2172:
 	MOVD	192(RSP), R7
 pc2304:
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -139755,7 +139755,7 @@ pc2632:
 	MOVD	R2, (R5)(R0)
 	MOVD	192(RSP), R0
 	MOVD	(R5)(R0), R0
-	MOVD	·_consts+9600(SB), R1
+	MOVD	·_consts+9584(SB), R1
 	MOVWU	(R5)(R1), R1
 	ADD	R1<<3, R0, R0
 	MOVWU	R0, R0
@@ -139886,7 +139886,7 @@ pc3164:
 	RET	(R30)
 pc3316:
 	MOVD	(R6)(R7), R1
-	MOVD	·_consts+9600(SB), R3
+	MOVD	·_consts+9584(SB), R3
 	MOVWU	(R6)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -140021,7 +140021,7 @@ pc96:
 	ADD	$1912, R9, R14
 	MOVWU	R14, R14
 	MOVD	(R7)(R14), R14
-	MOVD	·_consts+9600(SB), R15
+	MOVD	·_consts+9584(SB), R15
 	MOVWU	(R7)(R15), R15
 	ADD	R15<<3, R14, R14
 	MOVWU	R14, R14
@@ -140533,7 +140533,7 @@ pc84:
 	ADD	$1912, R13, R24
 	MOVWU	R24, R24
 	MOVD	(R6)(R24), R24
-	MOVD	·_consts+9600(SB), R25
+	MOVD	·_consts+9584(SB), R25
 	MOVWU	(R6)(R25), R25
 	ADD	R25<<3, R24, R24
 	MOVWU	R24, R24
@@ -140689,7 +140689,7 @@ pc616:
 	ADD	$1912, R6, R6
 	MOVWU	R6, R6
 	MOVD	(R4)(R6), R6
-	MOVD	·_consts+9208(SB), R7
+	MOVD	·_consts+9192(SB), R7
 	MOVWU	(R4)(R7), R7
 	ADD	R7<<3, R6, R6
 	MOVWU	R6, R6
@@ -140725,7 +140725,7 @@ pc920:
 	ADD	$1912, R13, R7
 	MOVWU	R7, R7
 	MOVD	(R6)(R7), R7
-	MOVD	·_consts+9208(SB), R8
+	MOVD	·_consts+9192(SB), R8
 	MOVWU	(R6)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -141441,7 +141441,7 @@ pc76:
 	ADD	$1912, R16, R17
 	MOVWU	R17, R17
 	MOVD	(R12)(R17), R17
-	MOVD	·_consts+9600(SB), R19
+	MOVD	·_consts+9584(SB), R19
 	MOVWU	(R12)(R19), R19
 	ADD	R19<<3, R17, R17
 	MOVWU	R17, R17
@@ -144083,7 +144083,7 @@ pc84:
 	ADD	$1912, R9, R13
 	MOVWU	R13, R13
 	MOVD	(R6)(R13), R14
-	MOVD	·_consts+9600(SB), R15
+	MOVD	·_consts+9584(SB), R15
 	MOVWU	(R6)(R15), R15
 	ADD	R15<<3, R14, R14
 	MOVWU	R14, R14
@@ -144606,7 +144606,7 @@ pc1900:
 	MOVW	(R12)(R5), R3
 	MOVD	288(RSP), R5
 	MOVD	(R12)(R5), R5
-	MOVD	·_consts+9208(SB), R6
+	MOVD	·_consts+9192(SB), R6
 	MOVWU	(R12)(R6), R6
 	ADD	R6<<3, R5, R5
 	MOVWU	R5, R5
@@ -144739,7 +144739,7 @@ pc324:
 	MOVD	$1, R10
 pc336:
 	MOVW	R10, 88(RSP)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -144863,7 +144863,7 @@ pc672:
 	MOVD	248(RSP), R9
 	JMP	pc852
 pc732:
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -145394,7 +145394,7 @@ pc84:
 	ADD	$1912, R7, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+9600(SB), R8
+	MOVD	·_consts+9584(SB), R8
 	MOVWU	(R5)(R8), R8
 	ADD	R8<<3, R7, R7
 	MOVWU	R7, R7
@@ -145760,7 +145760,7 @@ pc1304:
 	MOVD	128(RSP), R4
 	JMP	pc2108
 pc1348:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R5)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -146078,7 +146078,7 @@ pc64:
 	MOVWU	R7, R7
 	MOVD	R7, 224(RSP)
 	MOVD	(R6)(R7), R8
-	MOVD	·_consts+9600(SB), R9
+	MOVD	·_consts+9584(SB), R9
 	MOVWU	(R6)(R9), R9
 	ADD	R9<<3, R8, R8
 	MOVWU	R8, R8
@@ -146121,7 +146121,7 @@ pc200:
 	MOVD	(R6)(R14), R14
 	CMP	R13, R14
 	BEQ	pc344
-	MOVD	·_consts+9696(SB), R13
+	MOVD	·_consts+9680(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc344
 	MOVD	$1, R7
@@ -146154,7 +146154,7 @@ pc344:
 	MOVD	(R6)(R14), R14
 	CMP	R13, R14
 	BEQ	pc460
-	MOVD	·_consts+9704(SB), R13
+	MOVD	·_consts+9688(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc460
 	MOVD	$1, R7
@@ -146190,7 +146190,7 @@ pc460:
 	CMP	R13, R15
 	BEQ	pc676
 	MOVD	(R6)(R7), R15
-	MOVD	·_consts+9600(SB), R16
+	MOVD	·_consts+9584(SB), R16
 	MOVWU	(R6)(R16), R16
 	ADD	R16<<3, R15, R15
 	MOVWU	R15, R15
@@ -146200,7 +146200,7 @@ pc460:
 	MOVD	(R6)(R17), R17
 	CMP	R16, R17
 	BEQ	pc648
-	MOVD	·_consts+9712(SB), R16
+	MOVD	·_consts+9696(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc648
 	MOVD	R15, 104(RSP)
@@ -146309,7 +146309,7 @@ pc868:
 	MOVD	32(R0), R2
 	MOVD	224(RSP), R3
 	MOVD	(R2)(R3), R3
-	MOVD	·_consts+9600(SB), R4
+	MOVD	·_consts+9584(SB), R4
 	MOVWU	(R2)(R4), R4
 	ADD	R4<<3, R3, R3
 	MOVWU	R3, R3
@@ -146348,7 +146348,7 @@ pc1020:
 	MOVD	(R2)(R7), R7
 	CMP	R6, R7
 	BEQ	pc1112
-	MOVD	·_consts+9728(SB), R7
+	MOVD	·_consts+9712(SB), R7
 	MOVBU	(R2)(R7), R8
 	CBNZW	R8, pc1112
 	MOVD	$1, R6
@@ -146375,7 +146375,7 @@ pc1112:
 	MOVD	112(RSP), R8
 	CMP	R8, R7
 	BEQ	pc1204
-	MOVD	·_consts+9736(SB), R7
+	MOVD	·_consts+9720(SB), R7
 	MOVBU	(R2)(R7), R8
 	CBNZW	R8, pc1204
 	MOVD	$1, R6
@@ -146402,7 +146402,7 @@ pc1204:
 	MOVD	(R2)(R8), R8
 	CMP	R7, R8
 	BEQ	pc1296
-	MOVD	·_consts+9744(SB), R7
+	MOVD	·_consts+9728(SB), R7
 	MOVBU	(R2)(R7), R8
 	CBNZW	R8, pc1296
 	MOVD	$1, R6
@@ -146429,7 +146429,7 @@ pc1296:
 	MOVD	(R2)(R8), R8
 	CMP	R7, R8
 	BEQ	pc1388
-	MOVD	·_consts+9752(SB), R7
+	MOVD	·_consts+9736(SB), R7
 	MOVBU	(R2)(R7), R8
 	CBNZW	R8, pc1388
 	MOVD	$1, R6
@@ -146456,7 +146456,7 @@ pc1388:
 	MOVD	(R2)(R7), R7
 	CMP	R6, R7
 	BEQ	pc1480
-	MOVD	·_consts+9760(SB), R6
+	MOVD	·_consts+9744(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc1480
 	MOVD	$1, R7
@@ -146581,7 +146581,7 @@ pc1808:
 	MOVD	(R6)(R17), R20
 	MOVD	R20, 184(RSP)
 	CBNZW	R19, pc1976
-	MOVD	·_consts+9720(SB), R19
+	MOVD	·_consts+9704(SB), R19
 	MOVBU	(R6)(R19), R21
 	CBZW	R21, pc1860
 	MOVD	R20, R2
@@ -146680,12 +146680,12 @@ pc52:
 	MOVD	R7, (R5)(R8)
 	MOVWU	R7, R8
 	MOVD	R7, (R5)(R8)
-	MOVD	·_consts+9768(SB), R9
+	MOVD	·_consts+9752(SB), R9
 	MOVD	(R5)(R9), R9
 	MOVD	$1602096, R10
 	CMP	R10, R9
 	BEQ	pc196
-	MOVD	·_consts+9776(SB), R10
+	MOVD	·_consts+9760(SB), R10
 	MOVD	(R5)(R10), R10
 	ADD	$8, R9, R11
 	MOVWU	R11, R11
@@ -146696,10 +146696,10 @@ pc52:
 	SUB	$8, R6, R9
 	MOVWU	R9, R9
 	MOVD	R10, (R5)(R9)
-	MOVD	·_consts+9768(SB), R9
+	MOVD	·_consts+9752(SB), R9
 	MOVD	$1602096, R10
 	MOVD	R10, (R5)(R9)
-	MOVD	·_consts+9776(SB), R9
+	MOVD	·_consts+9760(SB), R9
 	MOVD	R10, (R5)(R9)
 pc196:
 	MOVD	(R5)(R8), R8
@@ -146756,7 +146756,7 @@ pc304:
 	ADD	$1912, R12, R12
 	MOVWU	R12, R12
 	MOVD	(R5)(R12), R12
-	MOVD	·_consts+9600(SB), R14
+	MOVD	·_consts+9584(SB), R14
 	MOVWU	(R5)(R14), R14
 	ADD	R14<<3, R12, R12
 	MOVWU	R12, R12
@@ -147109,7 +147109,7 @@ pc1516:
 	SUB	$1, R21, R22
 	MOVW	R22, (R5)(R17)
 	CBNZW	R21, pc1904
-	MOVD	·_consts+9608(SB), R17
+	MOVD	·_consts+9592(SB), R17
 	MOVBU	(R5)(R17), R21
 	CBNZW	R21, pc1904
 	MOVD	$1, R6
@@ -147188,7 +147188,7 @@ pc1904:
 	SUB	$1, R20, R21
 	MOVW	R21, (R5)(R17)
 	CBNZW	R20, pc2076
-	MOVD	·_consts+9608(SB), R17
+	MOVD	·_consts+9592(SB), R17
 	MOVBU	(R5)(R17), R20
 	CBNZW	R20, pc2076
 	MOVD	$1, R6
@@ -147440,7 +147440,7 @@ pc80:
 	ADD	$1912, R14, R14
 	MOVWU	R14, R14
 	MOVD	(R6)(R14), R14
-	MOVD	·_consts+9600(SB), R15
+	MOVD	·_consts+9584(SB), R15
 	MOVWU	(R6)(R15), R15
 	ADD	R15<<3, R14, R14
 	MOVWU	R14, R14
@@ -147560,7 +147560,7 @@ pc656:
 	SUB	$1, R9, R10
 	MOVW	R10, (R6)(R8)
 	CBNZW	R9, pc764
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc764
 	MOVD	$1, R7
@@ -147618,7 +147618,7 @@ pc784:
 	SUB	$1, R9, R10
 	MOVW	R10, (R6)(R8)
 	CBNZW	R9, pc764
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc764
 	MOVD	$1, R7
@@ -147718,7 +147718,7 @@ pc1156:
 	SUB	$1, R4, R5
 	MOVW	R5, (R2)(R3)
 	CBNZW	R4, pc1312
-	MOVD	·_consts+9784(SB), R5
+	MOVD	·_consts+9768(SB), R5
 	MOVBU	(R2)(R5), R7
 	CBNZW	R7, pc1312
 	MOVD	$1, R7
@@ -147762,7 +147762,7 @@ pc1312:
 	SUB	$1, R7, R8
 	MOVW	R8, (R2)(R5)
 	CBNZW	R7, pc1472
-	MOVD	·_consts+9608(SB), R5
+	MOVD	·_consts+9592(SB), R5
 	MOVBU	(R2)(R5), R7
 	CBNZW	R7, pc1472
 	MOVD	$1, R7
@@ -147863,7 +147863,7 @@ pc1620:
 	SUB	$1, R9, R10
 	MOVW	R10, (R6)(R8)
 	CBNZW	R9, pc764
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc764
 	MOVD	$1, R7
@@ -148103,7 +148103,7 @@ pc392:
 	JMP	pc1040
 pc584:
 	MOVD	R8, 112(RSP)
-	MOVD	·_consts+9792(SB), R13
+	MOVD	·_consts+9776(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc700
 	MOVD	R12, 136(RSP)
@@ -148191,7 +148191,7 @@ pc804:
 	MOVD	$8, R4
 	JMP	pc1040
 pc908:
-	MOVD	·_consts+9792(SB), R12
+	MOVD	·_consts+9776(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc1012
 	MOVD	$1, R7
@@ -148639,7 +148639,7 @@ pc300:
 	JMP	pc708
 pc348:
 	AND	$255, R9, R9
-	MOVD	·_consts+9800(SB), R14
+	MOVD	·_consts+9784(SB), R14
 	MOVWU	R12, R12
 	ADD	R12<<2, R14, R12
 	MOVWU	R12, R12
@@ -149016,7 +149016,7 @@ pc1588:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc1804
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc1804
 	MOVD	$1, R9
@@ -149067,12 +149067,12 @@ pc1824:
 pc1832:
 	CMPW	$2, R13
 	BGT	pc2276
-	MOVD	·_consts+9808(SB), R8
+	MOVD	·_consts+9792(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9816(SB), R8
+	MOVD	·_consts+9800(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$16, R7, R9
 	MOVWU	R9, R9
@@ -149150,7 +149150,7 @@ pc2064:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc2252
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc2252
 	MOVD	$1, R9
@@ -149245,7 +149245,7 @@ pc2420:
 	MOVD	$-34, R1
 	JMP	pc2764
 pc2452:
-	MOVD	·_consts+9800(SB), R10
+	MOVD	·_consts+9784(SB), R10
 	MOVWU	R4, R4
 	ADD	R4<<2, R10, R4
 	MOVWU	R4, R4
@@ -149514,7 +149514,7 @@ pc3288:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc3504
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc3504
 	MOVD	$1, R9
@@ -149702,7 +149702,7 @@ pc3924:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc4140
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc4140
 	MOVD	$1, R9
@@ -149753,12 +149753,12 @@ pc4160:
 pc4168:
 	CMPW	$2, R13
 	BGT	pc4612
-	MOVD	·_consts+9808(SB), R8
+	MOVD	·_consts+9792(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9816(SB), R8
+	MOVD	·_consts+9800(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$16, R7, R9
 	MOVWU	R9, R9
@@ -149836,7 +149836,7 @@ pc4400:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc4588
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc4588
 	MOVD	$1, R9
@@ -149931,7 +149931,7 @@ pc4756:
 	MOVD	$-34, R1
 	JMP	pc5092
 pc4788:
-	MOVD	·_consts+9800(SB), R10
+	MOVD	·_consts+9784(SB), R10
 	MOVWU	R4, R4
 	ADD	R4<<2, R10, R4
 	MOVWU	R4, R4
@@ -150198,7 +150198,7 @@ pc5616:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc5832
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc5832
 	MOVD	$1, R9
@@ -150384,7 +150384,7 @@ pc6244:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc6460
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc6460
 	MOVD	$1, R9
@@ -150435,12 +150435,12 @@ pc6480:
 pc6488:
 	CMPW	$2, R13
 	BGT	pc6932
-	MOVD	·_consts+9808(SB), R8
+	MOVD	·_consts+9792(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9816(SB), R8
+	MOVD	·_consts+9800(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$16, R7, R9
 	MOVWU	R9, R9
@@ -150518,7 +150518,7 @@ pc6720:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc6908
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc6908
 	MOVD	$1, R9
@@ -150613,7 +150613,7 @@ pc7076:
 	MOVD	$-34, R1
 	JMP	pc7412
 pc7108:
-	MOVD	·_consts+9800(SB), R10
+	MOVD	·_consts+9784(SB), R10
 	MOVWU	R4, R4
 	ADD	R4<<2, R10, R4
 	MOVWU	R4, R4
@@ -150880,7 +150880,7 @@ pc7936:
 	SUB	$1, R9, R10
 	MOVW	R10, (R7)(R8)
 	CBNZW	R9, pc8152
-	MOVD	·_consts+9608(SB), R8
+	MOVD	·_consts+9592(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc8152
 	MOVD	$1, R9
@@ -151705,7 +151705,7 @@ pc924:
 	MOVD	$-34, R9
 	JMP	pc1260
 pc956:
-	MOVD	·_consts+9800(SB), R8
+	MOVD	·_consts+9784(SB), R8
 	MOVWU	R6, R6
 	ADD	R6<<2, R8, R6
 	MOVWU	R6, R6
@@ -155780,7 +155780,7 @@ pc728:
 	MOVD	l0+8(FP), R1
 	ADD	$42, R1, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+9824(SB), R7
+	MOVD	·_consts+9808(SB), R7
 	MOVD	(R10)(R7), R7
 	MOVBU	(R10)(R6), R6
 	MOVD	$1601944, R8
@@ -156277,7 +156277,7 @@ pc64:
 	SUB	$392, R6, R10
 	MOVWU	R10, R10
 	MOVD	R8, (R5)(R10)
-	MOVD	·_consts+9600(SB), R10
+	MOVD	·_consts+9584(SB), R10
 	MOVWU	(R5)(R10), R10
 	SUB	$376, R6, R11
 	MOVWU	R11, R11
@@ -156679,7 +156679,7 @@ pc92:
 	LSL	R10, R17, R10
 	MOVB	R10, (R6)(R11)
 	MOVD	(R6)(R12), R11
-	MOVD	·_consts+9600(SB), R12
+	MOVD	·_consts+9584(SB), R12
 	MOVWU	(R6)(R12), R12
 	ADD	R12<<3, R11, R11
 	MOVWU	R11, R11
@@ -157421,7 +157421,7 @@ pc84:
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R8
 	CBZW	R8, pc236
-	MOVD	·_consts+9832(SB), R8
+	MOVD	·_consts+9816(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc236
 	MOVD	$1, R7
@@ -157651,7 +157651,7 @@ pc972:
 	MOVD	264(RSP), R7
 	JMP	pc1140
 pc992:
-	MOVD	·_consts+9840(SB), R7
+	MOVD	·_consts+9824(SB), R7
 	MOVBU	(R3)(R7), R8
 	CBNZW	R8, pc1080
 	MOVD	R6, 104(RSP)
@@ -157894,7 +157894,7 @@ pc1804:
 	MOVD	248(RSP), R10
 	JMP	pc1976
 pc1824:
-	MOVD	·_consts+9840(SB), R8
+	MOVD	·_consts+9824(SB), R8
 	MOVBU	(R3)(R8), R9
 	CBNZW	R9, pc1916
 	MOVD	R7, 168(RSP)
@@ -158122,7 +158122,7 @@ pc84:
 	ADD	$1912, R1, R9
 	MOVWU	R9, R9
 	MOVD	(R5)(R9), R9
-	MOVD	·_consts+9600(SB), R10
+	MOVD	·_consts+9584(SB), R10
 	MOVWU	(R5)(R10), R10
 	ADD	R10<<3, R9, R9
 	MOVWU	R9, R9
@@ -161337,7 +161337,7 @@ pc1756:
 	MOVW	212(RSP), R2
 	JMP	pc192
 pc1800:
-	MOVD	·_consts+9848(SB), R7
+	MOVD	·_consts+9832(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc1872
 	MOVD	$1, R6
@@ -162270,7 +162270,7 @@ pc72:
 	MOVD	(R6)(R8), R8
 	CMP	R7, R8
 	BEQ	pc172
-	MOVD	·_consts+9856(SB), R7
+	MOVD	·_consts+9840(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc172
 	MOVD	$1, R8
@@ -164950,7 +164950,7 @@ TEXT ·Fn11742(SB), $16-20
 	ADD	$1912, R1, R1
 	MOVWU	R1, R1
 	MOVD	(R2)(R1), R1
-	MOVD	·_consts+9864(SB), R3
+	MOVD	·_consts+9848(SB), R3
 	MOVWU	(R2)(R3), R3
 	ADD	R3<<3, R1, R1
 	MOVWU	R1, R1
@@ -165629,13 +165629,13 @@ pc448:
 	MOVW	(R6)(R7), R11
 	ADD	R10, R11, R10
 	MOVW	R10, (R6)(R7)
-	MOVD	·_consts+9872(SB), R11
+	MOVD	·_consts+9856(SB), R11
 	MOVW	(R6)(R11), R11
 	CMPW	R10, R11
 	CSEL	HI, R10, R11, R10
 	MOVW	R10, (R6)(R7)
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+9880(SB), R8
+	MOVD	·_consts+9864(SB), R8
 	MOVW	(R6)(R8), R8
 	CMPW	R8, R10
 	BLO	pc748
@@ -167672,7 +167672,7 @@ pc80:
 	MOVWU	R8, R8
 	MOVW	(R5)(R8), R9
 	TBZ	$29, R9, pc2608
-	MOVD	·_consts+9888(SB), R9
+	MOVD	·_consts+9872(SB), R9
 	MOVHU	(R5)(R9), R9
 	CBZW	R9, pc200
 	MOVD	ZR, R9
@@ -167772,7 +167772,7 @@ pc484:
 	CMPW	$1, R12
 	BEQ	pc656
 pc528:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -168412,7 +168412,7 @@ pc2752:
 	CMPW	$1, R11
 	BEQ	pc2924
 pc2796:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -170291,7 +170291,7 @@ pc916:
 	MOVD	R8, 144(RSP)
 	TBNZ	$0, R6, pc1132
 	TBZ	$31, R1, pc1036
-	MOVD	·_consts+9896(SB), R6
+	MOVD	·_consts+9880(SB), R6
 	MOVBU	(R4)(R6), R7
 	CBNZW	R7, pc1080
 	MOVD	$1, R7
@@ -170719,7 +170719,7 @@ pc252:
 	CMPW	$1, R11
 	BEQ	pc424
 pc296:
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R8)(R3), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -172282,7 +172282,7 @@ pc80:
 	MOVD	(R6)(R9), R9
 	MOVD	(R6)(R10), R11
 	CBZ	R11, pc232
-	MOVD	·_consts+9912(SB), R11
+	MOVD	·_consts+9896(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc232
 	MOVD	R7, 160(RSP)
@@ -172316,7 +172316,7 @@ pc232:
 	ADD	$14, R1, R12
 	MOVWU	R12, R12
 	MOVHU	(R6)(R12), R12
-	MOVD	·_consts+9904(SB), R13
+	MOVD	·_consts+9888(SB), R13
 	MOVW	(R6)(R13), R13
 	ADD	$552, R8, R8
 	MOVWU	R8, R8
@@ -172402,7 +172402,7 @@ pc544:
 	MOVW	(R6)(R7), R7
 	CMPW	R8, R7
 	BEQ	pc644
-	MOVD	·_consts+9920(SB), R7
+	MOVD	·_consts+9904(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc644
 	MOVD	$1, R8
@@ -172595,7 +172595,7 @@ pc64:
 	CMPW	$10, R11
 	BNE	pc1304
 	MOVD	R9, 168(RSP)
-	MOVD	·_consts+9928(SB), R10
+	MOVD	·_consts+9912(SB), R10
 	MOVW	(R6)(R10), R10
 	CMPW	$0, R10
 	BLE	pc896
@@ -172734,7 +172734,7 @@ pc288:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
 	MOVD	240(R0), R5
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -172961,7 +172961,7 @@ pc1304:
 	MOVD	R10, (R5)(R7)
 	JMP	pc1588
 pc1472:
-	MOVD	·_consts+9936(SB), R2
+	MOVD	·_consts+9920(SB), R2
 	MOVW	(R5)(R2), R3
 	ADD	$1, R3, R3
 	MOVW	R3, (R5)(R2)
@@ -173163,7 +173163,7 @@ pc2176:
 pc2216:
 	MOVB	R4, 107(RSP)
 	MOVD	R12, 248(RSP)
-	MOVD	·_consts+7840(SB), R4
+	MOVD	·_consts+7824(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -176270,7 +176270,7 @@ pc504:
 	MOVWU	R3, R3
 	MOVB	(R5)(R3), R3
 	TBNZ	$31, R3, pc824
-	MOVD	·_consts+9944(SB), R3
+	MOVD	·_consts+9928(SB), R3
 	MOVD	(R5)(R3), R3
 	CBZ	R3, pc552
 	MOVD	$65, R3
@@ -176800,7 +176800,7 @@ pc2532:
 	MOVWU	R3, R3
 	MOVB	(R5)(R3), R3
 	TBNZ	$31, R3, pc2852
-	MOVD	·_consts+9944(SB), R3
+	MOVD	·_consts+9928(SB), R3
 	MOVD	(R5)(R3), R3
 	CBZ	R3, pc2580
 	MOVD	$65, R3
@@ -178160,7 +178160,7 @@ pc416:
 	MOVBU	(R6)(R19), R20
 	SUB	R17, R11, R17
 	TBZ	$1, R20, pc596
-	MOVD	·_consts+9952(SB), R20
+	MOVD	·_consts+9936(SB), R20
 	MOVBU	(R6)(R20), R21
 	CBNZW	R21, pc592
 	MOVW	R17, 124(RSP)
@@ -178557,7 +178557,7 @@ pc1776:
 	MOVW	152(RSP), R8
 	CMPW	R8, R0
 	BLS	pc1984
-	MOVD	·_consts+9960(SB), R9
+	MOVD	·_consts+9944(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1984
 	MOVW	R0, 148(RSP)
@@ -178723,7 +178723,7 @@ pc2388:
 pc2492:
 	MOVD	ZR, (R6)(R12)
 	MOVD	ZR, (R6)(R13)
-	MOVD	·_consts+9968(SB), R12
+	MOVD	·_consts+9952(SB), R12
 	MOVW	(R6)(R12), R12
 	CMPW	$0, R12
 	BGT	pc2712
@@ -178747,7 +178747,7 @@ pc2580:
 	MOVWU	R12, R12
 	MOVHU	(R6)(R12), R12
 	CBZW	R12, pc2712
-	MOVD	·_consts+9976(SB), R12
+	MOVD	·_consts+9960(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc2712
 	MOVD	$1, R7
@@ -178812,7 +178812,7 @@ pc2764:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn10069(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+9984(SB), R4
+	MOVD	·_consts+9968(SB), R4
 	MOVW	(R3)(R4), R5
 	ADD	$1, R5, R6
 	UBFIZ	$3, R5, $32, R7
@@ -178825,7 +178825,7 @@ pc2764:
 	MOVD	R4, (R3)(R7)
 	CMPW	$127, R5
 	BNE	pc2940
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -178838,7 +178838,7 @@ pc2764:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2689(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+9984(SB), R5
+	MOVD	·_consts+9968(SB), R5
 	MOVD	240(R0), R8
 	MOVD	$96, R6
 	MOVW	R6, (R4)(R5)
@@ -178937,7 +178937,7 @@ pc3228:
 	MOVBU	(R2)(R14), R15
 	SUB	R13, R8, R13
 	TBZ	$1, R15, pc3392
-	MOVD	·_consts+9952(SB), R15
+	MOVD	·_consts+9936(SB), R15
 	MOVBU	(R2)(R15), R16
 	CBNZW	R16, pc3388
 	MOVW	R13, 120(RSP)
@@ -179176,7 +179176,7 @@ pc4032:
 pc4120:
 	MOVD	ZR, (R6)(R10)
 	MOVD	ZR, (R6)(R13)
-	MOVD	·_consts+9968(SB), R10
+	MOVD	·_consts+9952(SB), R10
 	MOVW	(R6)(R10), R10
 	CMPW	$0, R10
 	BGT	pc4328
@@ -179200,7 +179200,7 @@ pc4208:
 	MOVWU	R10, R10
 	MOVHU	(R6)(R10), R10
 	CBZW	R10, pc4328
-	MOVD	·_consts+9976(SB), R10
+	MOVD	·_consts+9960(SB), R10
 	MOVBU	(R6)(R10), R12
 	CBNZW	R12, pc4328
 	MOVD	$1, R7
@@ -179262,7 +179262,7 @@ pc4380:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn10069(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+9984(SB), R4
+	MOVD	·_consts+9968(SB), R4
 	MOVW	(R3)(R4), R5
 	ADD	$1, R5, R6
 	UBFIZ	$3, R5, $32, R7
@@ -179275,7 +179275,7 @@ pc4380:
 	MOVD	R4, (R3)(R7)
 	CMPW	$127, R5
 	BNE	pc4556
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -179288,7 +179288,7 @@ pc4380:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2689(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+9984(SB), R5
+	MOVD	·_consts+9968(SB), R5
 	MOVD	240(R0), R8
 	MOVD	$96, R6
 	MOVW	R6, (R4)(R5)
@@ -179703,7 +179703,7 @@ pc5976:
 	MOVBU	(R6)(R13), R16
 	SUB	R12, R11, R12
 	TBZ	$1, R16, pc6140
-	MOVD	·_consts+9952(SB), R16
+	MOVD	·_consts+9936(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc6136
 	MOVW	R12, 188(RSP)
@@ -179888,7 +179888,7 @@ pc6640:
 	MOVBU	(R6)(R15), R16
 	SUB	R7, R8, R7
 	TBZ	$1, R16, pc6808
-	MOVD	·_consts+9952(SB), R16
+	MOVD	·_consts+9936(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc6800
 	MOVD	R15, 392(RSP)
@@ -182845,7 +182845,7 @@ pc60:
 	CBNZ	R10, pc1548
 	ADD	$1064, R1, R10
 	MOVWU	R10, R10
-	MOVD	·_consts+9992(SB), R11
+	MOVD	·_consts+9976(SB), R11
 	MOVBU	(R6)(R11), R12
 	MOVW	(R6)(R10), R10
 	CBNZW	R12, pc528
@@ -182950,7 +182950,7 @@ pc540:
 	CBNZ	R10, pc1328
 	ADD	$1064, R1, R10
 	MOVWU	R10, R10
-	MOVD	·_consts+9992(SB), R11
+	MOVD	·_consts+9976(SB), R11
 	MOVBU	(R6)(R11), R12
 	MOVW	(R6)(R10), R10
 	CBNZW	R12, pc936
@@ -183401,7 +183401,7 @@ pc320:
 	MOVWU	R15, R15
 	MOVB	(R7)(R15), R15
 	TBNZ	$31, R15, pc684
-	MOVD	·_consts+9944(SB), R15
+	MOVD	·_consts+9928(SB), R15
 	MOVD	(R7)(R15), R15
 	CBZ	R15, pc684
 	ADD	$1364, R1, R15
@@ -183533,7 +183533,7 @@ pc980:
 	MOVWU	R19, R19
 	MOVB	(R7)(R19), R19
 	TBNZ	$31, R19, pc1164
-	MOVD	·_consts+9944(SB), R19
+	MOVD	·_consts+9928(SB), R19
 	MOVD	(R7)(R19), R19
 	CBZ	R19, pc1164
 	ADD	$1364, R1, R19
@@ -183711,7 +183711,7 @@ pc1624:
 	MOVWU	R12, R12
 	MOVB	(R7)(R12), R12
 	TBNZ	$31, R12, pc1808
-	MOVD	·_consts+9944(SB), R12
+	MOVD	·_consts+9928(SB), R12
 	MOVD	(R7)(R12), R12
 	CBZ	R12, pc1808
 	ADD	$1364, R1, R12
@@ -183857,7 +183857,7 @@ pc2064:
 	MOVWU	R19, R19
 	MOVB	(R7)(R19), R19
 	TBNZ	$31, R19, pc2344
-	MOVD	·_consts+9944(SB), R19
+	MOVD	·_consts+9928(SB), R19
 	MOVD	(R7)(R19), R19
 	CBZ	R19, pc2344
 	ADD	$1364, R1, R19
@@ -183987,7 +183987,7 @@ pc2632:
 	MOVWU	R12, R12
 	MOVB	(R7)(R12), R12
 	TBNZ	$31, R12, pc2816
-	MOVD	·_consts+9944(SB), R12
+	MOVD	·_consts+9928(SB), R12
 	MOVD	(R7)(R12), R12
 	CBZ	R12, pc2816
 	ADD	$1364, R1, R12
@@ -184159,7 +184159,7 @@ pc3256:
 	MOVWU	R11, R11
 	MOVB	(R7)(R11), R11
 	TBNZ	$31, R11, pc3440
-	MOVD	·_consts+9944(SB), R11
+	MOVD	·_consts+9928(SB), R11
 	MOVD	(R7)(R11), R11
 	CBZ	R11, pc3440
 	ADD	$1364, R1, R11
@@ -189458,7 +189458,7 @@ pc472:
 	MOVW	(R3)(R8), R8
 	CBZW	R8, pc764
 	CBNZW	R6, pc604
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R8
 	CBNZW	R8, pc604
 	MOVD	$1, R6
@@ -189493,7 +189493,7 @@ pc604:
 	JMP	pc764
 pc644:
 	CBNZW	R6, pc728
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R8
 	CBNZW	R8, pc728
 	MOVD	$1, R6
@@ -189751,7 +189751,7 @@ pc120:
 	MOVD	240(R2), R4
 	CMPW	$0, R0
 	BGT	pc344
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc344
 	MOVW	R0, 100(RSP)
@@ -189906,7 +189906,7 @@ pc724:
 	MOVD	240(R2), R4
 	CMPW	$0, R0
 	BGT	pc936
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc936
 	MOVW	R0, 100(RSP)
@@ -190073,7 +190073,7 @@ pc1368:
 	MOVD	240(R2), R4
 	CMPW	$0, R0
 	BGT	pc1572
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc1572
 	MOVW	R0, 100(RSP)
@@ -190208,7 +190208,7 @@ pc1884:
 	MOVD	240(R2), R4
 	CMPW	$0, R0
 	BGT	pc2088
-	MOVD	·_consts+10000(SB), R5
+	MOVD	·_consts+9984(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc2088
 	MOVW	R0, 100(RSP)
@@ -190722,7 +190722,7 @@ TEXT ·Fn12077(SB), $32-20
 	MOVWU	R7, R7
 	MOVB	(R2)(R7), R7
 	TBNZ	$31, R7, pc416
-	MOVD	·_consts+9944(SB), R7
+	MOVD	·_consts+9928(SB), R7
 	MOVD	(R2)(R7), R7
 	CBZ	R7, pc416
 	ADD	$1364, R1, R7
@@ -190854,7 +190854,7 @@ pc728:
 	MOVWU	R6, R6
 	MOVB	(R2)(R6), R6
 	TBNZ	$31, R6, pc912
-	MOVD	·_consts+9944(SB), R6
+	MOVD	·_consts+9928(SB), R6
 	MOVD	(R2)(R6), R6
 	CBZ	R6, pc912
 	ADD	$1364, R1, R6
@@ -191028,7 +191028,7 @@ pc1408:
 	MOVWU	R4, R4
 	MOVB	(R2)(R4), R4
 	TBNZ	$31, R4, pc1592
-	MOVD	·_consts+9944(SB), R4
+	MOVD	·_consts+9928(SB), R4
 	MOVD	(R2)(R4), R4
 	CBZ	R4, pc1592
 	ADD	$1364, R1, R4
@@ -191172,7 +191172,7 @@ pc1872:
 	MOVWU	R10, R10
 	MOVB	(R2)(R10), R10
 	TBNZ	$31, R10, pc2152
-	MOVD	·_consts+9944(SB), R10
+	MOVD	·_consts+9928(SB), R10
 	MOVD	(R2)(R10), R10
 	CBZ	R10, pc2152
 	ADD	$1364, R1, R10
@@ -191295,7 +191295,7 @@ pc2432:
 	MOVWU	R6, R6
 	MOVB	(R2)(R6), R6
 	TBNZ	$31, R6, pc2616
-	MOVD	·_consts+9944(SB), R6
+	MOVD	·_consts+9928(SB), R6
 	MOVD	(R2)(R6), R6
 	CBZ	R6, pc2616
 	ADD	$1364, R1, R6
@@ -191451,7 +191451,7 @@ pc3048:
 	MOVWU	R4, R4
 	MOVB	(R2)(R4), R4
 	TBNZ	$31, R4, pc3232
-	MOVD	·_consts+9944(SB), R4
+	MOVD	·_consts+9928(SB), R4
 	MOVD	(R2)(R4), R4
 	CBZ	R4, pc3232
 	ADD	$1364, R1, R4
@@ -191602,7 +191602,7 @@ pc60:
 	MOVD	R7, 128(RSP)
 	MOVB	(R5)(R7), R9
 	TBNZ	$31, R9, pc2452
-	MOVD	·_consts+9944(SB), R9
+	MOVD	·_consts+9928(SB), R9
 	MOVD	(R5)(R9), R9
 	CBZ	R9, pc1312
 	ADD	$328, R1, R9
@@ -191685,7 +191685,7 @@ pc240:
 	MOVW	R6, (R2)(R11)
 	MOVD	·_consts+368(SB), R11
 	MOVD	R10, (R2)(R11)
-	MOVD	·_consts+8264(SB), R10
+	MOVD	·_consts+8248(SB), R10
 	MOVW	(R2)(R10), R10
 	CMPW	R6, R10
 	BGT	pc544
@@ -191996,7 +191996,7 @@ pc1380:
 	MOVW	R6, (R2)(R11)
 	MOVD	·_consts+368(SB), R11
 	MOVD	R10, (R2)(R11)
-	MOVD	·_consts+8264(SB), R10
+	MOVD	·_consts+8248(SB), R10
 	MOVW	(R2)(R10), R10
 	CMPW	R6, R10
 	BGT	pc1684
@@ -192307,7 +192307,7 @@ pc2520:
 	MOVW	R6, (R2)(R11)
 	MOVD	·_consts+368(SB), R11
 	MOVD	R10, (R2)(R11)
-	MOVD	·_consts+8264(SB), R10
+	MOVD	·_consts+8248(SB), R10
 	MOVW	(R2)(R10), R10
 	CMPW	R6, R10
 	BGT	pc2824
@@ -197941,7 +197941,7 @@ pc4928:
 	CSET	EQ, R7
 pc4932:
 	CBNZW	R7, pc5016
-	MOVD	·_consts+10024(SB), R6
+	MOVD	·_consts+10008(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc5016
 	MOVD	$1, R7
@@ -200528,7 +200528,7 @@ pc228:
 	CMPW	$1, R9
 	BNE	pc180
 	MOVD	72(R0), R3
-	MOVD	·_consts+7776(SB), R4
+	MOVD	·_consts+7760(SB), R4
 	MOVD	(R6)(R4), R4
 	CMP	R3, R4
 	BEQ	pc332
@@ -200650,7 +200650,7 @@ pc668:
 	BEQ	pc788
 	CMPW	$1, R9
 	BEQ	pc788
-	MOVD	·_consts+10032(SB), R5
+	MOVD	·_consts+10016(SB), R5
 	MOVBU	(R6)(R5), R9
 	CBNZW	R9, pc788
 	MOVD	$1, R7
@@ -202203,7 +202203,7 @@ pc1280:
 	MOVD	312(RSP), R9
 pc1352:
 	CBZ	R3, pc1516
-	LDP	·_consts+10040(SB), (R6, R8)
+	LDP	·_consts+10024(SB), (R6, R8)
 	MOVD	(R7)(R6), R6
 	MOVD	192(RSP), R10
 	ADD	$552, R10, R11
@@ -203436,7 +203436,7 @@ pc2968:
 	MOVD	R0, R3
 	MOVD	m+0(FP), R0
 pc3032:
-	MOVD	·_consts+10056(SB), R4
+	MOVD	·_consts+10040(SB), R4
 	MOVW	(R6)(R4), R4
 	TBNZ	$0, R4, pc4368
 pc3048:
@@ -203468,7 +203468,7 @@ pc3048:
 	MOVWU	R5, R5
 	MOVD	(R6)(R5), R5
 	MOVD	R5, (R6)(R11)
-	MOVD	·_consts+10056(SB), R5
+	MOVD	·_consts+10040(SB), R5
 	MOVW	(R6)(R5), R5
 	CMPW	R5, R4
 	BNE	pc2964
@@ -203864,7 +203864,7 @@ pc4368:
 	MOVD	R0, R3
 	MOVD	m+0(FP), R0
 pc4432:
-	MOVD	·_consts+10056(SB), R4
+	MOVD	·_consts+10040(SB), R4
 	MOVW	(R6)(R4), R4
 	TBNZ	$0, R4, pc4368
 	JMP	pc3048
@@ -203926,7 +203926,7 @@ pc204:
 	MOVWU	R12, R12
 	MOVD	(R5)(R12), R12
 	CBNZ	R12, pc252
-	LDP	·_consts+10040(SB), (R7, R8)
+	LDP	·_consts+10024(SB), (R7, R8)
 	MOVD	(R5)(R7), R7
 	MOVW	(R5)(R8), R8
 	MOVW	R8, 116(RSP)
@@ -204135,7 +204135,7 @@ pc940:
 	ADD	$552, R10, R11
 	MOVWU	R11, R11
 	MOVW	(R5)(R11), R11
-	LDP	·_consts+10040(SB), (R12, R13)
+	LDP	·_consts+10024(SB), (R12, R13)
 	MOVD	(R5)(R12), R12
 	MOVW	(R5)(R13), R13
 	MOVD	72(R0), R14
@@ -204757,7 +204757,7 @@ pc68:
 	MOVW	432(R4), R9
 	CMPW	$1, R9
 	BEQ	pc288
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -204819,7 +204819,7 @@ pc288:
 	MOVD	240(R3), R5
 	JMP	pc2072
 pc352:
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -204882,7 +204882,7 @@ pc480:
 	MOVW	(R4)(R9), R10
 	CMPW	$1, R10
 	BEQ	pc696
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -204945,7 +204945,7 @@ pc696:
 	MOVD	240(R3), R5
 	JMP	pc2072
 pc764:
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -205001,7 +205001,7 @@ pc892:
 	MOVW	(R4)(R9), R10
 	CMPW	$1, R10
 	BEQ	pc1080
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -205064,7 +205064,7 @@ pc1080:
 	MOVD	240(R3), R5
 	JMP	pc2072
 pc1148:
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -205117,7 +205117,7 @@ pc1276:
 	MOVW	(R4)(R9), R10
 	CMPW	$1, R10
 	BEQ	pc1452
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -205180,7 +205180,7 @@ pc1452:
 	MOVD	240(R3), R5
 	JMP	pc2072
 pc1520:
-	MOVD	·_consts+8344(SB), R5
+	MOVD	·_consts+8328(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -205246,7 +205246,7 @@ pc1648:
 	MOVW	(R4)(R7), R8
 	CMPW	$1, R8
 	BEQ	pc1864
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -205311,7 +205311,7 @@ pc1864:
 	MOVD	240(R3), R5
 	JMP	pc2072
 pc1936:
-	MOVD	·_consts+8344(SB), R7
+	MOVD	·_consts+8328(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -205518,7 +205518,7 @@ pc2492:
 	MOVW	R6, (R4)(R13)
 	MOVD	·_consts+368(SB), R13
 	MOVD	R12, (R4)(R13)
-	MOVD	·_consts+8264(SB), R12
+	MOVD	·_consts+8248(SB), R12
 	MOVW	(R4)(R12), R12
 	CMPW	R6, R12
 	BGT	pc2780
@@ -207891,7 +207891,7 @@ pc1216:
 	CMPW	$1, R16
 	BEQ	pc1388
 pc1260:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -208830,7 +208830,7 @@ pc112:
 	MOVD	64(R0), R15
 	SUB	$16, R15, R17
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+10064(SB), R17
+	MOVD	·_consts+10048(SB), R17
 	MOVW	(R10)(R17), R17
 	CMPW	$0, R17
 	BLE	pc632
@@ -208913,7 +208913,7 @@ pc632:
 	ADD	$16, R11, R17
 	MOVWU	R17, R17
 	MOVW	(R10)(R16), R19
-	MOVD	·_consts+10072(SB), R20
+	MOVD	·_consts+10056(SB), R20
 	MOVW	(R10)(R20), R20
 	MOVD	R15, 64(R0)
 	MOVW	(R10)(R14), R15
@@ -208990,7 +208990,7 @@ pc820:
 	CMPW	$1, R12
 	BEQ	pc1364
 pc884:
-	MOVD	·_consts+10080(SB), R12
+	MOVD	·_consts+10064(SB), R12
 	MOVW	(R10)(R12), R12
 	CMPW	$0, R12
 	BGT	pc912
@@ -209689,7 +209689,7 @@ pc948:
 	MOVD	R6, 208(RSP)
 	JMP	pc1612
 pc988:
-	MOVD	·_consts+10088(SB), R7
+	MOVD	·_consts+10072(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1072
 	MOVD	$1, R8
@@ -210440,7 +210440,7 @@ pc168:
 	MOVD	(R6)(R13), R13
 	TBZ	$4, R13, pc232
 pc188:
-	MOVD	·_consts+10096(SB), R13
+	MOVD	·_consts+10080(SB), R13
 	MOVW	(R6)(R13), R13
 	CMPW	$0, R13
 	BLE	pc1360
@@ -211124,7 +211124,7 @@ pc588:
 	MOVD	R9, (R1)(R7)
 	TBNZ	$6, R8, pc2252
 	MOVD	R6, 152(RSP)
-	MOVD	·_consts+10104(SB), R7
+	MOVD	·_consts+10088(SB), R7
 	MOVBU	(R1)(R7), R7
 	CBNZW	R7, pc748
 	SUB	$8, R6, R5
@@ -211152,7 +211152,7 @@ pc588:
 	MOVD	152(RSP), R6
 pc748:
 	MOVD	R1, 192(RSP)
-	MOVD	·_consts+10096(SB), R3
+	MOVD	·_consts+10080(SB), R3
 	MOVW	(R1)(R3), R3
 	JMP	pc2268
 pc768:
@@ -211227,7 +211227,7 @@ pc936:
 	TBNZ	$6, R8, pc2084
 	MOVD	R5, 136(RSP)
 	MOVD	R7, 184(RSP)
-	MOVD	·_consts+10104(SB), R8
+	MOVD	·_consts+10088(SB), R8
 	MOVBU	(R1)(R8), R8
 	CBNZW	R8, pc1132
 	SUB	$8, R5, R5
@@ -211256,7 +211256,7 @@ pc936:
 	MOVD	184(RSP), R7
 pc1132:
 	MOVD	R1, 192(RSP)
-	MOVD	·_consts+10096(SB), R3
+	MOVD	·_consts+10080(SB), R3
 	MOVW	(R1)(R3), R3
 	JMP	pc2116
 pc1152:
@@ -211563,7 +211563,7 @@ pc2164:
 	TBNZ	$31, R3, pc2084
 	CMNW	$1, R3
 	BMI	pc2084
-	MOVD	·_consts+10096(SB), R4
+	MOVD	·_consts+10080(SB), R4
 	MOVW	(R1)(R4), R8
 	CMPW	R8, R3
 	CSINC	NE, R8, R3, R3
@@ -211609,7 +211609,7 @@ pc2312:
 	TBNZ	$31, R3, pc2252
 	CMNW	$1, R3
 	BMI	pc2252
-	MOVD	·_consts+10096(SB), R4
+	MOVD	·_consts+10080(SB), R4
 	MOVW	(R1)(R4), R7
 	CMPW	R7, R3
 	CSINC	NE, R7, R3, R3
@@ -212163,7 +212163,7 @@ pc68:
 	MOVW	(R6)(R14), R13
 	MOVHU	(R6)(R15), R14
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+10064(SB), R15
+	MOVD	·_consts+10048(SB), R15
 	MOVW	(R6)(R15), R15
 	CMPW	$0, R15
 	BLE	pc552
@@ -212245,7 +212245,7 @@ pc552:
 	ADD	$80, R1, R15
 	MOVWU	R15, R15
 	MOVW	(R6)(R9), R9
-	MOVD	·_consts+10072(SB), R17
+	MOVD	·_consts+10056(SB), R17
 	MOVW	(R6)(R17), R17
 	MOVD	R16, 64(R0)
 	ADD	R9, R17, R9
@@ -213873,7 +213873,7 @@ pc64:
 	MOVBU	(R6)(R9), R10
 	TSTW	$24, R10
 	BEQ	pc204
-	MOVD	·_consts+10112(SB), R10
+	MOVD	·_consts+10096(SB), R10
 	MOVWU	(R6)(R10), R3
 	MOVD	R3, R10
 	CBZ	R10, pc204
@@ -215648,7 +215648,7 @@ pc76:
 	MOVWU	R8, R8
 	MOVD	$1610752, R9
 	MOVD	R9, (R4)(R8)
-	MOVD	·_consts+10120(SB), R8
+	MOVD	·_consts+10104(SB), R8
 	MOVD	(R4)(R8), R8
 	ADD	$16, R7, R7
 	MOVWU	R7, R7
@@ -219816,7 +219816,7 @@ pc68:
 	MOVD	11367488(R6), R8
 	CMP	$7, R8
 	BHI	pc192
-	MOVD	·_consts+10128(SB), R8
+	MOVD	·_consts+10112(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc192
 	MOVD	$1, R9
@@ -219841,7 +219841,7 @@ pc68:
 	MOVD	32(R0), R6
 	MOVD	240(R0), R5
 pc192:
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -220116,7 +220116,7 @@ pc1100:
 	MOVW	(R5)(R7), R9
 	ADD	$512, R9, R9
 	MOVW	R9, (R5)(R7)
-	MOVD	·_consts+10136(SB), R7
+	MOVD	·_consts+10120(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$24, R0, R9
 	MOVWU	R9, R9
@@ -220125,7 +220125,7 @@ pc1100:
 	ADD	$16, R0, R9
 	MOVWU	R9, R10
 	MOVD	R7, (R5)(R10)
-	MOVD	·_consts+10136(SB), R10
+	MOVD	·_consts+10120(SB), R10
 	MOVD	R9, (R5)(R10)
 	ADD	$8, R7, R7
 	MOVWU	R7, R7
@@ -220503,7 +220503,7 @@ pc2460:
 	ADD	$8, R3, R9
 	MOVWU	R9, R10
 	MOVW	R8, (R5)(R10)
-	MOVD	·_consts+10144(SB), R8
+	MOVD	·_consts+10128(SB), R8
 	MOVD	(R5)(R8), R8
 	CMP	R8, R1
 	BEQ	pc4264
@@ -220626,7 +220626,7 @@ pc2836:
 	MOVD	11367488(R6), R9
 	CMP	$7, R9
 	BHI	pc2980
-	MOVD	·_consts+10152(SB), R9
+	MOVD	·_consts+10136(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc2980
 	MOVD	$1, R10
@@ -220717,7 +220717,7 @@ pc2980:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc3332
-	MOVD	·_consts+10160(SB), R5
+	MOVD	·_consts+10144(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc3332
 	MOVD	$1, R6
@@ -221156,7 +221156,7 @@ pc192:
 	MOVD	11367488(R7), R11
 	CMP	$7, R11
 	BHI	pc348
-	MOVD	·_consts+10168(SB), R11
+	MOVD	·_consts+10152(SB), R11
 	MOVBU	(R7)(R11), R12
 	CBNZW	R12, pc348
 	MOVD	$1, R5
@@ -221227,7 +221227,7 @@ pc440:
 	MOVD	11367488(R7), R11
 	CMP	$7, R11
 	BHI	pc608
-	MOVD	·_consts+10176(SB), R11
+	MOVD	·_consts+10160(SB), R11
 	MOVBU	(R7)(R11), R12
 	CBNZW	R12, pc608
 	MOVD	$1, R5
@@ -221815,7 +221815,7 @@ pc2348:
 	MOVD	11367488(R7), R16
 	CMP	$7, R16
 	BHI	pc2600
-	MOVD	·_consts+10176(SB), R16
+	MOVD	·_consts+10160(SB), R16
 	MOVBU	(R7)(R16), R17
 	CBNZW	R17, pc2600
 	MOVD	$1, R5
@@ -222234,7 +222234,7 @@ pc88:
 	MOVD	R12, 200(RSP)
 	CMP	$7, R13
 	BHI	pc312
-	MOVD	·_consts+10184(SB), R13
+	MOVD	·_consts+10168(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc312
 	MOVD	R10, 216(RSP)
@@ -222426,7 +222426,7 @@ pc720:
 	NOP
 	CMP	$7, R11
 	BHI	pc1032
-	MOVD	·_consts+10192(SB), R10
+	MOVD	·_consts+10176(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc1032
 	MOVD	R5, 184(RSP)
@@ -222499,7 +222499,7 @@ pc1124:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+8768(SB), R4
+	MOVD	·_consts+8752(SB), R4
 	MOVD	64(R0), R5
 	MOVD	R5, 168(RSP)
 	SUB	$16, R5, R6
@@ -223958,7 +223958,7 @@ TEXT ·Fn12317(SB), $384-20
 	MOVD	m+0(FP), R0
 pc68:
 	MOVD	32(R0), R5
-	MOVD	·_consts+7840(SB), R6
+	MOVD	·_consts+7824(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -224092,7 +224092,7 @@ pc416:
 	MOVD	$11362624, R6
 	CMP	R6, R7
 	BEQ	pc680
-	MOVD	·_consts+10200(SB), R6
+	MOVD	·_consts+10184(SB), R6
 	MOVWU	(R4)(R6), R6
 	MOVD	R6, R8
 	CMP	$3, R8
@@ -224128,7 +224128,7 @@ pc416:
 	ADD	$1040, R4, R4
 	JMP	pc648
 pc612:
-	MOVD	·_consts+10208(SB), R5
+	MOVD	·_consts+10192(SB), R5
 	MOVD	(R4)(R5), R2
 	MOVD	R3, R0
 	MOVD	$152, R3
@@ -225325,7 +225325,7 @@ pc724:
 	CMPW	$1, R7
 	BNE	pc828
 	MOVD	R10, 512(RSP)
-	MOVD	·_consts+4728(SB), R5
+	MOVD	·_consts+4712(SB), R5
 	ADD	$64, R1, R6
 	MOVD	R6, 216(RSP)
 	MOVD	(R10)(R5), R5
@@ -225374,14 +225374,14 @@ pc908:
 pc956:
 	MOVWU	R6, R7
 	MOVD	R5, (R10)(R7)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	MOVD	(R10)(R7), R8
 	CMP	R8, R5
 	CSEL	EQ, R6, R8, R11
 	MOVD	R11, (R10)(R7)
 	BNE	pc900
 	CBNZ	R5, pc1056
-	MOVD	·_consts+4736(SB), R4
+	MOVD	·_consts+4720(SB), R4
 	MOVD	(R10)(R4), R2
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R9)
@@ -227100,7 +227100,7 @@ pc592:
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R8
 	CBZW	R8, pc700
-	MOVD	·_consts+10216(SB), R8
+	MOVD	·_consts+10200(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc700
 	MOVD	$1, R7
@@ -227127,7 +227127,7 @@ pc700:
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R8
 	CBZW	R8, pc792
-	MOVD	·_consts+10224(SB), R8
+	MOVD	·_consts+10208(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc792
 	MOVD	$1, R7
@@ -227154,7 +227154,7 @@ pc792:
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R8
 	CBZW	R8, pc884
-	MOVD	·_consts+10232(SB), R8
+	MOVD	·_consts+10216(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc884
 	MOVD	$1, R7
@@ -227181,7 +227181,7 @@ pc884:
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R8
 	CBZW	R8, pc976
-	MOVD	·_consts+10240(SB), R8
+	MOVD	·_consts+10224(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc976
 	MOVD	$1, R7
@@ -230506,7 +230506,7 @@ pc80:
 	MOVD	11367488(R8), R10
 	CMP	$7, R10
 	BHI	pc232
-	MOVD	·_consts+10248(SB), R10
+	MOVD	·_consts+10232(SB), R10
 	MOVBU	(R8)(R10), R11
 	CBNZW	R11, pc232
 	MOVD	$1, R5
@@ -230788,7 +230788,7 @@ pc1032:
 	CMNW	$90, R0
 	BNE	pc1172
 	MOVD	32(R5), R7
-	MOVD	·_consts+10256(SB), R8
+	MOVD	·_consts+10240(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc1172
 	MOVD	$1, R9
@@ -232513,7 +232513,7 @@ pc72:
 	MOVD	11367488(R6), R8
 	CMP	$7, R8
 	BHI	pc208
-	MOVD	·_consts+10264(SB), R8
+	MOVD	·_consts+10248(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc208
 	MOVD	$1, R9
@@ -232660,7 +232660,7 @@ pc556:
 	CMNW	$90, R0
 	BNE	pc696
 	MOVD	32(R5), R7
-	MOVD	·_consts+10256(SB), R8
+	MOVD	·_consts+10240(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc696
 	MOVD	$1, R9
@@ -234781,12 +234781,12 @@ pc1916:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	LDP	·_consts+10272(SB), (R7, R8)
+	LDP	·_consts+10256(SB), (R7, R8)
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVW	(R6)(R8), R8
 	AND	R8, R0, R8
-	MOVD	·_consts+10288(SB), R10
+	MOVD	·_consts+10272(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVWU	R8, R8
 	ADD	R8<<2, R10, R10
@@ -234891,12 +234891,12 @@ pc2304:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	LDP	·_consts+10272(SB), (R7, R8)
+	LDP	·_consts+10256(SB), (R7, R8)
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVW	(R6)(R8), R8
 	AND	R8, R0, R8
-	MOVD	·_consts+10288(SB), R10
+	MOVD	·_consts+10272(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVWU	R8, R8
 	ADD	R8<<2, R10, R10
@@ -235626,12 +235626,12 @@ pc4936:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	LDP	·_consts+10272(SB), (R7, R8)
+	LDP	·_consts+10256(SB), (R7, R8)
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVW	(R6)(R8), R8
 	AND	R8, R0, R8
-	MOVD	·_consts+10288(SB), R10
+	MOVD	·_consts+10272(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVWU	R8, R8
 	ADD	R8<<2, R10, R10
@@ -235736,12 +235736,12 @@ pc5324:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	LDP	·_consts+10272(SB), (R7, R8)
+	LDP	·_consts+10256(SB), (R7, R8)
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVW	(R6)(R8), R8
 	AND	R8, R0, R8
-	MOVD	·_consts+10288(SB), R10
+	MOVD	·_consts+10272(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVWU	R8, R8
 	ADD	R8<<2, R10, R10
@@ -237080,7 +237080,7 @@ pc2308:
 	BNE	pc2240
 	JMP	pc2660
 pc2356:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R8)(R4), R1
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -237486,7 +237486,7 @@ pc84:
 	MOVD	R14, 288(RSP)
 	CMP	$7, R13
 	BHI	pc308
-	MOVD	·_consts+10296(SB), R13
+	MOVD	·_consts+10280(SB), R13
 	MOVBU	(R8)(R13), R15
 	CBNZW	R15, pc308
 	MOVD	$1, R5
@@ -237818,7 +237818,7 @@ pc1228:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1468
 	MOVD	32(R2), R5
-	MOVD	·_consts+10304(SB), R6
+	MOVD	·_consts+10288(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc1468
 	MOVD	$1, R7
@@ -239312,12 +239312,12 @@ pc2252:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	LDP	·_consts+10272(SB), (R7, R8)
+	LDP	·_consts+10256(SB), (R7, R8)
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVW	(R6)(R8), R8
 	AND	R0, R8, R8
-	MOVD	·_consts+10288(SB), R10
+	MOVD	·_consts+10272(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVWU	R8, R8
 	ADD	R8<<2, R10, R10
@@ -246035,7 +246035,7 @@ pc212:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc568
-	MOVD	·_consts+8768(SB), R8
+	MOVD	·_consts+8752(SB), R8
 	ADD	$16, R1, R3
 	MOVD	·_consts+640(SB), R9
 	MOVD	(R6)(R9), R9
@@ -247152,7 +247152,7 @@ pc4044:
 	MOVD	224(RSP), R11
 	JMP	pc4424
 pc4052:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc4080
 	MOVD	m+0(FP), R0
@@ -247206,7 +247206,7 @@ pc4204:
 	MOVD	R5, R2
 	JMP	pc4424
 pc4240:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc4268
 	MOVD	m+0(FP), R0
@@ -247995,7 +247995,7 @@ pc6952:
 	MOVD	R9, R6
 	JMP	pc7348
 pc6976:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc7004
 	MOVD	m+0(FP), R0
@@ -248049,7 +248049,7 @@ pc7128:
 	MOVD	R5, R2
 	JMP	pc7348
 pc7164:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc7192
 	MOVD	m+0(FP), R0
@@ -249049,7 +249049,7 @@ pc10576:
 	MOVD	224(RSP), R11
 	JMP	pc10980
 pc10584:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc10612
 	MOVD	m+0(FP), R0
@@ -249106,7 +249106,7 @@ pc10748:
 	MOVD	R5, R2
 	JMP	pc10980
 pc10784:
-	MOVD	·_consts+10312(SB), R5
+	MOVD	·_consts+10296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc10812
 	MOVD	m+0(FP), R0
@@ -249260,7 +249260,7 @@ pc244:
 	MOVWU	R4, R4
 	MOVD	$3, R5
 	MOVW	R5, (R9)(R4)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R9)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -251358,7 +251358,7 @@ pc1188:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1372
-	MOVD	·_consts+8792(SB), R8
+	MOVD	·_consts+8776(SB), R8
 	MOVBU	(R3)(R8), R9
 	CBNZW	R9, pc1372
 	MOVD	$1, R5
@@ -252248,7 +252248,7 @@ pc72:
 	MOVD	ZR, (R4)(R5)
 	MOVD	$2048, R5
 	MOVW	R5, (R4)(R6)
-	MOVD	·_consts+7840(SB), R5
+	MOVD	·_consts+7824(SB), R5
 	MOVD	(R4)(R5), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -252272,7 +252272,7 @@ pc72:
 	MOVD	R9, 64(R4)
 	MOVWU	R0, R10
 	MOVB	ZR, (R5)(R10)
-	MOVD	·_consts+10320(SB), R10
+	MOVD	·_consts+10304(SB), R10
 	MOVD	(R5)(R10), R10
 	MOVD	$1609312, R11
 	CMP	R11, R10
@@ -252529,7 +252529,7 @@ pc1100:
 	BNE	pc736
 	JMP	pc2556
 pc1116:
-	MOVD	·_consts+10320(SB), R8
+	MOVD	·_consts+10304(SB), R8
 	MOVD	(R7)(R8), R8
 	MOVD	$1609312, R9
 	CMP	R9, R8
@@ -253142,7 +253142,7 @@ pc3180:
 	BNE	pc2884
 	JMP	pc348
 pc3200:
-	MOVD	·_consts+10328(SB), R8
+	MOVD	·_consts+10312(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc3232
 	MOVD	R0, R4
@@ -253230,7 +253230,7 @@ pc84:
 	MOVD	ZR, (R4)(R13)
 	MOVD	$74, R5
 	MOVW	R5, (R4)(R8)
-	MOVD	·_consts+4192(SB), R5
+	MOVD	·_consts+4176(SB), R5
 	MOVD	(R4)(R5), R1
 	MOVD	R6, 240(R0)
 	MOVD	$3264, R2
@@ -253513,7 +253513,7 @@ pc1192:
 	MOVD	280(RSP), R8
 	JMP	pc1304
 pc1212:
-	MOVD	·_consts+10336(SB), R7
+	MOVD	·_consts+10320(SB), R7
 	MOVBU	(R6)(R7), R9
 	CBZW	R9, pc1244
 	MOVD	R5, R4
@@ -253716,7 +253716,7 @@ pc1888:
 	SUB	$128, R7, R8
 pc1896:
 	MOVD	R8, 168(RSP)
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -256318,7 +256318,7 @@ pc276:
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R8
 	CBNZ	R8, pc552
-	MOVD	·_consts+10344(SB), R8
+	MOVD	·_consts+10328(SB), R8
 	MOVD	(R5)(R8), R8
 	MOVWU	R8, R9
 	MOVD	(R5)(R9), R10
@@ -256332,7 +256332,7 @@ pc276:
 	MOVD	R10, (R5)(R8)
 	JMP	pc524
 pc504:
-	MOVD	·_consts+10352(SB), R8
+	MOVD	·_consts+10336(SB), R8
 	MOVD	(R5)(R8), R11
 	SUB	$1, R11, R10
 	MOVD	R10, (R5)(R8)
@@ -256548,7 +256548,7 @@ pc1236:
 	MOVHU	(R5)(R6), R6
 	CMPW	$262, R6
 	BHI	pc2120
-	MOVD	·_consts+10360(SB), R10
+	MOVD	·_consts+10344(SB), R10
 	MOVD	(R5)(R10), R10
 	MOVWU	R6, R6
 	ADD	R6<<3, R10, R6
@@ -256922,7 +256922,7 @@ pc68:
 	ADD	$8, R1, R6
 	MOVWU	R6, R6
 	MOVWU	R1, R7
-	MOVD	·_consts+4552(SB), R8
+	MOVD	·_consts+4536(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R4, R4
 	MOVD	(R5)(R6), R6
@@ -258236,7 +258236,7 @@ pc120:
 	MOVW	(R0)(R8), R9
 	CMPW	R7, R9
 	BLS	pc972
-	MOVD	·_consts+10368(SB), R9
+	MOVD	·_consts+10352(SB), R9
 	MOVW	(R0)(R9), R9
 	CBZW	R9, pc968
 	ADD	$1224, R1, R9
@@ -258268,14 +258268,14 @@ pc120:
 	MOVW	(R0)(R10), R10
 	MOVW	R10, (R0)(R9)
 pc296:
-	MOVD	·_consts+10376(SB), R9
+	MOVD	·_consts+10360(SB), R9
 	MOVW	(R0)(R9), R9
 	CMPW	R7, R9
 	BHI	pc964
-	MOVD	·_consts+10384(SB), R7
+	MOVD	·_consts+10368(SB), R7
 	MOVBU	(R0)(R7), R7
 	TBZ	$0, R7, pc668
-	MOVD	·_consts+10392(SB), R7
+	MOVD	·_consts+10376(SB), R7
 	MOVW	(R0)(R7), R7
 	ADD	$1568, R1, R9
 	MOVWU	R9, R9
@@ -258357,7 +258357,7 @@ pc464:
 	MOVW	(R0)(R6), R7
 	MOVW	R7, (R0)(R8)
 pc668:
-	MOVD	·_consts+10384(SB), R2
+	MOVD	·_consts+10368(SB), R2
 	MOVBU	(R0)(R2), R2
 	TBZ	$1, R2, pc960
 	ADD	$1232, R1, R2
@@ -258470,7 +258470,7 @@ pc1044:
 	MOVW	(R0)(R8), R9
 	CMPW	R7, R9
 	BLS	pc1896
-	MOVD	·_consts+10368(SB), R9
+	MOVD	·_consts+10352(SB), R9
 	MOVW	(R0)(R9), R9
 	CBZW	R9, pc1892
 	ADD	$1224, R1, R9
@@ -258502,14 +258502,14 @@ pc1044:
 	MOVW	(R0)(R10), R10
 	MOVW	R10, (R0)(R9)
 pc1220:
-	MOVD	·_consts+10376(SB), R9
+	MOVD	·_consts+10360(SB), R9
 	MOVW	(R0)(R9), R9
 	CMPW	R7, R9
 	BHI	pc1888
-	MOVD	·_consts+10384(SB), R7
+	MOVD	·_consts+10368(SB), R7
 	MOVBU	(R0)(R7), R7
 	TBZ	$0, R7, pc1592
-	MOVD	·_consts+10392(SB), R7
+	MOVD	·_consts+10376(SB), R7
 	MOVW	(R0)(R7), R7
 	ADD	$1568, R1, R9
 	MOVWU	R9, R9
@@ -258591,7 +258591,7 @@ pc1388:
 	MOVW	(R0)(R6), R7
 	MOVW	R7, (R0)(R8)
 pc1592:
-	MOVD	·_consts+10384(SB), R2
+	MOVD	·_consts+10368(SB), R2
 	MOVBU	(R0)(R2), R2
 	TBZ	$1, R2, pc1884
 	ADD	$1232, R1, R2
@@ -258702,11 +258702,11 @@ TEXT ·Fn12609(SB), $128-40
 	MOVD	m+0(FP), R0
 pc84:
 	MOVD	32(R0), R7
-	MOVD	·_consts+10400(SB), R8
+	MOVD	·_consts+10384(SB), R8
 	MOVD	(R7)(R8), R9
 	ADD	$1, R9, R9
 	MOVD	R9, (R7)(R8)
-	MOVD	·_consts+10408(SB), R8
+	MOVD	·_consts+10392(SB), R8
 	MOVD	(R7)(R8), R8
 	CMP	R8<<1, R9
 	BHI	pc1040
@@ -258953,7 +258953,7 @@ pc872:
 	MOVD R0, r0+32(FP)
 	RET	(R30)
 pc1000:
-	MOVD	·_consts+10400(SB), R1
+	MOVD	·_consts+10384(SB), R1
 	MOVD	(R7)(R1), R2
 	SUB	$1, R2, R2
 	MOVD	R2, (R7)(R1)
@@ -258962,7 +258962,7 @@ pc1000:
 	MOVD R0, r0+32(FP)
 	RET	(R30)
 pc1040:
-	MOVD	·_consts+10400(SB), R1
+	MOVD	·_consts+10384(SB), R1
 	MOVD	(R7)(R1), R2
 	SUB	$1, R2, R2
 	MOVD	R2, (R7)(R1)
@@ -259503,13 +259503,13 @@ pc1864:
 	MOVD	32(R0), R5
 	MOVD	240(R0), R6
 pc1892:
-	MOVD	·_consts+10416(SB), R4
+	MOVD	·_consts+10400(SB), R4
 	MOVBU	(R5)(R4), R4
 	CBZW	R4, pc2228
-	MOVD	·_consts+10424(SB), R4
+	MOVD	·_consts+10408(SB), R4
 	MOVBU	(R5)(R4), R4
 	CBNZW	R4, pc2228
-	MOVD	·_consts+5792(SB), R4
+	MOVD	·_consts+5776(SB), R4
 	MOVD	64(R0), R7
 	SUB	$16, R7, R8
 	MOVD	(R5)(R4), R2
@@ -260954,7 +260954,7 @@ pc1228:
 	TBZ	$8, R5, pc2036
 	MOVD	72(R0), R2
 	ADD	$1504, R2, R4
-	MOVD	·_consts+7696(SB), R5
+	MOVD	·_consts+7680(SB), R5
 	MOVD	(R7)(R5), R5
 	MOVWU	R4, R4
 	MOVD	R4, 344(RSP)
@@ -260965,7 +260965,7 @@ pc1228:
 	MOVD	(R7)(R4), R6
 	MOVD	R6, 216(RSP)
 	MOVD	R5, (R7)(R4)
-	MOVD	·_consts+10432(SB), R4
+	MOVD	·_consts+10416(SB), R4
 	MOVD	(R7)(R4), R4
 	MOVD	(R7)(R2), R5
 	MOVD	R5, 208(RSP)
@@ -262175,7 +262175,7 @@ pc1628:
 	MOVWU	R6, R6
 	MOVBU	(R5)(R6), R6
 	TBZ	$0, R6, pc1732
-	MOVD	·_consts+4168(SB), R6
+	MOVD	·_consts+4152(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBZW	R7, pc1668
 	MOVW	108(RSP), R2
@@ -262883,7 +262883,7 @@ pc840:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc876:
-	MOVD	·_consts+4192(SB), R6
+	MOVD	·_consts+4176(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -263043,7 +263043,7 @@ pc1320:
 	MOVD	224(RSP), R7
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+10416(SB), R8
+	MOVD	·_consts+10400(SB), R8
 	MOVBU	(R5)(R8), R8
 	MOVD	(R5)(R7), R7
 	CBNZW	R8, pc1472
@@ -263067,10 +263067,10 @@ pc1472:
 	MOVD	R6, R4
 	JMP	pc788
 pc1520:
-	MOVD	·_consts+10424(SB), R8
+	MOVD	·_consts+10408(SB), R8
 	MOVBU	(R5)(R8), R8
 	CBNZW	R8, pc1828
-	MOVD	·_consts+5792(SB), R8
+	MOVD	·_consts+5776(SB), R8
 	MOVD	64(R4), R9
 	SUB	$16, R9, R10
 	MOVD	(R5)(R8), R2
@@ -263159,7 +263159,7 @@ pc1828:
 	MOVD	R6, R4
 	JMP	pc788
 pc1856:
-	MOVD	·_consts+10440(SB), R3
+	MOVD	·_consts+10424(SB), R3
 	MOVD	(R5)(R3), R3
 	CBNZ	R3, pc1896
 	MOVD	R4, R0
@@ -264385,12 +264385,12 @@ pc608:
 	ADD	$8, R1, R12
 	MOVWU	R12, R12
 	MOVD	(R4)(R12), R12
-	MOVD	·_consts+10448(SB), R13
+	MOVD	·_consts+10432(SB), R13
 	MOVD	(R4)(R13), R13
 	ADD	$40, R12, R14
 	MOVWU	R14, R14
 	MOVD	R13, (R4)(R14)
-	MOVD	·_consts+10456(SB), R13
+	MOVD	·_consts+10440(SB), R13
 	MOVD	(R4)(R13), R14
 	ADD	$1, R14, R14
 	MOVD	R14, (R4)(R13)
@@ -264422,7 +264422,7 @@ pc608:
 	MOVD	R16, (R4)(R17)
 	MOVWU	R16, R16
 	MOVD	R14, (R4)(R16)
-	MOVD	·_consts+10464(SB), R14
+	MOVD	·_consts+10448(SB), R14
 	MOVD	(R4)(R14), R16
 	MOVD	R12, (R4)(R14)
 	MOVD	R16, (R4)(R15)
@@ -264466,7 +264466,7 @@ pc996:
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc1028
-	MOVD	·_consts+10416(SB), R8
+	MOVD	·_consts+10400(SB), R8
 	MOVD	$1, R9
 	MOVB	R9, (R4)(R8)
 pc1028:
@@ -264539,37 +264539,37 @@ pc196:
 	MOVD	$-22, R1
 	JMP	pc468
 pc204:
-	MOVD	·_consts+10472(SB), R8
+	MOVD	·_consts+10456(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10480(SB), R8
+	MOVD	·_consts+10464(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$16, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10488(SB), R8
+	MOVD	·_consts+10472(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$24, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10496(SB), R8
+	MOVD	·_consts+10480(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$32, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10504(SB), R8
+	MOVD	·_consts+10488(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$40, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10512(SB), R8
+	MOVD	·_consts+10496(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$48, R7, R9
 	MOVWU	R9, R9
 	MOVD	R8, (R6)(R9)
-	MOVD	·_consts+10520(SB), R8
+	MOVD	·_consts+10504(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$56, R7, R9
 	MOVWU	R9, R9
@@ -264736,7 +264736,7 @@ pc888:
 	MOVWU	R13, R13
 	MOVD	(R6)(R13), R14
 	CBNZ	R14, pc1008
-	MOVD	·_consts+10344(SB), R14
+	MOVD	·_consts+10328(SB), R14
 	MOVD	(R6)(R14), R14
 	MOVWU	R14, R15
 	MOVD	(R6)(R15), R16
@@ -264750,7 +264750,7 @@ pc888:
 	MOVD	R16, (R6)(R14)
 	JMP	pc980
 pc960:
-	MOVD	·_consts+10352(SB), R14
+	MOVD	·_consts+10336(SB), R14
 	MOVD	(R6)(R14), R17
 	SUB	$1, R17, R16
 	MOVD	R16, (R6)(R14)
@@ -266892,7 +266892,7 @@ pc1636:
 	MOVD	R15, (R6)(R16)
 	JMP	pc2104
 pc1692:
-	MOVD	·_consts+10528(SB), R15
+	MOVD	·_consts+10512(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc2104
 	MOVD	$1, R5
@@ -266980,7 +266980,7 @@ pc1944:
 	MOVD	R17, (R6)(R15)
 	JMP	pc2104
 pc2000:
-	MOVD	·_consts+10528(SB), R15
+	MOVD	·_consts+10512(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc2104
 	MOVD	$1, R5
@@ -267670,7 +267670,7 @@ pc604:
 	MOVD	R3, (R4)(R8)
 	JMP	pc2152
 pc1032:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267694,7 +267694,7 @@ pc1032:
 	MOVD	168(RSP), R7
 	JMP	pc2152
 pc1112:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267739,7 +267739,7 @@ pc1208:
 	MOVD	R9, (R4)(R3)
 	JMP	pc2152
 pc1264:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267798,7 +267798,7 @@ pc1412:
 	MOVD	R8, (R4)(R3)
 	JMP	pc2152
 pc1468:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267848,7 +267848,7 @@ pc1548:
 	MOVD	R3, (R4)(R8)
 	JMP	pc2152
 pc1648:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267872,7 +267872,7 @@ pc1648:
 	MOVD	168(RSP), R7
 	JMP	pc2152
 pc1728:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267917,7 +267917,7 @@ pc1824:
 	MOVD	R8, (R4)(R3)
 	JMP	pc2152
 pc1880:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -267974,7 +267974,7 @@ pc2020:
 	MOVD	R8, (R4)(R3)
 	JMP	pc2152
 pc2076:
-	MOVD	·_consts+10528(SB), R8
+	MOVD	·_consts+10512(SB), R8
 	MOVBU	(R4)(R8), R9
 	CBNZW	R9, pc2152
 	MOVD	$1, R6
@@ -268239,7 +268239,7 @@ pc2944:
 	ADD	$608, R3, R1
 	MOVWU	R1, R1
 	MOVD	(R4)(R1), R1
-	MOVD	·_consts+10536(SB), R3
+	MOVD	·_consts+10520(SB), R3
 	MOVWU	(R4)(R3), R3
 	ADD	R3<<2, R1, R1
 	ADD	$4, R1, R1
@@ -269528,7 +269528,7 @@ pc1996:
 	MOVD	R6, (R1)(R3)
 	JMP	pc2384
 pc2052:
-	MOVD	·_consts+10528(SB), R6
+	MOVD	·_consts+10512(SB), R6
 	MOVBU	(R1)(R6), R8
 	CBNZW	R8, pc2384
 	MOVD	$1, R5
@@ -269603,7 +269603,7 @@ pc2252:
 	MOVD	R4, (R1)(R3)
 	JMP	pc2384
 pc2308:
-	MOVD	·_consts+10528(SB), R6
+	MOVD	·_consts+10512(SB), R6
 	MOVBU	(R1)(R6), R8
 	CBNZW	R8, pc2384
 	MOVD	$1, R5
@@ -271298,7 +271298,7 @@ pc1708:
 	CMPW	$15, R6
 	BNE	pc1864
 	MOVD	R5, 256(RSP)
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R9, R4
 	MOVD	R4, 240(R0)
@@ -271327,7 +271327,7 @@ pc1884:
 	MOVWU	R7, R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc1956
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R5)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	m+0(FP), R0
@@ -271456,7 +271456,7 @@ pc2228:
 	CMPW	$15, R6
 	BNE	pc2384
 	MOVD	R5, 256(RSP)
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R9, R4
 	MOVD	R4, 240(R0)
@@ -271485,7 +271485,7 @@ pc2404:
 	MOVWU	R7, R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc2476
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R5)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	m+0(FP), R0
@@ -271522,7 +271522,7 @@ pc2492:
 	MOVW	(R5)(R7), R8
 	ADD	$512, R8, R8
 	MOVW	R8, (R5)(R7)
-	MOVD	·_consts+9888(SB), R7
+	MOVD	·_consts+9872(SB), R7
 	MOVHU	(R5)(R7), R8
 	ADD	$1, R8, R8
 	MOVH	R8, (R5)(R7)
@@ -271549,7 +271549,7 @@ pc2640:
 	ADD	$8, R2, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+10544(SB), R10
+	MOVD	·_consts+10528(SB), R10
 	MOVB	ZR, (R5)(R10)
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
@@ -271610,7 +271610,7 @@ pc2856:
 	MOVW	R7, (R5)(R6)
 pc2880:
 	MOVW	R0, 116(RSP)
-	MOVD	·_consts+9888(SB), R6
+	MOVD	·_consts+9872(SB), R6
 	MOVHU	(R5)(R6), R7
 	SUB	$1, R7, R7
 	MOVH	R7, (R5)(R6)
@@ -271902,7 +271902,7 @@ pc3812:
 	CMPW	$15, R6
 	BNE	pc3968
 	MOVD	R5, 256(RSP)
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R9, R4
 	MOVD	R4, 240(R0)
@@ -271930,7 +271930,7 @@ pc3984:
 	MOVWU	R6, R6
 	MOVW	(R5)(R6), R6
 	CBZW	R6, pc4056
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R5)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	m+0(FP), R0
@@ -272594,7 +272594,7 @@ pc56:
 	MOVD	32(R0), R4
 	MOVD	240(R0), R1
 pc124:
-	MOVD	·_consts+10552(SB), R5
+	MOVD	·_consts+10536(SB), R5
 	MOVW	(R4)(R5), R6
 	ADD	$1, R6, R7
 	MOVW	R7, (R4)(R5)
@@ -272609,20 +272609,20 @@ pc124:
 	MOVD	$1598600, R2
 	JMP	pc4712
 pc188:
-	LDP	·_consts+10560(SB), (R5, R6)
+	LDP	·_consts+10544(SB), (R5, R6)
 	MOVHU	(R4)(R5), R5
 	MOVHU	(R4)(R6), R6
-	MOVD	·_consts+10576(SB), R7
+	MOVD	·_consts+10560(SB), R7
 	MOVHU	(R4)(R7), R7
 	ORR	R6, R7, R6
 	ORR	R5, R6, R5
 	CBNZW	R5, pc256
-	MOVD	·_consts+10600(SB), R5
+	MOVD	·_consts+10584(SB), R5
 	MOVD	$873216, R6
 	MOVD	R6, (R4)(R5)
 	JMP	pc300
 pc256:
-	MOVD	·_consts+10608(SB), R5
+	MOVD	·_consts+10592(SB), R5
 	MOVBU	(R4)(R5), R5
 	UBFIZ	$3, R5, $8, R5
 	MOVD	$11369552, R6
@@ -272690,7 +272690,7 @@ pc376:
 	MOVD 48(RSP), R0
 	MOVD	m+0(FP), R4
 	MOVD	32(R4), R5
-	MOVD	·_consts+10616(SB), R6
+	MOVD	·_consts+10600(SB), R6
 	MOVD	240(R4), R7
 	MOVD	R0, (R5)(R6)
 	MOVD	256(RSP), R6
@@ -272709,7 +272709,7 @@ pc376:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8552(SB), R4
+	MOVD	·_consts+8536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -272761,7 +272761,7 @@ pc376:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1736
 	MOVD	32(R2), R4
-	MOVD	·_consts+8536(SB), R5
+	MOVD	·_consts+8520(SB), R5
 	MOVBU	(R4)(R5), R5
 	TBZ	$0, R5, pc1736
 	MOVD	$1592712, R0
@@ -272812,16 +272812,16 @@ pc868:
 	MOVD	R0, R4
 	MOVW	108(RSP), R6
 pc948:
-	LDP	·_consts+10560(SB), (R8, R9)
+	LDP	·_consts+10544(SB), (R8, R9)
 	MOVHU	(R5)(R8), R8
 	MOVD	R8, R10
 	MOVHU	(R5)(R9), R9
-	MOVD	·_consts+10576(SB), R11
+	MOVD	·_consts+10560(SB), R11
 	MOVHU	(R5)(R11), R11
 	ORR	R9, R11, R9
 	ORR	R9, R10, R9
 	CBNZW	R9, pc1012
-	MOVD	·_consts+10600(SB), R8
+	MOVD	·_consts+10584(SB), R8
 	MOVD	ZR, (R5)(R8)
 	JMP	pc1044
 pc1012:
@@ -272838,13 +272838,13 @@ pc1044:
 	MOVD	(R5)(R8), R9
 	ADD	$2, R9, R9
 	MOVD	R9, (R5)(R8)
-	MOVD	·_consts+10552(SB), R8
+	MOVD	·_consts+10536(SB), R8
 	MOVW	(R5)(R8), R9
 	SUB	$1, R9, R10
 	MOVW	R10, (R5)(R8)
 	CMPW	$1, R9
 	BNE	pc1420
-	MOVD	·_consts+10584(SB), R8
+	MOVD	·_consts+10568(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$4, R8, R1
 	MOVWU	R1, R9
@@ -272965,7 +272965,7 @@ pc1492:
 	RET	(R30)
 pc1512:
 	MOVW	R1, 112(RSP)
-	MOVD	·_consts+10616(SB), R4
+	MOVD	·_consts+10600(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R2, R2
 	MOVD	R2, 240(R0)
@@ -273059,14 +273059,14 @@ pc1736:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1896
-	MOVD	·_consts+10632(SB), R5
+	MOVD	·_consts+10616(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVD	$1595872, R6
 	STP	(R6, R5), 1618504(R3)
 	MOVWU	R5, R5
 	MOVD	$1618504, R6
 	MOVD	R6, (R3)(R5)
-	MOVD	·_consts+10632(SB), R5
+	MOVD	·_consts+10616(SB), R5
 	MOVD	R6, (R3)(R5)
 pc1896:
 	CBNZW	R0, pc2128
@@ -273164,7 +273164,7 @@ pc2128:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc2572
 	MOVD	32(R2), R4
-	MOVD	·_consts+10624(SB), R5
+	MOVD	·_consts+10608(SB), R5
 	MOVD	(R4)(R5), R4
 	MOVD	$1592712, R5
 	CMP	R5, R4
@@ -273189,7 +273189,7 @@ pc2272:
 	MOVD	240(R0), R4
 	MOVD	R0, R2
 pc2344:
-	MOVD	·_consts+10664(SB), R5
+	MOVD	·_consts+10648(SB), R5
 	MOVD	$6779, R6
 	MOVD	R6, (R3)(R5)
 	MOVD	11362072(R3), R5
@@ -273286,7 +273286,7 @@ pc2628:
 	MOVWU	R4, R6
 	MOVD	240(R0), R7
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+10624(SB), R8
+	MOVD	·_consts+10608(SB), R8
 	MOVD	(R2)(R8), R8
 	MOVD	R4, (R2)(R5)
 	MOVD	R4, (R2)(R6)
@@ -273413,7 +273413,7 @@ pc3152:
 	JMP	pc2128
 pc3176:
 	MOVW	R1, 124(RSP)
-	LDP	·_consts+10648(SB), (R7, R8)
+	LDP	·_consts+10632(SB), (R7, R8)
 	MOVD	(R5)(R7), R7
 	MOVD	(R5)(R8), R8
 	ADD	$8, R7, R9
@@ -273421,7 +273421,7 @@ pc3176:
 	MOVD	R8, (R5)(R9)
 	MOVWU	R8, R8
 	MOVD	R7, (R5)(R8)
-	MOVD	·_consts+10656(SB), R7
+	MOVD	·_consts+10640(SB), R7
 	MOVD	$290, R8
 	MOVD	R8, (R5)(R7)
 	MOVD	·_consts+448(SB), R7
@@ -273752,14 +273752,14 @@ pc4412:
 	MOVD	R2, R0
 	JMP	pc3152
 pc4428:
-	MOVD	·_consts+10640(SB), R4
+	MOVD	·_consts+10624(SB), R4
 	MOVD	(R2)(R4), R4
 	MOVD	$1595856, R5
 	STP	(R5, R4), 1618176(R2)
 	MOVWU	R4, R4
 	MOVD	$1618176, R5
 	MOVD	R5, (R2)(R4)
-	MOVD	·_consts+10640(SB), R4
+	MOVD	·_consts+10624(SB), R4
 	MOVD	R5, (R2)(R4)
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -273857,7 +273857,7 @@ pc4744:
 	MOVD	ZR, R2
 	JMP	pc4900
 pc4804:
-	MOVD	·_consts+7840(SB), R5
+	MOVD	·_consts+7824(SB), R5
 	MOVD	(R4)(R5), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -273892,7 +273892,7 @@ pc4900:
 	MOVD	R1, 240(R0)
 	MOVD R0, 8(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn300(SB)
-	MOVD	·_consts+10584(SB), R1
+	MOVD	·_consts+10568(SB), R1
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
@@ -273956,7 +273956,7 @@ pc5036:
 	MOVWU	R3, R3
 	MOVD	$5736, R6
 	MOVD	R6, (R2)(R3)
-	MOVD	·_consts+10592(SB), R3
+	MOVD	·_consts+10576(SB), R3
 	MOVD	(R2)(R3), R3
 	ADD	$32, R0, R6
 	MOVWU	R6, R6
@@ -273967,7 +273967,7 @@ pc5036:
 	MOVD	R8, (R2)(R7)
 	MOVWU	R3, R3
 	MOVD	R6, (R2)(R3)
-	MOVD	·_consts+10592(SB), R3
+	MOVD	·_consts+10576(SB), R3
 	MOVD	R6, (R2)(R3)
 	MOVD	R4, R0
 	MOVD	200(RSP), R2
@@ -274543,7 +274543,7 @@ pc72:
 	MOVD	11367488(R7), R10
 	CMP	$7, R10
 	BHI	pc232
-	MOVD	·_consts+10672(SB), R10
+	MOVD	·_consts+10656(SB), R10
 	MOVBU	(R7)(R10), R11
 	CBNZW	R11, pc232
 	MOVD	$1, R5
@@ -275242,7 +275242,7 @@ pc196:
 pc200:
 	MOVD	R7, 248(RSP)
 	MOVW	R9, 100(RSP)
-	MOVD	·_consts+10616(SB), R10
+	MOVD	·_consts+10600(SB), R10
 	MOVD	64(R0), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -275731,7 +275731,7 @@ pc1948:
 	MOVD	R16, R1
 	JMP	pc1816
 pc1956:
-	MOVD	·_consts+10616(SB), R3
+	MOVD	·_consts+10600(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -280820,7 +280820,7 @@ pc2892:
 	CSEL	EQ, R2, R5, R2
 	JMP	pc2932
 pc2912:
-	MOVD	·_consts+10680(SB), R6
+	MOVD	·_consts+10664(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBZW	R7, pc2972
 	MOVD	$-14, R2
@@ -282655,7 +282655,7 @@ pc84:
 	MOVD	R9, 64(R0)
 	CMPW	$3519, R10
 	BHI	pc308
-	MOVD	·_consts+8432(SB), R10
+	MOVD	·_consts+8416(SB), R10
 	MOVW	(R11)(R10), R10
 	ADD	$130, R3, R12
 	MOVW	R12, 140(RSP)
@@ -283242,7 +283242,7 @@ pc2172:
 	MOVD	ZR, R10
 	MOVD	R5, R7
 pc2216:
-	MOVD	·_consts+10688(SB), R14
+	MOVD	·_consts+10672(SB), R14
 	MOVD	(R11)(R14), R14
 pc2228:
 	CBNZ	R10, pc2252
@@ -283258,7 +283258,7 @@ pc2252:
 	MOVD	R3, 184(RSP)
 	SUB	$16, R3, R3
 	MOVD	R3, 64(R0)
-	MOVD	·_consts+8344(SB), R3
+	MOVD	·_consts+8328(SB), R3
 	MOVD	(R11)(R3), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -283643,7 +283643,7 @@ pc3592:
 	MOVD	R5, R7
 pc3636:
 	MOVD	R10, 224(RSP)
-	MOVD	·_consts+10696(SB), R14
+	MOVD	·_consts+10680(SB), R14
 	MOVD	72(R0), R15
 	ADD	$8, R15, R15
 	MOVWU	R15, R15
@@ -283764,7 +283764,7 @@ pc72:
 	MOVD	11367488(R6), R9
 	CMP	$7, R9
 	BHI	pc224
-	MOVD	·_consts+10712(SB), R9
+	MOVD	·_consts+10696(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc224
 	MOVD	$1, R8
@@ -283839,7 +283839,7 @@ pc320:
 	SUB	$40, R7, R4
 	MOVWU	R4, R4
 	MOVD	ZR, (R6)(R4)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -284020,7 +284020,7 @@ pc940:
 	SUB	$40, R7, R4
 	MOVWU	R4, R4
 	MOVD	ZR, (R6)(R4)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -295446,7 +295446,7 @@ pc56:
 	MOVD	240(R0), R4
 	MOVD	440(RSP), R5
 	MOVD	R5, 64(R0)
-	MOVD	·_consts+10720(SB), R5
+	MOVD	·_consts+10704(SB), R5
 	MOVD	$-19, R6
 	MOVD	R6, (R3)(R5)
 	MOVD	64(R0), R5
@@ -295483,7 +295483,7 @@ pc56:
 pc356:
 	CBNZ	R8, pc984
 pc360:
-	MOVD	·_consts+4456(SB), R5
+	MOVD	·_consts+4440(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -295588,7 +295588,7 @@ pc560:
 	MOVWU	R5, R5
 	MOVD	$567024, R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+6880(SB), R5
+	MOVD	·_consts+6864(SB), R5
 	MOVD	(R4)(R5), R5
 	ADD	$48, R1, R6
 	MOVWU	R6, R6
@@ -295844,7 +295844,7 @@ pc1524:
 	JMP	pc2036
 pc1656:
 	MOVD	ZR, 11385688(R4)
-	MOVD	·_consts+10728(SB), R7
+	MOVD	·_consts+10712(SB), R7
 	MOVD	(R4)(R7), R7
 	SUB	$1, R5, R8
 	MOVD	R8, 240(R3)
@@ -296131,7 +296131,7 @@ pc2596:
 	JMP	pc3096
 pc2728:
 	MOVD	ZR, 11385736(R4)
-	MOVD	·_consts+10728(SB), R7
+	MOVD	·_consts+10712(SB), R7
 	MOVD	(R4)(R7), R7
 	SUB	$1, R5, R8
 	MOVD	R8, 240(R3)
@@ -296370,7 +296370,7 @@ pc3584:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+10736(SB), R4
+	MOVD	·_consts+10720(SB), R4
 	MOVD	(R2)(R4), R5
 	MOVD	$1620168, R6
 	MOVD	R6, (R2)(R4)
@@ -296448,7 +296448,7 @@ pc3792:
 	JMP	pc4404
 pc3924:
 	MOVD	ZR, 11385752(R4)
-	MOVD	·_consts+10728(SB), R7
+	MOVD	·_consts+10712(SB), R7
 	MOVD	(R4)(R7), R7
 	SUB	$1, R5, R8
 	MOVD	R8, 240(R3)
@@ -296514,7 +296514,7 @@ pc3924:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
-	MOVD	·_consts+10736(SB), R5
+	MOVD	·_consts+10720(SB), R5
 	MOVD	(R3)(R5), R6
 	MOVD	$1620728, R7
 	MOVD	R7, (R3)(R5)
@@ -296703,7 +296703,7 @@ pc4876:
 	MOVD	m+0(FP), R0
 pc4892:
 	CBNZW	R1, pc5044
-	MOVD	·_consts+10744(SB), R5
+	MOVD	·_consts+10728(SB), R5
 	MOVHU	(R3)(R5), R5
 	CMPW	$3, R5
 	BLO	pc5012
@@ -296724,7 +296724,7 @@ pc4892:
 	MOVD	240(R0), R4
 pc4980:
 	MOVD	R3, 496(RSP)
-	MOVD	·_consts+10744(SB), R5
+	MOVD	·_consts+10728(SB), R5
 	MOVHU	(R3)(R5), R5
 	MOVW	R5, 204(RSP)
 	MOVD	$1619608, R1
@@ -296767,7 +296767,7 @@ pc5044:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+10728(SB), R4
+	MOVD	·_consts+10712(SB), R4
 	MOVD	(R2)(R4), R2
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -296906,7 +296906,7 @@ pc5668:
 	MOVW	192(RSP), R1
 pc5680:
 	MOVW	R1, 188(RSP)
-	MOVD	·_consts+10728(SB), R5
+	MOVD	·_consts+10712(SB), R5
 	MOVD	(R3)(R5), R2
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -297081,7 +297081,7 @@ pc6204:
 	MOVD	R1, 64(R0)
 	MOVW	184(RSP), R1
 pc6340:
-	MOVD	·_consts+6880(SB), R2
+	MOVD	·_consts+6864(SB), R2
 	MOVD	(R3)(R2), R2
 	CBZ	R2, pc6392
 	MOVWU	R2, R5
@@ -297170,7 +297170,7 @@ pc6452:
 pc6632:
 	CBZW	R1, pc7268
 	MOVW	R1, 196(RSP)
-	MOVD	·_consts+10728(SB), R5
+	MOVD	·_consts+10712(SB), R5
 	MOVD	(R3)(R5), R2
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -297369,13 +297369,13 @@ pc7328:
 	MOVD	$-114, R1
 	JMP	pc7452
 pc7384:
-	MOVD	·_consts+10752(SB), R5
+	MOVD	·_consts+10736(SB), R5
 	MOVD	(R3)(R5), R6
 	MOVD	$1619560, R7
 	MOVD	R7, (R3)(R5)
-	MOVD	·_consts+10760(SB), R5
+	MOVD	·_consts+10744(SB), R5
 	MOVD	R6, (R3)(R5)
-	MOVD	·_consts+10768(SB), R5
+	MOVD	·_consts+10752(SB), R5
 	MOVD	$1619608, R8
 	MOVD	R8, (R3)(R5)
 	MOVWU	R6, R5
@@ -297662,7 +297662,7 @@ pc868:
 	CBNZW	R13, pc640
 	JMP	pc1240
 pc876:
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -298069,7 +298069,7 @@ pc448:
 	MOVBU	(R11)(R10), R10
 pc460:
 	MOVW	R10, 100(RSP)
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R11)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -298927,7 +298927,7 @@ pc64:
 	MOVHU	(R3)(R5), R4
 	AND	$65532, R4, R4
 	MOVH	R4, (R3)(R5)
-	MOVD	·_consts+10776(SB), R4
+	MOVD	·_consts+10760(SB), R4
 	MOVW	(R3)(R4), R4
 	CBZW	R4, pc992
 	ADD	$40, R1, R5
@@ -299179,7 +299179,7 @@ pc992:
 	MOVWU	R7, R7
 	MOVW	(R3)(R7), R7
 	CBZW	R7, pc1072
-	MOVD	·_consts+10784(SB), R7
+	MOVD	·_consts+10768(SB), R7
 	MOVD	(R3)(R7), R7
 	CBZ	R7, pc1064
 	CMP	$72, R7
@@ -300665,7 +300665,7 @@ pc632:
 	CMPW	$1, R5
 	BEQ	pc804
 pc676:
-	MOVD	·_consts+8344(SB), R4
+	MOVD	·_consts+8328(SB), R4
 	MOVD	(R7)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R0)
@@ -300917,10 +300917,10 @@ pc1516:
 	MOVD	·_consts+368(SB), R11
 	MOVD	(R7)(R11), R13
 	MOVD	ZR, (R7)(R11)
-	MOVD	·_consts+7784(SB), R11
+	MOVD	·_consts+7768(SB), R11
 	MOVD	(R7)(R11), R11
 	MOVD	R11, (R7)(R14)
-	MOVD	·_consts+7784(SB), R11
+	MOVD	·_consts+7768(SB), R11
 	MOVD	R3, (R7)(R11)
 	MOVD	·_consts+688(SB), R3
 	MOVW	(R7)(R3), R11
@@ -303487,7 +303487,7 @@ pc1804:
 	MOVD	304(RSP), R12
 	MOVD	296(RSP), R14
 pc1908:
-	MOVD	·_consts+10792(SB), R5
+	MOVD	·_consts+10776(SB), R5
 	MOVD	(R8)(R5), R5
 	MOVW	R2, 124(RSP)
 	MOVD	$1619528, R6
@@ -305669,7 +305669,7 @@ pc1724:
 	MOVD	288(RSP), R12
 	MOVD	280(RSP), R13
 pc1828:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R6)(R3), R3
 	MOVW	R2, 108(RSP)
 	MOVD	$1619528, R4
@@ -310770,7 +310770,7 @@ pc2184:
 	MOVD	296(RSP), R10
 	MOVD	288(RSP), R11
 pc2288:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R6)(R3), R3
 	MOVW	R2, 108(RSP)
 	MOVD	$1619528, R4
@@ -311697,7 +311697,7 @@ pc2228:
 	MOVD	280(RSP), R11
 	MOVD	184(RSP), R13
 pc2312:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R5)(R3), R3
 	MOVD	$1619528, R8
 	CMP	R8, R3
@@ -312555,7 +312555,7 @@ pc1960:
 	MOVD	344(RSP), R13
 	MOVD	312(RSP), R14
 pc2060:
-	MOVD	·_consts+10792(SB), R4
+	MOVD	·_consts+10776(SB), R4
 	MOVD	(R6)(R4), R4
 	MOVD	$1619528, R11
 	CMP	R11, R4
@@ -312589,7 +312589,7 @@ pc2104:
 	MOVD	360(RSP), R10
 	MOVD	344(RSP), R13
 pc2196:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R6)(R3), R3
 	MOVD	$1619528, R4
 	CMP	R4, R3
@@ -316847,7 +316847,7 @@ pc948:
 	MOVD	240(R0), R8
 	MOVD	352(RSP), R1
 pc1016:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R6)(R3), R3
 	MOVD	$1619528, R4
 	CMP	R4, R3
@@ -317365,7 +317365,7 @@ pc2748:
 	MOVD	360(RSP), R12
 	MOVD	352(RSP), R13
 pc2840:
-	MOVD	·_consts+10792(SB), R3
+	MOVD	·_consts+10776(SB), R3
 	MOVD	(R8)(R3), R3
 	MOVD	$1619528, R5
 	CMP	R5, R3
@@ -318879,7 +318879,7 @@ pc832:
 	MOVD	$3117, R19
 	LSR	R4, R19, R19
 	TBZ	$0, R19, pc984
-	MOVD	·_consts+10800(SB), R19
+	MOVD	·_consts+10784(SB), R19
 	ADD	R5, R19, R19
 	SUB	$16, R19, R19
 	MOVWU	R19, R19
@@ -319613,7 +319613,7 @@ pc1084:
 	MOVBU	129(RSP), R4
 	MOVD	m+0(FP), R5
 pc1240:
-	MOVD	·_consts+10792(SB), R7
+	MOVD	·_consts+10776(SB), R7
 	MOVD	(R3)(R7), R7
 	MOVD	$1619528, R8
 	CMP	R8, R7
@@ -320194,7 +320194,7 @@ pc1076:
 	MOVBU	129(RSP), R4
 	MOVD	m+0(FP), R5
 pc1232:
-	MOVD	·_consts+10792(SB), R7
+	MOVD	·_consts+10776(SB), R7
 	MOVD	(R3)(R7), R7
 	MOVD	$1619528, R8
 	CMP	R8, R7
@@ -320785,7 +320785,7 @@ pc1144:
 	MOVD	248(RSP), R16
 	MOVW	104(RSP), R19
 pc1280:
-	MOVD	·_consts+10792(SB), R4
+	MOVD	·_consts+10776(SB), R4
 	MOVD	(R6)(R4), R4
 	MOVD	$1619528, R15
 	CMP	R15, R4
@@ -321229,7 +321229,7 @@ pc2672:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
 pc2896:
-	MOVD	·_consts+10792(SB), R5
+	MOVD	·_consts+10776(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVD	$1619528, R6
 	CMP	R6, R5
@@ -321300,7 +321300,7 @@ pc2952:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
 pc3176:
-	MOVD	·_consts+10792(SB), R5
+	MOVD	·_consts+10776(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVD	$1619528, R6
 	CMP	R6, R5
@@ -322610,7 +322610,7 @@ pc2984:
 	MOVBU	123(RSP), R12
 	MOVD	312(RSP), R13
 pc3160:
-	MOVD	·_consts+10792(SB), R6
+	MOVD	·_consts+10776(SB), R6
 	MOVD	(R8)(R6), R6
 	MOVD	$1619528, R14
 	CMP	R14, R6
@@ -326132,7 +326132,7 @@ pc3836:
 	CMPW	R5, R8
 	BNE	pc5068
 pc3976:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -327642,7 +327642,7 @@ pc464:
 	MOVD	$3, R9
 	JMP	pc500
 pc480:
-	MOVD	·_consts+10808(SB), R9
+	MOVD	·_consts+10792(SB), R9
 	ADD	R3, R9, R9
 	MOVWU	R9, R9
 	MOVBU	(R7)(R9), R9
@@ -330168,7 +330168,7 @@ pc5012:
 	MOVD	R3, R2
 	JMP	pc4352
 pc5064:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -333999,7 +333999,7 @@ pc3620:
 	JMP	pc3820
 pc3724:
 	MOVD	R0, 208(RSP)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R5)
@@ -336049,7 +336049,7 @@ pc5124:
 	MOVD	R1, R6
 	JMP	pc3448
 pc5144:
-	MOVD	·_consts+4192(SB), R6
+	MOVD	·_consts+4176(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R1, R6
 	MOVD	R6, 240(R4)
@@ -342075,7 +342075,7 @@ pc15268:
 	MOVD	R3, R4
 	JMP	pc16932
 pc15280:
-	MOVD	·_consts+10808(SB), R6
+	MOVD	·_consts+10792(SB), R6
 	ADD	R3, R6, R6
 	MOVWU	R6, R6
 	ADD	$48, R2, R7
@@ -343064,7 +343064,7 @@ pc1160:
 	MOVD	312(RSP), R6
 	MOVB	ZR, (R2)(R6)
 	MOVW	R4, (R2)(R5)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	MOVD	R3, 240(R0)
 	MOVD	$3520, R2
@@ -344278,7 +344278,7 @@ pc5048:
 	MOVD	312(RSP), R6
 	MOVB	ZR, (R2)(R6)
 	MOVW	R4, (R2)(R5)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	MOVD	R3, 240(R0)
 	MOVD	$3520, R2
@@ -345494,7 +345494,7 @@ pc8944:
 	MOVD	312(RSP), R6
 	MOVB	ZR, (R2)(R6)
 	MOVW	R4, (R2)(R5)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	MOVD	R3, 240(R0)
 	MOVD	$3520, R2
@@ -349687,7 +349687,7 @@ pc4368:
 	MOVD	R3, R2
 	JMP	pc3708
 pc4420:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -350222,7 +350222,7 @@ pc328:
 	MOVD	$3, R8
 	JMP	pc364
 pc344:
-	MOVD	·_consts+10808(SB), R8
+	MOVD	·_consts+10792(SB), R8
 	ADD	R3, R8, R8
 	MOVWU	R8, R8
 	MOVBU	(R7)(R8), R8
@@ -353391,7 +353391,7 @@ pc4756:
 	MOVD	R2, R4
 	JMP	pc4732
 pc4828:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -354349,7 +354349,7 @@ pc304:
 	CMPW	R9, R8
 	BNE	pc2236
 pc388:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -357210,7 +357210,7 @@ pc3672:
 	MOVD	312(RSP), R9
 	JMP	pc4152
 pc3876:
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -358719,7 +358719,7 @@ pc3176:
 	MOVD	(R2)(R6), R5
 	CBNZ	R5, pc5196
 pc3208:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R4
 	SUB	$1, R3, R5
 	MOVD	R5, 240(R1)
@@ -365156,7 +365156,7 @@ pc3300:
 	MOVH	R15, 102(RSP)
 	MOVW	R16, 128(RSP)
 	MOVD	R8, 464(RSP)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -368904,7 +368904,7 @@ pc5128:
 	MOVW R0, r0+40(FP)
 	RET	(R30)
 pc5144:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -372644,7 +372644,7 @@ pc8460:
 	MOVD	R3, R4
 	JMP	pc10140
 pc8472:
-	MOVD	·_consts+10808(SB), R5
+	MOVD	·_consts+10792(SB), R5
 	ADD	R3, R5, R5
 	MOVWU	R5, R5
 	ADD	$48, R2, R6
@@ -373305,12 +373305,12 @@ pc192:
 	ADD	$3840, R1, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+10816(SB), R9
+	MOVD	·_consts+10800(SB), R9
 	MOVD	(R6)(R9), R9
 	ADD	$2, R0, R10
 	MOVWU	R10, R10
 	MOVD	R9, (R6)(R10)
-	MOVD	·_consts+10824(SB), R9
+	MOVD	·_consts+10808(SB), R9
 	MOVD	(R6)(R9), R9
 	ADD	$10, R0, R10
 	MOVWU	R10, R10
@@ -373334,12 +373334,12 @@ pc292:
 	UBFIZ	$2, R7, $32, R9
 	ADD	R9<<2, R9, R9
 	ADD	R0, R9, R9
-	MOVD	·_consts+10832(SB), R10
+	MOVD	·_consts+10816(SB), R10
 	MOVD	(R6)(R10), R10
 	ADD	$2, R9, R11
 	MOVWU	R11, R11
 	MOVD	R10, (R6)(R11)
-	MOVD	·_consts+10840(SB), R10
+	MOVD	·_consts+10824(SB), R10
 	MOVD	(R6)(R10), R10
 	ADD	$10, R9, R11
 	MOVWU	R11, R11
@@ -373361,12 +373361,12 @@ pc404:
 	UBFIZ	$2, R7, $32, R9
 	ADD	R9<<2, R9, R9
 	ADD	R0, R9, R9
-	MOVD	·_consts+10848(SB), R10
+	MOVD	·_consts+10832(SB), R10
 	MOVD	(R6)(R10), R10
 	ADD	$2, R9, R11
 	MOVWU	R11, R11
 	MOVD	R10, (R6)(R11)
-	MOVD	·_consts+10856(SB), R10
+	MOVD	·_consts+10840(SB), R10
 	MOVD	(R6)(R10), R10
 	ADD	$10, R9, R11
 	MOVWU	R11, R11
@@ -373378,7 +373378,7 @@ pc404:
 	ADD	$1, R7, R7
 pc516:
 	MOVD	R0, 152(RSP)
-	LDP	·_consts+10864(SB), (R8, R9)
+	LDP	·_consts+10848(SB), (R8, R9)
 	MOVBU	(R6)(R8), R8
 	UBFIZ	$2, R7, $32, R10
 	ADD	R10<<2, R10, R10
@@ -373388,7 +373388,7 @@ pc516:
 	ADD	$10, R10, R12
 	MOVWU	R12, R12
 	MOVD	R9, (R6)(R12)
-	MOVD	·_consts+10880(SB), R9
+	MOVD	·_consts+10864(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVWU	R11, R11
 	MOVD	R9, (R6)(R11)
@@ -373419,11 +373419,11 @@ pc648:
 	ADD	R10<<2, R10, R10
 	ADD	R0, R10, R10
 	ADD	$2, R10, R11
-	MOVD	·_consts+10888(SB), R12
+	MOVD	·_consts+10872(SB), R12
 	MOVD	(R6)(R12), R12
 	MOVWU	R11, R11
 	MOVD	R12, (R6)(R11)
-	MOVD	·_consts+10896(SB), R11
+	MOVD	·_consts+10880(SB), R11
 	MOVD	(R6)(R11), R11
 	ADD	$10, R10, R12
 	MOVWU	R12, R12
@@ -374336,7 +374336,7 @@ pc2120:
 	MOVD	ZR, R1
 	JMP	pc536
 pc2136:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -376678,7 +376678,7 @@ pc5604:
 	MOVBU	(R2)(R9), R9
 	CBZW	R9, pc6660
 pc5656:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R17, R4
 	MOVD	R4, 240(R0)
@@ -378747,7 +378747,7 @@ pc3092:
 	MOVD	$3, R5
 	JMP	pc3128
 pc3108:
-	MOVD	·_consts+10808(SB), R13
+	MOVD	·_consts+10792(SB), R13
 	ADD	R3, R13, R13
 	MOVWU	R13, R13
 	MOVBU	(R5)(R13), R5
@@ -380915,7 +380915,7 @@ pc6324:
 	CBNZW	R7, pc7328
 	TSTW	$255, R6
 	BEQ	pc7328
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R14, R4
 	MOVD	R4, 240(R0)
@@ -383144,7 +383144,7 @@ pc4548:
 	BNE	pc4340
 	JMP	pc7036
 pc4564:
-	MOVD	·_consts+4192(SB), R5
+	MOVD	·_consts+4176(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -385249,7 +385249,7 @@ pc4276:
 	MOVD	R6, R5
 	MOVD	R1, R6
 pc4292:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -392110,7 +392110,7 @@ pc324:
 	MOVH	R7, (R6)(R9)
 	JMP	pc436
 pc352:
-	MOVD	·_consts+10904(SB), R7
+	MOVD	·_consts+10888(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc420
 	MOVD	$1, R8
@@ -393292,7 +393292,7 @@ pc1000:
 	CMPW	$1, R19
 	BEQ	pc1172
 pc1044:
-	MOVD	·_consts+8344(SB), R6
+	MOVD	·_consts+8328(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -394189,7 +394189,7 @@ pc60:
 	MOVD	ZR, R2
 	JMP	pc360
 pc108:
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -394265,7 +394265,7 @@ pc340:
 pc360:
 	CBZ	R2, pc1280
 	MOVD	R2, 112(RSP)
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -395274,7 +395274,7 @@ pc2652:
 	ORR	$32, R16, R16
 	MOVD	R16, (R7)(R15)
 pc2696:
-	MOVD	·_consts+10912(SB), R15
+	MOVD	·_consts+10896(SB), R15
 	MOVBU	(R7)(R15), R15
 	CBZW	R15, pc2720
 	MOVD	ZR, R10
@@ -395364,7 +395364,7 @@ pc3024:
 	MOVD	R11, 272(RSP)
 	AND	$255, R10, R10
 	CBNZW	R10, pc3148
-	MOVD	·_consts+10912(SB), R8
+	MOVD	·_consts+10896(SB), R8
 	MOVBU	(R7)(R8), R8
 	CBNZW	R8, pc4768
 	MOVD	(R7)(R14), R8
@@ -395948,7 +395948,7 @@ pc5176:
 	MOVD	(R6)(R9), R10
 	TBNZ	$5, R10, pc17164
 	MOVD	R9, 264(RSP)
-	MOVD	·_consts+10912(SB), R11
+	MOVD	·_consts+10896(SB), R11
 	MOVBU	(R6)(R11), R11
 	MOVD	l0+8(FP), R12
 	ADD	$20, R12, R13
@@ -397745,7 +397745,7 @@ pc11144:
 	MOVD	R2, R6
 	JMP	pc17164
 pc11160:
-	MOVD	·_consts+10912(SB), R8
+	MOVD	·_consts+10896(SB), R8
 	MOVBU	(R6)(R8), R8
 	MOVD	l0+8(FP), R9
 	ADD	$20, R9, R10
@@ -402637,7 +402637,7 @@ pc76:
 	CBZW	R2, pc228
 	CMPW	$60, R2
 	BHI	pc184
-	MOVD	·_consts+10920(SB), R6
+	MOVD	·_consts+10904(SB), R6
 	MOVWU	R2, R7
 	ADD	R7<<2, R6, R6
 	MOVWU	R6, R6
@@ -406488,7 +406488,7 @@ pc1100:
 	ORR	$4, R9, R9
 	MOVD	R9, 224(RSP)
 	CBZW	R6, pc1240
-	MOVD	·_consts+10928(SB), R10
+	MOVD	·_consts+10912(SB), R10
 	MOVD	(R1)(R10), R10
 	MOVD	$1620152, R11
 	CMP	R11, R10
@@ -406674,7 +406674,7 @@ pc1796:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc1860:
-	MOVD	·_consts+10928(SB), R11
+	MOVD	·_consts+10912(SB), R11
 	MOVD	(R1)(R11), R11
 	MOVD	$1620152, R12
 	CMP	R12, R11
@@ -410173,7 +410173,7 @@ pc804:
 	MOVD	R7, 264(RSP)
 	MOVD	R7, 64(R0)
 	MOVWU	R9, R7
-	MOVD	·_consts+4456(SB), R8
+	MOVD	·_consts+4440(SB), R8
 	MOVD	(R6)(R8), R1
 	SUB	$1, R5, R5
 	MOVD	(R6)(R4), R4
@@ -412562,7 +412562,7 @@ pc472:
 	MOVD	m+0(FP), R2
 	MOVD	240(R2), R3
 	CBNZW	R0, pc756
-	MOVD	·_consts+10936(SB), R4
+	MOVD	·_consts+10920(SB), R4
 	MOVD	l0+8(FP), R6
 	ADD	$354, R6, R7
 	MOVWU	R7, R7
@@ -412583,25 +412583,25 @@ pc472:
 	MOVD	32(R2), R5
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R7)
-	MOVD	·_consts+10944(SB), R4
+	MOVD	·_consts+10928(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R8)
-	MOVD	·_consts+10952(SB), R4
+	MOVD	·_consts+10936(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R9)
-	MOVD	·_consts+10960(SB), R4
+	MOVD	·_consts+10944(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R10)
-	MOVD	·_consts+10968(SB), R4
+	MOVD	·_consts+10952(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R11)
-	MOVD	·_consts+10976(SB), R4
+	MOVD	·_consts+10960(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R12)
-	MOVD	·_consts+10984(SB), R4
+	MOVD	·_consts+10968(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R13)
-	MOVD	·_consts+10992(SB), R4
+	MOVD	·_consts+10976(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	R4, (R5)(R14)
 	MOVD	R2, R0
@@ -415712,7 +415712,7 @@ pc2432:
 	MOVHU	(R4)(R6), R6
 	CMPW	$60, R6
 	BHI	pc2480
-	MOVD	·_consts+10920(SB), R9
+	MOVD	·_consts+10904(SB), R9
 	MOVWU	R6, R6
 	ADD	R6<<2, R9, R6
 	MOVWU	R6, R6
@@ -424936,7 +424936,7 @@ pc704:
 	MOVD	$2147483648, R6
 	CMP	R6, R2
 	BLO	pc844
-	MOVD	·_consts+11000(SB), R5
+	MOVD	·_consts+10984(SB), R5
 	MOVBU	(R8)(R5), R6
 	CBZW	R6, pc760
 	MOVD	ZR, R4
@@ -425748,7 +425748,7 @@ pc64:
 	TBZ	$24, R7, pc164
 	ADD	$800, R1, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+11008(SB), R8
+	MOVD	·_consts+10992(SB), R8
 	MOVBU	(R4)(R7), R7
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc164
@@ -426119,7 +426119,7 @@ pc1288:
 	MOVBU	(R3)(R4), R4
 	CMPW	$60, R4
 	BHI	pc1408
-	MOVD	·_consts+10920(SB), R5
+	MOVD	·_consts+10904(SB), R5
 	MOVWU	R4, R4
 	ADD	R4<<2, R5, R4
 	MOVWU	R4, R4
@@ -426455,7 +426455,7 @@ pc844:
 	MOVD	240(R0), R6
 	MOVD	216(RSP), R2
 pc872:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -426678,7 +426678,7 @@ pc1600:
 	MOVD	240(R0), R6
 	MOVD	216(RSP), R2
 pc1628:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -427020,7 +427020,7 @@ pc2788:
 	MOVD	240(R0), R6
 	MOVD	184(RSP), R2
 pc2816:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -427478,7 +427478,7 @@ pc196:
 	MOVWU	R10, R10
 	MOVD	R10, 336(RSP)
 	MOVD	R6, (R8)(R10)
-	MOVD	·_consts+6456(SB), R6
+	MOVD	·_consts+6440(SB), R6
 	MOVD	64(R0), R12
 	SUB	$32, R12, R13
 	SUB	$8, R12, R14
@@ -428144,7 +428144,7 @@ pc2332:
 	ADD	$136, R2, R12
 	MOVWU	R12, R12
 	MOVD	R11, (R4)(R12)
-	MOVD	·_consts+5120(SB), R11
+	MOVD	·_consts+5104(SB), R11
 	MOVW	(R4)(R11), R11
 	CMPW	$10, R11
 	BHI	pc3108
@@ -428231,7 +428231,7 @@ pc2724:
 	MOVD	280(RSP), R2
 	MOVD	R0, R3
 pc2760:
-	MOVD	·_consts+6456(SB), R6
+	MOVD	·_consts+6440(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -428280,19 +428280,19 @@ pc2860:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBZ	R0, pc3084
-	MOVD	·_consts+5120(SB), R6
+	MOVD	·_consts+5104(SB), R6
 	MOVW	(R4)(R6), R6
 	CMPW	$10, R6
 	BHI	pc2988
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$8, R0, R8
 	MOVWU	R8, R8
 	MOVD	R7, (R4)(R8)
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	R0, (R4)(R7)
 	ADD	$1, R6, R6
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	R6, (R4)(R7)
 	JMP	pc3048
 pc2988:
@@ -428308,7 +428308,7 @@ pc2988:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+5120(SB), R3
+	MOVD	·_consts+5104(SB), R3
 	MOVD	240(R0), R5
 	MOVW	(R4)(R3), R6
 	MOVD	R0, R3
@@ -428603,7 +428603,7 @@ pc3980:
 	MOVD	240(R0), R6
 	MOVD	280(RSP), R2
 pc4008:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -428727,7 +428727,7 @@ pc4384:
 	MOVD	240(R0), R6
 	MOVD	280(RSP), R2
 pc4412:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -429536,7 +429536,7 @@ pc88:
 	MOVD	R1, R4
 	JMP	pc768
 pc152:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -429580,7 +429580,7 @@ pc212:
 	MOVWU	R8, R8
 	MOVD	R8, 256(RSP)
 	MOVW	R7, (R6)(R8)
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	(R6)(R7), R7
 	CMPW	$10, R7
 	BHI	pc616
@@ -429620,19 +429620,19 @@ pc384:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBZ	R0, pc600
-	MOVD	·_consts+5120(SB), R6
+	MOVD	·_consts+5104(SB), R6
 	MOVW	(R4)(R6), R6
 	CMPW	$10, R6
 	BHI	pc512
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$8, R0, R8
 	MOVWU	R8, R8
 	MOVD	R7, (R4)(R8)
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	R0, (R4)(R7)
 	ADD	$1, R6, R6
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	R6, (R4)(R7)
 	JMP	pc572
 pc512:
@@ -429648,7 +429648,7 @@ pc512:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+5120(SB), R3
+	MOVD	·_consts+5104(SB), R3
 	MOVD	240(R0), R5
 	MOVW	(R4)(R3), R6
 	MOVD	R0, R3
@@ -429956,7 +429956,7 @@ pc1568:
 	MOVD	240(R0), R6
 	MOVD	216(RSP), R2
 pc1596:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -430615,7 +430615,7 @@ pc1196:
 	MOVD	240(R0), R6
 	MOVD	248(RSP), R2
 pc1224:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -430641,7 +430641,7 @@ pc1280:
 	MOVW	152(RSP), R0
 	CBZW	R0, pc1932
 	TBZ	$31, R10, pc1412
-	MOVD	·_consts+11016(SB), R10
+	MOVD	·_consts+11000(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBZW	R11, pc1336
 	MOVD	ZR, R0
@@ -430814,7 +430814,7 @@ pc1848:
 	MOVD	240(R0), R6
 	MOVD	248(RSP), R2
 pc1876:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -430970,7 +430970,7 @@ pc2356:
 	MOVD	240(R0), R6
 	MOVD	248(RSP), R2
 pc2384:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -431131,7 +431131,7 @@ pc2896:
 	MOVD	240(R0), R6
 	MOVD	248(RSP), R2
 pc2924:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -431797,7 +431797,7 @@ pc2100:
 	MOVD	176(RSP), R2
 	MOVD	R4, R6
 pc2108:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -432350,7 +432350,7 @@ pc4076:
 	MOVD	176(RSP), R2
 	MOVD	R4, R6
 pc4084:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -432632,7 +432632,7 @@ pc5060:
 	MOVD	168(RSP), R2
 	MOVD	R4, R6
 pc5068:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -432781,7 +432781,7 @@ pc5528:
 	MOVD	168(RSP), R2
 	MOVD	R4, R6
 pc5536:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -435741,7 +435741,7 @@ pc4244:
 	MOVD	216(RSP), R2
 	MOVD	R4, R6
 pc4252:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -438713,7 +438713,7 @@ pc14568:
 	MOVD	216(RSP), R2
 	MOVD	R4, R6
 pc14576:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -443155,7 +443155,7 @@ pc2016:
 	CMPW	$5, R9
 	BNE	pc5756
 pc2024:
-	MOVD	·_consts+11024(SB), R9
+	MOVD	·_consts+11008(SB), R9
 	MOVD	(R4)(R9), R9
 	CBNZ	R9, pc2708
 	CMPW	$3, R5
@@ -443167,7 +443167,7 @@ pc2060:
 	MOVD	$11390176, R6
 	JMP	pc2696
 pc2076:
-	MOVD	·_consts+11032(SB), R8
+	MOVD	·_consts+11016(SB), R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc2460
 	ADD	$288, R8, R8
@@ -443210,7 +443210,7 @@ pc2212:
 	MOVD	$11390184, R0
 	JMP	pc2432
 pc2256:
-	MOVD	·_consts+11040(SB), R6
+	MOVD	·_consts+11024(SB), R6
 	MOVD	(R4)(R6), R6
 	CBNZ	R6, pc2284
 	MOVD	$11390184, R0
@@ -443271,7 +443271,7 @@ pc2460:
 	MOVD	$11390184, R6
 	JMP	pc2696
 pc2500:
-	MOVD	·_consts+11040(SB), R8
+	MOVD	·_consts+11024(SB), R8
 	MOVD	(R4)(R8), R8
 	CBNZ	R8, pc2528
 	MOVD	$11390184, R6
@@ -443325,7 +443325,7 @@ pc2696:
 pc2708:
 	CMPW	$1, R5
 	BEQ	pc4020
-	MOVD	·_consts+11040(SB), R9
+	MOVD	·_consts+11024(SB), R9
 	MOVD	(R4)(R9), R9
 	CBNZ	R9, pc3184
 	CMPW	$2, R5
@@ -443339,7 +443339,7 @@ pc2760:
 	MOVD	$11390176, R6
 	JMP	pc4012
 pc2776:
-	MOVD	·_consts+11032(SB), R8
+	MOVD	·_consts+11016(SB), R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc3160
 	ADD	$288, R8, R8
@@ -443382,7 +443382,7 @@ pc2912:
 	MOVD	$11390184, R0
 	JMP	pc3132
 pc2956:
-	MOVD	·_consts+11040(SB), R6
+	MOVD	·_consts+11024(SB), R6
 	MOVD	(R4)(R6), R6
 	CBNZ	R6, pc2984
 	MOVD	$11390184, R0
@@ -443473,7 +443473,7 @@ pc3300:
 	MOVD	$11390176, R0
 	JMP	pc3984
 pc3324:
-	MOVD	·_consts+11032(SB), R5
+	MOVD	·_consts+11016(SB), R5
 	MOVD	(R2)(R5), R5
 	CBZ	R5, pc3728
 	ADD	$288, R5, R5
@@ -443522,7 +443522,7 @@ pc3484:
 	MOVD	$11390184, R0
 	JMP	pc3704
 pc3528:
-	MOVD	·_consts+11040(SB), R6
+	MOVD	·_consts+11024(SB), R6
 	MOVD	(R4)(R6), R6
 	CBNZ	R6, pc3556
 	MOVD	$11390184, R0
@@ -443583,7 +443583,7 @@ pc3728:
 	MOVD	$11390184, R0
 	JMP	pc3984
 pc3772:
-	MOVD	·_consts+11040(SB), R6
+	MOVD	·_consts+11024(SB), R6
 	MOVD	(R2)(R6), R6
 	CBNZ	R6, pc3800
 	MOVD	$11390184, R0
@@ -446097,7 +446097,7 @@ pc76:
 	MOVD	344(RSP), R10
 	MOVW	108(RSP), R11
 pc244:
-	MOVD	·_consts+11040(SB), R12
+	MOVD	·_consts+11024(SB), R12
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc356
 	MOVD	11390144(R6), R12
@@ -446188,13 +446188,13 @@ pc564:
 pc600:
 	CMPW	$2, R11
 	BNE	pc624
-	MOVD	·_consts+11032(SB), R12
+	MOVD	·_consts+11016(SB), R12
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc648
 pc624:
 	CMPW	$1, R11
 	BNE	pc908
-	MOVD	·_consts+11024(SB), R11
+	MOVD	·_consts+11008(SB), R11
 	MOVD	(R6)(R11), R11
 	CBZ	R11, pc900
 pc648:
@@ -449935,7 +449935,7 @@ pc224:
 	MOVD	ZR, R4
 	JMP	pc672
 pc240:
-	MOVD	·_consts+11048(SB), R5
+	MOVD	·_consts+11032(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBNZW	R6, pc316
 	MOVD	$1, R6
@@ -451993,7 +451993,7 @@ pc640:
 	ORR	R13, R14, R13
 	CBZW	R13, pc796
 pc684:
-	MOVD	·_consts+11056(SB), R13
+	MOVD	·_consts+11040(SB), R13
 	MOVBU	(R7)(R13), R14
 	CBNZW	R14, pc792
 	MOVD	R10, 272(RSP)
@@ -452193,7 +452193,7 @@ pc1252:
 	JMP	pc1688
 pc1400:
 	TBZ	$31, R2, pc1528
-	MOVD	·_consts+11064(SB), R5
+	MOVD	·_consts+11048(SB), R5
 	MOVBU	(R7)(R5), R19
 	CBNZW	R19, pc2364
 	MOVD	$1, R9
@@ -452486,7 +452486,7 @@ pc2368:
 	SUB	$24, R14, R20
 	CMPW	$3, R19
 	BLO	pc2576
-	MOVD	·_consts+11072(SB), R21
+	MOVD	·_consts+11056(SB), R21
 	MOVBU	(R7)(R21), R22
 	CBNZW	R22, pc2536
 	MOVW	R1, 132(RSP)
@@ -454667,7 +454667,7 @@ pc716:
 pc740:
 	MOVD	R1, 160(RSP)
 	MOVD	R2, 168(RSP)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R9)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -456894,7 +456894,7 @@ pc1164:
 	JMP	pc228
 pc1216:
 	MOVD	R9, 312(RSP)
-	MOVD	·_consts+11080(SB), R4
+	MOVD	·_consts+11064(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -456973,7 +456973,7 @@ pc1392:
 	MOVD	336(RSP), R8
 	JMP	pc228
 pc1484:
-	MOVD	·_consts+11080(SB), R6
+	MOVD	·_consts+11064(SB), R6
 	MOVD	(R3)(R6), R1
 	MOVD	l0+8(FP), R6
 	CMN	$48, R6
@@ -457115,7 +457115,7 @@ pc1908:
 	MOVD	336(RSP), R8
 	JMP	pc228
 pc1932:
-	MOVD	·_consts+11080(SB), R4
+	MOVD	·_consts+11064(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R0)
@@ -457185,7 +457185,7 @@ pc2120:
 	JMP	pc228
 pc2172:
 	MOVD	R9, 312(RSP)
-	MOVD	·_consts+11080(SB), R4
+	MOVD	·_consts+11064(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -457264,7 +457264,7 @@ pc2348:
 	MOVD	336(RSP), R8
 	JMP	pc228
 pc2440:
-	MOVD	·_consts+11080(SB), R6
+	MOVD	·_consts+11064(SB), R6
 	MOVD	(R3)(R6), R1
 	MOVD	l0+8(FP), R6
 	CMN	$48, R6
@@ -457406,7 +457406,7 @@ pc2864:
 	MOVD	336(RSP), R8
 	JMP	pc228
 pc2888:
-	MOVD	·_consts+11080(SB), R4
+	MOVD	·_consts+11064(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R0)
@@ -457461,7 +457461,7 @@ pc3024:
 	CBZ	R8, pc3752
 	MOVD	R7, 344(RSP)
 	MOVD	R8, 144(RSP)
-	MOVD	·_consts+11080(SB), R9
+	MOVD	·_consts+11064(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVWU	R8, R10
 	MOVW	(R6)(R10), R11
@@ -457902,7 +457902,7 @@ pc228:
 	RET	(R30)
 pc252:
 	MOVD	R6, 96(RSP)
-	MOVD	·_consts+11080(SB), R8
+	MOVD	·_consts+11064(SB), R8
 	MOVD	(R5)(R8), R1
 	ADD	$40, R6, R6
 	MOVWU	R6, R6
@@ -458039,7 +458039,7 @@ pc664:
 	CSET	EQ, R9
 	TSTW	R9, R7
 	BNE	pc796
-	MOVD	·_consts+11080(SB), R5
+	MOVD	·_consts+11064(SB), R5
 	MOVD	(R4)(R5), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -458062,7 +458062,7 @@ pc664:
 	BNE	pc364
 	JMP	pc336
 pc796:
-	MOVD	·_consts+11080(SB), R6
+	MOVD	·_consts+11064(SB), R6
 	ADD	$36, R5, R7
 	MOVWU	R7, R7
 	MOVWU	(R4)(R7), R7
@@ -460819,7 +460819,7 @@ pc344:
 	MOVW	(R6)(R8), R8
 	ADD	$16, R3, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+11096(SB), R10
+	MOVD	·_consts+11080(SB), R10
 	MOVD	(R6)(R10), R10
 	SUB	$8, R7, R12
 	MOVWU	R12, R12
@@ -460861,7 +460861,7 @@ pc508:
 	CMPW	$0, R8
 pc516:
 	CSET	EQ, R8
-	MOVD	·_consts+11088(SB), R9
+	MOVD	·_consts+11072(SB), R9
 	MOVD	(R6)(R9), R9
 	MOVD	144(RSP), R10
 	SUB	$16, R10, R11
@@ -460897,7 +460897,7 @@ pc620:
 	ADD	$12, R8, R8
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R3
-	MOVD	·_consts+11088(SB), R8
+	MOVD	·_consts+11072(SB), R8
 	MOVD	(R6)(R8), R8
 	MOVD	144(RSP), R9
 	SUB	$24, R9, R10
@@ -460944,7 +460944,7 @@ pc764:
 	ADD	$8, R3, R8
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R3
-	MOVD	·_consts+11088(SB), R8
+	MOVD	·_consts+11072(SB), R8
 	MOVD	(R6)(R8), R8
 	SUB	$8, R7, R9
 	MOVWU	R9, R9
@@ -460973,7 +460973,7 @@ pc868:
 	ADD	$4, R8, R8
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R3
-	MOVD	·_consts+11088(SB), R8
+	MOVD	·_consts+11072(SB), R8
 	MOVD	(R6)(R8), R8
 	MOVD	152(RSP), R9
 	SUB	$16, R9, R10
@@ -461004,7 +461004,7 @@ pc972:
 	MOVD	l2+24(FP), R8
 	MOVWU	R8, R8
 	MOVW	(R6)(R8), R3
-	MOVD	·_consts+11088(SB), R8
+	MOVD	·_consts+11072(SB), R8
 	MOVD	(R6)(R8), R8
 	MOVD	152(RSP), R9
 	SUB	$24, R9, R10
@@ -461423,7 +461423,7 @@ pc1108:
 	ADD	$2, R1, R12
 	JMP	pc1260
 pc1228:
-	MOVD	·_consts+11104(SB), R14
+	MOVD	·_consts+11088(SB), R14
 	ADD	R13>>8, R14, R13
 	MOVWU	R13, R13
 	MOVBU	(R5)(R13), R13
@@ -462269,7 +462269,7 @@ pc96:
 	MOVD	R12, 184(RSP)
 	JMP	pc360
 pc252:
-	MOVD	·_consts+11112(SB), R5
+	MOVD	·_consts+11096(SB), R5
 	MOVBU	(R7)(R5), R9
 	CBZW	R9, pc276
 	MOVD	$-86, R1
@@ -472823,7 +472823,7 @@ pc512:
 	MOVW	ZR, (R9)(R8)
 	UBFX	$22, R4, $2, R8
 	EOR	$2, R8, R8
-	MOVD	·_consts+11120(SB), R10
+	MOVD	·_consts+11104(SB), R10
 	SUB	$1, R6, R6
 	SUB	$8, R7, R5
 	MOVWU	R8, R7
@@ -474773,7 +474773,7 @@ pc516:
 	MOVW	ZR, (R9)(R8)
 	UBFX	$22, R4, $2, R8
 	EOR	$2, R8, R8
-	MOVD	·_consts+11120(SB), R10
+	MOVD	·_consts+11104(SB), R10
 	SUB	$1, R6, R6
 	SUB	$8, R7, R5
 	MOVWU	R8, R7
@@ -477767,7 +477767,7 @@ pc116:
 	BHS	pc660
 	EOR	$4, R2, R2
 	AND	$7, R2, R2
-	MOVD	·_consts+11128(SB), R7
+	MOVD	·_consts+11112(SB), R7
 	ADD	R2<<2, R7, R2
 	MOVWU	R2, R2
 	MOVD	$1075, R7
@@ -478191,7 +478191,7 @@ TEXT ·Fn15307(SB), $464-36
 	LSR	$8, R2, R6
 	AND	$262128, R6, R6
 	ADD	R6, R1, R6
-	MOVD	·_consts+11136(SB), R9
+	MOVD	·_consts+11120(SB), R9
 	ADD	R6, R9, R9
 	MOVWU	R9, R9
 	MOVD	(R8)(R9), R9
@@ -478369,7 +478369,7 @@ pc788:
 	ADD	R1, R12, R12
 	AND	$-4096, R9, R15
 	ORR	$1, R15, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R12, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -478786,7 +478786,7 @@ pc2372:
 	ADD	R1, R12, R12
 	AND	$-4096, R5, R14
 	ORR	$1, R14, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R12, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -479149,7 +479149,7 @@ pc3688:
 pc3736:
 	TSTW	$63, R21
 	BNE	pc4036
-	MOVD	·_consts+11152(SB), R17
+	MOVD	·_consts+11136(SB), R17
 	ADD	$8, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -479189,7 +479189,7 @@ pc3884:
 	AND	$72057594037923840, R17, R17
 	ADD	R17, R19, R17
 	AND	$281474976706560, R11, R19
-	MOVD	·_consts+11136(SB), R20
+	MOVD	·_consts+11120(SB), R20
 	ADD	R12, R20, R20
 	MOVWU	R20, R20
 	MOVD	(R8)(R20), R20
@@ -479204,7 +479204,7 @@ pc3884:
 	ADD	R22>>12, R20, R20
 	AND	$16383, R20, R20
 	ADD	R20<<1, R1, R20
-	MOVD	·_consts+11176(SB), R22
+	MOVD	·_consts+11168(SB), R22
 	ADD	R20, R22, R22
 	MOVWU	R22, R22
 	MOVHU	(R8)(R22), R22
@@ -479277,7 +479277,7 @@ pc4228:
 	LSR	$11, R11, R22
 	AND	$32766, R22, R22
 	ADD	R22, R1, R22
-	MOVD	·_consts+11184(SB), R23
+	MOVD	·_consts+11176(SB), R23
 	ADD	R22, R23, R22
 	MOVWU	R22, R22
 	MOVHU	(R8)(R22), R22
@@ -479289,7 +479289,7 @@ pc4268:
 	ADD	R1, R20, R20
 	AND	$-4096, R17, R22
 	ORR	$1, R22, R22
-	MOVD	·_consts+11144(SB), R23
+	MOVD	·_consts+11128(SB), R23
 	ADD	R20, R23, R23
 	MOVWU	R23, R23
 	MOVD	(R8)(R23), R23
@@ -479385,7 +479385,7 @@ pc4636:
 	AND	$32766, R16, R16
 	ADD	R1, R16, R16
 	ADD	$1, R21, R19
-	MOVD	·_consts+11176(SB), R20
+	MOVD	·_consts+11168(SB), R20
 	ADD	R16, R20, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R20
@@ -479393,11 +479393,11 @@ pc4636:
 	LSR	$11, R11, R16
 	AND	$32766, R16, R16
 	ADD	R16, R1, R16
-	MOVD	·_consts+11184(SB), R19
+	MOVD	·_consts+11176(SB), R19
 	ADD	R16, R19, R16
 	MOVWU	R16, R16
 	MOVH	R20, (R8)(R16)
-	MOVD	·_consts+3880(SB), R16
+	MOVD	·_consts+11152(SB), R16
 	ADD	R1, R16, R16
 	MOVWU	R16, R16
 	MOVD	(R8)(R16), R16
@@ -479409,12 +479409,12 @@ pc4768:
 	UBFX	$12, R11, $14, R19
 	ORR	$32768, R19, R19
 	ADD	R16<<1, R1, R20
-	MOVD	·_consts+11168(SB), R21
+	MOVD	·_consts+11160(SB), R21
 	ADD	R20, R21, R20
 	MOVWU	R20, R20
 	MOVH	R19, (R8)(R20)
 pc4800:
-	MOVD	·_consts+3880(SB), R19
+	MOVD	·_consts+11152(SB), R19
 	ADD	R1, R19, R19
 	MOVWU	R19, R19
 	ADD	$1, R16, R16
@@ -479561,7 +479561,7 @@ pc5288:
 pc5336:
 	TSTW	$63, R20
 	BNE	pc5636
-	MOVD	·_consts+11152(SB), R12
+	MOVD	·_consts+11136(SB), R12
 	ADD	$8, R12, R12
 	MOVWU	R12, R12
 	MOVD	(R8)(R12), R12
@@ -479601,7 +479601,7 @@ pc5484:
 	AND	$72057594037923840, R12, R12
 	ADD	R12, R17, R12
 	AND	$281474976706560, R2, R17
-	MOVD	·_consts+11136(SB), R19
+	MOVD	·_consts+11120(SB), R19
 	ADD	R9, R19, R19
 	MOVWU	R19, R19
 	MOVD	(R8)(R19), R19
@@ -479616,7 +479616,7 @@ pc5484:
 	ADD	R21>>12, R19, R19
 	AND	$16383, R19, R19
 	ADD	R19<<1, R1, R19
-	MOVD	·_consts+11176(SB), R21
+	MOVD	·_consts+11168(SB), R21
 	ADD	R19, R21, R21
 	MOVWU	R21, R21
 	MOVHU	(R8)(R21), R21
@@ -479688,7 +479688,7 @@ pc5828:
 	LSR	$11, R2, R21
 	AND	$32766, R21, R21
 	ADD	R21, R1, R21
-	MOVD	·_consts+11184(SB), R22
+	MOVD	·_consts+11176(SB), R22
 	ADD	R21, R22, R21
 	MOVWU	R21, R21
 	MOVHU	(R8)(R21), R21
@@ -479700,7 +479700,7 @@ pc5868:
 	ADD	R1, R19, R19
 	AND	$-4096, R12, R21
 	ORR	$1, R21, R21
-	MOVD	·_consts+11144(SB), R22
+	MOVD	·_consts+11128(SB), R22
 	ADD	R19, R22, R22
 	MOVWU	R22, R22
 	MOVD	(R8)(R22), R22
@@ -479796,7 +479796,7 @@ pc6236:
 	AND	$32766, R15, R15
 	ADD	R1, R15, R15
 	ADD	$1, R20, R17
-	MOVD	·_consts+11176(SB), R19
+	MOVD	·_consts+11168(SB), R19
 	ADD	R15, R19, R15
 	MOVWU	R15, R15
 	MOVHU	(R8)(R15), R19
@@ -479804,11 +479804,11 @@ pc6236:
 	LSR	$11, R2, R15
 	AND	$32766, R15, R15
 	ADD	R15, R1, R15
-	MOVD	·_consts+11184(SB), R17
+	MOVD	·_consts+11176(SB), R17
 	ADD	R15, R17, R15
 	MOVWU	R15, R15
 	MOVH	R19, (R8)(R15)
-	MOVD	·_consts+3880(SB), R15
+	MOVD	·_consts+11152(SB), R15
 	ADD	R1, R15, R15
 	MOVWU	R15, R15
 	MOVD	(R8)(R15), R15
@@ -479820,12 +479820,12 @@ pc6368:
 	UBFX	$12, R2, $14, R17
 	ORR	$32768, R17, R17
 	ADD	R15<<1, R1, R19
-	MOVD	·_consts+11168(SB), R20
+	MOVD	·_consts+11160(SB), R20
 	ADD	R19, R20, R19
 	MOVWU	R19, R19
 	MOVH	R17, (R8)(R19)
 pc6400:
-	MOVD	·_consts+3880(SB), R17
+	MOVD	·_consts+11152(SB), R17
 	ADD	R1, R17, R17
 	MOVWU	R17, R17
 	ADD	$1, R15, R15
@@ -479871,7 +479871,7 @@ pc6556:
 	ADD	R1, R5, R5
 	AND	$-4096, R2, R6
 	ORR	$1, R6, R9
-	MOVD	·_consts+11144(SB), R13
+	MOVD	·_consts+11128(SB), R13
 	ADD	R5, R13, R13
 	MOVWU	R13, R13
 	MOVD	(R8)(R13), R13
@@ -480215,7 +480215,7 @@ pc7800:
 pc7848:
 	TSTW	$63, R15
 	BNE	pc8148
-	MOVD	·_consts+11152(SB), R9
+	MOVD	·_consts+11136(SB), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
 	MOVD	(R8)(R9), R9
@@ -480255,7 +480255,7 @@ pc7996:
 	AND	$72057594037923840, R9, R9
 	ADD	R9, R13, R9
 	AND	$281474976706560, R2, R13
-	MOVD	·_consts+11136(SB), R14
+	MOVD	·_consts+11120(SB), R14
 	ADD	R6, R14, R14
 	MOVWU	R14, R14
 	MOVD	(R8)(R14), R14
@@ -480270,7 +480270,7 @@ pc7996:
 	ADD	R16>>12, R14, R14
 	AND	$16383, R14, R14
 	ADD	R14<<1, R1, R14
-	MOVD	·_consts+11176(SB), R16
+	MOVD	·_consts+11168(SB), R16
 	ADD	R14, R16, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R16
@@ -480338,7 +480338,7 @@ pc8320:
 	LSR	$11, R2, R16
 	AND	$32766, R16, R16
 	ADD	R16, R1, R16
-	MOVD	·_consts+11184(SB), R17
+	MOVD	·_consts+11176(SB), R17
 	ADD	R16, R17, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R16
@@ -480350,7 +480350,7 @@ pc8360:
 	ADD	R1, R14, R14
 	AND	$-4096, R9, R16
 	ORR	$1, R16, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R14, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -480447,7 +480447,7 @@ pc8728:
 	AND	$32766, R12, R12
 	ADD	R1, R12, R12
 	ADD	$1, R15, R13
-	MOVD	·_consts+11176(SB), R14
+	MOVD	·_consts+11168(SB), R14
 	ADD	R12, R14, R12
 	MOVWU	R12, R12
 	MOVHU	(R8)(R12), R14
@@ -480455,11 +480455,11 @@ pc8728:
 	LSR	$11, R2, R12
 	AND	$32766, R12, R12
 	ADD	R12, R1, R12
-	MOVD	·_consts+11184(SB), R13
+	MOVD	·_consts+11176(SB), R13
 	ADD	R12, R13, R12
 	MOVWU	R12, R12
 	MOVH	R14, (R8)(R12)
-	MOVD	·_consts+3880(SB), R12
+	MOVD	·_consts+11152(SB), R12
 	ADD	R1, R12, R12
 	MOVWU	R12, R12
 	MOVD	(R8)(R12), R12
@@ -480471,12 +480471,12 @@ pc8864:
 	UBFX	$12, R2, $14, R13
 	ORR	$32768, R13, R13
 	ADD	R12<<1, R1, R14
-	MOVD	·_consts+11168(SB), R15
+	MOVD	·_consts+11160(SB), R15
 	ADD	R14, R15, R14
 	MOVWU	R14, R14
 	MOVH	R13, (R8)(R14)
 pc8896:
-	MOVD	·_consts+3880(SB), R13
+	MOVD	·_consts+11152(SB), R13
 	ADD	R1, R13, R13
 	MOVWU	R13, R13
 	ADD	$1, R12, R12
@@ -480502,7 +480502,7 @@ TEXT ·Fn15308(SB), $112-36
 	ADD	R1, R5, R5
 	AND	$-4096, R2, R6
 	ORR	$1, R6, R7
-	MOVD	·_consts+11144(SB), R8
+	MOVD	·_consts+11128(SB), R8
 	ADD	R5, R8, R8
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
@@ -480796,7 +480796,7 @@ TEXT ·Fn15314(SB), $464-36
 	LSR	$8, R2, R6
 	AND	$262128, R6, R6
 	ADD	R6, R1, R6
-	MOVD	·_consts+11136(SB), R9
+	MOVD	·_consts+11120(SB), R9
 	ADD	R6, R9, R9
 	MOVWU	R9, R9
 	MOVD	(R8)(R9), R9
@@ -480974,7 +480974,7 @@ pc788:
 	ADD	R1, R12, R12
 	AND	$-4096, R9, R15
 	ORR	$1, R15, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R12, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -481351,7 +481351,7 @@ pc2228:
 	ADD	R1, R12, R12
 	AND	$-4096, R5, R14
 	ORR	$1, R14, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R12, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -481714,7 +481714,7 @@ pc3544:
 pc3592:
 	TSTW	$63, R21
 	BNE	pc3892
-	MOVD	·_consts+11152(SB), R17
+	MOVD	·_consts+11136(SB), R17
 	ADD	$8, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -481754,7 +481754,7 @@ pc3740:
 	AND	$72057594037923840, R17, R17
 	ADD	R17, R19, R17
 	AND	$281474976706560, R11, R19
-	MOVD	·_consts+11136(SB), R20
+	MOVD	·_consts+11120(SB), R20
 	ADD	R12, R20, R20
 	MOVWU	R20, R20
 	MOVD	(R8)(R20), R20
@@ -481769,7 +481769,7 @@ pc3740:
 	ADD	R22>>12, R20, R20
 	AND	$16383, R20, R20
 	ADD	R20<<1, R1, R20
-	MOVD	·_consts+11176(SB), R22
+	MOVD	·_consts+11168(SB), R22
 	ADD	R20, R22, R22
 	MOVWU	R22, R22
 	MOVHU	(R8)(R22), R22
@@ -481842,7 +481842,7 @@ pc4084:
 	LSR	$11, R11, R22
 	AND	$32766, R22, R22
 	ADD	R22, R1, R22
-	MOVD	·_consts+11184(SB), R23
+	MOVD	·_consts+11176(SB), R23
 	ADD	R22, R23, R22
 	MOVWU	R22, R22
 	MOVHU	(R8)(R22), R22
@@ -481854,7 +481854,7 @@ pc4124:
 	ADD	R1, R20, R20
 	AND	$-4096, R17, R22
 	ORR	$1, R22, R22
-	MOVD	·_consts+11144(SB), R23
+	MOVD	·_consts+11128(SB), R23
 	ADD	R20, R23, R23
 	MOVWU	R23, R23
 	MOVD	(R8)(R23), R23
@@ -481950,7 +481950,7 @@ pc4492:
 	AND	$32766, R16, R16
 	ADD	R1, R16, R16
 	ADD	$1, R21, R19
-	MOVD	·_consts+11176(SB), R20
+	MOVD	·_consts+11168(SB), R20
 	ADD	R16, R20, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R20
@@ -481958,11 +481958,11 @@ pc4492:
 	LSR	$11, R11, R16
 	AND	$32766, R16, R16
 	ADD	R16, R1, R16
-	MOVD	·_consts+11184(SB), R19
+	MOVD	·_consts+11176(SB), R19
 	ADD	R16, R19, R16
 	MOVWU	R16, R16
 	MOVH	R20, (R8)(R16)
-	MOVD	·_consts+3880(SB), R16
+	MOVD	·_consts+11152(SB), R16
 	ADD	R1, R16, R16
 	MOVWU	R16, R16
 	MOVD	(R8)(R16), R16
@@ -481974,12 +481974,12 @@ pc4624:
 	UBFX	$12, R11, $14, R19
 	ORR	$32768, R19, R19
 	ADD	R16<<1, R1, R20
-	MOVD	·_consts+11168(SB), R21
+	MOVD	·_consts+11160(SB), R21
 	ADD	R20, R21, R20
 	MOVWU	R20, R20
 	MOVH	R19, (R8)(R20)
 pc4656:
-	MOVD	·_consts+3880(SB), R19
+	MOVD	·_consts+11152(SB), R19
 	ADD	R1, R19, R19
 	MOVWU	R19, R19
 	ADD	$1, R16, R16
@@ -482126,7 +482126,7 @@ pc5144:
 pc5192:
 	TSTW	$63, R20
 	BNE	pc5492
-	MOVD	·_consts+11152(SB), R12
+	MOVD	·_consts+11136(SB), R12
 	ADD	$8, R12, R12
 	MOVWU	R12, R12
 	MOVD	(R8)(R12), R12
@@ -482166,7 +482166,7 @@ pc5340:
 	AND	$72057594037923840, R12, R12
 	ADD	R12, R17, R12
 	AND	$281474976706560, R2, R17
-	MOVD	·_consts+11136(SB), R19
+	MOVD	·_consts+11120(SB), R19
 	ADD	R9, R19, R19
 	MOVWU	R19, R19
 	MOVD	(R8)(R19), R19
@@ -482181,7 +482181,7 @@ pc5340:
 	ADD	R21>>12, R19, R19
 	AND	$16383, R19, R19
 	ADD	R19<<1, R1, R19
-	MOVD	·_consts+11176(SB), R21
+	MOVD	·_consts+11168(SB), R21
 	ADD	R19, R21, R21
 	MOVWU	R21, R21
 	MOVHU	(R8)(R21), R21
@@ -482253,7 +482253,7 @@ pc5684:
 	LSR	$11, R2, R21
 	AND	$32766, R21, R21
 	ADD	R21, R1, R21
-	MOVD	·_consts+11184(SB), R22
+	MOVD	·_consts+11176(SB), R22
 	ADD	R21, R22, R21
 	MOVWU	R21, R21
 	MOVHU	(R8)(R21), R21
@@ -482265,7 +482265,7 @@ pc5724:
 	ADD	R1, R19, R19
 	AND	$-4096, R12, R21
 	ORR	$1, R21, R21
-	MOVD	·_consts+11144(SB), R22
+	MOVD	·_consts+11128(SB), R22
 	ADD	R19, R22, R22
 	MOVWU	R22, R22
 	MOVD	(R8)(R22), R22
@@ -482361,7 +482361,7 @@ pc6092:
 	AND	$32766, R15, R15
 	ADD	R1, R15, R15
 	ADD	$1, R20, R17
-	MOVD	·_consts+11176(SB), R19
+	MOVD	·_consts+11168(SB), R19
 	ADD	R15, R19, R15
 	MOVWU	R15, R15
 	MOVHU	(R8)(R15), R19
@@ -482369,11 +482369,11 @@ pc6092:
 	LSR	$11, R2, R15
 	AND	$32766, R15, R15
 	ADD	R15, R1, R15
-	MOVD	·_consts+11184(SB), R17
+	MOVD	·_consts+11176(SB), R17
 	ADD	R15, R17, R15
 	MOVWU	R15, R15
 	MOVH	R19, (R8)(R15)
-	MOVD	·_consts+3880(SB), R15
+	MOVD	·_consts+11152(SB), R15
 	ADD	R1, R15, R15
 	MOVWU	R15, R15
 	MOVD	(R8)(R15), R15
@@ -482385,12 +482385,12 @@ pc6224:
 	UBFX	$12, R2, $14, R17
 	ORR	$32768, R17, R17
 	ADD	R15<<1, R1, R19
-	MOVD	·_consts+11168(SB), R20
+	MOVD	·_consts+11160(SB), R20
 	ADD	R19, R20, R19
 	MOVWU	R19, R19
 	MOVH	R17, (R8)(R19)
 pc6256:
-	MOVD	·_consts+3880(SB), R17
+	MOVD	·_consts+11152(SB), R17
 	ADD	R1, R17, R17
 	MOVWU	R17, R17
 	ADD	$1, R15, R15
@@ -482436,7 +482436,7 @@ pc6412:
 	ADD	R1, R5, R5
 	AND	$-4096, R2, R6
 	ORR	$1, R6, R9
-	MOVD	·_consts+11144(SB), R13
+	MOVD	·_consts+11128(SB), R13
 	ADD	R5, R13, R13
 	MOVWU	R13, R13
 	MOVD	(R8)(R13), R13
@@ -482780,7 +482780,7 @@ pc7656:
 pc7704:
 	TSTW	$63, R15
 	BNE	pc8004
-	MOVD	·_consts+11152(SB), R9
+	MOVD	·_consts+11136(SB), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
 	MOVD	(R8)(R9), R9
@@ -482820,7 +482820,7 @@ pc7852:
 	AND	$72057594037923840, R9, R9
 	ADD	R9, R13, R9
 	AND	$281474976706560, R2, R13
-	MOVD	·_consts+11136(SB), R14
+	MOVD	·_consts+11120(SB), R14
 	ADD	R6, R14, R14
 	MOVWU	R14, R14
 	MOVD	(R8)(R14), R14
@@ -482835,7 +482835,7 @@ pc7852:
 	ADD	R16>>12, R14, R14
 	AND	$16383, R14, R14
 	ADD	R14<<1, R1, R14
-	MOVD	·_consts+11176(SB), R16
+	MOVD	·_consts+11168(SB), R16
 	ADD	R14, R16, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R16
@@ -482903,7 +482903,7 @@ pc8176:
 	LSR	$11, R2, R16
 	AND	$32766, R16, R16
 	ADD	R16, R1, R16
-	MOVD	·_consts+11184(SB), R17
+	MOVD	·_consts+11176(SB), R17
 	ADD	R16, R17, R16
 	MOVWU	R16, R16
 	MOVHU	(R8)(R16), R16
@@ -482915,7 +482915,7 @@ pc8216:
 	ADD	R1, R14, R14
 	AND	$-4096, R9, R16
 	ORR	$1, R16, R16
-	MOVD	·_consts+11144(SB), R17
+	MOVD	·_consts+11128(SB), R17
 	ADD	R14, R17, R17
 	MOVWU	R17, R17
 	MOVD	(R8)(R17), R17
@@ -483012,7 +483012,7 @@ pc8584:
 	AND	$32766, R12, R12
 	ADD	R1, R12, R12
 	ADD	$1, R15, R13
-	MOVD	·_consts+11176(SB), R14
+	MOVD	·_consts+11168(SB), R14
 	ADD	R12, R14, R12
 	MOVWU	R12, R12
 	MOVHU	(R8)(R12), R14
@@ -483020,11 +483020,11 @@ pc8584:
 	LSR	$11, R2, R12
 	AND	$32766, R12, R12
 	ADD	R12, R1, R12
-	MOVD	·_consts+11184(SB), R13
+	MOVD	·_consts+11176(SB), R13
 	ADD	R12, R13, R12
 	MOVWU	R12, R12
 	MOVH	R14, (R8)(R12)
-	MOVD	·_consts+3880(SB), R12
+	MOVD	·_consts+11152(SB), R12
 	ADD	R1, R12, R12
 	MOVWU	R12, R12
 	MOVD	(R8)(R12), R12
@@ -483036,12 +483036,12 @@ pc8720:
 	UBFX	$12, R2, $14, R13
 	ORR	$32768, R13, R13
 	ADD	R12<<1, R1, R14
-	MOVD	·_consts+11168(SB), R15
+	MOVD	·_consts+11160(SB), R15
 	ADD	R14, R15, R14
 	MOVWU	R14, R14
 	MOVH	R13, (R8)(R14)
 pc8752:
-	MOVD	·_consts+3880(SB), R13
+	MOVD	·_consts+11152(SB), R13
 	ADD	R1, R13, R13
 	MOVWU	R13, R13
 	ADD	$1, R12, R12
@@ -483055,595 +483055,6 @@ pc8776:
 	MOVD	$1, R12
 	JMP	pc6356
 
-TEXT ·Fn15318(SB), $128-8
-	NO_LOCAL_POINTERS
-	MOVD m+0(FP), R0
-	MOVD	R0, m+0(FP)
-	MOVD	32(R0), R2
-	MOVD	R2, 112(RSP)
-	MOVD	·_consts+3864(SB), R3
-	MOVD	(R2)(R3), R3
-	MOVD	240(R0), R4
-	CMP	$257, R3
-	BHS	pc76
-	CBZ	R3, pc1184
-	MOVD	$2247824, R1
-	JMP	pc996
-pc76:
-	MOVD	$-262144, R1
-	JMP	pc92
-pc84:
-	ADD	$128, R1, R1
-	MOVD	R3, R4
-pc92:
-	SUB	$1, R4, R3
-	TBZ	$63, R3, pc128
-	MOVD	R1, 64(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	64(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc128:
-	MOVD	$1985672, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	$-1, R5
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985688, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985704, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985720, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985736, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985752, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985768, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985784, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc84
-	MOVD	$-262144, R1
-	JMP	pc312
-pc308:
-	ADD	$128, R1, R1
-pc312:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc352
-	MOVD	R1, 104(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	104(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc352:
-	MOVD	$2247816, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247832, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247848, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247864, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247880, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247896, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247912, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247928, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc308
-	MOVD	$-32768, R1
-	JMP	pc532
-pc528:
-	ADD	$16, R1, R1
-pc532:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc572
-	MOVD	R1, 80(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	80(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc572:
-	MOVD	$2281104, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281106, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281108, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281110, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281112, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281114, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281116, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281118, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	CMN	$16, R1
-	BNE	pc528
-pc740:
-	MOVD	·_consts+3864(SB), R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$-16384, R1
-	JMP	pc764
-pc760:
-	ADD	$128, R1, R1
-pc764:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc804
-	MOVD	R1, 72(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	72(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc804:
-	MOVD	$2330256, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330272, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330288, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330304, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330320, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330336, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330352, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330368, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc760
-	MOVD	R3, 240(R0)
-	RET	(R30)
-pc988:
-	SUB	$1, R3, R3
-	ADD	$2, R1, R1
-pc996:
-	SUB	$1, R4, R4
-	TBZ	$63, R4, pc1040
-	MOVD	R3, 88(RSP)
-	MOVD	R1, 96(RSP)
-	MOVD	R4, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	96(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	88(RSP), R3
-	MOVD	R0, R4
-	MOVD	m+0(FP), R0
-pc1040:
-	MOVWU	R1, R5
-	MOVH	(R2)(R5), R5
-	TBZ	$31, R5, pc1144
-	UBFIZ	$4, R5, $15, R5
-	MOVD	$1985672, R6
-	ADD	R6, R5, R6
-	MOVWU	R6, R6
-	MOVD	(R2)(R6), R7
-	CMN	$1, R7
-	BEQ	pc1132
-	MOVD	$1985680, R8
-	ADD	R8, R5, R5
-	MOVWU	R5, R5
-	MOVD	(R2)(R5), R5
-	ADD	R5>>12, R7, R5
-	UBFIZ	$1, R5, $14, R5
-	MOVD	$2248336, R7
-	ADD	R5, R7, R5
-	MOVWU	R5, R5
-	MOVH	ZR, (R2)(R5)
-pc1132:
-	MOVD	$-1, R5
-	MOVD	R5, (R2)(R6)
-	JMP	pc1176
-pc1144:
-	UBFIZ	$4, R5, $15, R5
-	MOVD	$1723528, R6
-	ADD	R5, R6, R5
-	MOVWU	R5, R5
-	MOVD	$-1, R6
-	MOVD	R6, (R2)(R5)
-	MOVD	$-1, R5
-pc1176:
-	CMP	$1, R3
-	BNE	pc988
-pc1184:
-	MOVD	$-1, R5
-	MOVD	R4, R3
-	JMP	pc740
-
-TEXT ·Fn15319(SB), $128-16
-	NO_LOCAL_POINTERS
-	MOVD m+0(FP), R0
-	MOVD l0+8(FP), R1
-	MOVD	R0, m+0(FP)
-	MOVD	32(R0), R2
-	MOVD	R2, 112(RSP)
-	MOVD	·_consts+11192(SB), R3
-	MOVD	240(R0), R4
-	MOVD	R1, (R2)(R3)
-	MOVD	·_consts+3864(SB), R3
-	MOVD	(R2)(R3), R3
-	CMP	$257, R3
-	BHS	pc88
-	CBZ	R3, pc1208
-	MOVD	$2247824, R1
-	JMP	pc1020
-pc88:
-	MOVD	$-262144, R1
-	JMP	pc104
-pc96:
-	ADD	$128, R1, R1
-	MOVD	R3, R4
-pc104:
-	SUB	$1, R4, R3
-	TBZ	$63, R3, pc140
-	MOVD	R1, 64(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	64(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc140:
-	MOVD	$1985672, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	$-1, R5
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985688, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985704, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985720, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985736, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985752, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985768, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$1985784, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc96
-	MOVD	$-262144, R1
-	JMP	pc324
-pc320:
-	ADD	$128, R1, R1
-pc324:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc364
-	MOVD	R1, 104(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	104(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc364:
-	MOVD	$2247816, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247832, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247848, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247864, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247880, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247896, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247912, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2247928, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc320
-	MOVD	$-32768, R1
-	JMP	pc544
-pc540:
-	ADD	$16, R1, R1
-pc544:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc584
-	MOVD	R1, 80(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	80(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc584:
-	MOVD	$2281104, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281106, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281108, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281110, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281112, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281114, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281116, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	MOVD	$2281118, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R2)(R4)
-	CMN	$16, R1
-	BNE	pc540
-pc752:
-	MOVD	·_consts+3864(SB), R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$-16384, R1
-	JMP	pc776
-pc772:
-	ADD	$128, R1, R1
-pc776:
-	SUB	$1, R3, R3
-	TBZ	$63, R3, pc816
-	MOVD	R1, 72(RSP)
-	MOVD	R3, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	72(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	$-1, R5
-	MOVD	R0, R3
-	MOVD	m+0(FP), R0
-pc816:
-	MOVD	$2330256, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330272, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330288, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330304, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330320, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330336, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	MOVD	$2330352, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	R5, (R2)(R4)
-	MOVD	$2330368, R4
-	ADD	R1, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R2)(R4)
-	CMN	$128, R1
-	BNE	pc772
-	MOVD	·_consts+11200(SB), R1
-	MOVD	R5, (R2)(R1)
-	MOVD	R3, 240(R0)
-	RET	(R30)
-pc1012:
-	SUB	$1, R3, R3
-	ADD	$2, R1, R1
-pc1020:
-	SUB	$1, R4, R4
-	TBZ	$63, R4, pc1064
-	MOVD	R3, 88(RSP)
-	MOVD	R1, 96(RSP)
-	MOVD	R4, R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	96(RSP), R1
-	MOVD	112(RSP), R2
-	MOVD	88(RSP), R3
-	MOVD	R0, R4
-	MOVD	m+0(FP), R0
-pc1064:
-	MOVWU	R1, R5
-	MOVH	(R2)(R5), R5
-	TBZ	$31, R5, pc1168
-	UBFIZ	$4, R5, $15, R5
-	MOVD	$1985672, R6
-	ADD	R6, R5, R6
-	MOVWU	R6, R6
-	MOVD	(R2)(R6), R7
-	CMN	$1, R7
-	BEQ	pc1156
-	MOVD	$1985680, R8
-	ADD	R8, R5, R5
-	MOVWU	R5, R5
-	MOVD	(R2)(R5), R5
-	ADD	R5>>12, R7, R5
-	UBFIZ	$1, R5, $14, R5
-	MOVD	$2248336, R7
-	ADD	R5, R7, R5
-	MOVWU	R5, R5
-	MOVH	ZR, (R2)(R5)
-pc1156:
-	MOVD	$-1, R5
-	MOVD	R5, (R2)(R6)
-	JMP	pc1200
-pc1168:
-	UBFIZ	$4, R5, $15, R5
-	MOVD	$1723528, R6
-	ADD	R5, R6, R5
-	MOVWU	R5, R5
-	MOVD	$-1, R6
-	MOVD	R6, (R2)(R5)
-	MOVD	$-1, R5
-pc1200:
-	CMP	$1, R3
-	BNE	pc1012
-pc1208:
-	MOVD	$-1, R5
-	MOVD	R4, R3
-	JMP	pc752
-
 TEXT ·Fn15324(SB), $128-36
 	NO_LOCAL_POINTERS
 	MOVD m+0(FP), R0
@@ -483655,7 +483066,7 @@ TEXT ·Fn15324(SB), $128-36
 	AND	$65408, R5, R5
 	ADD	R1, R5, R5
 	ORR	$1, R2, R2
-	MOVD	·_consts+11144(SB), R6
+	MOVD	·_consts+11128(SB), R6
 	ADD	R5, R6, R6
 	MOVWU	R6, R6
 	MOVD	(R4)(R6), R6
@@ -483995,7 +483406,7 @@ pc84:
 	LSL	$6, R9, R10
 	SUB	R9<<3, R10, R10
 	ADD	R2, R10, R10
-	MOVD	·_consts+11208(SB), R11
+	MOVD	·_consts+11184(SB), R11
 	ADD	R10, R11, R11
 	MOVWU	R11, R11
 	MOVD	(R6)(R11), R11
@@ -484174,7 +483585,7 @@ pc724:
 	MOVBU	(R6)(R16), R16
 	MOVBU	(R6)(R17), R17
 	MOVBU	(R6)(R19), R19
-	MOVD	·_consts+11216(SB), R20
+	MOVD	·_consts+11192(SB), R20
 	ADD	R19, R20, R20
 	MOVWU	R20, R20
 	MOVBU	(R6)(R20), R20
@@ -484212,7 +483623,7 @@ pc960:
 	CMPW	$10, R16
 	BHI	pc1004
 	AND	$255, R8, R8
-	MOVD	·_consts+11224(SB), R16
+	MOVD	·_consts+11200(SB), R16
 	ADD	R8<<3, R16, R8
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
@@ -484241,7 +483652,7 @@ pc1040:
 pc1068:
 	CMPW	$4, R20
 	BNE	pc1756
-	MOVD	·_consts+11232(SB), R17
+	MOVD	·_consts+11208(SB), R17
 	MOVBU	(R6)(R17), R17
 	CBZW	R17, pc1100
 	MOVD	$1, R8
@@ -485358,13 +484769,13 @@ TEXT ·Fn15353(SB), $160-32
 	MOVD	ZR, (R4)(R8)
 	MOVD	R3, (R4)(R9)
 	MOVD	R2, (R4)(R10)
-	MOVD	·_consts+11240(SB), R6
+	MOVD	·_consts+11216(SB), R6
 	MOVD	(R4)(R6), R6
 	MOVD	R6, (R4)(R11)
-	MOVD	·_consts+11248(SB), R6
+	MOVD	·_consts+11224(SB), R6
 	MOVD	(R4)(R6), R6
 	MOVD	R6, (R4)(R12)
-	MOVD	·_consts+11256(SB), R6
+	MOVD	·_consts+11232(SB), R6
 	MOVBU	(R4)(R6), R6
 	CBZ	R3, pc216
 	MOVD	R0, m+0(FP)
@@ -485398,17 +484809,17 @@ pc224:
 	ADD	$80, R1, R3
 	MOVWU	R3, R3
 	MOVD	R2, (R4)(R3)
-	MOVD	·_consts+11264(SB), R2
+	MOVD	·_consts+11240(SB), R2
 	MOVD	(R4)(R2), R2
 	ADD	$72, R1, R3
 	MOVWU	R3, R3
 	MOVD	R2, (R4)(R3)
-	MOVD	·_consts+11272(SB), R2
+	MOVD	·_consts+11248(SB), R2
 	MOVD	(R4)(R2), R2
 	ADD	$64, R1, R3
 	MOVWU	R3, R3
 	MOVD	R2, (R4)(R3)
-	MOVD	·_consts+11280(SB), R2
+	MOVD	·_consts+11256(SB), R2
 	MOVW	(R4)(R2), R2
 	ADD	$96, R1, R3
 	MOVWU	R3, R3
@@ -485457,7 +484868,7 @@ pc400:
 pc496:
 	MOVWU	R7, R14
 	MOVBU	(R4)(R14), R14
-	MOVD	·_consts+11216(SB), R15
+	MOVD	·_consts+11192(SB), R15
 	ADD	R14, R15, R15
 	MOVWU	R15, R15
 	MOVBU	(R4)(R15), R15
@@ -485607,7 +485018,7 @@ pc872:
 pc944:
 	MOVWU	R2, R10
 	MOVBU	(R4)(R10), R10
-	MOVD	·_consts+11216(SB), R11
+	MOVD	·_consts+11192(SB), R11
 	ADD	R10, R11, R11
 	MOVWU	R11, R11
 	MOVBU	(R4)(R11), R11
@@ -492037,7 +491448,7 @@ pc108:
 	UBFIZ	$6, R13, $32, R13
 	SUB	R14<<3, R13, R13
 	ADD	R13, R12, R12
-	MOVD	·_consts+11208(SB), R13
+	MOVD	·_consts+11184(SB), R13
 	ADD	R12, R13, R12
 	MOVWU	R12, R12
 	MOVD	(R5)(R12), R12
@@ -492071,7 +491482,7 @@ pc332:
 	UBFIZ	$6, R9, $32, R9
 	SUB	R11<<3, R9, R9
 	ADD	R9, R7, R7
-	MOVD	·_consts+11208(SB), R9
+	MOVD	·_consts+11184(SB), R9
 	ADD	R7, R9, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R12
@@ -498877,7 +498288,7 @@ pc192:
 	ADD	$136, R1, R13
 	MOVWU	R13, R13
 	MOVB	ZR, (R5)(R13)
-	MOVD	·_consts+11288(SB), R14
+	MOVD	·_consts+11264(SB), R14
 	ADD	R12<<1, R14, R12
 	MOVWU	R12, R12
 	MOVHU	(R5)(R12), R12
@@ -498901,7 +498312,7 @@ pc276:
 	ADD	$136, R1, R12
 	MOVWU	R12, R12
 	MOVB	ZR, (R5)(R12)
-	MOVD	·_consts+11288(SB), R14
+	MOVD	·_consts+11264(SB), R14
 	ADD	R8<<1, R14, R8
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R8
@@ -498940,7 +498351,7 @@ pc368:
 	ADD	$1, R8, R13
 	MOVD	R13, (R5)(R7)
 	AND	$3, R3, R14
-	MOVD	·_consts+11288(SB), R15
+	MOVD	·_consts+11264(SB), R15
 	ADD	R14<<1, R15, R14
 	MOVWU	R14, R14
 	MOVHU	(R5)(R14), R14
@@ -498964,7 +498375,7 @@ pc540:
 	JMP	pc1012
 pc580:
 	AND	$3, R3, R8
-	MOVD	·_consts+11288(SB), R12
+	MOVD	·_consts+11264(SB), R12
 	ADD	R8<<1, R12, R8
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R14
@@ -498977,7 +498388,7 @@ pc620:
 	ADD	$136, R1, R12
 	MOVWU	R12, R12
 	MOVB	ZR, (R5)(R12)
-	MOVD	·_consts+11288(SB), R15
+	MOVD	·_consts+11264(SB), R15
 	ADD	R8<<1, R15, R8
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R14
@@ -498990,7 +498401,7 @@ pc664:
 	ADD	$136, R1, R13
 	MOVWU	R13, R13
 	MOVB	ZR, (R5)(R13)
-	MOVD	·_consts+11288(SB), R14
+	MOVD	·_consts+11264(SB), R14
 	ADD	R12<<1, R14, R12
 	MOVWU	R12, R12
 	MOVHU	(R5)(R12), R12
@@ -499029,7 +498440,7 @@ pc724:
 	ADD	$1, R8, R13
 	MOVD	R13, (R5)(R7)
 	AND	$3, R3, R14
-	MOVD	·_consts+11288(SB), R15
+	MOVD	·_consts+11264(SB), R15
 	ADD	R14<<1, R15, R14
 	MOVWU	R14, R14
 	MOVHU	(R5)(R14), R14
@@ -499053,7 +498464,7 @@ pc892:
 	JMP	pc1012
 pc932:
 	AND	$3, R3, R8
-	MOVD	·_consts+11288(SB), R12
+	MOVD	·_consts+11264(SB), R12
 	ADD	R8<<1, R12, R8
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R14
@@ -499066,7 +498477,7 @@ pc972:
 	ADD	$136, R1, R12
 	MOVWU	R12, R12
 	MOVB	ZR, (R5)(R12)
-	MOVD	·_consts+11288(SB), R15
+	MOVD	·_consts+11264(SB), R15
 	ADD	R8<<1, R15, R8
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R14
@@ -505259,6 +504670,595 @@ pc916:
 	ADD	$1, R1, R1
 	MOVD	R1, (R0)(R6)
 	RET	(R30)
+
+TEXT ·Fn15479(SB), $128-16
+	NO_LOCAL_POINTERS
+	MOVD m+0(FP), R0
+	MOVD l0+8(FP), R1
+	MOVD	R0, m+0(FP)
+	MOVD	32(R0), R2
+	MOVD	R2, 112(RSP)
+	MOVD	·_consts+11272(SB), R3
+	MOVD	240(R0), R4
+	MOVD	R1, (R2)(R3)
+	MOVD	·_consts+11280(SB), R3
+	MOVD	(R2)(R3), R3
+	CMP	$257, R3
+	BHS	pc88
+	CBZ	R3, pc1208
+	MOVD	$2247824, R1
+	JMP	pc1020
+pc88:
+	MOVD	$-262144, R1
+	JMP	pc104
+pc96:
+	ADD	$128, R1, R1
+	MOVD	R3, R4
+pc104:
+	SUB	$1, R4, R3
+	TBZ	$63, R3, pc140
+	MOVD	R1, 64(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	64(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc140:
+	MOVD	$1985672, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	$-1, R5
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985688, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985704, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985720, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985736, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985752, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985768, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985784, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc96
+	MOVD	$-262144, R1
+	JMP	pc324
+pc320:
+	ADD	$128, R1, R1
+pc324:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc364
+	MOVD	R1, 104(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	104(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc364:
+	MOVD	$2247816, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247832, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247848, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247864, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247880, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247896, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247912, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247928, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc320
+	MOVD	$-32768, R1
+	JMP	pc544
+pc540:
+	ADD	$16, R1, R1
+pc544:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc584
+	MOVD	R1, 80(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	80(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc584:
+	MOVD	$2281104, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281106, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281108, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281110, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281112, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281114, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281116, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281118, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	CMN	$16, R1
+	BNE	pc540
+pc752:
+	MOVD	·_consts+11280(SB), R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$-16384, R1
+	JMP	pc776
+pc772:
+	ADD	$128, R1, R1
+pc776:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc816
+	MOVD	R1, 72(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	72(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc816:
+	MOVD	$2330256, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330272, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330288, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330304, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330320, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330336, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330352, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330368, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc772
+	MOVD	·_consts+11288(SB), R1
+	MOVD	R5, (R2)(R1)
+	MOVD	R3, 240(R0)
+	RET	(R30)
+pc1012:
+	SUB	$1, R3, R3
+	ADD	$2, R1, R1
+pc1020:
+	SUB	$1, R4, R4
+	TBZ	$63, R4, pc1064
+	MOVD	R3, 88(RSP)
+	MOVD	R1, 96(RSP)
+	MOVD	R4, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	96(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	88(RSP), R3
+	MOVD	R0, R4
+	MOVD	m+0(FP), R0
+pc1064:
+	MOVWU	R1, R5
+	MOVH	(R2)(R5), R5
+	TBZ	$31, R5, pc1168
+	UBFIZ	$4, R5, $15, R5
+	MOVD	$1985672, R6
+	ADD	R6, R5, R6
+	MOVWU	R6, R6
+	MOVD	(R2)(R6), R7
+	CMN	$1, R7
+	BEQ	pc1156
+	MOVD	$1985680, R8
+	ADD	R8, R5, R5
+	MOVWU	R5, R5
+	MOVD	(R2)(R5), R5
+	ADD	R5>>12, R7, R5
+	UBFIZ	$1, R5, $14, R5
+	MOVD	$2248336, R7
+	ADD	R5, R7, R5
+	MOVWU	R5, R5
+	MOVH	ZR, (R2)(R5)
+pc1156:
+	MOVD	$-1, R5
+	MOVD	R5, (R2)(R6)
+	JMP	pc1200
+pc1168:
+	UBFIZ	$4, R5, $15, R5
+	MOVD	$1723528, R6
+	ADD	R5, R6, R5
+	MOVWU	R5, R5
+	MOVD	$-1, R6
+	MOVD	R6, (R2)(R5)
+	MOVD	$-1, R5
+pc1200:
+	CMP	$1, R3
+	BNE	pc1012
+pc1208:
+	MOVD	$-1, R5
+	MOVD	R4, R3
+	JMP	pc752
+
+TEXT ·Fn15480(SB), $128-8
+	NO_LOCAL_POINTERS
+	MOVD m+0(FP), R0
+	MOVD	R0, m+0(FP)
+	MOVD	32(R0), R2
+	MOVD	R2, 112(RSP)
+	MOVD	·_consts+11280(SB), R3
+	MOVD	(R2)(R3), R3
+	MOVD	240(R0), R4
+	CMP	$257, R3
+	BHS	pc76
+	CBZ	R3, pc1184
+	MOVD	$2247824, R1
+	JMP	pc996
+pc76:
+	MOVD	$-262144, R1
+	JMP	pc92
+pc84:
+	ADD	$128, R1, R1
+	MOVD	R3, R4
+pc92:
+	SUB	$1, R4, R3
+	TBZ	$63, R3, pc128
+	MOVD	R1, 64(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	64(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc128:
+	MOVD	$1985672, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	$-1, R5
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985688, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985704, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985720, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985736, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985752, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985768, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$1985784, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc84
+	MOVD	$-262144, R1
+	JMP	pc312
+pc308:
+	ADD	$128, R1, R1
+pc312:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc352
+	MOVD	R1, 104(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	104(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc352:
+	MOVD	$2247816, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247832, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247848, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247864, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247880, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247896, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247912, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2247928, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc308
+	MOVD	$-32768, R1
+	JMP	pc532
+pc528:
+	ADD	$16, R1, R1
+pc532:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc572
+	MOVD	R1, 80(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	80(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc572:
+	MOVD	$2281104, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281106, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281108, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281110, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281112, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281114, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281116, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	MOVD	$2281118, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVH	ZR, (R2)(R4)
+	CMN	$16, R1
+	BNE	pc528
+pc740:
+	MOVD	·_consts+11280(SB), R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$-16384, R1
+	JMP	pc764
+pc760:
+	ADD	$128, R1, R1
+pc764:
+	SUB	$1, R3, R3
+	TBZ	$63, R3, pc804
+	MOVD	R1, 72(RSP)
+	MOVD	R3, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	72(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	$-1, R5
+	MOVD	R0, R3
+	MOVD	m+0(FP), R0
+pc804:
+	MOVD	$2330256, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330272, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330288, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330304, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330320, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330336, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	MOVD	$2330352, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	R5, (R2)(R4)
+	MOVD	$2330368, R4
+	ADD	R1, R4, R4
+	MOVWU	R4, R4
+	MOVD	ZR, (R2)(R4)
+	CMN	$128, R1
+	BNE	pc760
+	MOVD	R3, 240(R0)
+	RET	(R30)
+pc988:
+	SUB	$1, R3, R3
+	ADD	$2, R1, R1
+pc996:
+	SUB	$1, R4, R4
+	TBZ	$63, R4, pc1040
+	MOVD	R3, 88(RSP)
+	MOVD	R1, 96(RSP)
+	MOVD	R4, R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL ·gcasmFwdH_base_StepsOut(SB)
+	MOVD 24(RSP), R0
+	MOVD	96(RSP), R1
+	MOVD	112(RSP), R2
+	MOVD	88(RSP), R3
+	MOVD	R0, R4
+	MOVD	m+0(FP), R0
+pc1040:
+	MOVWU	R1, R5
+	MOVH	(R2)(R5), R5
+	TBZ	$31, R5, pc1144
+	UBFIZ	$4, R5, $15, R5
+	MOVD	$1985672, R6
+	ADD	R6, R5, R6
+	MOVWU	R6, R6
+	MOVD	(R2)(R6), R7
+	CMN	$1, R7
+	BEQ	pc1132
+	MOVD	$1985680, R8
+	ADD	R8, R5, R5
+	MOVWU	R5, R5
+	MOVD	(R2)(R5), R5
+	ADD	R5>>12, R7, R5
+	UBFIZ	$1, R5, $14, R5
+	MOVD	$2248336, R7
+	ADD	R5, R7, R5
+	MOVWU	R5, R5
+	MOVH	ZR, (R2)(R5)
+pc1132:
+	MOVD	$-1, R5
+	MOVD	R5, (R2)(R6)
+	JMP	pc1176
+pc1144:
+	UBFIZ	$4, R5, $15, R5
+	MOVD	$1723528, R6
+	ADD	R5, R6, R5
+	MOVWU	R5, R5
+	MOVD	$-1, R6
+	MOVD	R6, (R2)(R5)
+	MOVD	$-1, R5
+pc1176:
+	CMP	$1, R3
+	BNE	pc988
+pc1184:
+	MOVD	$-1, R5
+	MOVD	R4, R3
+	JMP	pc740
 
 TEXT ·Fn1558(SB), $256-32
 	NO_LOCAL_POINTERS
@@ -570765,7 +570765,7 @@ pc2900:
 	HINT	$0
 	JMP	pc2900
 
-TEXT ·Fn2428(SB), $624-44
+TEXT ·Fn2428(SB), $496-44
 	NO_LOCAL_POINTERS
 	MOVD m+0(FP), R0
 	MOVD l0+8(FP), R1
@@ -570796,18 +570796,18 @@ TEXT ·Fn2428(SB), $624-44
 pc100:
 	MOVD	32(R0), R7
 	MOVD	64(R0), R8
-	MOVD	R8, 392(RSP)
+	MOVD	R8, 360(RSP)
 	SUB	$16, R8, R9
 	MOVD	R9, 64(R0)
 	ADD	$88, R1, R9
-	MOVD	R9, 384(RSP)
+	MOVD	R9, 352(RSP)
 	MOVWU	R9, R10
-	MOVD	R10, 576(RSP)
+	MOVD	R10, 448(RSP)
 	MOVD	(R7)(R10), R11
 	ADD	$256, R11, R11
 	MOVD	R11, (R7)(R10)
 	TBZ	$63, R11, pc400
-	MOVD	R11, 336(RSP)
+	MOVD	R11, 304(RSP)
 	MOVD	·_consts+3112(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBNZW	R13, pc260
@@ -570833,15 +570833,15 @@ pc100:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	336(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	304(RSP), R11
 pc260:
-	MOVD	R7, 584(RSP)
+	MOVD	R7, 456(RSP)
 	ADD	$96, R1, R12
 	MOVWU	R12, R12
-	MOVD	R12, 568(RSP)
+	MOVD	R12, 440(RSP)
 	MOVD	(R7)(R12), R13
 	JMP	pc288
 pc284:
@@ -570849,7 +570849,7 @@ pc284:
 pc288:
 	SUB	$1, R6, R6
 	TBZ	$63, R6, pc364
-	MOVD	R13, 288(RSP)
+	MOVD	R13, 256(RSP)
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -570860,13 +570860,13 @@ pc288:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	336(RSP), R11
-	MOVD	568(RSP), R12
-	MOVD	288(RSP), R13
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	304(RSP), R11
+	MOVD	440(RSP), R12
+	MOVD	256(RSP), R13
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
 pc364:
@@ -570913,9 +570913,9 @@ pc444:
 	MOVD	l1+16(FP), R2
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
 	MOVD	R5, R7
 	MOVW	l4+36(FP), R5
 pc528:
@@ -570927,9 +570927,9 @@ pc536:
 	MOVD	l1+16(FP), R2
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
 	MOVD	R5, R7
 	MOVD	$-4, R11
 	MOVW	l4+36(FP), R5
@@ -570957,11 +570957,11 @@ pc580:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
 pc668:
-	MOVD	R7, 584(RSP)
+	MOVD	R7, 456(RSP)
 	JMP	pc704
 pc676:
 	MOVD	ZR, R1
@@ -570984,16 +570984,16 @@ pc704:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
 pc764:
 	ADD	$16, R1, R11
 	MOVWU	R11, R11
-	MOVD	R11, 568(RSP)
+	MOVD	R11, 440(RSP)
 	MOVD	(R7)(R11), R12
 	MOVD	$4097, R13
 	CMP	R13, R12
@@ -571008,7 +571008,7 @@ pc764:
 	CMP	R14, R15
 	BEQ	pc704
 	AND	$-4, R12, R12
-	JMP	pc7892
+	JMP	pc4932
 pc836:
 	CBNZ	R12, pc848
 	MOVD	ZR, R12
@@ -571021,7 +571021,7 @@ pc856:
 	CSEL	NE, R12, ZR, R12
 	CBNZ	R12, pc1512
 	MOVD	64(R0), R2
-	MOVD	R2, 376(RSP)
+	MOVD	R2, 344(RSP)
 	SUB	$96, R2, R2
 	MOVD	R2, 64(R0)
 	SUB	$1, R6, R2
@@ -571034,7 +571034,7 @@ pc856:
 	MOVD	240(R0), R2
 	SUB	$1, R2, R2
 	MOVD	R2, 240(R0)
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1130(SB)
@@ -571046,9 +571046,9 @@ pc856:
 	MOVD	ZR, R0
 	JMP	pc1448
 pc948:
-	MOVD	R3, 608(RSP)
-	MOVD	R4, 528(RSP)
-	MOVD	376(RSP), R4
+	MOVD	R3, 480(RSP)
+	MOVD	R4, 400(RSP)
+	MOVD	344(RSP), R4
 	SUB	$72, R4, R1
 	MOVD	R2, R0
 	MOVD	ZR, R2
@@ -571058,11 +571058,11 @@ pc948:
 	MOVW R2, 20(RSP)
 	MOVW R3, 24(RSP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVD	376(RSP), R4
+	MOVD	344(RSP), R4
 	SUB	$16, R4, R5
 	MOVWU	R5, R5
 	MOVD	$1, R6
-	MOVD	608(RSP), R7
+	MOVD	480(RSP), R7
 	MOVW	R6, (R7)(R5)
 	SUB	$80, R4, R5
 	MOVWU	R5, R5
@@ -571074,8 +571074,8 @@ pc948:
 	ADD	$8, R6, R6
 	MOVD	R6, (R7)(R5)
 	SUB	$88, R4, R1
-	MOVD	R1, 368(RSP)
-	MOVD	528(RSP), R4
+	MOVD	R1, 336(RSP)
+	MOVD	400(RSP), R4
 	SUB	$1, R4, R4
 	MOVD	m+0(FP), R0
 	MOVD	R4, 240(R0)
@@ -571083,12 +571083,12 @@ pc948:
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn14048(SB)
 	MOVD 24(RSP), R0
-	MOVD	R0, 360(RSP)
+	MOVD	R0, 328(RSP)
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R4
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
-	MOVD	368(RSP), R1
+	MOVD	336(RSP), R1
 	MOVD	ZR, R2
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -571097,14 +571097,14 @@ pc948:
 	MOVD 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R4
-	MOVD	360(RSP), R1
+	MOVD	328(RSP), R1
 	CBZ	R1, pc1124
 	MOVD	32(R0), R5
 	JMP	pc1180
 pc1124:
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
-	MOVD	368(RSP), R1
+	MOVD	336(RSP), R1
 	MOVD	$-1, R2
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -571121,7 +571121,7 @@ pc1124:
 	MOVD	R4, R5
 	MOVD	R2, R4
 pc1180:
-	MOVD	R1, 352(RSP)
+	MOVD	R1, 320(RSP)
 	MOVWU	R1, R6
 	MOVD	(R5)(R6), R6
 	MOVD	l1+16(FP), R2
@@ -571139,13 +571139,13 @@ pc1180:
 	MOVD	240(R3), R5
 	CBNZW	R0, pc1348
 	MOVD	R3, R0
-	MOVD	352(RSP), R1
+	MOVD	320(RSP), R1
 	MOVD	l1+16(FP), R2
 	MOVD	R5, R6
 	MOVD	R4, R5
 	MOVD	R6, R4
 pc1256:
-	MOVD	576(RSP), R6
+	MOVD	448(RSP), R6
 	MOVD	(R5)(R6), R5
 	TBNZ	$0, R5, pc1308
 	SUB	$1, R4, R5
@@ -571165,7 +571165,7 @@ pc1256:
 pc1308:
 	SUB	$1, R4, R2
 	MOVD	R2, 240(R0)
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1135(SB)
@@ -571173,10 +571173,10 @@ pc1308:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
 	MOVD	R0, R2
-	MOVD	352(RSP), R0
+	MOVD	320(RSP), R0
 	JMP	pc1448
 pc1348:
-	MOVD	576(RSP), R6
+	MOVD	448(RSP), R6
 	MOVD	(R4)(R6), R7
 	TBNZ	$0, R7, pc1408
 	SUB	$1, R5, R5
@@ -571199,7 +571199,7 @@ pc1408:
 	SUB	$1, R5, R2
 	MOVD	R2, 240(R3)
 	MOVD	R3, R0
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1134(SB)
@@ -571209,17 +571209,17 @@ pc1408:
 	MOVD	R0, R2
 	MOVD	ZR, R0
 pc1448:
-	MOVD	376(RSP), R5
+	MOVD	344(RSP), R5
 	MOVD	R5, 64(R2)
 	CBZ	R0, pc1532
 	MOVD	R2, R0
 	MOVD	l0+8(FP), R1
 	MOVD	l1+16(FP), R2
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	$4097, R13
 	MOVD	R4, R6
 	MOVD	R3, R7
@@ -571234,7 +571234,7 @@ pc1524:
 	JMP	pc1552
 pc1532:
 	MOVD	R2, R0
-	MOVD	392(RSP), R8
+	MOVD	360(RSP), R8
 	MOVD	ZR, R1
 	MOVD	R4, R6
 	JMP	pc680
@@ -571245,7 +571245,7 @@ pc1552:
 	AND	$-253, R2, R2
 	CMP	$258, R2
 	BNE	pc1620
-	MOVD	R3, 416(RSP)
+	MOVD	R3, 136(RSP)
 	SUB	$1, R6, R2
 	MOVD	R2, 240(R0)
 	MOVD	R9, R1
@@ -571256,46 +571256,46 @@ pc1552:
 	MOVD	240(R2), R6
 	MOVD	R2, R0
 	MOVD	l2+24(FP), R1
-	MOVD	416(RSP), R3
-	MOVD	392(RSP), R8
+	MOVD	136(RSP), R3
+	MOVD	360(RSP), R8
 pc1620:
 	SUB	R1, R3, R1
 	JMP	pc680
 pc1628:
 	MOVD	m+0(FP), R0
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
-	MOVD	R3, R6
-	MOVD	R5, R3
+	MOVD	R4, R6
 	MOVD	R1, R7
+	MOVD	R5, R4
 	MOVD	l0+8(FP), R1
 	MOVW	l4+36(FP), R5
 pc1676:
-	MOVD	R2, 344(RSP)
-	MOVD	R3, 328(RSP)
+	MOVD	R2, 312(RSP)
+	MOVD	R3, 296(RSP)
 	MOVW	R4, 124(RSP)
 	SUB	$1, R6, R6
 	TBZ	$63, R6, pc1764
-	MOVD	R7, 600(RSP)
+	MOVD	R7, 472(RSP)
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	l0+8(FP), R1
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	600(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	472(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
 	MOVD	R0, R6
@@ -571323,21 +571323,21 @@ pc1764:
 	MOVD	32(R0), R7
 	MOVD	240(R0), R6
 	MOVD	l0+8(FP), R1
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
 	JMP	pc2480
 pc1884:
 	SUB	$8, R8, R9
 	MOVWU	R9, R9
-	MOVD	R9, 560(RSP)
+	MOVD	R9, 432(RSP)
 	MOVD	ZR, (R7)(R9)
 	SUB	$1, R6, R6
 	MOVD	R6, 240(R0)
@@ -571352,19 +571352,19 @@ pc1884:
 	MOVD 48(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	MOVD	R6, 584(RSP)
+	MOVD	R6, 456(RSP)
 	MOVD	240(R5), R7
 	TBZ	$31, R0, pc1972
 	HINT	$0
 	MOVW	R0, R2
-	MOVD	344(RSP), R0
-	MOVD	568(RSP), R8
+	MOVD	312(RSP), R0
+	MOVD	440(RSP), R8
 	MOVD	$4097, R9
 	MOVD	R7, R1
 	MOVD	ZR, R7
 	JMP	pc2416
 pc1972:
-	MOVD	568(RSP), R8
+	MOVD	440(RSP), R8
 	JMP	pc1984
 pc1980:
 	MOVD	R1, R7
@@ -571377,8 +571377,8 @@ pc1984:
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	m+0(FP), R5
-	MOVD	584(RSP), R6
-	MOVD	568(RSP), R8
+	MOVD	456(RSP), R6
+	MOVD	440(RSP), R8
 	MOVD	R0, R1
 pc2016:
 	MOVD	(R6)(R8), R7
@@ -571394,14 +571394,14 @@ pc2016:
 	AND	$-256, R11, R11
 	CMP	R10, R11
 	BEQ	pc1980
-	JMP	pc3292
+	JMP	pc3228
 pc2072:
 	CBNZ	R7, pc2088
-	MOVD	344(RSP), R0
+	MOVD	312(RSP), R0
 	MOVD	ZR, R7
 	JMP	pc2100
 pc2088:
-	MOVD	344(RSP), R0
+	MOVD	312(RSP), R0
 	CBZ	R0, pc2100
 	MOVD	ZR, R7
 pc2100:
@@ -571431,12 +571431,12 @@ pc2112:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R6
 	MOVD	240(R0), R1
-	MOVD	344(RSP), R0
+	MOVD	312(RSP), R0
 	MOVD	m+0(FP), R5
-	MOVD	568(RSP), R8
+	MOVD	440(RSP), R8
 	MOVD	$4097, R9
 pc2204:
-	MOVD	560(RSP), R2
+	MOVD	432(RSP), R2
 	MOVD	(R6)(R2), R2
 	ADD	$8, R2, R3
 	MOVWU	R3, R3
@@ -571452,7 +571452,7 @@ pc2232:
 	CMNW	R3, R4
 	BEQ	pc2348
 	MOVD	$134217728, R4
-	CMNW	R3, R4
+	CMNW	R4, R3
 	BEQ	pc2348
 	ADD	$52, R2, R3
 	MOVWU	R3, R3
@@ -571471,20 +571471,20 @@ pc2232:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R6
 	MOVD	240(R0), R1
-	MOVD	344(RSP), R0
+	MOVD	312(RSP), R0
 	MOVD	m+0(FP), R5
-	MOVD	568(RSP), R8
+	MOVD	440(RSP), R8
 	MOVD	$4097, R9
 pc2348:
 	MOVD	R5, R0
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
 	MOVD	R6, R7
@@ -571492,32 +571492,32 @@ pc2348:
 	MOVD	l0+8(FP), R1
 	JMP	pc2480
 pc2408:
-	MOVD	560(RSP), R3
+	MOVD	432(RSP), R3
 	MOVD	(R6)(R3), R2
 pc2416:
 	CMN	$4095, R2
 	BLO	pc2488
 	MOVD	R5, R0
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
 	MOVD	R6, R7
 	MOVD	R1, R6
 	MOVD	l0+8(FP), R1
 pc2480:
-	MOVD	R7, 584(RSP)
-	JMP	pc6224
+	MOVD	R7, 456(RSP)
+	JMP	pc3268
 pc2488:
-	MOVD	R1, 552(RSP)
-	MOVD	R2, 272(RSP)
-	MOVD	R7, 280(RSP)
+	MOVD	R1, 424(RSP)
+	MOVD	R2, 240(RSP)
+	MOVD	R7, 248(RSP)
 	ADD	$8, R2, R3
 	MOVWU	R3, R3
 	MOVD	(R6)(R3), R3
@@ -571525,7 +571525,7 @@ pc2488:
 	SUB	$1, R3, R3
 	MOVD	R3, R2
 pc2524:
-	MOVD	R2, 200(RSP)
+	MOVD	R2, 168(RSP)
 	MOVD	·_consts+96(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	R3, R2, R0
@@ -571541,9 +571541,9 @@ gcasmdivs2548:
 	CALL ·gcasmFwdH_base_I64_div_s(SB)
 	MOVD 24(RSP), R0
 gcasmdivd2548:
-	MOVD	R0, 192(RSP)
-	MOVD	272(RSP), R2
-	MOVD	200(RSP), R3
+	MOVD	R0, 160(RSP)
+	MOVD	240(RSP), R2
+	MOVD	168(RSP), R3
 	SUB	R3, R2, R0
 	MOVD	$56, R1
 	CBZ R1, gcasmdivs2572
@@ -571557,9 +571557,9 @@ gcasmdivs2572:
 	CALL ·gcasmFwdH_base_I64_div_s(SB)
 	MOVD 24(RSP), R0
 gcasmdivd2572:
-	MOVD	344(RSP), R2
+	MOVD	312(RSP), R2
 	AND	$4095, R2, R3
-	MOVD	192(RSP), R4
+	MOVD	160(RSP), R4
 	LSL	$12, R4, R4
 	ADD	R0<<12, R4, R4
 	MOVD	$4096, R5
@@ -571569,150 +571569,139 @@ gcasmdivd2572:
 	ORR	R3, R4, R1
 	HINT	$0
 	CMP	R5, R7
-	BHI	pc2632
-	MOVD	R7, R5
-pc2632:
-	MOVD	R5, 184(RSP)
+	CSEL	HI, R5, R7, R3
+	MOVD	R3, 152(RSP)
 	MOVW	l4+36(FP), R0
-	TBZ	$0, R0, pc2972
-	CBZ	R5, pc2680
-	MOVD	m+0(FP), R0
-	MOVD	328(RSP), R2
-	MOVD	R5, R3
-	MOVD R0, 8(RSP)
-	MOVW R1, 16(RSP)
-	MOVW R2, 20(RSP)
-	MOVW R3, 24(RSP)
-	CALL ·gcasmFwdH_base_MemoryCopy(SB)
-	MOVW	l4+36(FP), R0
-	MOVD	344(RSP), R2
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-pc2680:
-	MOVD	280(RSP), R3
-	ADD	$32, R3, R4
-	MOVWU	R4, R4
-	MOVD	584(RSP), R7
-	MOVD	(R7)(R4), R4
-	TBZ	$3, R4, pc2768
-	MOVD	·_consts+3864(SB), R3
-	MOVD	(R7)(R3), R3
-	CMP	$257, R3
-	BHS	pc2756
-	CBNZ	R3, pc2740
-	MOVD	$-1, R8
-	MOVD	552(RSP), R1
-	JMP	pc5764
-pc2740:
-	MOVD	552(RSP), R1
-	MOVD	$2247824, R4
-	JMP	pc6020
-pc2756:
-	MOVD	552(RSP), R1
-	MOVD	$-262144, R3
-	JMP	pc5080
-pc2768:
-	TBZ	$2, R4, pc2964
-	ADD	$16, R3, R3
-	MOVWU	R3, R3
-	MOVD	(R7)(R3), R3
-	MOVD	·_consts+3872(SB), R4
-	MOVD	(R7)(R4), R4
-	CMP	R3, R4
-	BNE	pc2956
-	AND	$-4096, R2, R3
-	MOVW	R5, R4
-	ADD	R2, R4, R4
-	ADD	$4095, R4, R4
-	AND	$-4096, R4, R4
-	NOP
-	CMP	R3, R4
-	BLS	pc2948
-	SUB	$1, R4, R4
-	LSR	$12, R4, R8
-	SUB	R3>>12, R8, R8
-	CMP	$255, R8
-	BHI	pc2868
-	MOVD	R4, 136(RSP)
-	LSR	$12, R3, R3
-	MOVD	552(RSP), R1
-	JMP	pc4592
-pc2868:
-	MOVD	·_consts+3880(SB), R3
-	MOVD	$1721728, R4
-	ADD	R4, R3, R3
-	MOVWU	R3, R3
-	MOVD	(R7)(R3), R3
-	CMP	$257, R3
-	BLO	pc2916
-	MOVD	552(RSP), R1
-	MOVD	$-262144, R3
-	JMP	pc3876
-pc2916:
-	CBNZ	R3, pc2932
-	MOVD	$-1, R9
-	MOVD	552(RSP), R1
-	JMP	pc3616
-pc2932:
-	MOVD	552(RSP), R1
-	MOVD	$2247824, R8
-	JMP	pc3396
-pc2948:
-	MOVD	552(RSP), R1
-	JMP	pc3336
-pc2956:
-	MOVD	552(RSP), R1
-	JMP	pc3336
-pc2964:
-	MOVD	552(RSP), R1
-	JMP	pc3336
-pc2972:
-	CBNZ	R5, pc2988
-	MOVD	584(RSP), R1
-	MOVD	552(RSP), R3
-	JMP	pc3032
-pc2988:
+	TBNZ	$0, R0, pc2700
+	CBNZ	R3, pc2656
+	MOVD	456(RSP), R1
+	MOVD	424(RSP), R4
+	JMP	pc2972
+pc2656:
 	MOVD	m+0(FP), R0
 	MOVD	R1, R2
-	MOVD	R5, R3
-	MOVD	328(RSP), R1
+	MOVD	296(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVW R1, 16(RSP)
 	MOVW R2, 20(RSP)
 	MOVW R3, 24(RSP)
 	CALL ·gcasmFwdH_base_MemoryCopy(SB)
 	MOVW	l4+36(FP), R0
-	MOVD	344(RSP), R2
-	MOVD	184(RSP), R5
+	MOVD	312(RSP), R2
+	MOVD	152(RSP), R3
 	MOVW	124(RSP), R6
-	MOVD	584(RSP), R1
-	MOVD	552(RSP), R3
-pc3032:
-	MOVD	200(RSP), R7
-	ADD	$52, R7, R8
-	MOVWU	R8, R8
-	MOVW	(R1)(R8), R9
-	SUB	$1, R9, R10
-	MOVW	R10, (R1)(R8)
-	CMPW	$1, R9
-	BNE	pc3268
+	MOVD	456(RSP), R1
+	MOVD	424(RSP), R4
+	JMP	pc2972
+pc2700:
+	CBZ	R3, pc2732
 	MOVD	m+0(FP), R0
-	MOVD	64(R0), R4
-	MOVD	R4, 424(RSP)
-	SUB	$16, R4, R5
-	MOVD	R5, 64(R0)
-	SUB	$8, R4, R6
-	MOVWU	R5, R8
-	MOVD	R8, 560(RSP)
-	SUB	$1, R3, R9
-	SUB	$8, R4, R2
-	MOVWU	R6, R4
-	MOVD	R4, 544(RSP)
-	MOVD	ZR, (R1)(R4)
-	MOVD	ZR, (R1)(R8)
-	MOVD	R9, 240(R0)
-	MOVD	R7, R1
-	MOVD	R5, R3
+	MOVD	296(RSP), R2
+	MOVD R0, 8(RSP)
+	MOVW R1, 16(RSP)
+	MOVW R2, 20(RSP)
+	MOVW R3, 24(RSP)
+	CALL ·gcasmFwdH_base_MemoryCopy(SB)
+	MOVW	l4+36(FP), R0
+	MOVD	312(RSP), R2
+	MOVD	152(RSP), R3
+	MOVW	124(RSP), R6
+pc2732:
+	MOVD	248(RSP), R4
+	ADD	$32, R4, R5
+	MOVWU	R5, R5
+	MOVD	456(RSP), R7
+	MOVD	(R7)(R5), R5
+	TBNZ	$3, R5, pc2888
+	TBNZ	$2, R5, pc2768
+	MOVD	424(RSP), R1
+	JMP	pc2916
+pc2768:
+	ADD	$16, R4, R4
+	MOVWU	R4, R4
+	MOVD	(R7)(R4), R4
+	MOVD	·_consts+3864(SB), R5
+	MOVD	(R7)(R5), R5
+	CMP	R4, R5
+	BEQ	pc2808
+	MOVD	424(RSP), R1
+	JMP	pc2916
+pc2808:
+	MOVD	424(RSP), R4
+	SUB	$1, R4, R4
+	MOVD	m+0(FP), R0
+	MOVD	R4, 240(R0)
+	AND	$-4096, R2, R4
+	MOVW	R3, R5
+	ADD	R2, R5, R5
+	ADD	$4095, R5, R5
+	AND	$-4096, R5, R3
+	NOP
+	MOVD	$1721728, R1
+	MOVD	R4, R2
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	MOVD R2, 24(RSP)
+	MOVD R3, 32(RSP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
+	MOVD	m+0(FP), R0
+	MOVD	240(R0), R1
+	MOVW	l4+36(FP), R0
+	MOVD	312(RSP), R2
+	MOVD	152(RSP), R3
+	MOVW	124(RSP), R6
+	JMP	pc2916
+pc2888:
+	MOVD	424(RSP), R1
+	SUB	$1, R1, R1
+	MOVD	m+0(FP), R0
+	MOVD	R1, 240(R0)
+	MOVD R0, 8(RSP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15318(SB)
+	MOVD	m+0(FP), R0
+	MOVD	240(R0), R1
+pc2916:
+	SUB	$1, R1, R2
+	MOVD	m+0(FP), R0
+	MOVD	R2, 240(R0)
+	MOVD	168(RSP), R1
+	MOVD R0, 8(RSP)
+	MOVD R1, 16(RSP)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn2065(SB)
+	MOVD	m+0(FP), R0
+	MOVD	32(R0), R6
+	MOVD	240(R0), R1
+	MOVW	l4+36(FP), R0
+	MOVD	312(RSP), R2
+	MOVD	152(RSP), R3
+	MOVD	R1, R4
+	MOVD	R6, R1
+	MOVW	124(RSP), R6
+pc2972:
+	MOVD	168(RSP), R5
+	ADD	$52, R5, R7
+	MOVWU	R7, R7
+	MOVW	(R1)(R7), R8
+	SUB	$1, R8, R9
+	MOVW	R9, (R1)(R7)
+	CMPW	$1, R8
+	BNE	pc3204
+	MOVD	m+0(FP), R0
+	MOVD	64(R0), R6
+	MOVD	R6, 144(RSP)
+	SUB	$16, R6, R3
+	MOVD	R3, 64(R0)
+	SUB	$8, R6, R7
+	MOVWU	R7, R7
+	MOVD	R7, 432(RSP)
+	MOVD	ZR, (R1)(R7)
+	MOVWU	R3, R7
+	MOVD	R7, 416(RSP)
+	MOVD	ZR, (R1)(R7)
+	SUB	$1, R4, R4
+	MOVD	R4, 240(R0)
+	SUB	$8, R6, R2
+	MOVD	R5, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
@@ -571721,25 +571710,25 @@ pc3032:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
 	MOVD	240(R0), R5
-	MOVD	544(RSP), R6
+	MOVD	432(RSP), R6
 	MOVD	(R4)(R6), R6
-	CBZ	R6, pc3180
-	MOVD	560(RSP), R3
+	CBZ	R6, pc3116
+	MOVD	416(RSP), R3
 	MOVD	(R4)(R3), R3
 	MOVD	·_consts+368(SB), R6
 	MOVD	R3, (R4)(R6)
-pc3180:
-	MOVD	200(RSP), R1
+pc3116:
+	MOVD	168(RSP), R1
 	MOVWU	R1, R3
 	MOVD	(R4)(R3), R3
-	TBZ	$6, R3, pc3212
+	TBZ	$6, R3, pc3148
 	ADD	$56, R1, R3
 	MOVWU	R3, R3
 	MOVBU	(R4)(R3), R3
-	JMP	pc3216
-pc3212:
+	JMP	pc3152
+pc3148:
 	MOVD	ZR, R3
-pc3216:
+pc3152:
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
 	MOVD	R3, R2
@@ -571749,806 +571738,83 @@ pc3216:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2587(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R1
-	MOVD	240(R0), R3
-	MOVD	424(RSP), R4
-	MOVD	R4, 64(R0)
+	MOVD	240(R0), R4
+	MOVD	144(RSP), R3
+	MOVD	R3, 64(R0)
 	MOVW	l4+36(FP), R0
-	MOVD	344(RSP), R2
-	MOVD	184(RSP), R5
+	MOVD	312(RSP), R2
+	MOVD	152(RSP), R3
 	MOVW	124(RSP), R6
-pc3268:
-	ADD	R2, R5, R2
-	SUB	R5, R6, R4
-	MOVD	328(RSP), R6
-	ADD	R6, R5, R5
-pc3284:
-	CBNZW	R4, pc1628
-	JMP	pc3300
-pc3292:
+pc3204:
+	ADD	R2, R3, R2
+	SUB	R3, R6, R5
+	MOVD	296(RSP), R6
+	ADD	R6, R3, R3
+pc3220:
+	CBNZW	R5, pc1628
+	JMP	pc3236
+pc3228:
 	AND	$-4, R7, R7
-	JMP	pc7492
-pc3300:
+	JMP	pc4532
+pc3236:
 	MOVD	m+0(FP), R0
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
 	MOVD	R1, R7
-	MOVD	R3, R6
-	MOVD	R5, R3
+	MOVD	R4, R6
 	MOVD	l2+24(FP), R1
 	JMP	pc1552
-pc3336:
-	SUB	$1, R1, R2
-	MOVD	m+0(FP), R0
-	MOVD	R2, 240(R0)
-	MOVD	200(RSP), R1
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn2065(SB)
-	MOVD	m+0(FP), R0
-	MOVD	32(R0), R1
-	MOVD	240(R0), R3
-	MOVW	l4+36(FP), R0
-	MOVD	344(RSP), R2
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	JMP	pc3032
-pc3388:
-	SUB	$1, R3, R3
-	ADD	$2, R8, R8
-pc3396:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc3460
-	MOVD	R8, 464(RSP)
-	MOVD	R3, 456(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	456(RSP), R3
-	MOVD	$1721728, R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	464(RSP), R8
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc3460:
-	MOVWU	R8, R9
-	MOVH	(R7)(R9), R9
-	TBZ	$31, R9, pc3576
-	UBFIZ	$4, R9, $15, R9
-	MOVD	$1985672, R10
-	ADD	R9, R10, R10
-	MOVWU	R10, R10
-	MOVD	(R7)(R10), R11
-	CMN	$1, R11
-	BEQ	pc3564
-	MOVD	$1985680, R12
-	ADD	R9, R12, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R9
-	ADD	R9>>12, R11, R9
-	UBFIZ	$1, R9, $14, R9
-	MOVD	$2248336, R11
-	ADD	R11, R9, R9
-	MOVWU	R9, R9
-	MOVH	ZR, (R7)(R9)
-	MOVD	$-1, R9
-	MOVD	R9, (R7)(R10)
-	JMP	pc3608
-pc3564:
-	MOVD	$-1, R9
-	MOVD	R9, (R7)(R10)
-	JMP	pc3608
-pc3576:
-	UBFIZ	$4, R9, $15, R9
-	MOVD	$1723528, R10
-	ADD	R9, R10, R9
-	MOVWU	R9, R9
-	MOVD	$-1, R10
-	MOVD	R10, (R7)(R9)
-	MOVD	$-1, R9
-pc3608:
-	CMP	$1, R3
-	BNE	pc3388
-pc3616:
-	MOVD	·_consts+3880(SB), R3
-	ADD	R4, R3, R3
-	MOVWU	R3, R3
-	MOVD	ZR, (R7)(R3)
-	MOVD	$-16384, R3
-	JMP	pc3648
-pc3644:
-	ADD	$128, R3, R3
-pc3648:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc3700
-	MOVD	R3, 440(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	440(RSP), R3
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R9
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc3700:
-	MOVD	$2330256, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R9, (R7)(R4)
-	MOVD	$2330272, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330288, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R9, (R7)(R4)
-	MOVD	$2330304, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330320, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R9, (R7)(R4)
-	MOVD	$2330336, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330352, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R9, (R7)(R4)
-	MOVD	$2330368, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	CMN	$128, R3
-	BNE	pc3644
-	JMP	pc3336
-pc3872:
-	ADD	$128, R3, R3
-pc3876:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc3932
-	MOVD	R3, 488(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	488(RSP), R3
-	MOVD	$1721728, R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc3932:
-	MOVD	$1985672, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	$-1, R9
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985688, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985704, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985720, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985736, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985752, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985768, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$1985784, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	CMN	$128, R3
-	BNE	pc3872
-	MOVD	$-262144, R3
-	JMP	pc4116
-pc4112:
-	ADD	$128, R3, R3
-pc4116:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc4176
-	MOVD	R3, 480(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	480(RSP), R3
-	MOVD	$1721728, R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R9
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc4176:
-	MOVD	$2247816, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247832, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247848, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247864, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247880, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247896, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247912, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	MOVD	$2247928, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVD	R9, (R7)(R8)
-	CMN	$128, R3
-	BNE	pc4112
-	MOVD	$-32768, R3
-	JMP	pc4356
-pc4352:
-	ADD	$16, R3, R3
-pc4356:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc4416
-	MOVD	R3, 472(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	472(RSP), R3
-	MOVD	$1721728, R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R9
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc4416:
-	MOVD	$2281104, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281106, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281108, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281110, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281112, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281114, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281116, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	MOVD	$2281118, R8
-	ADD	R3, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-	CMN	$16, R3
-	BNE	pc4352
-	JMP	pc3616
-pc4588:
-	ADD	$1, R3, R3
-pc4592:
-	MOVD	R3, 512(RSP)
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc4644
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	512(RSP), R3
-	MOVD	136(RSP), R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc4644:
-	UBFIZ	$4, R3, $14, R8
-	MOVD	$1723528, R9
-	ADD	R9, R8, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R10
-	CMP	R10, R3
-	BNE	pc4688
-	MOVD	$-1, R10
-	MOVD	R10, (R7)(R9)
-	JMP	pc4692
-pc4688:
-	MOVD	$-1, R10
-pc4692:
-	MOVD	$1985672, R9
-	ADD	R9, R8, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R11
-	AND	$9223372036854775807, R11, R12
-	CMP	R12, R3
-	BNE	pc4804
-	AND	$16383, R3, R12
-	MOVD	$1985680, R13
-	ADD	R13, R8, R8
-	MOVWU	R8, R8
-	MOVD	(R7)(R8), R8
-	ADD	R8>>12, R11, R8
-	UBFIZ	$1, R8, $14, R8
-	MOVD	$2248336, R11
-	ADD	R11, R8, R8
-	MOVWU	R8, R11
-	MOVHU	(R7)(R11), R11
-	SUB	$1, R11, R11
-	AND	$65535, R11, R11
-	CMP	R12, R11
-	BEQ	pc4924
-	MOVD	R12, 504(RSP)
-	MOVD	R9, 560(RSP)
-	JMP	pc4964
-pc4804:
-	UBFIZ	$6, R3, $8, R8
-	MOVD	$2313872, R9
-	ADD	R8, R9, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R11
-	CMP	R11, R3
-	BNE	pc4860
-	MOVD	$2313888, R11
-	ADD	R11, R8, R11
-	MOVWU	R11, R11
-	MOVD	ZR, (R7)(R11)
-	MOVD	R10, (R7)(R9)
-pc4860:
-	MOVD	$2313904, R9
-	ADD	R8, R9, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R11
-	CMP	R11, R3
-	BNE	pc4912
-	MOVD	$2313920, R11
-	ADD	R8, R11, R8
-	MOVWU	R8, R8
-	MOVD	ZR, (R7)(R8)
-	MOVD	R10, (R7)(R9)
-pc4912:
-	CMP	R4>>12, R3
-	BNE	pc4588
-	JMP	pc3336
-pc4924:
-	MOVD	R10, (R7)(R9)
-	UBFIZ	$1, R3, $14, R9
-	MOVD	$2281104, R11
-	ADD	R11, R9, R9
-	MOVWU	R9, R9
-	MOVHU	(R7)(R9), R9
-	MOVWU	R8, R8
-	MOVH	R9, (R7)(R8)
-	JMP	pc4804
-pc4964:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc5032
-	MOVD	R11, 496(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	512(RSP), R3
-	MOVD	136(RSP), R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	560(RSP), R9
-	MOVD	$-1, R10
-	MOVD	496(RSP), R11
-	MOVD	504(RSP), R12
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc5032:
-	ADD	R11, R11, R8
-	MOVD	$2281104, R11
-	ADD	R11, R8, R8
-	MOVWU	R8, R11
-	MOVHU	(R7)(R11), R11
-	SUB	$1, R11, R11
-	AND	$65535, R11, R11
-	CMP	R12, R11
-	BNE	pc4964
-	JMP	pc4924
-pc5076:
-	ADD	$128, R3, R3
-pc5080:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc5128
-	MOVD	R3, 160(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	160(RSP), R3
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc5128:
-	MOVD	$1985672, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	$-1, R8
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985688, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985704, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985720, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985736, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985752, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985768, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$1985784, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	CMN	$128, R3
-	BNE	pc5076
-	MOVD	$-262144, R3
-	JMP	pc5312
-pc5308:
-	ADD	$128, R3, R3
-pc5312:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc5364
-	MOVD	R3, 152(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	152(RSP), R3
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R8
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc5364:
-	MOVD	$2247816, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247832, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247848, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247864, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247880, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247896, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247912, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2247928, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	CMN	$128, R3
-	BNE	pc5308
-	MOVD	$-32768, R3
-	JMP	pc5544
-pc5540:
-	ADD	$16, R3, R3
-pc5544:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc5596
-	MOVD	R3, 144(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	144(RSP), R3
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R8
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc5596:
-	MOVD	$2281104, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281106, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281108, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281110, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281112, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281114, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281116, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	MOVD	$2281118, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVH	ZR, (R7)(R4)
-	CMN	$16, R3
-	BNE	pc5540
-pc5764:
-	MOVD	·_consts+3864(SB), R3
-	MOVD	ZR, (R7)(R3)
-	MOVD	$-16384, R3
-	JMP	pc5788
-pc5784:
-	ADD	$128, R3, R3
-pc5788:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc5840
-	MOVD	R3, 520(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	520(RSP), R3
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	$-1, R8
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc5840:
-	MOVD	$2330256, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2330272, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330288, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2330304, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330320, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2330336, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	MOVD	$2330352, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	R8, (R7)(R4)
-	MOVD	$2330368, R4
-	ADD	R3, R4, R4
-	MOVWU	R4, R4
-	MOVD	ZR, (R7)(R4)
-	CMN	$128, R3
-	BNE	pc5784
-	JMP	pc3336
-pc6012:
-	SUB	$1, R3, R3
-	ADD	$2, R4, R4
-pc6020:
-	SUB	$1, R1, R1
-	TBZ	$63, R1, pc6076
-	MOVD	R4, 176(RSP)
-	MOVD	R3, 168(RSP)
-	MOVD	m+0(FP), R0
-	MOVD R0, 8(RSP)
-	MOVD R1, 16(RSP)
-	CALL ·gcasmFwdH_base_StepsOut(SB)
-	MOVD 24(RSP), R0
-	MOVD	344(RSP), R2
-	MOVD	168(RSP), R3
-	MOVD	176(RSP), R4
-	MOVD	184(RSP), R5
-	MOVW	124(RSP), R6
-	MOVD	584(RSP), R7
-	MOVD	R0, R1
-	MOVW	l4+36(FP), R0
-pc6076:
-	MOVWU	R4, R8
-	MOVH	(R7)(R8), R8
-	TBZ	$31, R8, pc6180
-	UBFIZ	$4, R8, $15, R8
-	MOVD	$1985672, R9
-	ADD	R8, R9, R9
-	MOVWU	R9, R9
-	MOVD	(R7)(R9), R10
-	CMN	$1, R10
-	BEQ	pc6168
-	MOVD	$1985680, R11
-	ADD	R8, R11, R8
-	MOVWU	R8, R8
-	MOVD	(R7)(R8), R8
-	ADD	R8>>12, R10, R8
-	UBFIZ	$1, R8, $14, R8
-	MOVD	$2248336, R10
-	ADD	R10, R8, R8
-	MOVWU	R8, R8
-	MOVH	ZR, (R7)(R8)
-pc6168:
-	MOVD	$-1, R8
-	MOVD	R8, (R7)(R9)
-	JMP	pc6212
-pc6180:
-	UBFIZ	$4, R8, $15, R8
-	MOVD	$1723528, R9
-	ADD	R8, R9, R8
-	MOVWU	R8, R8
-	MOVD	$-1, R9
-	MOVD	R9, (R7)(R8)
-	MOVD	$-1, R8
-pc6212:
-	CMP	$1, R3
-	BNE	pc6012
-	JMP	pc5764
-pc6224:
+pc3268:
 	SUB	$1, R6, R6
-	TBZ	$63, R6, pc6296
+	TBZ	$63, R6, pc3340
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	l0+8(FP), R1
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
-pc6296:
+pc3340:
 	MOVD	(R7)(R11), R14
 	CMP	R13, R14
-	BLO	pc6352
+	BLO	pc3396
 	AND	$3, R14, R15
 	CMP	$2, R15
-	BNE	pc6352
+	BNE	pc3396
 	AND	$-256, R14, R15
 	AND	$4294967040, R14, R16
 	MOVD	(R7)(R16), R16
 	AND	$-256, R16, R16
 	CMP	R15, R16
-	BEQ	pc6224
+	BEQ	pc3268
 	AND	$-4, R14, R14
-	JMP	pc7044
-pc6352:
-	CBNZ	R14, pc6364
+	JMP	pc4084
+pc3396:
+	CBNZ	R14, pc3408
 	MOVD	ZR, R14
-	JMP	pc6372
-pc6364:
+	JMP	pc3416
+pc3408:
 	CMP	$0, R2
 	CSEL	EQ, R14, ZR, R14
-pc6372:
+pc3416:
 	CMP	$1030, R14
 	CSEL	NE, R14, ZR, R14
-	CBNZ	R14, pc7032
+	CBNZ	R14, pc4072
 	MOVD	64(R0), R2
-	MOVD	R2, 232(RSP)
+	MOVD	R2, 200(RSP)
 	SUB	$96, R2, R2
 	MOVD	R2, 64(R0)
 	SUB	$1, R6, R2
@@ -572561,7 +571827,7 @@ pc6372:
 	MOVD	240(R0), R2
 	SUB	$1, R2, R2
 	MOVD	R2, 240(R0)
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1130(SB)
@@ -572569,13 +571835,13 @@ pc6372:
 	MOVD	m+0(FP), R2
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
-	CBZW	R0, pc6464
+	CBZW	R0, pc3508
 	MOVD	ZR, R0
-	JMP	pc6964
-pc6464:
-	MOVD	R3, 592(RSP)
-	MOVD	R4, 536(RSP)
-	MOVD	232(RSP), R4
+	JMP	pc4008
+pc3508:
+	MOVD	R3, 464(RSP)
+	MOVD	R4, 408(RSP)
+	MOVD	200(RSP), R4
 	SUB	$72, R4, R1
 	MOVD	R2, R0
 	MOVD	ZR, R2
@@ -572585,15 +571851,15 @@ pc6464:
 	MOVW R2, 20(RSP)
 	MOVW R3, 24(RSP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVD	232(RSP), R4
+	MOVD	200(RSP), R4
 	SUB	$16, R4, R5
 	MOVWU	R5, R5
 	MOVD	$1, R6
-	MOVD	592(RSP), R7
+	MOVD	464(RSP), R7
 	MOVW	R6, (R7)(R5)
 	SUB	$80, R4, R5
 	MOVWU	R5, R5
-	MOVD	344(RSP), R6
+	MOVD	312(RSP), R6
 	MOVD	R6, (R7)(R5)
 	SUB	$88, R4, R5
 	MOVWU	R5, R5
@@ -572601,8 +571867,8 @@ pc6464:
 	ADD	$8, R6, R6
 	MOVD	R6, (R7)(R5)
 	SUB	$88, R4, R1
-	MOVD	R1, 224(RSP)
-	MOVD	536(RSP), R4
+	MOVD	R1, 192(RSP)
+	MOVD	408(RSP), R4
 	SUB	$1, R4, R4
 	MOVD	m+0(FP), R0
 	MOVD	R4, 240(R0)
@@ -572610,12 +571876,12 @@ pc6464:
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn14048(SB)
 	MOVD 24(RSP), R0
-	MOVD	R0, 216(RSP)
+	MOVD	R0, 184(RSP)
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R4
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
-	MOVD	224(RSP), R1
+	MOVD	192(RSP), R1
 	MOVD	ZR, R2
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -572624,14 +571890,14 @@ pc6464:
 	MOVD 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R4
-	MOVD	216(RSP), R1
-	CBZ	R1, pc6640
+	MOVD	184(RSP), R1
+	CBZ	R1, pc3684
 	MOVD	32(R0), R5
-	JMP	pc6696
-pc6640:
+	JMP	pc3740
+pc3684:
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
-	MOVD	224(RSP), R1
+	MOVD	192(RSP), R1
 	MOVD	$-1, R2
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -572641,19 +571907,19 @@ pc6640:
 	MOVD	m+0(FP), R3
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
-	CBZ	R0, pc6864
+	CBZ	R0, pc3908
 	MOVD	R0, R1
 	MOVD	R3, R0
 	MOVD	R5, R2
 	MOVD	R4, R5
 	MOVD	R2, R4
-pc6696:
-	MOVD	R1, 208(RSP)
+pc3740:
+	MOVD	R1, 176(RSP)
 	MOVWU	R1, R6
 	MOVD	(R5)(R6), R6
-	MOVD	344(RSP), R2
+	MOVD	312(RSP), R2
 	CMP	R6, R2
-	BHS	pc6772
+	BHS	pc3816
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
 	MOVD R0, 8(RSP)
@@ -572664,17 +571930,17 @@ pc6696:
 	MOVD	m+0(FP), R3
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
-	CBNZW	R0, pc6864
+	CBNZW	R0, pc3908
 	MOVD	R3, R0
-	MOVD	208(RSP), R1
-	MOVD	344(RSP), R2
+	MOVD	176(RSP), R1
+	MOVD	312(RSP), R2
 	MOVD	R5, R6
 	MOVD	R4, R5
 	MOVD	R6, R4
-pc6772:
-	MOVD	576(RSP), R6
+pc3816:
+	MOVD	448(RSP), R6
 	MOVD	(R5)(R6), R5
-	TBNZ	$0, R5, pc6824
+	TBNZ	$0, R5, pc3868
 	SUB	$1, R4, R5
 	MOVD	R5, 240(R0)
 	MOVD	$186526, R1
@@ -572689,10 +571955,10 @@ pc6772:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn264(SB)
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R4
-pc6824:
+pc3868:
 	SUB	$1, R4, R2
 	MOVD	R2, 240(R0)
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1135(SB)
@@ -572700,12 +571966,12 @@ pc6824:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
 	MOVD	R0, R2
-	MOVD	208(RSP), R0
-	JMP	pc6964
-pc6864:
-	MOVD	576(RSP), R6
+	MOVD	176(RSP), R0
+	JMP	pc4008
+pc3908:
+	MOVD	448(RSP), R6
 	MOVD	(R4)(R6), R7
-	TBNZ	$0, R7, pc6924
+	TBNZ	$0, R7, pc3968
 	SUB	$1, R5, R5
 	MOVD	R5, 240(R3)
 	MOVD	R3, R0
@@ -572722,11 +571988,11 @@ pc6864:
 	MOVD	m+0(FP), R0
 	MOVD	240(R0), R5
 	MOVD	R0, R3
-pc6924:
+pc3968:
 	SUB	$1, R5, R2
 	MOVD	R2, 240(R3)
 	MOVD	R3, R0
-	MOVD	384(RSP), R1
+	MOVD	352(RSP), R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1134(SB)
@@ -572735,150 +572001,149 @@ pc6924:
 	MOVD	240(R0), R4
 	MOVD	R0, R2
 	MOVD	ZR, R0
-pc6964:
-	MOVD	232(RSP), R5
+pc4008:
+	MOVD	200(RSP), R5
 	MOVD	R5, 64(R2)
-	CBZ	R0, pc7004
+	CBZ	R0, pc4044
 	MOVW	l4+36(FP), R0
-	MOVD	328(RSP), R5
+	MOVW	124(RSP), R5
 	MOVD	R3, R1
-	MOVD	344(RSP), R2
-	MOVD	R4, R3
-	MOVW	124(RSP), R4
-	JMP	pc3284
-pc7004:
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
+	JMP	pc3220
+pc4044:
+	MOVD	296(RSP), R3
 	MOVD	l2+24(FP), R5
 	SUB	R5, R3, R1
 	MOVD	R2, R0
-	MOVD	392(RSP), R8
+	MOVD	360(RSP), R8
 	MOVD	R4, R6
 	JMP	pc680
-pc7032:
+pc4072:
 	MOVD	R12, R1
 	JMP	pc1552
-pc7040:
+pc4080:
 	MOVD	R16, R14
-pc7044:
-	MOVD	R14, 264(RSP)
+pc4084:
+	MOVD	R14, 232(RSP)
 	SUB	$1, R6, R6
-	TBZ	$63, R6, pc7124
+	TBZ	$63, R6, pc4164
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	l0+8(FP), R1
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
-	MOVD	264(RSP), R14
+	MOVD	232(RSP), R14
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
-pc7124:
+pc4164:
 	UBFX	$3, R14, $4, R15
 	SUB	$1, R15, R16
 	AND	$-256, R14, R17
 	CMPW	$2, R16
-	BHI	pc7152
+	BHI	pc4192
 	ADD	$8, R17, R16
-	JMP	pc7172
-pc7152:
+	JMP	pc4212
+pc4192:
 	CMPW	$4, R15
-	BNE	pc7168
+	BNE	pc4208
 	ADD	$224, R17, R16
-	JMP	pc7172
-pc7168:
+	JMP	pc4212
+pc4208:
 	MOVD	ZR, R16
-pc7172:
+pc4212:
 	MOVD	·_consts+432(SB), R19
 	ADD	R15, R19, R19
 	MOVWU	R19, R19
 	MOVBU	(R7)(R19), R19
 	CMPW	$1, R19
-	BHI	pc7204
+	BHI	pc4244
 	MOVD	$1, R19
-pc7204:
-	MOVD	R17, 256(RSP)
+pc4244:
+	MOVD	R17, 224(RSP)
 	MOVW	R15, 112(RSP)
 	MOVW	R19, 108(RSP)
 	MOVD	ZR, R20
-	JMP	pc7228
-pc7224:
+	JMP	pc4268
+pc4264:
 	ADD	$8, R16, R16
-pc7228:
+pc4268:
 	SUB	$1, R6, R6
-	TBZ	$63, R6, pc7332
-	MOVD	R16, 248(RSP)
-	MOVD	R20, 240(RSP)
+	TBZ	$63, R6, pc4372
+	MOVD	R16, 216(RSP)
+	MOVD	R20, 208(RSP)
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	l0+8(FP), R1
-	MOVD	344(RSP), R2
-	MOVD	328(RSP), R3
+	MOVD	312(RSP), R2
+	MOVD	296(RSP), R3
 	MOVW	124(RSP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
 	MOVD	l2+24(FP), R12
 	MOVD	$4097, R13
-	MOVD	264(RSP), R14
+	MOVD	232(RSP), R14
 	MOVW	112(RSP), R15
-	MOVD	248(RSP), R16
-	MOVD	256(RSP), R17
+	MOVD	216(RSP), R16
+	MOVD	224(RSP), R17
 	MOVW	108(RSP), R19
-	MOVD	240(RSP), R20
+	MOVD	208(RSP), R20
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
-pc7332:
+pc4372:
 	MOVWU	R16, R21
 	MOVD	(R7)(R21), R21
 	CMP	R21, R2
-	BLS	pc7368
+	BLS	pc4408
 	ADD	$1, R20, R20
 	MOVWU	R19, R21
 	NOP
 	CMP	R20, R21
-	BNE	pc7224
-	JMP	pc7372
-pc7368:
+	BNE	pc4264
+	JMP	pc4412
+pc4408:
 	MOVD	R20, R19
-pc7372:
+pc4412:
 	CMPW	$2, R15
-	BGT	pc7400
-	CBNZW	R15, pc7392
+	BGT	pc4440
+	CBNZW	R15, pc4432
 	ADD	$8, R17, R16
-	JMP	pc7436
-pc7392:
+	JMP	pc4476
+pc4432:
 	ADD	$128, R17, R16
-	JMP	pc7436
-pc7400:
+	JMP	pc4476
+pc4440:
 	CMPW	$3, R15
-	BNE	pc7416
+	BNE	pc4456
 	ADD	$80, R17, R16
-	JMP	pc7436
-pc7416:
+	JMP	pc4476
+pc4456:
 	CMPW	$4, R15
-	BNE	pc7432
+	BNE	pc4472
 	ADD	$168, R17, R16
-	JMP	pc7436
-pc7432:
+	JMP	pc4476
+pc4472:
 	MOVD	ZR, R16
-pc7436:
+pc4476:
 	AND	$255, R19, R19
 	ADD	R19<<3, R16, R16
 	MOVWU	R16, R16
@@ -572887,118 +572152,118 @@ pc7436:
 	AND	$-256, R14, R14
 	MOVD	(R7)(R16), R16
 	CMP	R17, R14
-	BEQ	pc6224
+	BEQ	pc3268
 	CMPW	$1, R15
-	BHI	pc7040
+	BHI	pc4080
 	MOVD	R16, R14
-	JMP	pc6372
-pc7488:
+	JMP	pc3416
+pc4528:
 	MOVD	R11, R7
-pc7492:
-	MOVD	R7, 320(RSP)
+pc4532:
+	MOVD	R7, 288(RSP)
 	SUB	$1, R1, R1
-	TBZ	$63, R1, pc7536
+	TBZ	$63, R1, pc4576
 	MOVD	R5, R0
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	m+0(FP), R5
-	MOVD	584(RSP), R6
-	MOVD	320(RSP), R7
-	MOVD	568(RSP), R8
+	MOVD	456(RSP), R6
+	MOVD	288(RSP), R7
+	MOVD	440(RSP), R8
 	MOVD	$4097, R9
 	MOVD	R0, R1
-pc7536:
+pc4576:
 	UBFX	$3, R7, $4, R10
 	SUB	$1, R10, R11
 	AND	$-256, R7, R12
 	CMPW	$2, R11
-	BHI	pc7564
+	BHI	pc4604
 	ADD	$8, R12, R11
-	JMP	pc7584
-pc7564:
+	JMP	pc4624
+pc4604:
 	CMPW	$4, R10
-	BNE	pc7580
+	BNE	pc4620
 	ADD	$224, R12, R11
-	JMP	pc7584
-pc7580:
+	JMP	pc4624
+pc4620:
 	MOVD	ZR, R11
-pc7584:
+pc4624:
 	MOVD	·_consts+432(SB), R13
 	ADD	R10, R13, R13
 	MOVWU	R13, R13
 	MOVBU	(R6)(R13), R13
 	CMPW	$1, R13
-	BHI	pc7616
+	BHI	pc4656
 	MOVD	$1, R13
-pc7616:
-	MOVD	R12, 312(RSP)
+pc4656:
+	MOVD	R12, 280(RSP)
 	MOVW	R10, 120(RSP)
 	MOVW	R13, 116(RSP)
-	MOVD	344(RSP), R14
+	MOVD	312(RSP), R14
 	MOVD	ZR, R0
-	JMP	pc7648
-pc7640:
+	JMP	pc4688
+pc4680:
 	ADD	$8, R11, R11
 	MOVD	R15, R0
-pc7648:
+pc4688:
 	SUB	$1, R1, R1
-	TBZ	$63, R1, pc7720
-	MOVD	R11, 304(RSP)
-	MOVD	R0, 296(RSP)
+	TBZ	$63, R1, pc4760
+	MOVD	R11, 272(RSP)
+	MOVD	R0, 264(RSP)
 	MOVD	R5, R0
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
 	CALL ·gcasmFwdH_base_StepsOut(SB)
 	MOVD 24(RSP), R0
 	MOVD	m+0(FP), R5
-	MOVD	584(RSP), R6
-	MOVD	320(RSP), R7
-	MOVD	568(RSP), R8
+	MOVD	456(RSP), R6
+	MOVD	288(RSP), R7
+	MOVD	440(RSP), R8
 	MOVD	$4097, R9
 	MOVW	120(RSP), R10
-	MOVD	304(RSP), R11
-	MOVD	312(RSP), R12
+	MOVD	272(RSP), R11
+	MOVD	280(RSP), R12
 	MOVW	116(RSP), R13
-	MOVD	344(RSP), R14
+	MOVD	312(RSP), R14
 	MOVD	R0, R1
-	MOVD	296(RSP), R0
-pc7720:
+	MOVD	264(RSP), R0
+pc4760:
 	MOVWU	R11, R15
 	MOVD	(R6)(R15), R15
 	CMP	R15, R14
-	BLS	pc7756
+	BLS	pc4796
 	ADD	$1, R0, R15
 	MOVWU	R13, R16
 	NOP
 	CMP	R15, R16
-	BNE	pc7640
-	JMP	pc7760
-pc7756:
+	BNE	pc4680
+	JMP	pc4800
+pc4796:
 	MOVD	R0, R13
-pc7760:
+pc4800:
 	CMPW	$2, R10
-	BGT	pc7788
-	CBNZW	R10, pc7780
+	BGT	pc4828
+	CBNZW	R10, pc4820
 	ADD	$8, R12, R11
-	JMP	pc7824
-pc7780:
+	JMP	pc4864
+pc4820:
 	ADD	$128, R12, R11
-	JMP	pc7824
-pc7788:
+	JMP	pc4864
+pc4828:
 	CMPW	$3, R10
-	BNE	pc7804
+	BNE	pc4844
 	ADD	$80, R12, R11
-	JMP	pc7824
-pc7804:
+	JMP	pc4864
+pc4844:
 	CMPW	$4, R10
-	BNE	pc7820
+	BNE	pc4860
 	ADD	$168, R12, R11
-	JMP	pc7824
-pc7820:
+	JMP	pc4864
+pc4860:
 	MOVD	ZR, R11
-pc7824:
+pc4864:
 	AND	$255, R13, R13
 	ADD	R13<<3, R11, R11
 	MOVWU	R11, R11
@@ -573007,21 +572272,21 @@ pc7824:
 	AND	$-256, R7, R7
 	MOVD	(R6)(R11), R11
 	CMP	R12, R7
-	BEQ	pc7880
+	BEQ	pc4920
 	CMPW	$1, R10
-	BHI	pc7488
+	BHI	pc4528
 	MOVD	R14, R0
 	MOVD	R11, R7
 	JMP	pc2100
-pc7880:
+pc4920:
 	MOVD	R1, R7
 	JMP	pc1984
-pc7888:
+pc4928:
 	MOVD	R15, R12
-pc7892:
-	MOVD	R12, 448(RSP)
+pc4932:
+	MOVD	R12, 392(RSP)
 	SUB	$1, R6, R6
-	TBZ	$63, R6, pc7968
+	TBZ	$63, R6, pc5008
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -573032,51 +572297,51 @@ pc7892:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
-	MOVD	448(RSP), R12
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
+	MOVD	392(RSP), R12
 	MOVD	$4097, R13
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
-pc7968:
+pc5008:
 	UBFX	$3, R12, $4, R14
 	SUB	$1, R14, R15
 	AND	$-256, R12, R16
 	CMPW	$2, R15
-	BHI	pc7996
+	BHI	pc5036
 	ADD	$8, R16, R15
-	JMP	pc8016
-pc7996:
+	JMP	pc5056
+pc5036:
 	CMPW	$4, R14
-	BNE	pc8012
+	BNE	pc5052
 	ADD	$224, R16, R15
-	JMP	pc8016
-pc8012:
+	JMP	pc5056
+pc5052:
 	MOVD	ZR, R15
-pc8016:
+pc5056:
 	MOVD	·_consts+432(SB), R17
 	ADD	R14, R17, R17
 	MOVWU	R17, R17
 	MOVBU	(R7)(R17), R17
 	CMPW	$1, R17
-	BHI	pc8048
+	BHI	pc5088
 	MOVD	$1, R17
-pc8048:
-	MOVD	R16, 432(RSP)
+pc5088:
+	MOVD	R16, 384(RSP)
 	MOVW	R14, 132(RSP)
 	MOVW	R17, 128(RSP)
 	MOVD	ZR, R19
-	JMP	pc8072
-pc8068:
+	JMP	pc5112
+pc5108:
 	ADD	$8, R15, R15
-pc8072:
+pc5112:
 	SUB	$1, R6, R6
-	TBZ	$63, R6, pc8172
-	MOVD	R15, 408(RSP)
-	MOVD	R19, 400(RSP)
+	TBZ	$63, R6, pc5212
+	MOVD	R15, 376(RSP)
+	MOVD	R19, 368(RSP)
 	MOVD	R6, R1
 	MOVD R0, 8(RSP)
 	MOVD R1, 16(RSP)
@@ -573087,55 +572352,55 @@ pc8072:
 	MOVD	l2+24(FP), R3
 	MOVW	l3+32(FP), R4
 	MOVW	l4+36(FP), R5
-	MOVD	584(RSP), R7
-	MOVD	392(RSP), R8
-	MOVD	384(RSP), R9
-	MOVD	576(RSP), R10
-	MOVD	568(RSP), R11
-	MOVD	448(RSP), R12
+	MOVD	456(RSP), R7
+	MOVD	360(RSP), R8
+	MOVD	352(RSP), R9
+	MOVD	448(RSP), R10
+	MOVD	440(RSP), R11
+	MOVD	392(RSP), R12
 	MOVD	$4097, R13
 	MOVW	132(RSP), R14
-	MOVD	408(RSP), R15
-	MOVD	432(RSP), R16
+	MOVD	376(RSP), R15
+	MOVD	384(RSP), R16
 	MOVW	128(RSP), R17
-	MOVD	400(RSP), R19
+	MOVD	368(RSP), R19
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
-pc8172:
+pc5212:
 	MOVWU	R15, R20
 	MOVD	(R7)(R20), R20
 	CMP	R20, R2
-	BLS	pc8208
+	BLS	pc5248
 	ADD	$1, R19, R19
 	MOVWU	R17, R20
 	NOP
 	CMP	R19, R20
-	BNE	pc8068
-	JMP	pc8212
-pc8208:
+	BNE	pc5108
+	JMP	pc5252
+pc5248:
 	MOVD	R19, R17
-pc8212:
+pc5252:
 	CMPW	$2, R14
-	BGT	pc8240
-	CBNZW	R14, pc8232
+	BGT	pc5280
+	CBNZW	R14, pc5272
 	ADD	$8, R16, R15
-	JMP	pc8276
-pc8232:
+	JMP	pc5316
+pc5272:
 	ADD	$128, R16, R15
-	JMP	pc8276
-pc8240:
+	JMP	pc5316
+pc5280:
 	CMPW	$3, R14
-	BNE	pc8256
+	BNE	pc5296
 	ADD	$80, R16, R15
-	JMP	pc8276
-pc8256:
+	JMP	pc5316
+pc5296:
 	CMPW	$4, R14
-	BNE	pc8272
+	BNE	pc5312
 	ADD	$168, R16, R15
-	JMP	pc8276
-pc8272:
+	JMP	pc5316
+pc5312:
 	MOVD	ZR, R15
-pc8276:
+pc5316:
 	AND	$255, R17, R17
 	ADD	R17<<3, R15, R15
 	MOVWU	R15, R15
@@ -573146,7 +572411,7 @@ pc8276:
 	CMP	R16, R12
 	BEQ	pc704
 	CMPW	$1, R14
-	BHI	pc7888
+	BHI	pc4928
 	MOVD	R15, R12
 	JMP	pc856
 
@@ -573431,7 +572696,7 @@ pc964:
 	CMP	R4, R3
 	JMP	pc1172
 pc992:
-	MOVD	·_consts+3888(SB), R11
+	MOVD	·_consts+3872(SB), R11
 	MOVD	(R6)(R11), R11
 	CMP	R14, R11
 	BLO	pc1076
@@ -573734,7 +572999,7 @@ pc2012:
 	MOVD	(R6)(R17), R19
 	ADD	R19, R13, R19
 	MOVD	R19, (R6)(R17)
-	MOVD	·_consts+3904(SB), R17
+	MOVD	·_consts+3888(SB), R17
 	MOVD	(R6)(R17), R19
 	ADD	R13, R19, R19
 	MOVD	R19, (R6)(R17)
@@ -573758,7 +573023,7 @@ pc2108:
 	MOVW	(R6)(R13), R17
 	ADD	$1, R17, R17
 	MOVW	R17, (R6)(R13)
-	MOVD	·_consts+3896(SB), R13
+	MOVD	·_consts+3880(SB), R13
 	MOVBU	(R6)(R13), R17
 	ADD	$1, R17, R19
 	MOVB	R19, (R6)(R13)
@@ -573802,7 +573067,7 @@ pc2284:
 	MOVW	(R6)(R13), R14
 	ADD	$1, R14, R14
 	MOVW	R14, (R6)(R13)
-	MOVD	·_consts+3896(SB), R13
+	MOVD	·_consts+3880(SB), R13
 	MOVBU	(R6)(R13), R14
 	ADD	$1, R14, R15
 	MOVB	R15, (R6)(R13)
@@ -574010,7 +573275,7 @@ pc496:
 	MOVD	$281474976710656, R19
 	CMP	R19, R17
 	BHI	pc1456
-	MOVD	·_consts+3912(SB), R20
+	MOVD	·_consts+3896(SB), R20
 	MOVD	(R5)(R20), R20
 	MOVD	$281474976710656, R21
 	SUB	R20, R21, R20
@@ -574025,7 +573290,7 @@ pc496:
 	MOVD	R9, 168(RSP)
 	MOVD	R15, 368(RSP)
 	MOVD	R17, 352(RSP)
-	MOVD	·_consts+3920(SB), R19
+	MOVD	·_consts+3904(SB), R19
 	MOVD	(R5)(R19), R19
 	CMP	R14, R19
 	BLS	pc2280
@@ -574611,7 +573876,7 @@ pc2536:
 	MOVD	R7, (R5)(R17)
 	MOVD	$1, R4
 	MOVW	R4, (R5)(R3)
-	MOVD	·_consts+3928(SB), R3
+	MOVD	·_consts+3912(SB), R3
 	MOVD	(R5)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R0)
@@ -574629,7 +573894,7 @@ pc2536:
 	CBZ	R0, pc2844
 	MOVWU	R0, R6
 	MOVD	(R4)(R6), R6
-	MOVD	·_consts+3928(SB), R7
+	MOVD	·_consts+3912(SB), R7
 	MOVD	(R4)(R7), R7
 	SUB	R7, R6, R7
 	ADD	$33, R0, R8
@@ -575230,7 +574495,7 @@ pc84:
 	MOVD	(R5)(R8), R8
 	MOVD	ZR, (R5)(R9)
 	MOVD	ZR, (R5)(R10)
-	MOVD	·_consts+3912(SB), R9
+	MOVD	·_consts+3896(SB), R9
 	MOVD	(R5)(R9), R9
 	MOVD	$281474976710656, R10
 	SUB	R9, R10, R9
@@ -575370,7 +574635,7 @@ pc636:
 	SUB	$128, R4, R7
 	MOVWU	R7, R7
 	MOVD	(R5)(R7), R7
-	MOVD	·_consts+3912(SB), R8
+	MOVD	·_consts+3896(SB), R8
 	MOVD	(R5)(R8), R8
 	SUB	$120, R4, R10
 	MOVWU	R10, R10
@@ -575470,7 +574735,7 @@ pc988:
 	SUB	$128, R7, R9
 	MOVWU	R9, R9
 	MOVD	(R5)(R9), R9
-	MOVD	·_consts+3912(SB), R10
+	MOVD	·_consts+3896(SB), R10
 	MOVD	(R5)(R10), R10
 	SUB	$120, R7, R7
 	MOVWU	R7, R7
@@ -575555,7 +574820,7 @@ pc1156:
 	TBZ	$0, R6, pc1352
 	MOVWU	R0, R6
 	MOVD	(R5)(R6), R6
-	MOVD	·_consts+3928(SB), R7
+	MOVD	·_consts+3912(SB), R7
 	MOVD	(R5)(R7), R7
 	SUB	R7, R6, R7
 	MOVD	136(RSP), R8
@@ -575758,7 +575023,7 @@ pc1928:
 	ADD	$1, R6, R6
 	MOVWU	R0, R7
 	MOVD	(R4)(R7), R7
-	MOVD	·_consts+3928(SB), R8
+	MOVD	·_consts+3912(SB), R8
 	MOVD	(R4)(R8), R8
 	SUB	R8, R7, R8
 	CMP	R8, R7
@@ -576041,7 +575306,7 @@ pc2832:
 	MOVD	256(RSP), R6
 	JMP	pc372
 pc2888:
-	MOVD	·_consts+3912(SB), R8
+	MOVD	·_consts+3896(SB), R8
 	MOVD	(R6)(R8), R8
 	CMP	R10, R8
 	BLS	pc2940
@@ -576057,7 +575322,7 @@ pc2940:
 	CBZ	R0, pc3044
 	MOVWU	R0, R8
 	MOVD	(R6)(R8), R8
-	MOVD	·_consts+3928(SB), R11
+	MOVD	·_consts+3912(SB), R11
 	MOVD	(R6)(R11), R11
 	SUB	R11, R8, R11
 	ADD	$33, R0, R12
@@ -576218,7 +575483,7 @@ pc68:
 	MOVD	(R10)(R17), R16
 	MOVD	(R10)(R19), R17
 	MOVD	ZR, (R10)(R20)
-	MOVD	·_consts+3936(SB), R19
+	MOVD	·_consts+3920(SB), R19
 	MOVBU	(R10)(R19), R21
 	CBNZW	R21, pc364
 	MOVD	R15, 416(RSP)
@@ -576509,7 +575774,7 @@ pc1144:
 	ADD	$1, R24, R25
 	MOVD	R25, (R10)(R23)
 	TBZ	$63, R24, pc1352
-	MOVD	·_consts+3944(SB), R24
+	MOVD	·_consts+3928(SB), R24
 	MOVBU	(R10)(R24), R25
 	CBNZW	R25, pc1352
 	MOVD	$1, R5
@@ -577890,7 +577155,7 @@ pc332:
 	MOVD	$1, R20
 	JMP	pc696
 pc420:
-	MOVD	·_consts+3952(SB), R22
+	MOVD	·_consts+3936(SB), R22
 	MOVBU	(R9)(R22), R24
 	CBNZW	R24, pc664
 	MOVD	R14, 192(RSP)
@@ -577903,7 +577168,7 @@ pc420:
 	SUB	$24, R7, R5
 	MOVWU	R5, R5
 	MOVD	R4, (R9)(R5)
-	MOVD	·_consts+3960(SB), R4
+	MOVD	·_consts+3944(SB), R4
 	MOVBU	(R9)(R4), R4
 	SUB	$16, R7, R5
 	MOVWU	R5, R5
@@ -577950,7 +577215,7 @@ pc420:
 	MOVD	312(RSP), R17
 	MOVD	296(RSP), R19
 pc664:
-	MOVD	·_consts+3960(SB), R20
+	MOVD	·_consts+3944(SB), R20
 	MOVBU	(R9)(R20), R20
 	CMPW	$1, R20
 	BEQ	pc692
@@ -578001,7 +577266,7 @@ pc760:
 	MOVD	$1, R14
 	JMP	pc1124
 pc856:
-	MOVD	·_consts+3952(SB), R22
+	MOVD	·_consts+3936(SB), R22
 	MOVBU	(R9)(R22), R24
 	CBNZW	R24, pc1092
 	MOVD	$1, R3
@@ -578013,7 +577278,7 @@ pc856:
 	SUB	$24, R7, R5
 	MOVWU	R5, R5
 	MOVD	R4, (R9)(R5)
-	MOVD	·_consts+3960(SB), R4
+	MOVD	·_consts+3944(SB), R4
 	MOVBU	(R9)(R4), R4
 	SUB	$16, R7, R5
 	MOVWU	R5, R5
@@ -578059,7 +577324,7 @@ pc856:
 	MOVD	312(RSP), R17
 	MOVD	296(RSP), R19
 pc1092:
-	MOVD	·_consts+3960(SB), R14
+	MOVD	·_consts+3944(SB), R14
 	MOVBU	(R9)(R14), R14
 	CMPW	$1, R14
 	BEQ	pc1120
@@ -580209,7 +579474,7 @@ pc1332:
 	MOVD	$1, R2
 	JMP	pc1652
 pc1428:
-	MOVD	·_consts+3952(SB), R13
+	MOVD	·_consts+3936(SB), R13
 	MOVBU	(R7)(R13), R15
 	CBNZW	R15, pc1620
 	MOVD	R10, 160(RSP)
@@ -580222,7 +579487,7 @@ pc1428:
 	SUB	$24, R10, R5
 	MOVWU	R5, R5
 	MOVD	R4, (R7)(R5)
-	MOVD	·_consts+3960(SB), R4
+	MOVD	·_consts+3944(SB), R4
 	MOVBU	(R7)(R4), R4
 	SUB	$16, R10, R5
 	MOVWU	R5, R5
@@ -580256,7 +579521,7 @@ pc1428:
 	MOVD	160(RSP), R10
 	MOVD	416(RSP), R11
 pc1620:
-	MOVD	·_consts+3960(SB), R9
+	MOVD	·_consts+3944(SB), R9
 	MOVBU	(R7)(R9), R9
 	CMPW	$1, R9
 	BEQ	pc1648
@@ -581729,7 +580994,7 @@ pc1684:
 	MOVD	312(RSP), R7
 	MOVD	336(RSP), R12
 pc1736:
-	MOVD	·_consts+3968(SB), R11
+	MOVD	·_consts+3952(SB), R11
 	MOVBU	(R3)(R11), R14
 	CBZW	R14, pc1760
 	MOVD	288(RSP), R16
@@ -581832,7 +581097,7 @@ pc2080:
 	MOVD	(R3)(R9), R10
 	ADD	R10, R8, R10
 	MOVD	R10, (R3)(R9)
-	MOVD	·_consts+3904(SB), R9
+	MOVD	·_consts+3888(SB), R9
 	MOVD	(R3)(R9), R10
 	ADD	R8, R10, R10
 	MOVD	R10, (R3)(R9)
@@ -581855,7 +581120,7 @@ pc2172:
 	MOVW	(R3)(R7), R8
 	ADD	$1, R8, R8
 	MOVW	R8, (R3)(R7)
-	MOVD	·_consts+3896(SB), R7
+	MOVD	·_consts+3880(SB), R7
 	MOVBU	(R3)(R7), R8
 	ADD	$1, R8, R9
 	MOVB	R9, (R3)(R7)
@@ -582511,7 +581776,7 @@ pc1556:
 	MOVD	R5, (R2)(R6)
 	MOVD	$256, R5
 	MOVD	R5, (R2)(R4)
-	MOVD	·_consts+3976(SB), R4
+	MOVD	·_consts+3960(SB), R4
 	MOVD	(R2)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -582603,7 +581868,7 @@ pc1868:
 	MOVD	R6, (R3)(R7)
 	MOVD	$256, R6
 	MOVD	R6, (R3)(R5)
-	MOVD	·_consts+3976(SB), R5
+	MOVD	·_consts+3960(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -582719,7 +581984,7 @@ pc264:
 	MOVD	$1, R11
 	JMP	pc612
 pc360:
-	MOVD	·_consts+3952(SB), R16
+	MOVD	·_consts+3936(SB), R16
 	MOVBU	(R7)(R16), R19
 	CBNZW	R19, pc580
 	MOVD	R5, 184(RSP)
@@ -582732,7 +581997,7 @@ pc360:
 	SUB	$24, R5, R8
 	MOVWU	R8, R8
 	MOVD	R4, (R7)(R8)
-	MOVD	·_consts+3960(SB), R4
+	MOVD	·_consts+3944(SB), R4
 	MOVBU	(R7)(R4), R4
 	SUB	$16, R5, R8
 	MOVWU	R8, R8
@@ -582773,7 +582038,7 @@ pc360:
 	MOVD	336(RSP), R12
 	MOVD	328(RSP), R13
 pc580:
-	MOVD	·_consts+3960(SB), R11
+	MOVD	·_consts+3944(SB), R11
 	MOVBU	(R7)(R11), R11
 	CMPW	$1, R11
 	BEQ	pc608
@@ -582787,7 +582052,7 @@ pc612:
 	ADD	$80, R10, R5
 	MOVWU	R5, R5
 	MOVW	(R7)(R5), R11
-	MOVD	·_consts+3984(SB), R14
+	MOVD	·_consts+3968(SB), R14
 	MOVW	(R7)(R14), R14
 	CMPW	R11, R14
 	BLT	pc740
@@ -583603,7 +582868,7 @@ pc3516:
 pc3592:
 	MOVD	R9, 64(R0)
 pc3596:
-	MOVD	·_consts+3992(SB), R3
+	MOVD	·_consts+3976(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -583799,7 +583064,7 @@ pc4256:
 	CMP	R8, R12
 	BLS	pc4396
 pc4296:
-	MOVD	·_consts+4000(SB), R8
+	MOVD	·_consts+3984(SB), R8
 	MOVBU	(R4)(R8), R11
 	CBNZW	R11, pc4396
 	MOVD	R6, 120(RSP)
@@ -583885,7 +583150,7 @@ pc4564:
 	MOVD	ZR, R1
 	JMP	pc752
 pc4592:
-	MOVD	·_consts+3992(SB), R3
+	MOVD	·_consts+3976(SB), R3
 	MOVD	(R4)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -584585,7 +583850,7 @@ pc2204:
 	NOP
 	CMP	R13, R15
 	BNE	pc456
-	MOVD	·_consts+4008(SB), R2
+	MOVD	·_consts+3992(SB), R2
 	MOVD	(R11)(R2), R3
 	ADD	R3, R15, R3
 	MOVD	R3, (R11)(R2)
@@ -585117,7 +584382,7 @@ pc4172:
 	BNE	pc2404
 	MOVD	·_consts+368(SB), R1
 	MOVD	R9, (R7)(R1)
-	MOVD	·_consts+4008(SB), R1
+	MOVD	·_consts+3992(SB), R1
 	MOVD	(R7)(R1), R2
 	ADD	R4, R2, R2
 	MOVD	R2, (R7)(R1)
@@ -585497,7 +584762,7 @@ pc1220:
 	ADD	R0, R2, R3
 	MOVWU	R3, R3
 	MOVD	R3, 224(RSP)
-	MOVD	·_consts+4016(SB), R3
+	MOVD	·_consts+4000(SB), R3
 	MOVW	(R6)(R3), R3
 	MOVW	R3, 72(RSP)
 	MOVD	R2, R0
@@ -585832,7 +585097,7 @@ pc308:
 	MOVW	l3+28(FP), R4
 	CMPW	$2, R4
 	BHI	pc360
-	MOVD	·_consts+4016(SB), R5
+	MOVD	·_consts+4000(SB), R5
 	MOVW	(R6)(R5), R5
 	CBZW	R5, pc360
 	MOVD	ZR, R4
@@ -586105,7 +585370,7 @@ pc68:
 	MOVWU	R8, R8
 	MOVD	R1, (R5)(R8)
 	CBZ	R1, pc856
-	MOVD	·_consts+4024(SB), R9
+	MOVD	·_consts+4008(SB), R9
 	MOVW	(R5)(R9), R9
 	CMPW	$8, R9
 	BGE	pc780
@@ -586530,7 +585795,7 @@ pc1264:
 	MOVD	360(RSP), R10
 	MOVD	336(RSP), R11
 pc1356:
-	MOVD	·_consts+4024(SB), R8
+	MOVD	·_consts+4008(SB), R8
 	MOVW	(R5)(R8), R8
 	CMPW	$0, R8
 	BLE	pc1396
@@ -586578,7 +585843,7 @@ pc1500:
 	MOVWU	R13, R13
 	MOVD	R13, 384(RSP)
 	MOVD	ZR, (R5)(R13)
-	MOVD	·_consts+4032(SB), R14
+	MOVD	·_consts+4016(SB), R14
 	MOVBU	(R5)(R14), R14
 	CBNZW	R14, pc1576
 	MOVD	ZR, R3
@@ -586648,7 +585913,7 @@ pc1736:
 	MOVD	R9, 64(R6)
 	CBZ	R0, pc1928
 	MOVD	R7, 392(RSP)
-	MOVD	·_consts+4024(SB), R2
+	MOVD	·_consts+4008(SB), R2
 	MOVW	(R7)(R2), R3
 	ADD	$1, R3, R4
 	MOVW	R4, (R7)(R2)
@@ -586925,7 +586190,7 @@ pc2748:
 	CSEL	HI, R7, R13, R14
 pc2760:
 	CBZW	R14, pc2792
-	MOVD	·_consts+4024(SB), R9
+	MOVD	·_consts+4008(SB), R9
 	MOVW	(R5)(R9), R9
 	MOVD	R8, R0
 	MOVD	R12, R7
@@ -587640,7 +586905,7 @@ pc548:
 	MOVD	$134217728, R11
 	CMNW	R11, R10
 	BEQ	pc684
-	MOVD	·_consts+4040(SB), R8
+	MOVD	·_consts+4024(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc648
 	MOVD	$1, R5
@@ -587675,7 +586940,7 @@ pc648:
 pc684:
 	CBNZW	R9, pc864
 	MOVW	R9, 104(RSP)
-	MOVD	·_consts+4048(SB), R10
+	MOVD	·_consts+4032(SB), R10
 	MOVBU	(R7)(R10), R11
 	CBNZW	R11, pc784
 	MOVD	R8, 112(RSP)
@@ -587702,7 +586967,7 @@ pc684:
 	MOVD	112(RSP), R8
 	MOVW	104(RSP), R9
 pc784:
-	MOVD	·_consts+4056(SB), R3
+	MOVD	·_consts+4040(SB), R3
 	MOVBU	(R7)(R3), R10
 	CBNZW	R10, pc864
 	MOVD	$1, R5
@@ -587784,7 +587049,7 @@ pc1048:
 	MOVD	$134217728, R11
 	CMNW	R11, R10
 	BEQ	pc1184
-	MOVD	·_consts+4040(SB), R8
+	MOVD	·_consts+4024(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc1148
 	MOVD	$1, R5
@@ -587819,7 +587084,7 @@ pc1148:
 pc1184:
 	CBNZW	R9, pc1364
 	MOVW	R9, 104(RSP)
-	MOVD	·_consts+4048(SB), R10
+	MOVD	·_consts+4032(SB), R10
 	MOVBU	(R7)(R10), R11
 	CBNZW	R11, pc1284
 	MOVD	R8, 112(RSP)
@@ -587846,7 +587111,7 @@ pc1184:
 	MOVD	112(RSP), R8
 	MOVW	104(RSP), R9
 pc1284:
-	MOVD	·_consts+4056(SB), R3
+	MOVD	·_consts+4040(SB), R3
 	MOVBU	(R7)(R3), R10
 	CBNZW	R10, pc1364
 	MOVD	$1, R5
@@ -588694,7 +587959,7 @@ pc64:
 	MOVD	64(R0), R6
 	SUB	$32, R6, R7
 	MOVD	R7, 64(R0)
-	LDP	·_consts+4064(SB), (R8, R9)
+	LDP	·_consts+4048(SB), (R8, R9)
 	MOVBU	(R5)(R9), R9
 	MOVD	(R5)(R8), R8
 	CBZW	R9, pc112
@@ -588722,7 +587987,7 @@ pc168:
 	MOVW	(R5)(R9), R9
 	UBFX	$31, R9, $1, R9
 pc184:
-	LDP	·_consts+4080(SB), (R10, R11)
+	LDP	·_consts+4064(SB), (R10, R11)
 	MOVBU	(R5)(R11), R11
 	MOVBU	(R5)(R10), R10
 	TBZ	$0, R11, pc224
@@ -589178,13 +588443,13 @@ pc1744:
 	MOVD	l0+8(FP), R5
 	ADD	$88, R5, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+4096(SB), R7
+	MOVD	·_consts+4080(SB), R7
 	MOVW	(R3)(R7), R7
 	MOVD	(R3)(R6), R6
 	MOVD	R6, 184(RSP)
 	CMPW	$3, R7
 	BNE	pc2512
-	MOVD	·_consts+4064(SB), R7
+	MOVD	·_consts+4048(SB), R7
 	MOVD	(R3)(R7), R7
 	CMN	$16, R7
 	BNE	pc1832
@@ -589207,7 +588472,7 @@ pc1836:
 	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn4559(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+4064(SB), R5
+	MOVD	·_consts+4048(SB), R5
 	MOVD	(R4)(R5), R5
 	CMN	$16, R5
 	BNE	pc1908
@@ -589431,7 +588696,7 @@ pc2512:
 	MOVWU	R3, R3
 	MOVD	184(RSP), R6
 	MOVD	R6, (R2)(R3)
-	MOVD	·_consts+4104(SB), R3
+	MOVD	·_consts+4088(SB), R3
 	MOVD	(R2)(R3), R6
 	MOVD	R0, (R2)(R3)
 	ADD	$16, R0, R3
@@ -589986,7 +589251,7 @@ pc164:
 	MOVD	$16777217, R14
 	CMNW	R14, R13
 	BGT	pc316
-	MOVD	·_consts+4112(SB), R9
+	MOVD	·_consts+4096(SB), R9
 	MOVBU	(R7)(R9), R10
 	CBZW	R10, pc224
 	MOVD	$1, R9
@@ -590748,7 +590013,7 @@ pc552:
 	ADD	$1, R14, R15
 	MOVD	R15, (R5)(R8)
 	TBZ	$63, R14, pc748
-	MOVD	·_consts+4120(SB), R8
+	MOVD	·_consts+4104(SB), R8
 	MOVBU	(R5)(R8), R14
 	CBNZW	R14, pc748
 	MOVD	$1, R7
@@ -596606,7 +595871,7 @@ pc1792:
 	MOVD	(R4)(R10), R11
 	ADD	R11, R9, R11
 	MOVD	R11, (R4)(R10)
-	MOVD	·_consts+3904(SB), R10
+	MOVD	·_consts+3888(SB), R10
 	MOVD	(R4)(R10), R11
 	ADD	R11, R9, R11
 	MOVD	R11, (R4)(R10)
@@ -596626,7 +595891,7 @@ pc1792:
 	MOVW	(R4)(R10), R8
 	ADD	$1, R8, R8
 	MOVW	R8, (R4)(R10)
-	MOVD	·_consts+3896(SB), R8
+	MOVD	·_consts+3880(SB), R8
 	MOVBU	(R4)(R8), R9
 	ADD	$1, R9, R10
 	MOVB	R10, (R4)(R8)
@@ -596660,7 +595925,7 @@ pc2020:
 	MOVW	(R4)(R7), R8
 	ADD	$1, R8, R8
 	MOVW	R8, (R4)(R7)
-	MOVD	·_consts+4128(SB), R7
+	MOVD	·_consts+4112(SB), R7
 	MOVBU	(R4)(R7), R8
 	ADD	$1, R8, R9
 	MOVB	R9, (R4)(R7)
@@ -596816,7 +596081,7 @@ pc2632:
 pc2636:
 	MOVD	232(RSP), R4
 	MOVD	(R6)(R4), R4
-	MOVD	·_consts+3872(SB), R5
+	MOVD	·_consts+3864(SB), R5
 	MOVD	(R6)(R5), R5
 	CMP	R4, R5
 	BNE	pc2716
@@ -596831,7 +596096,7 @@ pc2636:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R1
 	MOVD	R4, R2
@@ -597012,7 +596277,7 @@ pc288:
 	ORR	$16, R9, R9
 pc292:
 	MOVW	R9, 140(RSP)
-	MOVD	·_consts+4136(SB), R4
+	MOVD	·_consts+4120(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -597032,12 +596297,12 @@ pc292:
 	JMP	pc1768
 pc352:
 	MOVD	32(R4), R6
-	MOVD	·_consts+4144(SB), R7
+	MOVD	·_consts+4128(SB), R7
 	MOVHU	(R6)(R7), R7
 	ADD	$4, R0, R8
 	MOVWU	R8, R8
 	MOVH	R7, (R6)(R8)
-	MOVD	·_consts+4152(SB), R7
+	MOVD	·_consts+4136(SB), R7
 	MOVW	(R6)(R7), R7
 	MOVWU	R0, R8
 	MOVW	R7, (R6)(R8)
@@ -597283,7 +596548,7 @@ pc1188:
 	MOVD	$-38, R1
 	JMP	pc1332
 pc1212:
-	MOVD	·_consts+4160(SB), R7
+	MOVD	·_consts+4144(SB), R7
 	MOVD	(R6)(R7), R1
 	SUB	$1, R5, R6
 	MOVD	R6, 240(R4)
@@ -597380,7 +596645,7 @@ pc1532:
 	MOVWU	R7, R7
 	MOVBU	(R6)(R7), R7
 	TBZ	$0, R7, pc1628
-	MOVD	·_consts+4168(SB), R7
+	MOVD	·_consts+4152(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1748
 	MOVD	$1, R8
@@ -611654,7 +610919,7 @@ pc1736:
 	AND	R14, R15, R16
 	CMPW	R15, R16
 	BEQ	pc1928
-	MOVD	·_consts+4184(SB), R15
+	MOVD	·_consts+4168(SB), R15
 	MOVBU	(R8)(R15), R16
 	CBNZW	R16, pc1928
 	MOVD	R6, 232(RSP)
@@ -611709,7 +610974,7 @@ pc1928:
 	MOVD	$-263169, R3
 	AND	R2, R3, R2
 	MOVW	R2, (R8)(R12)
-	MOVD	·_consts+4176(SB), R2
+	MOVD	·_consts+4160(SB), R2
 	MOVD	(R8)(R2), R3
 	SUB	$1, R3, R3
 	MOVD	R3, (R8)(R2)
@@ -613594,7 +612859,7 @@ pc88:
 	MOVD	$-22, R0
 	JMP	pc1044
 pc268:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R8)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -613633,127 +612898,127 @@ pc396:
 	MOVD	R3, 272(RSP)
 	MOVW	l0+8(FP), R1
 	CBNZW	R1, pc1408
-	MOVD	·_consts+4200(SB), R6
+	MOVD	·_consts+4184(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc432
 	MOVD	$254, R1
 	JMP	pc1408
 pc432:
-	MOVD	·_consts+4208(SB), R6
+	MOVD	·_consts+4192(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc456
 	MOVD	$253, R1
 	JMP	pc1408
 pc456:
-	MOVD	·_consts+4216(SB), R6
+	MOVD	·_consts+4200(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc480
 	MOVD	$252, R1
 	JMP	pc1408
 pc480:
-	MOVD	·_consts+4224(SB), R6
+	MOVD	·_consts+4208(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc504
 	MOVD	$251, R1
 	JMP	pc1408
 pc504:
-	MOVD	·_consts+4232(SB), R6
+	MOVD	·_consts+4216(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc528
 	MOVD	$250, R1
 	JMP	pc1408
 pc528:
-	MOVD	·_consts+4240(SB), R6
+	MOVD	·_consts+4224(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc552
 	MOVD	$249, R1
 	JMP	pc1408
 pc552:
-	MOVD	·_consts+4248(SB), R6
+	MOVD	·_consts+4232(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc576
 	MOVD	$248, R1
 	JMP	pc1408
 pc576:
-	MOVD	·_consts+4256(SB), R6
+	MOVD	·_consts+4240(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc600
 	MOVD	$247, R1
 	JMP	pc1408
 pc600:
-	MOVD	·_consts+4264(SB), R6
+	MOVD	·_consts+4248(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc624
 	MOVD	$246, R1
 	JMP	pc1408
 pc624:
-	MOVD	·_consts+4272(SB), R6
+	MOVD	·_consts+4256(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc648
 	MOVD	$245, R1
 	JMP	pc1408
 pc648:
-	MOVD	·_consts+4280(SB), R6
+	MOVD	·_consts+4264(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc672
 	MOVD	$244, R1
 	JMP	pc1408
 pc672:
-	MOVD	·_consts+4288(SB), R6
+	MOVD	·_consts+4272(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc696
 	MOVD	$243, R1
 	JMP	pc1408
 pc696:
-	MOVD	·_consts+4296(SB), R6
+	MOVD	·_consts+4280(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc720
 	MOVD	$242, R1
 	JMP	pc1408
 pc720:
-	MOVD	·_consts+4304(SB), R6
+	MOVD	·_consts+4288(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc744
 	MOVD	$241, R1
 	JMP	pc1408
 pc744:
-	MOVD	·_consts+4312(SB), R6
+	MOVD	·_consts+4296(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc768
 	MOVD	$240, R1
 	JMP	pc1408
 pc768:
-	MOVD	·_consts+4320(SB), R6
+	MOVD	·_consts+4304(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc792
 	MOVD	$239, R1
 	JMP	pc1408
 pc792:
-	MOVD	·_consts+4328(SB), R6
+	MOVD	·_consts+4312(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc816
 	MOVD	$238, R1
 	JMP	pc1408
 pc816:
-	MOVD	·_consts+4336(SB), R6
+	MOVD	·_consts+4320(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc840
 	MOVD	$237, R1
 	JMP	pc1408
 pc840:
-	MOVD	·_consts+4344(SB), R6
+	MOVD	·_consts+4328(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc864
 	MOVD	$236, R1
 	JMP	pc1408
 pc864:
-	MOVD	·_consts+4352(SB), R6
+	MOVD	·_consts+4336(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc888
 	MOVD	$235, R1
 	JMP	pc1408
 pc888:
-	MOVD	·_consts+4360(SB), R6
+	MOVD	·_consts+4344(SB), R6
 	MOVD	(R3)(R6), R6
 	CBNZ	R6, pc912
 	MOVD	$234, R1
@@ -614747,10 +614012,10 @@ pc500:
 	MOVD	R9, 200(RSP)
 	SUB	$16, R9, R10
 	MOVD	R10, 64(R6)
-	LDP	·_consts+4368(SB), (R10, R11)
+	LDP	·_consts+4352(SB), (R10, R11)
 	MOVD	(R8)(R10), R10
 	MOVWU	(R8)(R11), R11
-	MOVD	·_consts+4384(SB), R12
+	MOVD	·_consts+4368(SB), R12
 	MOVWU	(R8)(R12), R12
 	SUB	$1, R9, R13
 	MOVWU	R13, R13
@@ -616418,7 +615683,7 @@ pc4064:
 	CMPW	$5, R10
 	BHI	pc9148
 	CBNZW	R10, pc4324
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4324:
@@ -616429,7 +615694,7 @@ pc4324:
 	BLS	pc6700
 	CMPW	$1, R10
 	BNE	pc4368
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4368:
@@ -616440,7 +615705,7 @@ pc4368:
 	BLS	pc5496
 	CMPW	$2, R10
 	BNE	pc4412
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4412:
@@ -616451,7 +615716,7 @@ pc4412:
 	BLS	pc4916
 	CMPW	$3, R10
 	BNE	pc4456
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4456:
@@ -616462,7 +615727,7 @@ pc4456:
 	BLS	pc4648
 	CMPW	$4, R10
 	BNE	pc4500
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4500:
@@ -616471,7 +615736,7 @@ pc4500:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc4536
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4536:
@@ -616482,14 +615747,14 @@ pc4536:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc4580
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4580:
 	CMN	$48, R9
 	BEQ	pc4632
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616499,7 +615764,7 @@ pc4580:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc4632:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc4648:
@@ -616512,7 +615777,7 @@ pc4648:
 	BLS	pc4848
 	CMPW	$4, R10
 	BNE	pc4700
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4700:
@@ -616521,7 +615786,7 @@ pc4700:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc4736
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4736:
@@ -616532,14 +615797,14 @@ pc4736:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc4780
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4780:
 	CMN	$48, R9
 	BEQ	pc4832
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616549,14 +615814,14 @@ pc4780:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc4832:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc4848:
 	CMN	$36, R9
 	BEQ	pc4900
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616566,7 +615831,7 @@ pc4848:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc4900:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc4916:
@@ -616579,7 +615844,7 @@ pc4916:
 	BLS	pc5428
 	CMPW	$3, R10
 	BNE	pc4968
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc4968:
@@ -616590,7 +615855,7 @@ pc4968:
 	BLS	pc5160
 	CMPW	$4, R10
 	BNE	pc5012
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5012:
@@ -616599,7 +615864,7 @@ pc5012:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc5048
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5048:
@@ -616610,14 +615875,14 @@ pc5048:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc5092
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5092:
 	CMN	$48, R9
 	BEQ	pc5144
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616627,7 +615892,7 @@ pc5092:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc5144:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5160:
@@ -616640,7 +615905,7 @@ pc5160:
 	BLS	pc5360
 	CMPW	$4, R10
 	BNE	pc5212
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5212:
@@ -616649,7 +615914,7 @@ pc5212:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc5248
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5248:
@@ -616660,14 +615925,14 @@ pc5248:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc5292
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5292:
 	CMN	$48, R9
 	BEQ	pc5344
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616677,14 +615942,14 @@ pc5292:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc5344:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5360:
 	CMN	$36, R9
 	BEQ	pc5412
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616694,14 +615959,14 @@ pc5360:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc5412:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5428:
 	CMN	$24, R9
 	BEQ	pc5480
 	ADD	$24, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616711,7 +615976,7 @@ pc5428:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc5480:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5496:
@@ -616724,7 +615989,7 @@ pc5496:
 	BLS	pc6632
 	CMPW	$2, R10
 	BNE	pc5548
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5548:
@@ -616735,7 +616000,7 @@ pc5548:
 	BLS	pc6052
 	CMPW	$3, R10
 	BNE	pc5592
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5592:
@@ -616746,7 +616011,7 @@ pc5592:
 	BLS	pc5784
 	CMPW	$4, R10
 	BNE	pc5636
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5636:
@@ -616755,7 +616020,7 @@ pc5636:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc5672
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5672:
@@ -616766,14 +616031,14 @@ pc5672:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc5716
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5716:
 	CMN	$48, R9
 	BEQ	pc5768
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616783,7 +616048,7 @@ pc5716:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc5768:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5784:
@@ -616796,7 +616061,7 @@ pc5784:
 	BLS	pc5984
 	CMPW	$4, R10
 	BNE	pc5836
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5836:
@@ -616805,7 +616070,7 @@ pc5836:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc5872
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5872:
@@ -616816,14 +616081,14 @@ pc5872:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc5916
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc5916:
 	CMN	$48, R9
 	BEQ	pc5968
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616833,14 +616098,14 @@ pc5916:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc5968:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc5984:
 	CMN	$36, R9
 	BEQ	pc6036
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616850,7 +616115,7 @@ pc5984:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc6036:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6052:
@@ -616863,7 +616128,7 @@ pc6052:
 	BLS	pc6564
 	CMPW	$3, R10
 	BNE	pc6104
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6104:
@@ -616874,7 +616139,7 @@ pc6104:
 	BLS	pc6296
 	CMPW	$4, R10
 	BNE	pc6148
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6148:
@@ -616883,7 +616148,7 @@ pc6148:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc6184
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6184:
@@ -616894,14 +616159,14 @@ pc6184:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc6228
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6228:
 	CMN	$48, R9
 	BEQ	pc6280
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616911,7 +616176,7 @@ pc6228:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc6280:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6296:
@@ -616924,7 +616189,7 @@ pc6296:
 	BLS	pc6496
 	CMPW	$4, R10
 	BNE	pc6348
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6348:
@@ -616933,7 +616198,7 @@ pc6348:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc6384
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6384:
@@ -616944,14 +616209,14 @@ pc6384:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc6428
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6428:
 	CMN	$48, R9
 	BEQ	pc6480
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616961,14 +616226,14 @@ pc6428:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc6480:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6496:
 	CMN	$36, R9
 	BEQ	pc6548
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616978,14 +616243,14 @@ pc6496:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc6548:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6564:
 	CMN	$24, R9
 	BEQ	pc6616
 	ADD	$24, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -616995,14 +616260,14 @@ pc6564:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc6616:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6632:
 	CMN	$12, R9
 	BEQ	pc6684
 	ADD	$12, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617012,7 +616277,7 @@ pc6632:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc6684:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc6700:
@@ -617025,7 +616290,7 @@ pc6700:
 	BLS	pc9084
 	CMPW	$1, R10
 	BNE	pc6752
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6752:
@@ -617036,7 +616301,7 @@ pc6752:
 	BLS	pc7880
 	CMPW	$2, R10
 	BNE	pc6796
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6796:
@@ -617047,7 +616312,7 @@ pc6796:
 	BLS	pc7300
 	CMPW	$3, R10
 	BNE	pc6840
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6840:
@@ -617058,7 +616323,7 @@ pc6840:
 	BLS	pc7032
 	CMPW	$4, R10
 	BNE	pc6884
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6884:
@@ -617067,7 +616332,7 @@ pc6884:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc6920
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6920:
@@ -617078,14 +616343,14 @@ pc6920:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc6964
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc6964:
 	CMN	$48, R9
 	BEQ	pc7016
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617095,7 +616360,7 @@ pc6964:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc7016:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7032:
@@ -617108,7 +616373,7 @@ pc7032:
 	BLS	pc7232
 	CMPW	$4, R10
 	BNE	pc7084
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7084:
@@ -617117,7 +616382,7 @@ pc7084:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc7120
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7120:
@@ -617128,14 +616393,14 @@ pc7120:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc7164
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7164:
 	CMN	$48, R9
 	BEQ	pc7216
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617145,14 +616410,14 @@ pc7164:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc7216:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7232:
 	CMN	$36, R9
 	BEQ	pc7284
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617162,7 +616427,7 @@ pc7232:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc7284:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7300:
@@ -617175,7 +616440,7 @@ pc7300:
 	BLS	pc7812
 	CMPW	$3, R10
 	BNE	pc7352
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7352:
@@ -617186,7 +616451,7 @@ pc7352:
 	BLS	pc7544
 	CMPW	$4, R10
 	BNE	pc7396
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7396:
@@ -617195,7 +616460,7 @@ pc7396:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc7432
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7432:
@@ -617206,14 +616471,14 @@ pc7432:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc7476
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7476:
 	CMN	$48, R9
 	BEQ	pc7528
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617223,7 +616488,7 @@ pc7476:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc7528:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7544:
@@ -617236,7 +616501,7 @@ pc7544:
 	BLS	pc7744
 	CMPW	$4, R10
 	BNE	pc7596
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7596:
@@ -617245,7 +616510,7 @@ pc7596:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc7632
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7632:
@@ -617256,14 +616521,14 @@ pc7632:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc7676
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7676:
 	CMN	$48, R9
 	BEQ	pc7728
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617273,14 +616538,14 @@ pc7676:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc7728:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7744:
 	CMN	$36, R9
 	BEQ	pc7796
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617290,14 +616555,14 @@ pc7744:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc7796:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7812:
 	CMN	$24, R9
 	BEQ	pc7864
 	ADD	$24, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617307,7 +616572,7 @@ pc7812:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc7864:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc7880:
@@ -617320,7 +616585,7 @@ pc7880:
 	BLS	pc9016
 	CMPW	$2, R10
 	BNE	pc7932
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7932:
@@ -617331,7 +616596,7 @@ pc7932:
 	BLS	pc8436
 	CMPW	$3, R10
 	BNE	pc7976
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc7976:
@@ -617342,7 +616607,7 @@ pc7976:
 	BLS	pc8168
 	CMPW	$4, R10
 	BNE	pc8020
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8020:
@@ -617351,7 +616616,7 @@ pc8020:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc8056
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8056:
@@ -617362,14 +616627,14 @@ pc8056:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc8100
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8100:
 	CMN	$48, R9
 	BEQ	pc8152
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617379,7 +616644,7 @@ pc8100:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc8152:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8168:
@@ -617392,7 +616657,7 @@ pc8168:
 	BLS	pc8368
 	CMPW	$4, R10
 	BNE	pc8220
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8220:
@@ -617401,7 +616666,7 @@ pc8220:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc8256
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8256:
@@ -617412,14 +616677,14 @@ pc8256:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc8300
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8300:
 	CMN	$48, R9
 	BEQ	pc8352
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617429,14 +616694,14 @@ pc8300:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc8352:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8368:
 	CMN	$36, R9
 	BEQ	pc8420
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617446,7 +616711,7 @@ pc8368:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc8420:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8436:
@@ -617459,7 +616724,7 @@ pc8436:
 	BLS	pc8948
 	CMPW	$3, R10
 	BNE	pc8488
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8488:
@@ -617470,7 +616735,7 @@ pc8488:
 	BLS	pc8680
 	CMPW	$4, R10
 	BNE	pc8532
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8532:
@@ -617479,7 +616744,7 @@ pc8532:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc8568
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8568:
@@ -617490,14 +616755,14 @@ pc8568:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc8612
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8612:
 	CMN	$48, R9
 	BEQ	pc8664
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617507,7 +616772,7 @@ pc8612:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc8664:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8680:
@@ -617520,7 +616785,7 @@ pc8680:
 	BLS	pc8880
 	CMPW	$4, R10
 	BNE	pc8732
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8732:
@@ -617529,7 +616794,7 @@ pc8732:
 	MOVW	(R6)(R10), R10
 	CMPW	R8, R10
 	BLS	pc8768
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8768:
@@ -617540,14 +616805,14 @@ pc8768:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc8812
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R6)(R8), R8
 	JMP	pc9140
 pc8812:
 	CMN	$48, R9
 	BEQ	pc8864
 	ADD	$48, R9, R9
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617557,14 +616822,14 @@ pc8812:
 	CSEL	EQ, R11, R8, R8
 	JMP	pc9140
 pc8864:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8880:
 	CMN	$36, R9
 	BEQ	pc8932
 	ADD	$36, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617574,14 +616839,14 @@ pc8880:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc8932:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc8948:
 	CMN	$24, R9
 	BEQ	pc9000
 	ADD	$24, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617591,14 +616856,14 @@ pc8948:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc9000:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc9016:
 	CMN	$12, R9
 	BEQ	pc9068
 	ADD	$12, R9, R9
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617608,12 +616873,12 @@ pc9016:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc9068:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 	JMP	pc9140
 pc9084:
 	CBZ	R9, pc9128
-	MOVD	·_consts+4392(SB), R10
+	MOVD	·_consts+4376(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -617623,7 +616888,7 @@ pc9084:
 	CSEL	EQ, R10, R8, R8
 	JMP	pc9140
 pc9128:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R6)(R9), R8
 pc9140:
 	MOVD	320(RSP), R9
@@ -617664,7 +616929,7 @@ pc9148:
 	MOVD	m+0(FP), R6
 	MOVD	32(R6), R7
 	CBZ	R0, pc9312
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R7)(R8), R8
 	MOVWU	R0, R9
 	MOVW	(R7)(R9), R9
@@ -617678,7 +616943,7 @@ pc9148:
 	CSEL	EQ, R8, R9, R8
 	JMP	pc9324
 pc9312:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R8
 pc9324:
 	MOVD	240(R6), R9
@@ -617708,7 +616973,7 @@ pc9348:
 	CMPW	$5, R11
 	BHI	pc14272
 	CBNZW	R11, pc9444
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9444:
@@ -617719,7 +616984,7 @@ pc9444:
 	BLS	pc11820
 	CMPW	$1, R11
 	BNE	pc9488
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9488:
@@ -617730,7 +616995,7 @@ pc9488:
 	BLS	pc10616
 	CMPW	$2, R11
 	BNE	pc9532
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9532:
@@ -617741,7 +617006,7 @@ pc9532:
 	BLS	pc10036
 	CMPW	$3, R11
 	BNE	pc9576
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9576:
@@ -617752,7 +617017,7 @@ pc9576:
 	BLS	pc9768
 	CMPW	$4, R11
 	BNE	pc9620
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9620:
@@ -617761,7 +617026,7 @@ pc9620:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc9656
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9656:
@@ -617772,14 +617037,14 @@ pc9656:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc9700
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9700:
 	CMN	$112, R7
 	BEQ	pc9752
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617789,7 +617054,7 @@ pc9700:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc9752:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc9768:
@@ -617802,7 +617067,7 @@ pc9768:
 	BLS	pc9968
 	CMPW	$4, R11
 	BNE	pc9820
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9820:
@@ -617811,7 +617076,7 @@ pc9820:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc9856
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9856:
@@ -617822,14 +617087,14 @@ pc9856:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc9900
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc9900:
 	CMN	$112, R7
 	BEQ	pc9952
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617839,14 +617104,14 @@ pc9900:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc9952:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc9968:
 	CMN	$100, R7
 	BEQ	pc10020
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617856,7 +617121,7 @@ pc9968:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10020:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10036:
@@ -617869,7 +617134,7 @@ pc10036:
 	BLS	pc10548
 	CMPW	$3, R11
 	BNE	pc10088
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10088:
@@ -617880,7 +617145,7 @@ pc10088:
 	BLS	pc10280
 	CMPW	$4, R11
 	BNE	pc10132
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10132:
@@ -617889,7 +617154,7 @@ pc10132:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc10168
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10168:
@@ -617900,14 +617165,14 @@ pc10168:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc10212
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10212:
 	CMN	$112, R7
 	BEQ	pc10264
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617917,7 +617182,7 @@ pc10212:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10264:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10280:
@@ -617930,7 +617195,7 @@ pc10280:
 	BLS	pc10480
 	CMPW	$4, R11
 	BNE	pc10332
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10332:
@@ -617939,7 +617204,7 @@ pc10332:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc10368
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10368:
@@ -617950,14 +617215,14 @@ pc10368:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc10412
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10412:
 	CMN	$112, R7
 	BEQ	pc10464
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617967,14 +617232,14 @@ pc10412:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10464:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10480:
 	CMN	$100, R7
 	BEQ	pc10532
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -617984,14 +617249,14 @@ pc10480:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10532:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10548:
 	CMN	$88, R7
 	BEQ	pc10600
 	ADD	$88, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618001,7 +617266,7 @@ pc10548:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10600:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10616:
@@ -618014,7 +617279,7 @@ pc10616:
 	BLS	pc11752
 	CMPW	$2, R11
 	BNE	pc10668
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10668:
@@ -618025,7 +617290,7 @@ pc10668:
 	BLS	pc11172
 	CMPW	$3, R11
 	BNE	pc10712
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10712:
@@ -618036,7 +617301,7 @@ pc10712:
 	BLS	pc10904
 	CMPW	$4, R11
 	BNE	pc10756
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10756:
@@ -618045,7 +617310,7 @@ pc10756:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc10792
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10792:
@@ -618056,14 +617321,14 @@ pc10792:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc10836
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10836:
 	CMN	$112, R7
 	BEQ	pc10888
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618073,7 +617338,7 @@ pc10836:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc10888:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc10904:
@@ -618086,7 +617351,7 @@ pc10904:
 	BLS	pc11104
 	CMPW	$4, R11
 	BNE	pc10956
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10956:
@@ -618095,7 +617360,7 @@ pc10956:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc10992
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc10992:
@@ -618106,14 +617371,14 @@ pc10992:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc11036
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11036:
 	CMN	$112, R7
 	BEQ	pc11088
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618123,14 +617388,14 @@ pc11036:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11088:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11104:
 	CMN	$100, R7
 	BEQ	pc11156
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618140,7 +617405,7 @@ pc11104:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11156:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11172:
@@ -618153,7 +617418,7 @@ pc11172:
 	BLS	pc11684
 	CMPW	$3, R11
 	BNE	pc11224
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11224:
@@ -618164,7 +617429,7 @@ pc11224:
 	BLS	pc11416
 	CMPW	$4, R11
 	BNE	pc11268
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11268:
@@ -618173,7 +617438,7 @@ pc11268:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc11304
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11304:
@@ -618184,14 +617449,14 @@ pc11304:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc11348
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11348:
 	CMN	$112, R7
 	BEQ	pc11400
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618201,7 +617466,7 @@ pc11348:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11400:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11416:
@@ -618214,7 +617479,7 @@ pc11416:
 	BLS	pc11616
 	CMPW	$4, R11
 	BNE	pc11468
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11468:
@@ -618223,7 +617488,7 @@ pc11468:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc11504
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11504:
@@ -618234,14 +617499,14 @@ pc11504:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc11548
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11548:
 	CMN	$112, R7
 	BEQ	pc11600
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618251,14 +617516,14 @@ pc11548:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11600:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11616:
 	CMN	$100, R7
 	BEQ	pc11668
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618268,14 +617533,14 @@ pc11616:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11668:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11684:
 	CMN	$88, R7
 	BEQ	pc11736
 	ADD	$88, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618285,14 +617550,14 @@ pc11684:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11736:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11752:
 	CMN	$76, R7
 	BEQ	pc11804
 	ADD	$76, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618302,7 +617567,7 @@ pc11752:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc11804:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc11820:
@@ -618315,7 +617580,7 @@ pc11820:
 	BLS	pc14204
 	CMPW	$1, R11
 	BNE	pc11872
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11872:
@@ -618326,7 +617591,7 @@ pc11872:
 	BLS	pc13000
 	CMPW	$2, R11
 	BNE	pc11916
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11916:
@@ -618337,7 +617602,7 @@ pc11916:
 	BLS	pc12420
 	CMPW	$3, R11
 	BNE	pc11960
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc11960:
@@ -618348,7 +617613,7 @@ pc11960:
 	BLS	pc12152
 	CMPW	$4, R11
 	BNE	pc12004
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12004:
@@ -618357,7 +617622,7 @@ pc12004:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc12040
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12040:
@@ -618368,14 +617633,14 @@ pc12040:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc12084
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12084:
 	CMN	$112, R7
 	BEQ	pc12136
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618385,7 +617650,7 @@ pc12084:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12136:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12152:
@@ -618398,7 +617663,7 @@ pc12152:
 	BLS	pc12352
 	CMPW	$4, R11
 	BNE	pc12204
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12204:
@@ -618407,7 +617672,7 @@ pc12204:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc12240
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12240:
@@ -618418,14 +617683,14 @@ pc12240:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc12284
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12284:
 	CMN	$112, R7
 	BEQ	pc12336
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618435,14 +617700,14 @@ pc12284:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12336:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12352:
 	CMN	$100, R7
 	BEQ	pc12404
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618452,7 +617717,7 @@ pc12352:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12404:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12420:
@@ -618465,7 +617730,7 @@ pc12420:
 	BLS	pc12932
 	CMPW	$3, R11
 	BNE	pc12472
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12472:
@@ -618476,7 +617741,7 @@ pc12472:
 	BLS	pc12664
 	CMPW	$4, R11
 	BNE	pc12516
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12516:
@@ -618485,7 +617750,7 @@ pc12516:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc12552
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12552:
@@ -618496,14 +617761,14 @@ pc12552:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc12596
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12596:
 	CMN	$112, R7
 	BEQ	pc12648
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618513,7 +617778,7 @@ pc12596:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12648:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12664:
@@ -618526,7 +617791,7 @@ pc12664:
 	BLS	pc12864
 	CMPW	$4, R11
 	BNE	pc12716
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12716:
@@ -618535,7 +617800,7 @@ pc12716:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc12752
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12752:
@@ -618546,14 +617811,14 @@ pc12752:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc12796
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc12796:
 	CMN	$112, R7
 	BEQ	pc12848
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618563,14 +617828,14 @@ pc12796:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12848:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12864:
 	CMN	$100, R7
 	BEQ	pc12916
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618580,14 +617845,14 @@ pc12864:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12916:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc12932:
 	CMN	$88, R7
 	BEQ	pc12984
 	ADD	$88, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618597,7 +617862,7 @@ pc12932:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc12984:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc13000:
@@ -618610,7 +617875,7 @@ pc13000:
 	BLS	pc14136
 	CMPW	$2, R11
 	BNE	pc13052
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13052:
@@ -618621,7 +617886,7 @@ pc13052:
 	BLS	pc13556
 	CMPW	$3, R11
 	BNE	pc13096
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13096:
@@ -618632,7 +617897,7 @@ pc13096:
 	BLS	pc13288
 	CMPW	$4, R11
 	BNE	pc13140
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13140:
@@ -618641,7 +617906,7 @@ pc13140:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc13176
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13176:
@@ -618652,14 +617917,14 @@ pc13176:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc13220
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13220:
 	CMN	$112, R7
 	BEQ	pc13272
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618669,7 +617934,7 @@ pc13220:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc13272:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc13288:
@@ -618682,7 +617947,7 @@ pc13288:
 	BLS	pc13488
 	CMPW	$4, R11
 	BNE	pc13340
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13340:
@@ -618691,7 +617956,7 @@ pc13340:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc13376
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13376:
@@ -618702,14 +617967,14 @@ pc13376:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc13420
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13420:
 	CMN	$112, R7
 	BEQ	pc13472
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618719,14 +617984,14 @@ pc13420:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc13472:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc13488:
 	CMN	$100, R7
 	BEQ	pc13540
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618736,7 +618001,7 @@ pc13488:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc13540:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc13556:
@@ -618749,7 +618014,7 @@ pc13556:
 	BLS	pc14068
 	CMPW	$3, R11
 	BNE	pc13608
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13608:
@@ -618760,7 +618025,7 @@ pc13608:
 	BLS	pc13800
 	CMPW	$4, R11
 	BNE	pc13652
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13652:
@@ -618769,7 +618034,7 @@ pc13652:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc13688
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13688:
@@ -618780,14 +618045,14 @@ pc13688:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc13732
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13732:
 	CMN	$112, R7
 	BEQ	pc13784
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618797,7 +618062,7 @@ pc13732:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc13784:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc13800:
@@ -618810,7 +618075,7 @@ pc13800:
 	BLS	pc14000
 	CMPW	$4, R11
 	BNE	pc13852
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13852:
@@ -618819,7 +618084,7 @@ pc13852:
 	MOVW	(R6)(R5), R5
 	CMPW	R8, R5
 	BLS	pc13888
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13888:
@@ -618830,14 +618095,14 @@ pc13888:
 	SUB	$1, R11, R11
 	CMPW	R11, R8
 	BLS	pc13932
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R6)(R5), R5
 	JMP	pc14464
 pc13932:
 	CMN	$112, R7
 	BEQ	pc13984
 	ADD	$112, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618847,14 +618112,14 @@ pc13932:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc13984:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc14000:
 	CMN	$100, R7
 	BEQ	pc14052
 	ADD	$100, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618864,14 +618129,14 @@ pc14000:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc14052:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc14068:
 	CMN	$88, R7
 	BEQ	pc14120
 	ADD	$88, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618881,14 +618146,14 @@ pc14068:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc14120:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc14136:
 	CMN	$76, R7
 	BEQ	pc14188
 	ADD	$76, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618898,14 +618163,14 @@ pc14136:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc14188:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc14204:
 	CMN	$64, R7
 	BEQ	pc14256
 	ADD	$64, R7, R7
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R7, R7
 	MOVW	(R6)(R7), R7
@@ -618915,7 +618180,7 @@ pc14204:
 	CSEL	EQ, R11, R5, R5
 	JMP	pc14464
 pc14256:
-	MOVD	·_consts+4400(SB), R7
+	MOVD	·_consts+4384(SB), R7
 	MOVW	(R6)(R7), R5
 	JMP	pc14464
 pc14272:
@@ -618952,7 +618217,7 @@ pc14272:
 	MOVD	m+0(FP), R6
 	MOVD	32(R6), R7
 	CBZ	R0, pc14428
-	MOVD	·_consts+4400(SB), R4
+	MOVD	·_consts+4384(SB), R4
 	MOVW	(R7)(R4), R4
 	MOVWU	R0, R5
 	MOVW	(R7)(R5), R5
@@ -618966,7 +618231,7 @@ pc14272:
 	CSEL	EQ, R4, R5, R4
 	JMP	pc14440
 pc14428:
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R4
 pc14440:
 	MOVD	240(R6), R9
@@ -619484,7 +618749,7 @@ pc680:
 	MOVD	136(RSP), R7
 pc828:
 	CBZ	R10, pc884
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R11
 	MOVWU	R10, R12
 	MOVW	(R6)(R12), R12
@@ -619497,7 +618762,7 @@ pc828:
 	CSEL	EQ, R11, R10, R10
 	JMP	pc896
 pc884:
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R6)(R11), R10
 pc896:
 	MOVD	R8, 64(R0)
@@ -619650,7 +618915,7 @@ pc1288:
 	MOVD	136(RSP), R7
 pc1420:
 	CBZ	R5, pc1476
-	MOVD	·_consts+4400(SB), R8
+	MOVD	·_consts+4384(SB), R8
 	MOVW	(R6)(R8), R8
 	MOVWU	R5, R11
 	MOVW	(R6)(R11), R11
@@ -619663,7 +618928,7 @@ pc1420:
 	CSEL	EQ, R8, R5, R5
 	JMP	pc1488
 pc1476:
-	MOVD	·_consts+4400(SB), R8
+	MOVD	·_consts+4384(SB), R8
 	MOVW	(R6)(R8), R5
 pc1488:
 	MOVD	R10, 64(R0)
@@ -619879,7 +619144,7 @@ pc84:
 	MOVWU	R8, R8
 	MOVBU	(R6)(R8), R8
 	TBZ	$5, R8, pc188
-	MOVD	·_consts+4408(SB), R7
+	MOVD	·_consts+4392(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc132
 	MOVD	$-22, R1
@@ -620041,7 +619306,7 @@ pc536:
 	MOVD	ZR, R3
 	JMP	pc1064
 pc620:
-	MOVD	·_consts+4416(SB), R7
+	MOVD	·_consts+4400(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBZW	R8, pc644
 	MOVD	$-22, R1
@@ -621352,17 +620617,17 @@ pc84:
 	MOVD	R6, 320(RSP)
 	SUB	$64, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+4424(SB), R7
+	MOVD	·_consts+4408(SB), R7
 	MOVW	(R5)(R7), R7
 	SUB	$40, R6, R8
 	MOVWU	R8, R8
 	MOVW	R7, (R5)(R8)
-	MOVD	·_consts+4432(SB), R7
+	MOVD	·_consts+4416(SB), R7
 	MOVD	(R5)(R7), R7
 	SUB	$48, R6, R9
 	MOVWU	R9, R9
 	MOVD	R7, (R5)(R9)
-	MOVD	·_consts+4440(SB), R7
+	MOVD	·_consts+4424(SB), R7
 	MOVD	(R5)(R7), R7
 	SUB	$56, R6, R9
 	MOVWU	R9, R9
@@ -621419,7 +620684,7 @@ pc208:
 	MOVW	(R5)(R7), R8
 	JMP	pc4704
 pc356:
-	MOVD	·_consts+4448(SB), R7
+	MOVD	·_consts+4432(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBZW	R8, pc380
 	MOVD	$-13, R1
@@ -621468,7 +620733,7 @@ pc496:
 	BHI	pc4380
 	MOVD	R8, 296(RSP)
 	MOVD	R7, 312(RSP)
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -622051,7 +621316,7 @@ pc2480:
 	ADD	$200, R1, R7
 	MOVWU	R7, R7
 	MOVD	R6, (R5)(R7)
-	MOVD	·_consts+3992(SB), R6
+	MOVD	·_consts+3976(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R8, R6
 	MOVD	(R5)(R3), R3
@@ -622252,7 +621517,7 @@ pc3208:
 	MOVWU	R9, R9
 	MOVD	(R5)(R9), R9
 	CBZ	R9, pc3328
-	MOVD	·_consts+4464(SB), R9
+	MOVD	·_consts+4448(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc3328
 	MOVD	$1, R7
@@ -622519,7 +621784,7 @@ pc4136:
 	MOVD	304(RSP), R6
 	MOVWU	R6, R6
 	MOVD	ZR, (R4)(R6)
-	MOVD	·_consts+3992(SB), R6
+	MOVD	·_consts+3976(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -626468,7 +625733,7 @@ pc68:
 	SUB	$16, R4, R4
 	MOVD	R4, 248(RSP)
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+4472(SB), R4
+	MOVD	·_consts+4456(SB), R4
 	MOVD	(R2)(R4), R4
 	ADD	$8, R4, R4
 	MOVWU	R4, R4
@@ -626487,7 +625752,7 @@ pc68:
 pc148:
 	MOVD	R0, 232(RSP)
 	MOVD	32(R2), R4
-	MOVD	·_consts+4480(SB), R5
+	MOVD	·_consts+4464(SB), R5
 	MOVW	(R4)(R5), R6
 	ADD	$56, R0, R7
 	MOVWU	R7, R7
@@ -626542,8 +625807,8 @@ pc308:
 	MOVD	240(R0), R3
 	MOVD	R0, R2
 pc344:
-	MOVD	·_consts+4488(SB), R5
-	MOVD	·_consts+4136(SB), R6
+	MOVD	·_consts+4472(SB), R5
+	MOVD	·_consts+4120(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R3, R6
 	MOVW	(R4)(R5), R4
@@ -626601,7 +625866,7 @@ pc516:
 	MOVD	(R3)(R7), R8
 	ADD	R8, R1, R8
 	MOVD	R8, (R3)(R7)
-	MOVD	·_consts+4496(SB), R9
+	MOVD	·_consts+4480(SB), R9
 	MOVD	(R3)(R9), R9
 	CBZ	R9, pc744
 	CMP	R8, R9
@@ -626661,7 +625926,7 @@ pc720:
 	MOVD	R2, R4
 pc744:
 	MOVD	R1, 240(RSP)
-	MOVD	·_consts+4504(SB), R9
+	MOVD	·_consts+4488(SB), R9
 	MOVD	(R3)(R9), R3
 	CBZ	R3, pc1912
 	CMP	R3, R8
@@ -627207,7 +626472,7 @@ pc2308:
 	MOVW	R6, (R3)(R9)
 	MOVW	l1+16(FP), R1
 	TBNZ	$7, R1, pc4132
-	MOVD	·_consts+4472(SB), R6
+	MOVD	·_consts+4456(SB), R6
 	MOVD	64(R0), R7
 	MOVD	R7, 216(RSP)
 	SUB	$32, R7, R8
@@ -627218,7 +626483,7 @@ pc2308:
 	AND	$61440, R9, R9
 	CMPW	$16384, R9
 	BNE	pc2756
-	MOVD	·_consts+4512(SB), R6
+	MOVD	·_consts+4496(SB), R6
 	MOVBU	(R3)(R6), R8
 	CBNZW	R8, pc2748
 	MOVD	$1, R5
@@ -629410,8 +628675,8 @@ pc224:
 	MOVD	32(R0), R6
 	MOVD	240(R0), R5
 pc252:
-	MOVD	·_consts+4488(SB), R4
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4472(SB), R4
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R6)(R7), R1
 	SUB	$1, R5, R5
 	MOVW	(R6)(R4), R4
@@ -629469,7 +628734,7 @@ pc428:
 	MOVD	(R3)(R8), R9
 	ADD	R6, R9, R9
 	MOVD	R9, (R3)(R8)
-	MOVD	·_consts+4496(SB), R10
+	MOVD	·_consts+4480(SB), R10
 	MOVD	(R3)(R10), R10
 	CBZ	R10, pc676
 	CMP	R9, R10
@@ -629533,7 +628798,7 @@ pc628:
 	MOVD	R2, R4
 pc676:
 	MOVD	R6, 200(RSP)
-	MOVD	·_consts+4504(SB), R10
+	MOVD	·_consts+4488(SB), R10
 	MOVD	(R3)(R10), R3
 	CBZ	R3, pc812
 	CMP	R3, R9
@@ -633193,7 +632458,7 @@ pc2552:
 	MOVD	$-75, R0
 	JMP	pc3028
 pc2568:
-	MOVD	·_consts+4520(SB), R17
+	MOVD	·_consts+4504(SB), R17
 	MOVW	(R8)(R17), R17
 	CBNZW	R17, pc2592
 	MOVD	ZR, R0
@@ -642024,7 +641289,7 @@ pc1696:
 	ADD	$320, R2, R1
 	MOVWU	R1, R1
 	MOVD	ZR, (R7)(R1)
-	MOVD	·_consts+4528(SB), R1
+	MOVD	·_consts+4512(SB), R1
 	MOVD	(R7)(R1), R2
 	ADD	$1, R2, R2
 	MOVD	R2, (R7)(R1)
@@ -642062,10 +641327,10 @@ pc76:
 	SUB	$32, R7, R8
 	MOVD	R8, 280(RSP)
 	MOVD	R8, 64(R0)
-	LDP	·_consts+4368(SB), (R9, R10)
+	LDP	·_consts+4352(SB), (R9, R10)
 	MOVD	(R6)(R9), R9
 	MOVWU	(R6)(R10), R10
-	MOVD	·_consts+4384(SB), R11
+	MOVD	·_consts+4368(SB), R11
 	MOVWU	(R6)(R11), R11
 	SUB	$1, R7, R12
 	MOVWU	R12, R12
@@ -642247,7 +641512,7 @@ pc636:
 	MOVD	m+0(FP), R0
 	JMP	pc1640
 pc776:
-	MOVD	·_consts+4536(SB), R13
+	MOVD	·_consts+4520(SB), R13
 	MOVD	64(R0), R14
 	SUB	$32, R14, R4
 	MOVWU	R4, R15
@@ -642636,7 +641901,7 @@ pc1924:
 	MOVD	152(RSP), R6
 pc2148:
 	MOVD	R3, 64(R0)
-	MOVD	·_consts+4544(SB), R3
+	MOVD	·_consts+4528(SB), R3
 	MOVD	(R2)(R3), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -642768,7 +642033,7 @@ pc2568:
 	MOVD	160(RSP), R3
 	ADD	$8, R3, R5
 	MOVWU	R5, R5
-	MOVD	·_consts+4528(SB), R6
+	MOVD	·_consts+4512(SB), R6
 	MOVD	(R2)(R6), R7
 	SUB	$1, R7, R7
 	MOVD	R7, (R2)(R6)
@@ -644404,7 +643669,7 @@ pc1116:
 	JMP	pc1596
 pc1136:
 	MOVW	R13, 124(RSP)
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -645383,7 +644648,7 @@ pc996:
 	MOVD	240(R0), R3
 	MOVD	136(RSP), R2
 pc1112:
-	MOVD	·_consts+4560(SB), R5
+	MOVD	·_consts+4544(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -646024,7 +645289,7 @@ pc148:
 	ADD	$1, R12, R13
 	MOVD	R13, (R6)(R11)
 	TBZ	$63, R12, pc360
-	MOVD	·_consts+4568(SB), R11
+	MOVD	·_consts+4552(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc360
 	MOVD	R10, 136(RSP)
@@ -646122,7 +645387,7 @@ pc592:
 	ADD	$1, R12, R13
 	MOVD	R13, (R6)(R11)
 	TBZ	$63, R12, pc724
-	MOVD	·_consts+4568(SB), R11
+	MOVD	·_consts+4552(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc724
 	MOVD	R10, 112(RSP)
@@ -646257,7 +645522,7 @@ pc92:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc128:
-	MOVD	·_consts+4576(SB), R6
+	MOVD	·_consts+4560(SB), R6
 	MOVD	(R5)(R6), R6
 	CBNZ	R6, pc572
 	MOVD	64(R0), R3
@@ -646296,7 +645561,7 @@ pc212:
 	MOVD	R0, R4
 	MOVD	m+0(FP), R0
 pc256:
-	MOVD	·_consts+4584(SB), R7
+	MOVD	·_consts+4568(SB), R7
 	MOVD	·_consts+56(SB), R8
 	MOVD	(R5)(R7), R7
 	MOVD	R7, 112(RSP)
@@ -646339,7 +645604,7 @@ pc320:
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
 	MOVB	ZR, (R4)(R7)
-	LDP	·_consts+4576(SB), (R7, R8)
+	LDP	·_consts+4560(SB), (R7, R8)
 	MOVD	(R4)(R8), R8
 	MOVD	(R4)(R7), R1
 	CBZ	R1, pc452
@@ -646673,7 +645938,7 @@ pc1568:
 	CBNZW	R7, pc1512
 	CMP	R6, R2
 	BNE	pc1664
-	MOVD	·_consts+4576(SB), R6
+	MOVD	·_consts+4560(SB), R6
 	MOVD	R0, (R4)(R6)
 	CBNZ	R1, pc1624
 	MOVD	R3, R0
@@ -646694,7 +645959,7 @@ pc1624:
 	MOVD	ZR, R1
 	JMP	pc556
 pc1664:
-	MOVD	·_consts+4592(SB), R6
+	MOVD	·_consts+4576(SB), R6
 	MOVBU	(R4)(R6), R7
 	CBNZW	R7, pc1740
 	MOVD	$1, R7
@@ -647413,7 +646678,7 @@ pc1892:
 	JMP	pc2084
 pc1920:
 	MOVD	R6, 160(RSP)
-	MOVD	·_consts+4600(SB), R10
+	MOVD	·_consts+4584(SB), R10
 	MOVW	(R5)(R10), R10
 	TBNZ	$0, R10, pc2324
 pc1940:
@@ -647454,7 +646719,7 @@ pc2020:
 pc2052:
 	MOVD	ZR, R6
 pc2056:
-	MOVD	·_consts+4600(SB), R11
+	MOVD	·_consts+4584(SB), R11
 	MOVW	(R5)(R11), R11
 	CMPW	R11, R10
 	BNE	pc2224
@@ -647549,7 +646814,7 @@ pc2324:
 	MOVD	184(RSP), R9
 	MOVD	R0, R1
 pc2376:
-	MOVD	·_consts+4600(SB), R10
+	MOVD	·_consts+4584(SB), R10
 	MOVW	(R5)(R10), R10
 	TBNZ	$0, R10, pc2324
 	JMP	pc1940
@@ -648262,7 +647527,7 @@ pc1884:
 	JMP	pc2496
 pc1996:
 	MOVD	R0, 272(RSP)
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -648934,9 +648199,9 @@ pc4244:
 	MOVD	136(RSP), R1
 	JMP	pc4452
 pc4280:
-	MOVD	·_consts+4608(SB), R4
+	MOVD	·_consts+4592(SB), R4
 	MOVD	R5, (R2)(R4)
-	MOVD	·_consts+4616(SB), R4
+	MOVD	·_consts+4600(SB), R4
 	MOVW	(R2)(R4), R5
 	ADD	$1, R5, R5
 	MOVW	R5, (R2)(R4)
@@ -648949,7 +648214,7 @@ pc4280:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn3400(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+4616(SB), R4
+	MOVD	·_consts+4600(SB), R4
 	MOVW	(R3)(R4), R5
 	ADD	$1, R5, R5
 	MOVD	240(R0), R6
@@ -649076,7 +648341,7 @@ pc4724:
 	MOVD	R0, R1
 	JMP	pc4832
 pc4748:
-	MOVD	·_consts+4608(SB), R1
+	MOVD	·_consts+4592(SB), R1
 	MOVD	R2, (R5)(R1)
 pc4760:
 	MOVD	R0, 184(RSP)
@@ -650332,7 +649597,7 @@ pc508:
 	MOVD	R8, 216(RSP)
 	MOVD	R10, 168(RSP)
 	MOVD	R11, 160(RSP)
-	MOVD	·_consts+4600(SB), R12
+	MOVD	·_consts+4584(SB), R12
 	MOVW	(R5)(R12), R12
 	TBNZ	$0, R12, pc2032
 	JMP	pc1776
@@ -650521,7 +649786,7 @@ pc1328:
 	MOVD	200(RSP), R7
 	MOVD	(R5)(R7), R7
 	CBZ	R7, pc1416
-	MOVD	·_consts+4624(SB), R8
+	MOVD	·_consts+4608(SB), R8
 	MOVD	(R5)(R8), R9
 	ADD	$1, R9, R9
 	MOVD	R9, (R5)(R8)
@@ -650691,7 +649956,7 @@ pc1856:
 pc1888:
 	MOVD	ZR, R10
 pc1892:
-	MOVD	·_consts+4600(SB), R6
+	MOVD	·_consts+4584(SB), R6
 	MOVW	(R5)(R6), R6
 	CMPW	R6, R12
 	BNE	pc1932
@@ -650752,7 +650017,7 @@ pc2032:
 	MOVD	160(RSP), R11
 	MOVD	R0, R1
 pc2080:
-	MOVD	·_consts+4600(SB), R6
+	MOVD	·_consts+4584(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc2028
 	MOVD	R6, R12
@@ -655242,7 +654507,7 @@ pc888:
 	MOVD	$2147483648, R8
 	CMP	R8, R0
 	BLO	pc1028
-	MOVD	·_consts+4640(SB), R8
+	MOVD	·_consts+4624(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc944
 	MOVD	$-14, R0
@@ -662298,11 +661563,11 @@ pc2320:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc2380:
-	MOVD	·_consts+4648(SB), R6
+	MOVD	·_consts+4632(SB), R6
 	MOVW	(R3)(R6), R6
 	TBNZ	$0, R6, pc2884
 pc2396:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R3)(R7), R7
 	CMPW	R7, R6
 	BNE	pc2316
@@ -662473,7 +661738,7 @@ pc2884:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc2944:
-	MOVD	·_consts+4648(SB), R6
+	MOVD	·_consts+4632(SB), R6
 	MOVW	(R3)(R6), R6
 	TBNZ	$0, R6, pc2884
 	JMP	pc2396
@@ -662687,7 +661952,7 @@ pc724:
 	MOVD	R9, (R6)(R7)
 	MOVWU	R11, R7
 	MOVD	R10, (R6)(R7)
-	MOVD	·_consts+4656(SB), R7
+	MOVD	·_consts+4640(SB), R7
 	MOVD	(R6)(R7), R6
 	SUB	$1, R5, R5
 	MOVD	R5, 240(R0)
@@ -663263,7 +662528,7 @@ pc2696:
 	MOVD	ZR, (R6)(R9)
 	MOVD	(R6)(R5), R5
 	TBZ	$0, R5, pc3052
-	MOVD	·_consts+4656(SB), R4
+	MOVD	·_consts+4640(SB), R4
 	SUB	$176, R8, R5
 	MOVD	R5, 248(RSP)
 	MOVD	64(R0), R7
@@ -663678,12 +662943,12 @@ pc248:
 	MOVD	m+0(FP), R0
 pc304:
 	ADD	$32, R2, R7
-	LDP	·_consts+4664(SB), (R10, R11)
+	LDP	·_consts+4648(SB), (R10, R11)
 	MOVD	(R3)(R10), R10
 	MOVWU	(R3)(R11), R11
 	LSR	$6, R7, R12
 	ADD	R8>>6, R12, R12
-	MOVD	·_consts+4680(SB), R13
+	MOVD	·_consts+4664(SB), R13
 	MOVWU	(R3)(R13), R13
 	LSR	R13, R12, R13
 	ADD	R12, R13, R12
@@ -663945,12 +663210,12 @@ pc1212:
 	ADD	$32, R13, R7
 	MOVD	(R3)(R4), R12
 	MOVD	R12, 200(RSP)
-	LDP	·_consts+4664(SB), (R14, R15)
+	LDP	·_consts+4648(SB), (R14, R15)
 	MOVD	(R3)(R14), R14
 	MOVWU	(R3)(R15), R15
 	LSR	$6, R7, R16
 	ADD	R12>>6, R16, R16
-	MOVD	·_consts+4680(SB), R17
+	MOVD	·_consts+4664(SB), R17
 	MOVWU	(R3)(R17), R17
 	LSR	R17, R16, R17
 	ADD	R16, R17, R16
@@ -664151,12 +663416,12 @@ pc1920:
 	ADD	$32, R12, R7
 	MOVD	(R3)(R4), R10
 	MOVD	R10, 128(RSP)
-	LDP	·_consts+4664(SB), (R14, R15)
+	LDP	·_consts+4648(SB), (R14, R15)
 	MOVD	(R3)(R14), R14
 	MOVWU	(R3)(R15), R15
 	LSR	$6, R7, R16
 	ADD	R10>>6, R16, R16
-	MOVD	·_consts+4680(SB), R17
+	MOVD	·_consts+4664(SB), R17
 	MOVWU	(R3)(R17), R17
 	LSR	R17, R16, R17
 	ADD	R16, R17, R16
@@ -664639,7 +663904,7 @@ pc484:
 	MOVD	$1051840, R12
 	JMP	pc1220
 pc512:
-	MOVD	·_consts+4688(SB), R6
+	MOVD	·_consts+4672(SB), R6
 	MOVW	(R5)(R6), R6
 	MOVD	72(R3), R7
 	ADD	$44, R7, R7
@@ -664668,7 +663933,7 @@ pc608:
 pc624:
 	MOVW	R12, 124(RSP)
 	AND	$15, R12, R6
-	MOVD	·_consts+4696(SB), R7
+	MOVD	·_consts+4680(SB), R7
 	MOVW	(R5)(R7), R7
 	CMPW	$10, R6
 	CSET	EQ, R6
@@ -665493,8 +664758,8 @@ pc212:
 	MOVD	32(R0), R7
 	MOVD	240(R0), R6
 pc244:
-	MOVD	·_consts+4488(SB), R4
-	MOVD	·_consts+4136(SB), R5
+	MOVD	·_consts+4472(SB), R4
+	MOVD	·_consts+4120(SB), R5
 	MOVD	(R7)(R5), R1
 	SUB	$1, R6, R5
 	MOVW	(R7)(R4), R4
@@ -665552,7 +664817,7 @@ pc420:
 	MOVD	(R3)(R8), R9
 	ADD	R6, R9, R9
 	MOVD	R9, (R3)(R8)
-	MOVD	·_consts+4496(SB), R10
+	MOVD	·_consts+4480(SB), R10
 	MOVD	(R3)(R10), R10
 	CBZ	R10, pc668
 	CMP	R9, R10
@@ -665616,7 +664881,7 @@ pc620:
 	MOVD	R2, R4
 pc668:
 	MOVD	R6, 264(RSP)
-	MOVD	·_consts+4504(SB), R10
+	MOVD	·_consts+4488(SB), R10
 	MOVD	(R3)(R10), R3
 	CBZ	R3, pc804
 	CMP	R3, R9
@@ -665797,7 +665062,7 @@ pc1200:
 	MOVD	(R7)(R11), R17
 	CMPW	R14, R16
 	BEQ	pc1408
-	MOVD	·_consts+4704(SB), R14
+	MOVD	·_consts+4688(SB), R14
 	MOVBU	(R7)(R14), R16
 	CBNZW	R16, pc1408
 	MOVD	R17, 248(RSP)
@@ -666837,7 +666102,7 @@ TEXT ·Fn3668(SB), $784-36
 	MOVD	R3, l2+24(FP)
 	MOVD	32(R0), R4
 	MOVD	R4, 768(RSP)
-	MOVD	·_consts+4616(SB), R5
+	MOVD	·_consts+4600(SB), R5
 	MOVD	240(R0), R6
 	MOVW	(R4)(R5), R5
 	TBNZ	$0, R5, pc5588
@@ -666896,7 +666161,7 @@ pc196:
 	MOVW	(R4)(R9), R12
 	MOVD	(R4)(R10), R13
 	TBZ	$0, R7, pc276
-	MOVD	·_consts+4600(SB), R7
+	MOVD	·_consts+4584(SB), R7
 	MOVW	(R4)(R7), R7
 	TBZ	$0, R7, pc280
 	MOVW	R12, 88(RSP)
@@ -667593,13 +666858,13 @@ pc2760:
 	MOVD	$3, R14
 pc2764:
 	TBNZ	$0, R7, pc2788
-	MOVD	·_consts+4600(SB), R15
+	MOVD	·_consts+4584(SB), R15
 	MOVW	(R4)(R15), R15
 	CMPW	R15, R7
 	BNE	pc140
 pc2788:
 	TBNZ	$0, R5, pc2812
-	MOVD	·_consts+4616(SB), R7
+	MOVD	·_consts+4600(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	R7, R5
 	BNE	pc80
@@ -668374,7 +667639,7 @@ pc5496:
 	MOVD	R0, R6
 	MOVD	m+0(FP), R0
 pc5564:
-	MOVD	·_consts+4600(SB), R7
+	MOVD	·_consts+4584(SB), R7
 	MOVW	(R4)(R7), R7
 	TBNZ	$0, R7, pc5496
 	JMP	pc280
@@ -668395,7 +667660,7 @@ pc5588:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc5628:
-	MOVD	·_consts+4616(SB), R6
+	MOVD	·_consts+4600(SB), R6
 	MOVW	(R4)(R6), R6
 	TBNZ	$0, R6, pc5584
 	MOVD	R5, R7
@@ -668961,7 +668226,7 @@ pc1948:
 	MOVD	ZR, R0
 	JMP	pc2064
 pc2008:
-	MOVD	·_consts+4720(SB), R5
+	MOVD	·_consts+4704(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -668986,7 +668251,7 @@ pc2064:
 	MOVD	R4, R1
 	MOVD	R3, R5
 pc2088:
-	MOVD	·_consts+4712(SB), R6
+	MOVD	·_consts+4696(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R1, R6
 	MOVD	R6, 240(R0)
@@ -670327,7 +669592,7 @@ pc328:
 	CMPW	$1, R9
 	BNE	pc420
 	MOVD	R5, 144(RSP)
-	MOVD	·_consts+4728(SB), R7
+	MOVD	·_consts+4712(SB), R7
 	ADD	$64, R6, R6
 	MOVD	R6, 104(RSP)
 	MOVD	(R5)(R7), R7
@@ -671168,14 +670433,14 @@ pc3152:
 pc3196:
 	MOVWU	R6, R8
 	MOVD	R7, (R5)(R8)
-	MOVD	·_consts+4728(SB), R8
+	MOVD	·_consts+4712(SB), R8
 	MOVD	(R5)(R8), R9
 	CMP	R9, R7
 	CSEL	EQ, R6, R9, R10
 	MOVD	R10, (R5)(R8)
 	BNE	pc3148
 	CBNZ	R7, pc464
-	MOVD	·_consts+4736(SB), R6
+	MOVD	·_consts+4720(SB), R6
 	MOVD	(R5)(R6), R2
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -671675,7 +670940,7 @@ TEXT ·Fn3748(SB), $240-64
 pc104:
 	MOVD	32(R0), R8
 	TBZ	$0, R6, pc204
-	MOVD	·_consts+4744(SB), R9
+	MOVD	·_consts+4728(SB), R9
 	MOVBU	(R8)(R9), R10
 	CBNZW	R10, pc204
 	MOVD	$1, R5
@@ -672776,7 +672041,7 @@ pc1256:
 	MOVD	64(R3), R7
 	SUB	$16, R7, R10
 	MOVD	R10, 64(R3)
-	MOVD	·_consts+4752(SB), R10
+	MOVD	·_consts+4736(SB), R10
 	MOVW	(R4)(R10), R10
 	CMPW	$5, R10
 	BHI	pc1688
@@ -672784,11 +672049,11 @@ pc1256:
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1308:
-	MOVD	·_consts+4760(SB), R11
+	MOVD	·_consts+4744(SB), R11
 	MOVW	(R4)(R11), R11
 	CMPW	R8, R11
 	BHI	pc1356
-	MOVD	·_consts+4768(SB), R12
+	MOVD	·_consts+4752(SB), R12
 	MOVW	(R4)(R12), R12
 	ADD	R11, R12, R11
 	SUB	$1, R11, R11
@@ -672800,11 +672065,11 @@ pc1356:
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1372:
-	MOVD	·_consts+4776(SB), R11
+	MOVD	·_consts+4760(SB), R11
 	MOVW	(R4)(R11), R11
 	CMPW	R8, R11
 	BHI	pc1432
-	MOVD	·_consts+4784(SB), R12
+	MOVD	·_consts+4768(SB), R12
 	MOVW	(R4)(R12), R12
 	ADD	R11, R12, R11
 	SUB	$1, R11, R11
@@ -672818,11 +672083,11 @@ pc1432:
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1448:
-	MOVD	·_consts+4792(SB), R11
+	MOVD	·_consts+4776(SB), R11
 	MOVW	(R4)(R11), R11
 	CMPW	R8, R11
 	BHI	pc1508
-	MOVD	·_consts+4800(SB), R12
+	MOVD	·_consts+4784(SB), R12
 	MOVW	(R4)(R12), R12
 	ADD	R11, R12, R11
 	SUB	$1, R11, R11
@@ -672836,11 +672101,11 @@ pc1508:
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1524:
-	MOVD	·_consts+4808(SB), R11
+	MOVD	·_consts+4792(SB), R11
 	MOVW	(R4)(R11), R11
 	CMPW	R8, R11
 	BHI	pc1584
-	MOVD	·_consts+4816(SB), R12
+	MOVD	·_consts+4800(SB), R12
 	MOVW	(R4)(R12), R12
 	ADD	R11, R12, R11
 	SUB	$1, R11, R11
@@ -672854,14 +672119,14 @@ pc1584:
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1600:
-	MOVD	·_consts+4824(SB), R10
+	MOVD	·_consts+4808(SB), R10
 	MOVW	(R4)(R10), R10
 	CMPW	R8, R10
 	BLS	pc1628
 	MOVD	$-1, R8
 	JMP	pc1856
 pc1628:
-	MOVD	·_consts+4832(SB), R11
+	MOVD	·_consts+4816(SB), R11
 	MOVW	(R4)(R11), R11
 	ADD	R10, R11, R10
 	SUB	$1, R10, R10
@@ -672888,7 +672153,7 @@ pc1688:
 	SUB	$8, R7, R6
 	MOVWU	R6, R6
 	MOVW	R8, (R4)(R6)
-	MOVD	·_consts+4760(SB), R6
+	MOVD	·_consts+4744(SB), R6
 	MOVD	(R4)(R6), R2
 	SUB	$1, R5, R6
 	MOVD	R6, 240(R3)
@@ -673262,16 +672527,16 @@ pc68:
 	MOVD	ZR, (R6)(R15)
 	MOVD	ZR, (R6)(R16)
 	MOVD	ZR, (R6)(R17)
-	MOVD	·_consts+4840(SB), R10
+	MOVD	·_consts+4824(SB), R10
 	MOVW	(R6)(R10), R10
 	MOVW	R10, (R6)(R19)
-	MOVD	·_consts+4848(SB), R10
+	MOVD	·_consts+4832(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVD	R10, (R6)(R20)
-	MOVD	·_consts+4856(SB), R10
+	MOVD	·_consts+4840(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVD	R10, (R6)(R21)
-	MOVD	·_consts+4864(SB), R10
+	MOVD	·_consts+4848(SB), R10
 	MOVD	(R6)(R10), R10
 	MOVD	R10, (R6)(R22)
 	MOVD	$-4353, R10
@@ -676288,7 +675553,7 @@ pc112:
 	MOVD	(R11)(R12), R12
 	CMP	R12, R1
 	BEQ	pc264
-	MOVD	·_consts+4872(SB), R12
+	MOVD	·_consts+4856(SB), R12
 	MOVBU	(R11)(R12), R13
 	CBNZW	R13, pc264
 	MOVD	$1, R5
@@ -676319,7 +675584,7 @@ pc112:
 	MOVD	208(RSP), R10
 pc264:
 	TBNZ	$31, R6, pc372
-	MOVD	·_consts+4880(SB), R12
+	MOVD	·_consts+4864(SB), R12
 	MOVBU	(R11)(R12), R13
 	CBNZW	R13, pc372
 	MOVD	$1, R5
@@ -677463,7 +676728,7 @@ pc1200:
 	MOVD	(R6)(R15), R16
 	CMP	R16, R1
 	BEQ	pc1332
-	MOVD	·_consts+4888(SB), R16
+	MOVD	·_consts+4872(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc1332
 	MOVD	$1, R7
@@ -677930,7 +677195,7 @@ pc408:
 	MOVD	$4294967296, R12
 	CMP	R12, R10
 	BLO	pc556
-	MOVD	·_consts+4896(SB), R12
+	MOVD	·_consts+4880(SB), R12
 	MOVBU	(R7)(R12), R14
 	CBNZW	R14, pc556
 	MOVD	$1, R5
@@ -677963,7 +677228,7 @@ pc556:
 	MOVWU	R12, R12
 	MOVBU	(R7)(R12), R12
 	TBZ	$1, R12, pc672
-	MOVD	·_consts+4904(SB), R12
+	MOVD	·_consts+4888(SB), R12
 	MOVBU	(R7)(R12), R14
 	CBNZW	R14, pc672
 	MOVD	$1, R5
@@ -678007,7 +677272,7 @@ pc672:
 	MVN	R10, R16
 	CMPW	R16, R15
 	BLS	pc960
-	MOVD	·_consts+4912(SB), R15
+	MOVD	·_consts+4896(SB), R15
 	MOVBU	(R7)(R15), R16
 	CBNZW	R16, pc960
 	MOVD	$1, R5
@@ -678040,7 +677305,7 @@ pc672:
 	MOVD	192(RSP), R5
 	JMP	pc960
 pc848:
-	MOVD	·_consts+4912(SB), R15
+	MOVD	·_consts+4896(SB), R15
 	MOVBU	(R7)(R15), R16
 	CBNZW	R16, pc960
 	MOVD	$1, R5
@@ -678339,7 +677604,7 @@ pc1888:
 	ADD	R5, R4, R4
 	MOVD	R4, (R7)(R2)
 	MOVW	(R7)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R7)(R3), R4
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R4, R2
@@ -678350,7 +677615,7 @@ pc1888:
 	MOVD	ZR, (R7)(R2)
 	JMP	pc2040
 pc1996:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R7)(R2), R4
 	MOVW	(R7)(R3), R5
 	UBFX	$9, R5, $23, R5
@@ -678741,7 +678006,7 @@ pc244:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc320:
-	MOVD	·_consts+4936(SB), R12
+	MOVD	·_consts+4920(SB), R12
 	MOVD	64(R0), R13
 	SUB	$32, R13, R14
 	SUB	$8, R13, R15
@@ -678998,19 +678263,19 @@ pc1208:
 	ADD	$72, R19, R13
 	MOVWU	R13, R13
 	MOVD	R12, (R6)(R13)
-	MOVD	·_consts+4944(SB), R12
+	MOVD	·_consts+4928(SB), R12
 	MOVW	(R6)(R12), R13
 	ADD	$1, R13, R13
 	MOVW	R13, (R6)(R12)
-	MOVD	·_consts+4952(SB), R12
+	MOVD	·_consts+4936(SB), R12
 	MOVW	(R6)(R12), R14
 	ADD	$1, R14, R15
 	MOVW	R15, (R6)(R12)
 	CMPW	$4096, R14
 	BLT	pc1332
-	MOVD	·_consts+4952(SB), R12
+	MOVD	·_consts+4936(SB), R12
 	MOVW	ZR, (R6)(R12)
-	LDP	·_consts+4960(SB), (R12, R14)
+	LDP	·_consts+4944(SB), (R12, R14)
 	MOVD	(R6)(R12), R12
 	MOVW	R13, R13
 	NOP
@@ -679151,7 +678416,7 @@ pc1752:
 	BNE	pc1948
 	ADD	$8, R4, R3
 	MOVWU	R3, R3
-	MOVD	·_consts+4936(SB), R5
+	MOVD	·_consts+4920(SB), R5
 	MOVD	(R6)(R5), R5
 	SUB	$1, R1, R7
 	MOVD	(R6)(R3), R3
@@ -679165,20 +678430,20 @@ pc1752:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+4944(SB), R4
+	MOVD	·_consts+4928(SB), R4
 	MOVW	(R3)(R4), R5
 	SUB	$1, R5, R5
 	MOVD	240(R0), R6
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+4952(SB), R4
+	MOVD	·_consts+4936(SB), R4
 	MOVW	(R3)(R4), R7
 	ADD	$1, R7, R8
 	MOVW	R8, (R3)(R4)
 	CMPW	$4096, R7
 	BLT	pc1924
-	MOVD	·_consts+4952(SB), R4
+	MOVD	·_consts+4936(SB), R4
 	MOVW	ZR, (R3)(R4)
-	LDP	·_consts+4960(SB), (R4, R7)
+	LDP	·_consts+4944(SB), (R4, R7)
 	MOVD	(R3)(R4), R4
 	MOVW	R5, R5
 	NOP
@@ -682186,7 +681451,7 @@ gcasmdivd316:
 	MOVD	224(RSP), R8
 	JMP	pc480
 pc380:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc404
 	MOVD	224(RSP), R8
@@ -682239,7 +681504,7 @@ pc524:
 	MOVD	224(RSP), R8
 	JMP	pc656
 pc564:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc596
 	MOVD	m+0(FP), R0
@@ -682365,7 +681630,7 @@ pc736:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc1128
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc1128
 	MOVD	$1, R6
@@ -682571,12 +681836,12 @@ gcasmdivd1668:
 	MOVD	368(RSP), R5
 	JMP	pc1864
 pc1700:
-	MOVD	·_consts+4976(SB), R4
+	MOVD	·_consts+4960(SB), R4
 	MOVD	368(RSP), R5
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
-	MOVD	·_consts+4984(SB), R4
+	MOVD	·_consts+4968(SB), R4
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
@@ -682672,7 +681937,7 @@ gcasmdivd1980:
 	MOVD	256(RSP), R8
 	JMP	pc2144
 pc2044:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc2068
 	MOVD	256(RSP), R8
@@ -682725,7 +681990,7 @@ pc2188:
 	MOVD	256(RSP), R8
 	JMP	pc2320
 pc2228:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc2260
 	MOVD	m+0(FP), R0
@@ -682850,7 +682115,7 @@ pc2368:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc2788
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc2788
 	MOVD	$1, R6
@@ -683063,7 +682328,7 @@ gcasmdivd3340:
 	MOVD	224(RSP), R8
 	JMP	pc3504
 pc3404:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc3428
 	MOVD	224(RSP), R8
@@ -683116,7 +682381,7 @@ pc3548:
 	MOVD	224(RSP), R8
 	JMP	pc3680
 pc3588:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc3620
 	MOVD	m+0(FP), R0
@@ -683239,7 +682504,7 @@ pc3764:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc4140
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc4140
 	MOVD	$1, R6
@@ -683445,12 +682710,12 @@ gcasmdivd4680:
 	MOVD	368(RSP), R5
 	JMP	pc4876
 pc4712:
-	MOVD	·_consts+4976(SB), R4
+	MOVD	·_consts+4960(SB), R4
 	MOVD	368(RSP), R5
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
-	MOVD	·_consts+4984(SB), R4
+	MOVD	·_consts+4968(SB), R4
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
@@ -683546,7 +682811,7 @@ gcasmdivd4992:
 	MOVD	256(RSP), R8
 	JMP	pc5156
 pc5056:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc5080
 	MOVD	256(RSP), R8
@@ -683599,7 +682864,7 @@ pc5200:
 	MOVD	256(RSP), R8
 	JMP	pc5332
 pc5240:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc5272
 	MOVD	m+0(FP), R0
@@ -683722,7 +682987,7 @@ pc5380:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc5792
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc5792
 	MOVD	$1, R6
@@ -683940,7 +683205,7 @@ gcasmdivd6360:
 	MOVD	224(RSP), R8
 	JMP	pc6524
 pc6424:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc6448
 	MOVD	224(RSP), R8
@@ -683993,7 +683258,7 @@ pc6568:
 	MOVD	224(RSP), R8
 	JMP	pc6700
 pc6608:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc6640
 	MOVD	m+0(FP), R0
@@ -684114,7 +683379,7 @@ pc6792:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc7152
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc7152
 	MOVD	$1, R6
@@ -684320,12 +683585,12 @@ gcasmdivd7692:
 	MOVD	368(RSP), R5
 	JMP	pc7888
 pc7724:
-	MOVD	·_consts+4976(SB), R4
+	MOVD	·_consts+4960(SB), R4
 	MOVD	368(RSP), R5
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
-	MOVD	·_consts+4984(SB), R4
+	MOVD	·_consts+4968(SB), R4
 	MOVD	(R5)(R4), R6
 	ADD	$1, R6, R6
 	MOVD	R6, (R5)(R4)
@@ -684421,7 +683686,7 @@ gcasmdivd8004:
 	MOVD	256(RSP), R8
 	JMP	pc8168
 pc8068:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc8092
 	MOVD	256(RSP), R8
@@ -684474,7 +683739,7 @@ pc8212:
 	MOVD	256(RSP), R8
 	JMP	pc8344
 pc8252:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc8284
 	MOVD	m+0(FP), R0
@@ -684595,7 +683860,7 @@ pc8392:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc8796
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc8796
 	MOVD	$1, R6
@@ -684805,7 +684070,7 @@ pc9216:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$1, R12, pc9536
-	MOVD	·_consts+5008(SB), R12
+	MOVD	·_consts+4992(SB), R12
 	MOVBU	(R5)(R12), R13
 	CBNZW	R13, pc9536
 	MOVD	$1, R6
@@ -684997,12 +684262,12 @@ gcasmdivd10040:
 	MOVD	360(RSP), R5
 	JMP	pc10240
 pc10072:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	360(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -685080,7 +684345,7 @@ pc10272:
 	ADD	R11, R9, R9
 	MOVD	R9, (R5)(R2)
 	MOVW	(R5)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -685094,7 +684359,7 @@ pc10424:
 	ADD	$48, R1, R2
 	MOVWU	R2, R2
 	MOVW	(R5)(R2), R2
-	MOVD	·_consts+4928(SB), R9
+	MOVD	·_consts+4912(SB), R9
 	MOVD	(R5)(R9), R11
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R11, R2
@@ -685386,12 +684651,12 @@ gcasmdivd11324:
 	MOVD	344(RSP), R5
 	JMP	pc11524
 pc11356:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	344(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -685469,7 +684734,7 @@ pc11556:
 	ADD	R3, R10, R3
 	MOVD	R3, (R5)(R2)
 	MOVW	(R5)(R9), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -685480,7 +684745,7 @@ pc11556:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc11760
 pc11708:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R9
 	ADD	$48, R1, R10
 	MOVWU	R10, R10
@@ -685773,12 +685038,12 @@ gcasmdivd12600:
 	MOVD	360(RSP), R5
 	JMP	pc12800
 pc12632:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	360(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -685856,7 +685121,7 @@ pc12832:
 	ADD	R10, R9, R9
 	MOVD	R9, (R5)(R2)
 	MOVW	(R5)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -685867,7 +685132,7 @@ pc12832:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc13036
 pc12984:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R9
 	ADD	$48, R1, R10
 	MOVWU	R10, R10
@@ -686160,12 +685425,12 @@ gcasmdivd13876:
 	MOVD	344(RSP), R5
 	JMP	pc14076
 pc13908:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	344(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -686243,7 +685508,7 @@ pc14108:
 	ADD	R3, R10, R3
 	MOVD	R3, (R5)(R2)
 	MOVW	(R5)(R9), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -686257,7 +685522,7 @@ pc14260:
 	ADD	$48, R1, R2
 	MOVWU	R2, R2
 	MOVW	(R5)(R2), R2
-	MOVD	·_consts+4928(SB), R9
+	MOVD	·_consts+4912(SB), R9
 	MOVD	(R5)(R9), R10
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R10, R2
@@ -686547,12 +685812,12 @@ gcasmdivd15152:
 	MOVD	360(RSP), R5
 	JMP	pc15352
 pc15184:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	360(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -686630,7 +685895,7 @@ pc15384:
 	ADD	R10, R9, R9
 	MOVD	R9, (R5)(R2)
 	MOVW	(R5)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -686641,7 +685906,7 @@ pc15384:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc15588
 pc15536:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R9
 	ADD	$48, R1, R10
 	MOVWU	R10, R10
@@ -686934,12 +686199,12 @@ gcasmdivd16428:
 	MOVD	344(RSP), R5
 	JMP	pc16628
 pc16460:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	344(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -687017,7 +686282,7 @@ pc16660:
 	ADD	R3, R10, R3
 	MOVD	R3, (R5)(R2)
 	MOVW	(R5)(R9), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R9
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R9, R2
@@ -687031,7 +686296,7 @@ pc16812:
 	ADD	$48, R1, R2
 	MOVWU	R2, R2
 	MOVW	(R5)(R2), R2
-	MOVD	·_consts+4928(SB), R9
+	MOVD	·_consts+4912(SB), R9
 	MOVD	(R5)(R9), R10
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R10, R2
@@ -687321,12 +686586,12 @@ gcasmdivd17704:
 	MOVD	360(RSP), R5
 	JMP	pc17904
 pc17736:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	360(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -687403,7 +686668,7 @@ pc17936:
 	MOVWU	(R5)(R9), R10
 	ADD	R3, R10, R3
 	MOVD	R3, (R5)(R2)
-	MOVD	·_consts+4920(SB), R2
+	MOVD	·_consts+4904(SB), R2
 	MOVD	(R5)(R2), R3
 	MOVW	(R5)(R9), R9
 	UBFX	$9, R9, $23, R9
@@ -687415,7 +686680,7 @@ pc17936:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc18140
 pc18088:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R9
 	ADD	$48, R1, R10
 	MOVWU	R10, R10
@@ -687741,7 +687006,7 @@ pc84:
 	MOVW	(R6)(R15), R21
 	MOVW	(R6)(R17), R22
 	TBZ	$1, R19, pc412
-	MOVD	·_consts+5016(SB), R10
+	MOVD	·_consts+5000(SB), R10
 	MOVBU	(R6)(R10), R16
 	CBNZW	R16, pc404
 	MOVD	$1, R7
@@ -687778,7 +687043,7 @@ pc404:
 	JMP	pc1408
 pc412:
 	CBNZW	R21, pc540
-	MOVD	·_consts+5024(SB), R10
+	MOVD	·_consts+5008(SB), R10
 	MOVBU	(R6)(R10), R16
 	CBNZW	R16, pc532
 	MOVD	$1, R7
@@ -688102,7 +687367,7 @@ pc1408:
 	MOVWU	R20, R20
 	MOVBU	(R6)(R20), R20
 	TBZ	$1, R20, pc1704
-	MOVD	·_consts+5008(SB), R20
+	MOVD	·_consts+4992(SB), R20
 	MOVBU	(R6)(R20), R21
 	CBNZW	R21, pc1704
 	MOVD	$1, R7
@@ -688311,7 +687576,7 @@ gcasmdivd2216:
 	MOVD	544(RSP), R0
 	JMP	pc2384
 pc2280:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc2304
 	MOVD	544(RSP), R0
@@ -688366,7 +687631,7 @@ pc2432:
 	MOVD	544(RSP), R7
 	JMP	pc2564
 pc2472:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc2504
 	MOVD	m+0(FP), R5
@@ -688468,7 +687733,7 @@ pc2692:
 	MOVWU	R21, R21
 	MOVBU	(R6)(R21), R21
 	TBZ	$1, R21, pc2984
-	MOVD	·_consts+5008(SB), R21
+	MOVD	·_consts+4992(SB), R21
 	MOVBU	(R6)(R21), R22
 	CBNZW	R22, pc2984
 	MOVD	$1, R7
@@ -688657,7 +687922,7 @@ pc3368:
 	MOVWU	R19, R19
 	MOVBU	(R6)(R19), R19
 	TBZ	$1, R19, pc3652
-	MOVD	·_consts+5008(SB), R19
+	MOVD	·_consts+4992(SB), R19
 	MOVBU	(R6)(R19), R20
 	CBNZW	R20, pc3652
 	MOVD	$1, R7
@@ -688844,7 +688109,7 @@ pc4036:
 	MOVW	(R5)(R10), R15
 	MOVW	(R5)(R11), R16
 	TBZ	$1, R12, pc4260
-	MOVD	·_consts+5016(SB), R7
+	MOVD	·_consts+5000(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc4252
 	MOVD	$1, R6
@@ -688874,7 +688139,7 @@ pc4252:
 	JMP	pc5220
 pc4260:
 	CBNZW	R15, pc4360
-	MOVD	·_consts+5024(SB), R7
+	MOVD	·_consts+5008(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc4352
 	MOVD	$1, R6
@@ -689190,7 +688455,7 @@ pc5220:
 	MOVWU	R15, R15
 	MOVBU	(R5)(R15), R15
 	TBZ	$1, R15, pc5496
-	MOVD	·_consts+5008(SB), R15
+	MOVD	·_consts+4992(SB), R15
 	MOVBU	(R5)(R15), R16
 	CBNZW	R16, pc5496
 	MOVD	$1, R6
@@ -689394,7 +688659,7 @@ gcasmdivd6012:
 	MOVD	544(RSP), R13
 	JMP	pc6176
 pc6076:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc6100
 	MOVD	544(RSP), R13
@@ -689447,7 +688712,7 @@ pc6220:
 	MOVD	544(RSP), R13
 	JMP	pc6352
 pc6260:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc6292
 	MOVD	m+0(FP), R5
@@ -689546,7 +688811,7 @@ pc6508:
 	ADD	R4, R12, R4
 	MOVD	R4, (R5)(R2)
 	MOVW	(R5)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R4
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R4, R2
@@ -689560,7 +688825,7 @@ pc6660:
 	ADD	$48, R1, R2
 	MOVWU	R2, R2
 	MOVW	(R5)(R2), R2
-	MOVD	·_consts+4928(SB), R4
+	MOVD	·_consts+4912(SB), R4
 	MOVD	(R5)(R4), R12
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R12, R2
@@ -689744,7 +689009,7 @@ pc7108:
 	MOVD	600(RSP), R13
 	MOVW	(R5)(R13), R14
 	TBZ	$1, R7, pc7356
-	MOVD	·_consts+5016(SB), R6
+	MOVD	·_consts+5000(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc7348
 	MOVD	$1, R7
@@ -689772,7 +689037,7 @@ pc7348:
 	JMP	pc8300
 pc7356:
 	CBNZW	R12, pc7448
-	MOVD	·_consts+5024(SB), R6
+	MOVD	·_consts+5008(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc7440
 	MOVD	$1, R7
@@ -690152,7 +689417,7 @@ gcasmdivd8612:
 	MOVD	520(RSP), R8
 	JMP	pc8776
 pc8676:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc8700
 	MOVD	520(RSP), R8
@@ -690205,7 +689470,7 @@ pc8820:
 	MOVD	520(RSP), R8
 	JMP	pc8952
 pc8860:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc8892
 	MOVD	m+0(FP), R5
@@ -690407,7 +689672,7 @@ pc9432:
 	MOVD	(R6)(R4), R20
 	ADD	R20, R19, R19
 	MOVD	R19, (R6)(R4)
-	MOVD	·_consts+4920(SB), R4
+	MOVD	·_consts+4904(SB), R4
 	MOVD	(R6)(R4), R19
 	MOVW	(R6)(R17), R17
 	UBFX	$9, R17, $23, R17
@@ -690422,7 +689687,7 @@ pc9584:
 	ADD	$48, R10, R4
 	MOVWU	R4, R4
 	MOVW	(R6)(R4), R4
-	MOVD	·_consts+4928(SB), R19
+	MOVD	·_consts+4912(SB), R19
 	MOVD	(R6)(R19), R20
 	UBFX	$9, R4, $23, R4
 	ADD	R4, R20, R4
@@ -690629,7 +689894,7 @@ pc10084:
 	MOVW	(R5)(R10), R15
 	MOVW	(R5)(R11), R16
 	TBZ	$1, R12, pc10380
-	MOVD	·_consts+5016(SB), R7
+	MOVD	·_consts+5000(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc10372
 	MOVD	$1, R6
@@ -690659,7 +689924,7 @@ pc10372:
 	JMP	pc11340
 pc10380:
 	CBNZW	R15, pc10480
-	MOVD	·_consts+5024(SB), R7
+	MOVD	·_consts+5008(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc10472
 	MOVD	$1, R6
@@ -690972,7 +690237,7 @@ pc11340:
 	MOVWU	R15, R15
 	MOVBU	(R5)(R15), R15
 	TBZ	$1, R15, pc11604
-	MOVD	·_consts+5008(SB), R15
+	MOVD	·_consts+4992(SB), R15
 	MOVBU	(R5)(R15), R16
 	CBNZW	R16, pc11604
 	MOVD	$1, R6
@@ -691176,7 +690441,7 @@ gcasmdivd12120:
 	MOVD	528(RSP), R13
 	JMP	pc12284
 pc12184:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc12208
 	MOVD	528(RSP), R13
@@ -691229,7 +690494,7 @@ pc12328:
 	MOVD	528(RSP), R13
 	JMP	pc12460
 pc12368:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc12400
 	MOVD	m+0(FP), R5
@@ -691326,7 +690591,7 @@ pc12612:
 	ADD	R4, R7, R4
 	MOVD	R4, (R5)(R2)
 	MOVW	(R5)(R3), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R4
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R4, R2
@@ -691337,7 +690602,7 @@ pc12612:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc12812
 pc12760:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R4
 	ADD	$48, R1, R7
 	MOVWU	R7, R7
@@ -691521,7 +690786,7 @@ pc13208:
 	MOVD	536(RSP), R13
 	MOVW	(R5)(R13), R14
 	TBZ	$1, R7, pc13444
-	MOVD	·_consts+5016(SB), R6
+	MOVD	·_consts+5000(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc13436
 	MOVD	$1, R7
@@ -691549,7 +690814,7 @@ pc13436:
 	JMP	pc14388
 pc13444:
 	CBNZW	R12, pc13536
-	MOVD	·_consts+5024(SB), R6
+	MOVD	·_consts+5008(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc13528
 	MOVD	$1, R7
@@ -691929,7 +691194,7 @@ gcasmdivd14700:
 	MOVD	480(RSP), R8
 	JMP	pc14864
 pc14764:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc14788
 	MOVD	480(RSP), R8
@@ -691982,7 +691247,7 @@ pc14908:
 	MOVD	480(RSP), R8
 	JMP	pc15040
 pc14948:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc14980
 	MOVD	m+0(FP), R5
@@ -692288,7 +691553,7 @@ pc15856:
 	MOVWU	(R6)(R16), R21
 	ADD	R20, R21, R20
 	MOVD	R20, (R6)(R4)
-	MOVD	·_consts+4920(SB), R4
+	MOVD	·_consts+4904(SB), R4
 	MOVD	(R6)(R4), R20
 	MOVW	(R6)(R16), R16
 	UBFX	$9, R16, $23, R16
@@ -692300,7 +691565,7 @@ pc15856:
 	MOVD	ZR, (R6)(R4)
 	JMP	pc16044
 pc16000:
-	MOVD	·_consts+4928(SB), R4
+	MOVD	·_consts+4912(SB), R4
 	MOVD	(R6)(R4), R20
 	MOVW	(R6)(R16), R21
 	UBFX	$9, R21, $23, R21
@@ -692508,7 +691773,7 @@ pc16500:
 	MOVW	(R5)(R10), R15
 	MOVW	(R5)(R11), R16
 	TBZ	$1, R12, pc16788
-	MOVD	·_consts+5016(SB), R7
+	MOVD	·_consts+5000(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc16780
 	MOVD	$1, R6
@@ -692538,7 +691803,7 @@ pc16780:
 	JMP	pc17748
 pc16788:
 	CBNZW	R15, pc16888
-	MOVD	·_consts+5024(SB), R7
+	MOVD	·_consts+5008(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBNZW	R12, pc16880
 	MOVD	$1, R6
@@ -692851,7 +692116,7 @@ pc17748:
 	MOVWU	R15, R15
 	MOVBU	(R5)(R15), R15
 	TBZ	$1, R15, pc18012
-	MOVD	·_consts+5008(SB), R15
+	MOVD	·_consts+4992(SB), R15
 	MOVBU	(R5)(R15), R16
 	CBNZW	R16, pc18012
 	MOVD	$1, R6
@@ -693055,7 +692320,7 @@ gcasmdivd18528:
 	MOVD	528(RSP), R13
 	JMP	pc18692
 pc18592:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc18616
 	MOVD	528(RSP), R13
@@ -693108,7 +692373,7 @@ pc18736:
 	MOVD	528(RSP), R13
 	JMP	pc18868
 pc18776:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc18808
 	MOVD	m+0(FP), R5
@@ -693205,7 +692470,7 @@ pc19020:
 	ADD	R3, R7, R3
 	MOVD	R3, (R5)(R2)
 	MOVW	(R5)(R4), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R5)(R3), R4
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R4, R2
@@ -693216,7 +692481,7 @@ pc19020:
 	MOVD	ZR, (R5)(R2)
 	JMP	pc19220
 pc19168:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R5)(R2), R4
 	ADD	$48, R1, R7
 	MOVWU	R7, R7
@@ -693400,7 +692665,7 @@ pc19616:
 	MOVD	536(RSP), R13
 	MOVW	(R5)(R13), R14
 	TBZ	$1, R7, pc19852
-	MOVD	·_consts+5016(SB), R6
+	MOVD	·_consts+5000(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc19844
 	MOVD	$1, R7
@@ -693428,7 +692693,7 @@ pc19844:
 	JMP	pc20796
 pc19852:
 	CBNZW	R12, pc19944
-	MOVD	·_consts+5024(SB), R6
+	MOVD	·_consts+5008(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc19936
 	MOVD	$1, R7
@@ -693808,7 +693073,7 @@ gcasmdivd21108:
 	MOVD	480(RSP), R8
 	JMP	pc21272
 pc21172:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc21196
 	MOVD	480(RSP), R8
@@ -693861,7 +693126,7 @@ pc21316:
 	MOVD	480(RSP), R8
 	JMP	pc21448
 pc21356:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc21388
 	MOVD	m+0(FP), R5
@@ -694172,7 +693437,7 @@ pc22272:
 	ADD	R19, R20, R19
 	MOVD	R19, (R6)(R4)
 	MOVW	(R6)(R10), R4
-	MOVD	·_consts+4920(SB), R10
+	MOVD	·_consts+4904(SB), R10
 	MOVD	(R6)(R10), R19
 	UBFX	$9, R4, $23, R4
 	ADD	R4, R19, R4
@@ -694183,7 +693448,7 @@ pc22272:
 	MOVD	ZR, (R6)(R4)
 	JMP	pc22476
 pc22424:
-	MOVD	·_consts+4928(SB), R4
+	MOVD	·_consts+4912(SB), R4
 	MOVD	(R6)(R4), R19
 	ADD	$48, R16, R20
 	MOVWU	R20, R20
@@ -694382,7 +693647,7 @@ pc22920:
 	MOVD	576(RSP), R13
 	MOVW	(R5)(R13), R14
 	TBZ	$1, R7, pc23168
-	MOVD	·_consts+5016(SB), R6
+	MOVD	·_consts+5000(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc23160
 	MOVD	$1, R7
@@ -694410,7 +693675,7 @@ pc23160:
 	JMP	pc24112
 pc23168:
 	CBNZW	R12, pc23260
-	MOVD	·_consts+5024(SB), R6
+	MOVD	·_consts+5008(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc23252
 	MOVD	$1, R7
@@ -694790,7 +694055,7 @@ gcasmdivd24424:
 	MOVD	520(RSP), R8
 	JMP	pc24588
 pc24488:
-	MOVD	·_consts+4992(SB), R8
+	MOVD	·_consts+4976(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBZW	R9, pc24512
 	MOVD	520(RSP), R8
@@ -694843,7 +694108,7 @@ pc24632:
 	MOVD	520(RSP), R8
 	JMP	pc24764
 pc24672:
-	MOVD	·_consts+5000(SB), R6
+	MOVD	·_consts+4984(SB), R6
 	MOVBU	(R7)(R6), R8
 	CBZW	R8, pc24704
 	MOVD	m+0(FP), R5
@@ -695311,7 +694576,7 @@ pc956:
 	MOVD	R20, 64(R0)
 	MOVBU	(R7)(R14), R21
 	TBZ	$1, R21, pc1184
-	MOVD	·_consts+5008(SB), R21
+	MOVD	·_consts+4992(SB), R21
 	MOVBU	(R7)(R21), R22
 	CBNZW	R22, pc1184
 	MOVD	$1, R5
@@ -695492,7 +694757,7 @@ pc1640:
 	MOVD	R20, 280(RSP)
 	MOVBU	(R7)(R20), R21
 	TBZ	$1, R21, pc1820
-	MOVD	·_consts+5008(SB), R21
+	MOVD	·_consts+4992(SB), R21
 	MOVBU	(R7)(R21), R22
 	CBNZW	R22, pc1820
 	MOVD	$1, R5
@@ -695733,13 +694998,13 @@ pc2484:
 	MOVD	·_consts+368(SB), R4
 	MOVD	(R5)(R4), R6
 	MOVD	ZR, (R5)(R4)
-	MOVD	·_consts+5032(SB), R4
+	MOVD	·_consts+5016(SB), R4
 	MOVD	(R5)(R4), R4
 	MOVD	288(RSP), R7
 	MOVD	R4, (R5)(R7)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R6, (R5)(R4)
-	MOVD	·_consts+5032(SB), R4
+	MOVD	·_consts+5016(SB), R4
 	MOVD	120(RSP), R6
 	MOVD	R6, (R5)(R4)
 	MOVD	·_consts+1960(SB), R4
@@ -695765,7 +695030,7 @@ pc2608:
 	MOVW	104(RSP), R6
 	CMPW	$20, R6
 	BLO	pc2704
-	MOVD	·_consts+5040(SB), R6
+	MOVD	·_consts+5024(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBZW	R7, pc2644
 	MOVD	$-5, R6
@@ -695794,7 +695059,7 @@ pc2704:
 	MOVBU	99(RSP), R6
 	UBFIZ	$3, R6, $8, R6
 	ADD	R6<<1, R6, R6
-	MOVD	·_consts+5048(SB), R7
+	MOVD	·_consts+5032(SB), R7
 	ADD	R6, R7, R6
 	MOVWU	R6, R6
 	MOVW	(R2)(R6), R6
@@ -696263,7 +695528,7 @@ pc676:
 	MOVWU	R5, R12
 	MOVW	(R6)(R12), R16
 	CBNZW	R16, pc808
-	MOVD	·_consts+5056(SB), R16
+	MOVD	·_consts+5040(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc808
 	MOVD	R5, 136(RSP)
@@ -696351,7 +695616,7 @@ pc936:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1060
-	MOVD	·_consts+5064(SB), R5
+	MOVD	·_consts+5048(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc1060
 	MOVD	$1, R6
@@ -696379,7 +695644,7 @@ pc1060:
 	MOVWU	R5, R5
 	MOVBU	(R3)(R5), R5
 	TBNZ	$2, R5, pc1156
-	MOVD	·_consts+5072(SB), R5
+	MOVD	·_consts+5056(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc1156
 	MOVD	$1, R6
@@ -697506,7 +696771,7 @@ pc72:
 	MOVD	R11, 176(RSP)
 	JMP	pc1588
 pc180:
-	MOVD	·_consts+5080(SB), R9
+	MOVD	·_consts+5064(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc332
 	MOVD	$1, R8
@@ -697563,7 +696828,7 @@ pc368:
 	MOVD	R11, 176(RSP)
 	MOVW	(R6)(R11), R13
 	CBNZW	R13, pc500
-	MOVD	·_consts+5056(SB), R13
+	MOVD	·_consts+5040(SB), R13
 	MOVBU	(R6)(R13), R14
 	CBNZW	R14, pc500
 	MOVD	R10, 160(RSP)
@@ -697737,7 +697002,7 @@ pc940:
 	MOVD	168(RSP), R12
 	JMP	pc1220
 pc1008:
-	MOVD	·_consts+5096(SB), R9
+	MOVD	·_consts+5080(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1220
 	MOVD	$1, R10
@@ -697847,7 +697112,7 @@ pc1260:
 	CALL ·gcasmFwdH_base_Wasm_trap_unreachable(SB)
 	JMP	pc1572
 pc1416:
-	MOVD	·_consts+5088(SB), R9
+	MOVD	·_consts+5072(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc332
 	MOVD	$1, R10
@@ -698419,7 +697684,7 @@ pc1412:
 	CMN	$496, R7
 	BEQ	pc5680
 	ADD	$496, R7, R3
-	MOVD	·_consts+5104(SB), R11
+	MOVD	·_consts+5088(SB), R11
 	MOVD	(R5)(R11), R11
 	ADD	$1, R11, R11
 	MOVWU	R3, R3
@@ -698760,7 +698025,7 @@ pc2636:
 	MOVD	R3, R4
 	MOVD	R2, R3
 pc2652:
-	MOVD	·_consts+5112(SB), R7
+	MOVD	·_consts+5096(SB), R7
 	MOVD	64(R0), R8
 	SUB	$32, R8, R9
 	SUB	$8, R8, R10
@@ -699056,7 +698321,7 @@ pc3428:
 	ORR	R4, R7, R4
 	MOVD	496(RSP), R7
 	MOVW	R4, (R2)(R7)
-	MOVD	·_consts+5120(SB), R4
+	MOVD	·_consts+5104(SB), R4
 	MOVW	(R2)(R4), R4
 	CMPW	$10, R4
 	BHI	pc4036
@@ -699096,19 +698361,19 @@ pc3800:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBZ	R0, pc4016
-	MOVD	·_consts+5120(SB), R6
+	MOVD	·_consts+5104(SB), R6
 	MOVW	(R4)(R6), R6
 	CMPW	$10, R6
 	BHI	pc3924
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$8, R0, R8
 	MOVWU	R8, R8
 	MOVD	R7, (R4)(R8)
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	R0, (R4)(R7)
 	ADD	$1, R6, R6
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	R6, (R4)(R7)
 	JMP	pc3984
 pc3924:
@@ -699124,7 +698389,7 @@ pc3924:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+5120(SB), R3
+	MOVD	·_consts+5104(SB), R3
 	MOVD	240(R0), R5
 	MOVW	(R4)(R3), R6
 	MOVD	R0, R3
@@ -699226,7 +698491,7 @@ pc4264:
 	MOVD	480(RSP), R9
 	MOVW	(R7)(R9), R10
 	CBNZW	R10, pc4380
-	MOVD	·_consts+5056(SB), R10
+	MOVD	·_consts+5040(SB), R10
 	MOVBU	(R7)(R10), R11
 	CBNZW	R11, pc4380
 	MOVD	$1, R5
@@ -699498,7 +698763,7 @@ pc5120:
 	BNE	pc5068
 	JMP	pc5228
 pc5152:
-	MOVD	·_consts+5136(SB), R6
+	MOVD	·_consts+5120(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc5228
 	MOVD	$1, R7
@@ -699702,7 +698967,7 @@ pc5808:
 	MOVWU	R7, R8
 	MOVW	(R3)(R8), R9
 	CBNZW	R9, pc5916
-	MOVD	·_consts+5056(SB), R9
+	MOVD	·_consts+5040(SB), R9
 	MOVBU	(R3)(R9), R10
 	CBNZW	R10, pc5916
 	MOVD	R7, 296(RSP)
@@ -700343,7 +699608,7 @@ pc2040:
 	MOVD	$-11, R17
 	JMP	pc2188
 pc2048:
-	MOVD	·_consts+5144(SB), R8
+	MOVD	·_consts+5128(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc2120
 	MOVD	$1, R7
@@ -701129,7 +700394,7 @@ pc2016:
 pc2084:
 	CMPW	$6, R13
 	BEQ	pc2188
-	MOVD	·_consts+5152(SB), R12
+	MOVD	·_consts+5136(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc2188
 	MOVD	$1, R7
@@ -701513,7 +700778,7 @@ pc496:
 	CBNZW	R10, pc948
 	MOVW	R0, 156(RSP)
 	MOVW	R9, 148(RSP)
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -701753,7 +701018,7 @@ pc1360:
 	MOVD	$-12, R0
 	JMP	pc1024
 pc1392:
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -701832,7 +701097,7 @@ pc1672:
 	MOVWU	R9, R9
 	UBFX	$2, R8, $30, R8
 	MOVW	R8, (R5)(R9)
-	MOVD	·_consts+5160(SB), R8
+	MOVD	·_consts+5144(SB), R8
 	MOVW	(R5)(R8), R8
 	MOVW	144(RSP), R9
 	AND	$16, R9, R10
@@ -701881,7 +701146,7 @@ pc1672:
 	MOVD	32(R4), R5
 	MOVD	240(R4), R6
 	TBNZ	$31, R0, pc2512
-	MOVD	·_consts+5168(SB), R7
+	MOVD	·_consts+5152(SB), R7
 	MOVD	(R5)(R7), R1
 	CMN	$4096, R1
 	BLS	pc1900
@@ -701899,7 +701164,7 @@ pc1900:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+5176(SB), R4
+	MOVD	·_consts+5160(SB), R4
 	MOVD	(R2)(R4), R2
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -701987,7 +701252,7 @@ pc2232:
 	MOVWU	R9, R9
 	MOVBU	(R5)(R9), R9
 	TBZ	$0, R9, pc2336
-	MOVD	·_consts+4168(SB), R9
+	MOVD	·_consts+4152(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc2464
 	MOVD	$1, R7
@@ -702367,7 +701632,7 @@ pc260:
 pc280:
 	CMPW	$3, R9
 	BHI	pc416
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc384
 	MOVD	$1, R7
@@ -702428,7 +701693,7 @@ pc472:
 	JMP	pc600
 pc488:
 	BHI	pc596
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc588
 	MOVD	$1, R7
@@ -702486,7 +701751,7 @@ pc660:
 pc676:
 	CMPW	$3, R13
 	BHI	pc1464
-	MOVD	·_consts+5192(SB), R11
+	MOVD	·_consts+5176(SB), R11
 	MOVBU	(R6)(R11), R13
 	CBNZW	R13, pc788
 	MOVD	R12, 120(RSP)
@@ -702545,7 +701810,7 @@ pc860:
 pc880:
 	CMPW	$3, R13
 	BHI	pc1016
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc984
 	MOVD	$1, R7
@@ -702602,7 +701867,7 @@ pc1056:
 pc1072:
 	CMPW	$3, R12
 	BHI	pc1192
-	MOVD	·_consts+5192(SB), R12
+	MOVD	·_consts+5176(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc1184
 	MOVD	R11, 120(RSP)
@@ -702650,7 +701915,7 @@ pc1216:
 pc1232:
 	CMPW	$3, R9
 	BHI	pc1352
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc1344
 	MOVW	R12, 100(RSP)
@@ -702733,7 +701998,7 @@ pc1488:
 pc1512:
 	CMPW	$3, R9
 	BHI	pc1632
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc1624
 	MOVW	R13, 96(RSP)
@@ -702817,7 +702082,7 @@ pc1776:
 pc1796:
 	CMPW	$3, R9
 	BHI	pc1932
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc1900
 	MOVD	$1, R7
@@ -702878,7 +702143,7 @@ pc1988:
 	JMP	pc2116
 pc2004:
 	BHI	pc2112
-	MOVD	·_consts+5184(SB), R9
+	MOVD	·_consts+5168(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc2104
 	MOVD	$1, R7
@@ -703130,7 +702395,7 @@ pc180:
 	HINT	$0
 	CMP	R15, R7
 	BHS	pc292
-	MOVD	·_consts+5200(SB), R5
+	MOVD	·_consts+5184(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc228
 	MOVD	$-14, R1
@@ -703176,7 +702441,7 @@ pc308:
 	JMP	pc1668
 pc356:
 	CBZ	R5, pc472
-	MOVD	·_consts+5208(SB), R5
+	MOVD	·_consts+5192(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc384
 	MOVD	$-14, R1
@@ -703320,7 +702585,7 @@ pc828:
 	HINT	$0
 	CMP	R12, R3
 	BLS	pc936
-	MOVD	·_consts+5224(SB), R5
+	MOVD	·_consts+5208(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc872
 	MOVD	$-14, R1
@@ -703431,7 +702696,7 @@ pc1180:
 	CBZ	R5, pc1436
 	CMP	R11, R5
 	BLO	pc1296
-	MOVD	·_consts+5232(SB), R5
+	MOVD	·_consts+5216(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc1232
 	MOVD	$-14, R1
@@ -703503,7 +702768,7 @@ pc1416:
 pc1436:
 	CMP	$4, R11
 	BLO	pc1540
-	MOVD	·_consts+5240(SB), R5
+	MOVD	·_consts+5224(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBNZW	R6, pc1540
 	MOVD	R11, 144(RSP)
@@ -703544,7 +702809,7 @@ pc1564:
 	MOVD	$-14, R1
 	JMP	pc1668
 pc1584:
-	MOVD	·_consts+5216(SB), R5
+	MOVD	·_consts+5200(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc1608
 	MOVD	$-14, R1
@@ -703737,7 +703002,7 @@ pc172:
 	MOVD	·_consts+368(SB), R7
 	MOVD	R8, (R4)(R7)
 pc288:
-	MOVD	·_consts+5248(SB), R5
+	MOVD	·_consts+5232(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -703827,7 +703092,7 @@ pc588:
 	MOVD	$290, R10
 	MOVD	R10, (R4)(R8)
 	CBZ	R9, pc672
-	MOVD	·_consts+5256(SB), R5
+	MOVD	·_consts+5240(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -703955,7 +703220,7 @@ pc1060:
 	MOVWU	R5, R5
 	MOVD	(R3)(R5), R5
 	CBZ	R5, pc1144
-	MOVD	·_consts+5272(SB), R5
+	MOVD	·_consts+5256(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc1144
 	MOVD	$1, R6
@@ -703976,7 +703241,7 @@ pc1060:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R7
 pc1144:
-	MOVD	·_consts+5264(SB), R5
+	MOVD	·_consts+5248(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc1212
 	MOVD	$1, R6
@@ -704321,7 +703586,7 @@ pc344:
 	MOVW	R9, (R6)(R8)
 	JMP	pc552
 pc412:
-	MOVD	·_consts+5280(SB), R9
+	MOVD	·_consts+5264(SB), R9
 	MOVW	(R6)(R9), R9
 	CBZW	R9, pc552
 	ADD	$48, R7, R9
@@ -705226,7 +704491,7 @@ pc872:
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
 	TBZ	$0, R12, pc1048
-	MOVD	·_consts+5288(SB), R8
+	MOVD	·_consts+5272(SB), R8
 	MOVBU	(R5)(R8), R11
 	CBNZW	R11, pc1248
 	MOVD	$1, R6
@@ -705528,7 +704793,7 @@ pc1896:
 	MOVD	R0, R9
 	MOVD	R2, R0
 pc2032:
-	MOVD	·_consts+5296(SB), R3
+	MOVD	·_consts+5280(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R0, R3
 	MOVD	R3, 240(R9)
@@ -705980,7 +705245,7 @@ pc484:
 	MOVD	$16777217, R19
 	CMNW	R19, R17
 	BGT	pc656
-	MOVD	·_consts+4112(SB), R15
+	MOVD	·_consts+4096(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBZW	R16, pc552
 	MOVD	ZR, R15
@@ -708280,13 +707545,13 @@ pc200:
 	MOVD	R3, 160(RSP)
 	MOVD	R8, 232(RSP)
 	MOVD	R10, 104(RSP)
-	MOVD	·_consts+5304(SB), R9
+	MOVD	·_consts+5288(SB), R9
 	MOVW	(R5)(R9), R9
 	CBNZW	R9, pc292
 	MOVD	·_consts+368(SB), R9
 	MOVD	(R5)(R9), R11
 	MOVD	ZR, (R5)(R9)
-	MOVD	·_consts+5312(SB), R9
+	MOVD	·_consts+5296(SB), R9
 	MOVD	(R5)(R9), R9
 	MOVWU	R9, R9
 	MOVW	(R5)(R9), R12
@@ -708554,13 +707819,13 @@ pc1288:
 	MOVD	$2, R7
 pc1292:
 	MOVW	R7, 92(RSP)
-	MOVD	·_consts+5304(SB), R9
+	MOVD	·_consts+5288(SB), R9
 	MOVW	(R5)(R9), R9
 	CBNZW	R9, pc1372
 	MOVD	·_consts+368(SB), R9
 	MOVD	(R5)(R9), R10
 	MOVD	ZR, (R5)(R9)
-	MOVD	·_consts+5312(SB), R9
+	MOVD	·_consts+5296(SB), R9
 	MOVD	(R5)(R9), R9
 	MOVWU	R9, R9
 	MOVW	(R5)(R9), R11
@@ -708633,7 +707898,7 @@ pc1556:
 	MOVD	R6, (R5)(R7)
 	MOVD	R9, (R5)(R4)
 	MOVD	R9, (R5)(R3)
-	MOVD	·_consts+5320(SB), R3
+	MOVD	·_consts+5304(SB), R3
 	MOVD	(R5)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R0)
@@ -708833,7 +708098,7 @@ pc92:
 	SUB	$16, R7, R8
 	MOVD	R8, 256(RSP)
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+5320(SB), R9
+	MOVD	·_consts+5304(SB), R9
 	SUB	$48, R7, R10
 	SUB	$24, R7, R11
 	MOVWU	R11, R11
@@ -709128,7 +708393,7 @@ pc924:
 	MOVD	R10, 224(RSP)
 	MOVD	R11, 312(RSP)
 	MOVD	R14, 240(RSP)
-	MOVD	·_consts+5328(SB), R12
+	MOVD	·_consts+5312(SB), R12
 	MOVD	64(R0), R13
 	SUB	$32, R13, R15
 	SUB	$8, R13, R17
@@ -709518,7 +708783,7 @@ pc2512:
 pc2568:
 	CMPW	$2, R4
 	BEQ	pc3184
-	MOVD	·_consts+5336(SB), R10
+	MOVD	·_consts+5320(SB), R10
 	MOVD	(R6)(R10), R10
 	ADD	$1, R10, R10
 	UBFX	$1, R10, $1, R10
@@ -709530,7 +708795,7 @@ pc2568:
 	ADD	$1, R12, R12
 	NOP
 	MOVH	R12, (R6)(R10)
-	MOVD	·_consts+5344(SB), R12
+	MOVD	·_consts+5328(SB), R12
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc2908
 	MOVH	(R6)(R10), R12
@@ -709608,7 +708873,7 @@ pc2920:
 	MOVD	$-13, R1
 	JMP	pc3056
 pc2932:
-	MOVD	·_consts+5320(SB), R3
+	MOVD	·_consts+5304(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -709624,7 +708889,7 @@ pc2932:
 	MOVD	$-12, R14
 	JMP	pc3032
 pc2984:
-	MOVD	·_consts+5320(SB), R3
+	MOVD	·_consts+5304(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -709646,7 +708911,7 @@ pc3032:
 	RET	(R30)
 pc3056:
 	MOVW	R1, 112(RSP)
-	MOVD	·_consts+5320(SB), R3
+	MOVD	·_consts+5304(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -709670,7 +708935,7 @@ pc3108:
 	JMP	pc3032
 pc3136:
 	MOVW	R1, 108(RSP)
-	MOVD	·_consts+5328(SB), R5
+	MOVD	·_consts+5312(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -714566,7 +713831,7 @@ pc100:
 	MOVD	R13, (R9)(R11)
 	MOVD	(R9)(R14), R13
 	CBZ	R13, pc2072
-	MOVD	·_consts+5360(SB), R6
+	MOVD	·_consts+5344(SB), R6
 	MOVD	64(R0), R7
 	SUB	$32, R7, R4
 	SUB	$8, R7, R10
@@ -714909,7 +714174,7 @@ pc1312:
 	ADD	$1, R10, R12
 	MOVD	R12, (R9)(R7)
 	TBZ	$63, R10, pc1464
-	MOVD	·_consts+5368(SB), R7
+	MOVD	·_consts+5352(SB), R7
 	MOVBU	(R9)(R7), R10
 	CBNZW	R10, pc1464
 	MOVB	R17, (R9)(R7)
@@ -716042,7 +715307,7 @@ pc4844:
 	MOVD	R13, (R9)(R11)
 	MOVD	(R9)(R14), R13
 	CBZ	R13, pc6768
-	MOVD	·_consts+5360(SB), R6
+	MOVD	·_consts+5344(SB), R6
 	MOVD	64(R0), R7
 	SUB	$32, R7, R4
 	SUB	$8, R7, R10
@@ -716385,7 +715650,7 @@ pc6008:
 	ADD	$1, R10, R12
 	MOVD	R12, (R9)(R7)
 	TBZ	$63, R10, pc6160
-	MOVD	·_consts+5368(SB), R7
+	MOVD	·_consts+5352(SB), R7
 	MOVBU	(R9)(R7), R10
 	CBNZW	R10, pc6160
 	MOVB	R17, (R9)(R7)
@@ -717514,7 +716779,7 @@ pc9560:
 	MOVD R0, r0+48(FP)
 	RET	(R30)
 pc9580:
-	MOVD	·_consts+5352(SB), R5
+	MOVD	·_consts+5336(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc9616
 	MOVD	R8, 240(R0)
@@ -717584,7 +716849,7 @@ pc9828:
 	MOVD	R4, R5
 	MOVD	R3, R4
 pc9840:
-	MOVD	·_consts+5360(SB), R3
+	MOVD	·_consts+5344(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R9, R3
 	MOVD	R3, 240(R4)
@@ -717765,7 +717030,7 @@ pc10444:
 	MOVD	l4+40(FP), R5
 	JMP	pc9672
 pc10480:
-	MOVD	·_consts+5360(SB), R3
+	MOVD	·_consts+5344(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R9, R3
 	MOVD	R3, 240(R4)
@@ -718147,7 +717412,7 @@ pc11760:
 	MOVD	R4, R5
 	MOVD	R3, R4
 pc11772:
-	MOVD	·_consts+5360(SB), R3
+	MOVD	·_consts+5344(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R9, R3
 	MOVD	R3, 240(R4)
@@ -718328,7 +717593,7 @@ pc12376:
 	MOVD	l4+40(FP), R5
 	JMP	pc11604
 pc12412:
-	MOVD	·_consts+5360(SB), R3
+	MOVD	·_consts+5344(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R9, R3
 	MOVD	R3, 240(R4)
@@ -720612,7 +719877,7 @@ pc504:
 	MOVW	(R8)(R17), R17
 	CMPW	$0, R17
 	BLE	pc632
-	MOVD	·_consts+5376(SB), R13
+	MOVD	·_consts+5360(SB), R13
 	MOVBU	(R8)(R13), R15
 	CBNZW	R15, pc624
 	MOVD	$1, R5
@@ -720903,7 +720168,7 @@ pc1512:
 	MOVD	(R8)(R10), R11
 	CMP	R6, R11
 	BGE	pc1644
-	MOVD	·_consts+5384(SB), R6
+	MOVD	·_consts+5368(SB), R6
 	MOVBU	(R8)(R6), R11
 	CBNZW	R11, pc1644
 	MOVD	$1, R5
@@ -720934,7 +720199,7 @@ pc1644:
 	MOVD	R11, R0
 	JMP	pc1768
 pc1664:
-	MOVD	·_consts+5392(SB), R11
+	MOVD	·_consts+5376(SB), R11
 	MOVBU	(R8)(R11), R12
 	CBZW	R12, pc1688
 	MOVD	ZR, R0
@@ -720970,7 +720235,7 @@ pc1768:
 	ADD	R0, R5, R5
 	CMP	R5, R6
 	BLO	pc1868
-	MOVD	·_consts+5400(SB), R5
+	MOVD	·_consts+5384(SB), R5
 	MOVBU	(R8)(R5), R6
 	CBNZW	R6, pc1868
 	MOVD	$1, R6
@@ -720997,7 +720262,7 @@ pc1868:
 	MOVD	192(RSP), R5
 	MOVH	(R8)(R5), R5
 	TBZ	$31, R5, pc1960
-	MOVD	·_consts+5408(SB), R5
+	MOVD	·_consts+5392(SB), R5
 	MOVBU	(R8)(R5), R6
 	CBNZW	R6, pc1960
 	MOVD	$1, R6
@@ -721140,7 +720405,7 @@ pc2364:
 	MOVD	(R8)(R11), R12
 	CMP	R10, R12
 	BGE	pc2500
-	MOVD	·_consts+5384(SB), R10
+	MOVD	·_consts+5368(SB), R10
 	MOVBU	(R8)(R10), R12
 	CBNZW	R12, pc2500
 	MOVD	$1, R5
@@ -721172,7 +720437,7 @@ pc2500:
 	MOVD	R12, R0
 	JMP	pc2628
 pc2520:
-	MOVD	·_consts+5392(SB), R12
+	MOVD	·_consts+5376(SB), R12
 	MOVBU	(R8)(R12), R13
 	CBZW	R13, pc2544
 	MOVD	ZR, R0
@@ -721209,7 +720474,7 @@ pc2628:
 	ADD	R0, R6, R6
 	CMP	R6, R10
 	BLO	pc2732
-	MOVD	·_consts+5400(SB), R6
+	MOVD	·_consts+5384(SB), R6
 	MOVBU	(R8)(R6), R10
 	CBNZW	R10, pc2732
 	MOVD	$1, R5
@@ -721238,7 +720503,7 @@ pc2732:
 	MOVWU	R6, R6
 	MOVH	(R8)(R6), R6
 	TBZ	$31, R6, pc2832
-	MOVD	·_consts+5408(SB), R6
+	MOVD	·_consts+5392(SB), R6
 	MOVBU	(R8)(R6), R10
 	CBNZW	R10, pc2832
 	MOVD	$1, R5
@@ -721372,7 +720637,7 @@ pc3200:
 	MOVD	(R5)(R10), R11
 	CMP	R9, R11
 	BGE	pc3332
-	MOVD	·_consts+5384(SB), R9
+	MOVD	·_consts+5368(SB), R9
 	MOVBU	(R5)(R9), R11
 	CBNZW	R11, pc3332
 	MOVD	$1, R6
@@ -721406,7 +720671,7 @@ pc3332:
 	MOVD	R11, R1
 	JMP	pc3472
 pc3356:
-	MOVD	·_consts+5392(SB), R11
+	MOVD	·_consts+5376(SB), R11
 	MOVBU	(R5)(R11), R12
 	CBZW	R12, pc3380
 	MOVD	ZR, R1
@@ -721445,7 +720710,7 @@ pc3472:
 	ADD	R1, R7, R7
 	CMP	R7, R9
 	BLO	pc3580
-	MOVD	·_consts+5400(SB), R7
+	MOVD	·_consts+5384(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBNZW	R9, pc3580
 	MOVD	$1, R6
@@ -721475,7 +720740,7 @@ pc3580:
 	MOVWU	R7, R7
 	MOVH	(R5)(R7), R7
 	TBZ	$31, R7, pc3688
-	MOVD	·_consts+5408(SB), R7
+	MOVD	·_consts+5392(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBNZW	R9, pc3688
 	MOVD	$1, R6
@@ -721656,7 +720921,7 @@ pc352:
 	MOVW	(R5)(R9), R10
 	CBNZW	R10, pc552
 	CBZ	R8, pc508
-	MOVD	·_consts+5424(SB), R7
+	MOVD	·_consts+5408(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc508
 	MOVD	$1, R8
@@ -721769,7 +721034,7 @@ pc784:
 	JMP	pc920
 pc808:
 	CBZ	R8, pc888
-	MOVD	·_consts+5432(SB), R7
+	MOVD	·_consts+5416(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc888
 	MOVD	$1, R8
@@ -721967,7 +721232,7 @@ pc1340:
 	JMP	pc1832
 pc1504:
 	CBZ	R15, pc1588
-	MOVD	·_consts+5424(SB), R11
+	MOVD	·_consts+5408(SB), R11
 	MOVBU	(R5)(R11), R12
 	CBNZW	R12, pc1588
 	MOVD	$1, R6
@@ -722017,7 +721282,7 @@ pc1588:
 	JMP	pc1832
 pc1680:
 	CBZ	R15, pc1760
-	MOVD	·_consts+5432(SB), R11
+	MOVD	·_consts+5416(SB), R11
 	MOVBU	(R5)(R11), R12
 	CBNZW	R12, pc1760
 	MOVD	$1, R6
@@ -722159,7 +721424,7 @@ pc2116:
 	JMP	pc944
 pc2176:
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+5416(SB), R7
+	MOVD	·_consts+5400(SB), R7
 	MOVBU	(R5)(R7), R12
 	CBZW	R12, pc2204
 	MOVD	$-22, R0
@@ -722795,7 +722060,7 @@ pc764:
 	CSEL	NE, R10, R7, R7
 	CMPW	R8, R7
 	BLE	pc868
-	MOVD	·_consts+5448(SB), R9
+	MOVD	·_consts+5432(SB), R9
 	MOVD	(R3)(R9), R9
 	MOVD	·_consts+3184(SB), R10
 	MOVW	(R3)(R10), R10
@@ -722806,7 +722071,7 @@ pc868:
 	MOVD	·_consts+3184(SB), R9
 	MOVW	ZR, (R3)(R9)
 pc880:
-	MOVD	·_consts+5440(SB), R9
+	MOVD	·_consts+5424(SB), R9
 	MOVW	(R3)(R9), R10
 	CMPW	$0, R10
 	BLE	pc940
@@ -723672,7 +722937,7 @@ pc3856:
 	CSEL	LO, R11, R6, R6
 	CMP	R6, R2
 	BLS	pc3952
-	MOVD	·_consts+5456(SB), R6
+	MOVD	·_consts+5440(SB), R6
 	MOVBU	(R1)(R6), R7
 	CBNZW	R7, pc4236
 	MOVD	$1, R5
@@ -724444,7 +723709,7 @@ pc1176:
 	MOVWU	R4, R8
 	MOVD	(R6)(R8), R8
 	TBNZ	$3, R8, pc1272
-	MOVD	·_consts+5464(SB), R8
+	MOVD	·_consts+5448(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1272
 	MOVD	$1, R7
@@ -724473,7 +723738,7 @@ pc1272:
 	MOVWU	R8, R8
 	MOVD	(R6)(R8), R8
 	CBNZ	R8, pc1368
-	MOVD	·_consts+5472(SB), R7
+	MOVD	·_consts+5456(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc1312
 	MOVD	ZR, R1
@@ -724660,7 +723925,7 @@ pc1856:
 	CBZW	R3, pc1960
 	CMP	R7, R1
 	BEQ	pc1960
-	MOVD	·_consts+5480(SB), R8
+	MOVD	·_consts+5464(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1960
 	MOVD	R7, 168(RSP)
@@ -725199,7 +724464,7 @@ pc1288:
 	MOVD	ZR, (R3)(R6)
 	MOVD	(R3)(R5), R5
 	TBZ	$0, R5, pc1520
-	MOVD	·_consts+4656(SB), R5
+	MOVD	·_consts+4640(SB), R5
 	MOVD	(R3)(R5), R5
 	SUB	$1, R4, R6
 	MOVD	R6, 240(R2)
@@ -725526,7 +724791,7 @@ pc452:
 	MOVW	l3+32(FP), R4
 	JMP	pc632
 pc524:
-	MOVD	·_consts+5488(SB), R5
+	MOVD	·_consts+5472(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBZW	R8, pc556
 	MOVD	R6, 240(R0)
@@ -725596,7 +724861,7 @@ pc732:
 	CSEL	HI, R11, R15, R11
 	MOVD	R11, 120(RSP)
 	TBZ	$1, R14, pc892
-	MOVD	·_consts+4904(SB), R14
+	MOVD	·_consts+4888(SB), R14
 	MOVBU	(R7)(R14), R15
 	CBNZW	R15, pc892
 	MOVD	$1, R5
@@ -725644,7 +724909,7 @@ pc892:
 	MVN	R11, R17
 	CMPW	R17, R16
 	BLS	pc1212
-	MOVD	·_consts+4912(SB), R16
+	MOVD	·_consts+4896(SB), R16
 	MOVBU	(R7)(R16), R17
 	CBNZW	R17, pc1212
 	MOVD	$1, R5
@@ -725681,7 +724946,7 @@ pc892:
 	MOVD	112(RSP), R5
 	JMP	pc1212
 pc1084:
-	MOVD	·_consts+4912(SB), R16
+	MOVD	·_consts+4896(SB), R16
 	MOVBU	(R7)(R16), R17
 	CBNZW	R17, pc1212
 	MOVD	$1, R5
@@ -725770,7 +725035,7 @@ pc1396:
 	CBNZ	R5, pc2036
 	MOVBU	(R7)(R8), R5
 	TBZ	$7, R5, pc1504
-	MOVD	·_consts+5496(SB), R5
+	MOVD	·_consts+5480(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBNZW	R8, pc1504
 	MOVD	$1, R8
@@ -725812,7 +725077,7 @@ pc1504:
 	ADD	R4, R3, R3
 	MOVD	R3, (R7)(R2)
 	MOVW	(R7)(R15), R2
-	MOVD	·_consts+4920(SB), R3
+	MOVD	·_consts+4904(SB), R3
 	MOVD	(R7)(R3), R4
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R4, R2
@@ -725823,7 +725088,7 @@ pc1504:
 	MOVD	ZR, (R7)(R2)
 	JMP	pc1656
 pc1612:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R7)(R2), R4
 	MOVW	(R7)(R15), R5
 	UBFX	$9, R5, $23, R5
@@ -725963,7 +725228,7 @@ pc2036:
 	CBNZ	R5, pc2676
 	MOVBU	(R7)(R8), R5
 	TBZ	$7, R5, pc2144
-	MOVD	·_consts+5496(SB), R5
+	MOVD	·_consts+5480(SB), R5
 	MOVBU	(R7)(R5), R8
 	CBNZW	R8, pc2144
 	MOVD	$1, R8
@@ -726004,7 +725269,7 @@ pc2144:
 	MOVD	(R7)(R2), R4
 	ADD	R3, R4, R3
 	MOVD	R3, (R7)(R2)
-	MOVD	·_consts+4920(SB), R2
+	MOVD	·_consts+4904(SB), R2
 	MOVD	(R7)(R2), R3
 	MOVW	(R7)(R15), R4
 	UBFX	$9, R4, $23, R4
@@ -726017,7 +725282,7 @@ pc2144:
 	JMP	pc2296
 pc2252:
 	MOVW	(R7)(R15), R2
-	MOVD	·_consts+4928(SB), R4
+	MOVD	·_consts+4912(SB), R4
 	MOVD	(R7)(R4), R5
 	UBFX	$9, R2, $23, R2
 	ADD	R2, R5, R2
@@ -726490,7 +725755,7 @@ pc1240:
 	MOVD	R8, 344(RSP)
 	MOVBU	(R6)(R8), R11
 	TBZ	$1, R11, pc1348
-	MOVD	·_consts+5504(SB), R11
+	MOVD	·_consts+5488(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc1348
 	MOVD	$1, R7
@@ -726826,7 +726091,7 @@ pc2392:
 	MOVW	(R6)(R11), R12
 	CMPW	$0, R12
 	BGT	pc2536
-	MOVD	·_consts+5520(SB), R12
+	MOVD	·_consts+5504(SB), R12
 	MOVBU	(R6)(R12), R16
 	CBNZW	R16, pc2536
 	MOVD	R11, 320(RSP)
@@ -726867,7 +726132,7 @@ pc2536:
 	BNE	pc2700
 	JMP	pc2632
 pc2560:
-	MOVD	·_consts+5512(SB), R5
+	MOVD	·_consts+5496(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBNZW	R7, pc2632
 	MOVD	$1, R7
@@ -726943,7 +726208,7 @@ pc2804:
 	MOVD	344(RSP), R5
 	MOVBU	(R6)(R5), R7
 	TBZ	$1, R7, pc2916
-	MOVD	·_consts+5504(SB), R7
+	MOVD	·_consts+5488(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc2916
 	MOVD	$1, R5
@@ -727869,7 +727134,7 @@ pc2600:
 	CSEL	LO, R19, R11, R11
 	CMP	R9, R11
 	BHS	pc2740
-	MOVD	·_consts+5456(SB), R9
+	MOVD	·_consts+5440(SB), R9
 	MOVBU	(R4)(R9), R11
 	CBNZW	R11, pc2732
 	MOVD	$1, R6
@@ -727988,7 +727253,7 @@ pc3040:
 	CSEL	LO, R22, R14, R14
 	CMP	R13, R14
 	BHS	pc3200
-	MOVD	·_consts+5456(SB), R13
+	MOVD	·_consts+5440(SB), R13
 	MOVBU	(R4)(R13), R14
 	CBNZW	R14, pc3192
 	MOVW	R10, 116(RSP)
@@ -728242,7 +727507,7 @@ pc3968:
 	CSEL	LO, R23, R15, R15
 	CMP	R14, R15
 	BHS	pc4132
-	MOVD	·_consts+5456(SB), R14
+	MOVD	·_consts+5440(SB), R14
 	MOVBU	(R4)(R14), R15
 	CBNZW	R15, pc4124
 	MOVH	R6, 106(RSP)
@@ -728490,7 +727755,7 @@ pc4876:
 	CSEL	LO, R23, R15, R15
 	CMP	R14, R15
 	BHS	pc5040
-	MOVD	·_consts+5456(SB), R14
+	MOVD	·_consts+5440(SB), R14
 	MOVBU	(R4)(R14), R15
 	CBNZW	R15, pc5032
 	MOVH	R6, 106(RSP)
@@ -728737,7 +728002,7 @@ pc5780:
 	CSEL	LO, R23, R15, R15
 	CMP	R14, R15
 	BHS	pc5944
-	MOVD	·_consts+5456(SB), R14
+	MOVD	·_consts+5440(SB), R14
 	MOVBU	(R4)(R14), R15
 	CBNZW	R15, pc5936
 	MOVH	R6, 106(RSP)
@@ -728980,7 +728245,7 @@ pc6668:
 	CSEL	LO, R23, R15, R15
 	CMP	R14, R15
 	BHS	pc6832
-	MOVD	·_consts+5456(SB), R14
+	MOVD	·_consts+5440(SB), R14
 	MOVBU	(R4)(R14), R15
 	CBNZW	R15, pc6824
 	MOVH	R6, 106(RSP)
@@ -729086,7 +728351,7 @@ pc76:
 	MOVD	R7, 280(RSP)
 	MOVBU	(R6)(R7), R8
 	TBZ	$1, R8, pc180
-	MOVD	·_consts+5528(SB), R8
+	MOVD	·_consts+5512(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc180
 	MOVD	$1, R7
@@ -729559,7 +728824,7 @@ pc1716:
 	MOVD	280(RSP), R5
 	MOVBU	(R6)(R5), R7
 	TBZ	$1, R7, pc1820
-	MOVD	·_consts+5528(SB), R7
+	MOVD	·_consts+5512(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1820
 	MOVD	$1, R5
@@ -729886,7 +729151,7 @@ pc652:
 	MOVD	$4294967296, R12
 	CMP	R12, R11
 	BLO	pc788
-	MOVD	·_consts+4896(SB), R12
+	MOVD	·_consts+4880(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBNZW	R13, pc788
 	MOVD	$1, R5
@@ -729918,7 +729183,7 @@ pc788:
 	MOVWU	R12, R12
 	MOVBU	(R7)(R12), R12
 	TBZ	$1, R12, pc900
-	MOVD	·_consts+4904(SB), R12
+	MOVD	·_consts+4888(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBNZW	R13, pc900
 	MOVD	$1, R5
@@ -729961,7 +729226,7 @@ pc900:
 	MVN	R11, R15
 	CMPW	R15, R14
 	BLS	pc1180
-	MOVD	·_consts+4912(SB), R14
+	MOVD	·_consts+4896(SB), R14
 	MOVBU	(R7)(R14), R15
 	CBNZW	R15, pc1180
 	MOVD	$1, R5
@@ -729993,7 +729258,7 @@ pc900:
 	MOVD	120(RSP), R5
 	JMP	pc1180
 pc1072:
-	MOVD	·_consts+4912(SB), R14
+	MOVD	·_consts+4896(SB), R14
 	MOVBU	(R7)(R14), R15
 	CBNZW	R15, pc1180
 	MOVD	$1, R5
@@ -730265,7 +729530,7 @@ pc2040:
 	MOVD	$4096, R10
 	LSL	R8, R10, R8
 	SUB	$1, R8, R8
-	MOVD	·_consts+4896(SB), R10
+	MOVD	·_consts+4880(SB), R10
 	MOVBU	(R4)(R10), R11
 	AND	R9, R8, R8
 	MOVD	R8, 104(RSP)
@@ -730298,7 +729563,7 @@ pc2156:
 	MOVWU	R9, R9
 	MOVBU	(R4)(R9), R9
 	TBZ	$1, R9, pc2264
-	MOVD	·_consts+4904(SB), R9
+	MOVD	·_consts+4888(SB), R9
 	MOVBU	(R4)(R9), R10
 	CBNZW	R10, pc2264
 	MOVD	$1, R6
@@ -730341,7 +729606,7 @@ pc2264:
 	MVN	R12, R13
 	CMPW	R13, R11
 	BLS	pc2556
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R13
 	CBNZW	R13, pc2556
 	MOVD	$1, R6
@@ -730374,7 +729639,7 @@ pc2264:
 	MOVD	184(RSP), R7
 	JMP	pc2556
 pc2444:
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R12
 	CBNZW	R12, pc2552
 	MOVD	$1, R6
@@ -730640,7 +729905,7 @@ pc3364:
 	AND	R9, R8, R8
 	MOVD	R8, 104(RSP)
 	TBZ	$1, R10, pc3496
-	MOVD	·_consts+4904(SB), R9
+	MOVD	·_consts+4888(SB), R9
 	MOVBU	(R4)(R9), R10
 	CBNZW	R10, pc3496
 	MOVD	$1, R6
@@ -730683,7 +729948,7 @@ pc3496:
 	MVN	R12, R13
 	CMPW	R13, R11
 	BLS	pc3788
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R13
 	CBNZW	R13, pc3788
 	MOVD	$1, R6
@@ -730716,7 +729981,7 @@ pc3496:
 	MOVD	184(RSP), R7
 	JMP	pc3788
 pc3676:
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R12
 	CBNZW	R12, pc3784
 	MOVD	$1, R6
@@ -730977,7 +730242,7 @@ pc4576:
 	AND	R9, R8, R8
 	MOVD	R8, 104(RSP)
 	TBZ	$1, R10, pc4708
-	MOVD	·_consts+4904(SB), R9
+	MOVD	·_consts+4888(SB), R9
 	MOVBU	(R4)(R9), R10
 	CBNZW	R10, pc4708
 	MOVD	$1, R6
@@ -731020,7 +730285,7 @@ pc4708:
 	MVN	R12, R13
 	CMPW	R13, R11
 	BLS	pc5000
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R13
 	CBNZW	R13, pc5000
 	MOVD	$1, R6
@@ -731053,7 +730318,7 @@ pc4708:
 	MOVD	184(RSP), R7
 	JMP	pc5000
 pc4888:
-	MOVD	·_consts+4912(SB), R11
+	MOVD	·_consts+4896(SB), R11
 	MOVBU	(R4)(R11), R12
 	CBNZW	R12, pc4996
 	MOVD	$1, R6
@@ -731361,7 +730626,7 @@ pc5940:
 	AND	R11, R10, R10
 	MOVD	R10, 104(RSP)
 	TBZ	$1, R12, pc6072
-	MOVD	·_consts+4904(SB), R11
+	MOVD	·_consts+4888(SB), R11
 	MOVBU	(R7)(R11), R12
 	CBNZW	R12, pc6072
 	MOVD	$1, R5
@@ -731404,7 +730669,7 @@ pc6072:
 	MVN	R14, R15
 	CMPW	R15, R13
 	BLS	pc6356
-	MOVD	·_consts+4912(SB), R13
+	MOVD	·_consts+4896(SB), R13
 	MOVBU	(R7)(R13), R15
 	CBNZW	R15, pc6356
 	MOVD	$1, R5
@@ -731436,7 +730701,7 @@ pc6072:
 	MOVD	120(RSP), R5
 	JMP	pc6356
 pc6248:
-	MOVD	·_consts+4912(SB), R13
+	MOVD	·_consts+4896(SB), R13
 	MOVBU	(R7)(R13), R14
 	CBNZW	R14, pc6352
 	MOVD	$1, R5
@@ -734391,7 +733656,7 @@ pc2860:
 	MOVD	$-14, R0
 	JMP	pc1700
 pc2868:
-	MOVD	·_consts+5536(SB), R8
+	MOVD	·_consts+5520(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBZW	R9, pc2892
 	MOVD	$-14, R0
@@ -736286,7 +735551,7 @@ pc1220:
 	MOVD	ZR, R13
 	JMP	pc1452
 pc1312:
-	MOVD	·_consts+3888(SB), R14
+	MOVD	·_consts+3872(SB), R14
 	MOVD	(R6)(R14), R14
 	CMP	R13, R14
 	BLO	pc1364
@@ -736425,7 +735690,7 @@ pc72:
 	ADD	$32, R2, R6
 	MOVWU	R6, R6
 	MOVD	R6, 360(RSP)
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R4, R4
 	MOVD	(R5)(R6), R5
@@ -736582,7 +735847,7 @@ pc616:
 	MOVBU	(R6)(R7), R7
 	CMPW	$2, R7
 	BNE	pc740
-	MOVD	·_consts+5544(SB), R7
+	MOVD	·_consts+5528(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc908
 	MOVD	$1, R8
@@ -736747,7 +736012,7 @@ pc1180:
 	ADD	$24, R3, R3
 	MOVWU	R3, R3
 	MOVW	ZR, (R6)(R3)
-	MOVD	·_consts+5552(SB), R3
+	MOVD	·_consts+5536(SB), R3
 	MOVW	(R6)(R3), R7
 	ADD	$1, R7, R8
 	MOVW	R8, (R6)(R3)
@@ -737196,7 +736461,7 @@ pc2808:
 	CBZ	R0, pc3400
 	MOVD	R0, 168(RSP)
 	MOVD	32(R2), R4
-	MOVD	·_consts+5560(SB), R5
+	MOVD	·_consts+5544(SB), R5
 	MOVWU	(R4)(R5), R5
 	ADD	$56, R0, R6
 	MOVWU	R6, R6
@@ -737493,7 +736758,7 @@ pc3852:
 	CBZ	R0, pc4428
 	MOVD	R0, 112(RSP)
 	MOVD	32(R2), R4
-	MOVD	·_consts+5568(SB), R5
+	MOVD	·_consts+5552(SB), R5
 	MOVWU	(R4)(R5), R5
 	ADD	$56, R0, R6
 	MOVWU	R6, R6
@@ -737881,7 +737146,7 @@ pc248:
 	BHI	pc708
 	CMPW	$1, R15
 	BEQ	pc540
-	MOVD	·_consts+5560(SB), R12
+	MOVD	·_consts+5544(SB), R12
 	MOVWU	R2, R15
 	MOVD	(R8)(R15), R15
 	SUB	$1, R7, R7
@@ -737925,7 +737190,7 @@ pc484:
 	MOVD	R9, R8
 	MOVD	352(RSP), R9
 pc540:
-	MOVD	·_consts+5568(SB), R12
+	MOVD	·_consts+5552(SB), R12
 	MOVWU	R2, R15
 	MOVD	(R8)(R15), R15
 	SUB	$1, R7, R7
@@ -738338,7 +737603,7 @@ pc2032:
 	MOVD	$2147483648, R12
 	CMP	R12, R16
 	BLO	pc2160
-	MOVD	·_consts+5576(SB), R5
+	MOVD	·_consts+5560(SB), R5
 	MOVBU	(R8)(R5), R12
 	CBZW	R12, pc2068
 	MOVD	ZR, R21
@@ -739392,7 +738657,7 @@ pc2100:
 	MOVD	$2147483648, R9
 	CMP	R9, R3
 	BLO	pc2232
-	MOVD	·_consts+5584(SB), R9
+	MOVD	·_consts+5568(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc2300
 	MOVD	R3, 208(RSP)
@@ -739745,7 +739010,7 @@ pc508:
 	MOVD	R6, R4
 	MOVD	208(RSP), R6
 pc548:
-	MOVD	·_consts+5592(SB), R9
+	MOVD	·_consts+5576(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc920
 	MOVD	$1, R3
@@ -742910,7 +742175,7 @@ pc436:
 	MOVD	l1+16(FP), R2
 	MOVD	R0, R5
 pc496:
-	MOVD	·_consts+5600(SB), R3
+	MOVD	·_consts+5584(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R5)
@@ -743860,7 +743125,7 @@ pc1308:
 	MOVD	(R5)(R8), R8
 	CBZ	R8, pc2680
 pc1348:
-	MOVD	·_consts+5600(SB), R8
+	MOVD	·_consts+5584(SB), R8
 	MOVD	64(R0), R11
 	SUB	$32, R11, R4
 	SUB	$8, R11, R12
@@ -744150,7 +743415,7 @@ pc2300:
 	MOVD	144(RSP), R2
 	MOVD	R0, R3
 pc2352:
-	MOVD	·_consts+5600(SB), R6
+	MOVD	·_consts+5584(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -744859,7 +744124,7 @@ pc1644:
 	MOVD	240(R0), R5
 	MOVD	168(RSP), R2
 pc1696:
-	MOVD	·_consts+5600(SB), R4
+	MOVD	·_consts+5584(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -744942,7 +744207,7 @@ pc1920:
 	MOVD	32(R0), R3
 	MOVD	240(R0), R5
 pc1968:
-	MOVD	·_consts+5600(SB), R4
+	MOVD	·_consts+5584(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -746675,7 +745940,7 @@ pc480:
 	ADD	$1, R14, R15
 	MOVD	R15, (R7)(R13)
 	TBZ	$63, R14, pc680
-	MOVD	·_consts+5608(SB), R13
+	MOVD	·_consts+5592(SB), R13
 	MOVBU	(R7)(R13), R14
 	CBNZW	R14, pc680
 	MOVD	R10, 176(RSP)
@@ -749134,7 +748399,7 @@ pc232:
 	MOVD	R4, 608(RSP)
 	ADD	$36, R2, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+5616(SB), R7
+	MOVD	·_consts+5600(SB), R7
 	MOVWU	(R4)(R6), R6
 	MOVW	R6, 124(RSP)
 	MOVD	(R4)(R7), R7
@@ -749184,7 +748449,7 @@ pc412:
 pc416:
 	CBZW	R1, pc444
 pc420:
-	MOVD	·_consts+5624(SB), R7
+	MOVD	·_consts+5608(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 592(RSP)
 	MOVD	ZR, R1
@@ -749611,7 +748876,7 @@ pc1892:
 pc1896:
 	CBZW	R1, pc1924
 pc1900:
-	MOVD	·_consts+5632(SB), R7
+	MOVD	·_consts+5616(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 552(RSP)
 	MOVD	ZR, R1
@@ -749656,7 +748921,7 @@ pc2040:
 pc2044:
 	CBZW	R1, pc2072
 pc2048:
-	MOVD	·_consts+5640(SB), R7
+	MOVD	·_consts+5624(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 504(RSP)
 	MOVD	ZR, R1
@@ -749701,7 +748966,7 @@ pc2188:
 pc2192:
 	CBZW	R1, pc2220
 pc2196:
-	MOVD	·_consts+5648(SB), R7
+	MOVD	·_consts+5632(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 464(RSP)
 	MOVD	ZR, R1
@@ -749746,7 +749011,7 @@ pc2336:
 pc2340:
 	CBZW	R1, pc2368
 pc2344:
-	MOVD	·_consts+5656(SB), R7
+	MOVD	·_consts+5640(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 424(RSP)
 	MOVD	ZR, R1
@@ -749791,7 +749056,7 @@ pc2484:
 pc2488:
 	CBZW	R1, pc2516
 pc2492:
-	MOVD	·_consts+5664(SB), R7
+	MOVD	·_consts+5648(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 384(RSP)
 	MOVD	ZR, R1
@@ -749836,7 +749101,7 @@ pc2632:
 pc2636:
 	CBZW	R1, pc2664
 pc2640:
-	MOVD	·_consts+5672(SB), R7
+	MOVD	·_consts+5656(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 344(RSP)
 	MOVD	ZR, R1
@@ -749881,7 +749146,7 @@ pc2780:
 pc2784:
 	CBZW	R1, pc2812
 pc2788:
-	MOVD	·_consts+5680(SB), R7
+	MOVD	·_consts+5664(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 304(RSP)
 	MOVD	ZR, R1
@@ -749926,7 +749191,7 @@ pc2928:
 pc2932:
 	CBZW	R1, pc2960
 pc2936:
-	MOVD	·_consts+5688(SB), R7
+	MOVD	·_consts+5672(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	R7, 256(RSP)
 	MOVD	ZR, R1
@@ -756041,7 +755306,7 @@ pc88:
 	ORR	R10, R2, R11
 	TST	$7, R11
 	BNE	pc216
-	MOVD	·_consts+5696(SB), R11
+	MOVD	·_consts+5680(SB), R11
 	MOVD	(R6)(R11), R11
 	CMP	R11<<3, R10
 	BHS	pc208
@@ -756564,7 +755829,7 @@ pc68:
 	MOVD	R6, 64(R0)
 	ADD	$32, R1, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R4, R4
 	MOVD	(R5)(R6), R5
@@ -757658,10 +756923,10 @@ pc1636:
 	MOVD	R8, 272(RSP)
 	SUB	$16, R8, R9
 	MOVD	R9, 64(R0)
-	LDP	·_consts+4368(SB), (R9, R10)
+	LDP	·_consts+4352(SB), (R9, R10)
 	MOVD	(R3)(R9), R9
 	MOVWU	(R3)(R10), R10
-	MOVD	·_consts+4384(SB), R11
+	MOVD	·_consts+4368(SB), R11
 	MOVWU	(R3)(R11), R11
 	SUB	$1, R8, R12
 	MOVWU	R12, R12
@@ -758649,7 +757914,7 @@ pc124:
 	MOVD	R8, 208(RSP)
 	MOVW	(R6)(R9), R10
 	TBNZ	$31, R10, pc252
-	MOVD	·_consts+5704(SB), R10
+	MOVD	·_consts+5688(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc252
 	MOVD	$1, R7
@@ -758823,7 +758088,7 @@ pc764:
 	CSET	NE, R11
 pc784:
 	CBZW	R11, pc980
-	MOVD	·_consts+5712(SB), R11
+	MOVD	·_consts+5696(SB), R11
 	MOVD	(R6)(R11), R11
 	MOVD	$7046029254386353131, R13
 	MUL	R13, R3, R13
@@ -759016,7 +758281,7 @@ pc1432:
 	MOVW	(R6)(R9), R9
 	CBZW	R9, pc1564
 pc1464:
-	MOVD	·_consts+5720(SB), R9
+	MOVD	·_consts+5704(SB), R9
 	MOVBU	(R6)(R9), R13
 	CBNZW	R13, pc1564
 	MOVD	$1, R7
@@ -759572,7 +758837,7 @@ pc456:
 	MOVD	R14, R16
 	JMP	pc772
 pc476:
-	MOVD	·_consts+5728(SB), R7
+	MOVD	·_consts+5712(SB), R7
 	MOVBU	(R6)(R7), R11
 	CBZW	R11, pc500
 	MOVD	$-22, R1
@@ -762123,7 +761388,7 @@ pc876:
 	MOVD	240(R0), R6
 	MOVD	R0, R4
 pc960:
-	MOVD	·_consts+5736(SB), R3
+	MOVD	·_consts+5720(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -762197,7 +761462,7 @@ pc1168:
 	ORR	$16, R8, R8
 	MOVW	R8, (R4)(R5)
 pc1224:
-	MOVD	·_consts+5712(SB), R5
+	MOVD	·_consts+5696(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVD	$7046029254386353131, R8
 	MOVD	248(RSP), R9
@@ -762236,7 +761501,7 @@ pc1364:
 	MOVD	R10, 208(RSP)
 	MOVD	(R4)(R10), R12
 	CBNZ	R12, pc1620
-	MOVD	·_consts+4552(SB), R5
+	MOVD	·_consts+4536(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -762386,7 +761651,7 @@ pc1828:
 	JMP	pc2496
 pc1924:
 	MOVW	R0, 112(RSP)
-	MOVD	·_consts+5712(SB), R5
+	MOVD	·_consts+5696(SB), R5
 	MOVD	(R3)(R5), R3
 	MOVD	216(RSP), R5
 	ADD	R5, R3, R1
@@ -762414,7 +761679,7 @@ pc2012:
 	MOVWU	R6, R6
 	MOVBU	(R2)(R6), R6
 	TBZ	$1, R6, pc2116
-	MOVD	·_consts+5744(SB), R6
+	MOVD	·_consts+5728(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc2116
 	MOVD	R1, 136(RSP)
@@ -762511,7 +761776,7 @@ pc2308:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+5736(SB), R4
+	MOVD	·_consts+5720(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -762814,7 +762079,7 @@ pc304:
 	MOVD	ZR, R4
 	JMP	pc424
 pc312:
-	MOVD	·_consts+5752(SB), R8
+	MOVD	·_consts+5736(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc336
 	MOVD	$-5, R1
@@ -763275,12 +762540,12 @@ gcasmdivd1848:
 	MOVD	328(RSP), R8
 	JMP	pc2048
 pc1880:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	328(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -768672,7 +767937,7 @@ pc368:
 	MOVD	R9, (R5)(R16)
 	MOVD	R19, (R5)(R17)
 	MOVD	(R5)(R20), R9
-	MOVD	·_consts+5760(SB), R10
+	MOVD	·_consts+5744(SB), R10
 	MOVW	(R5)(R10), R11
 	ADD	$1, R11, R11
 	MOVW	R11, (R5)(R10)
@@ -768762,7 +768027,7 @@ pc868:
 	MOVW	(R4)(R1), R2
 	ADD	$1, R2, R2
 	MOVW	R2, (R4)(R1)
-	MOVD	·_consts+5768(SB), R1
+	MOVD	·_consts+5752(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	80(RSP), R0
 	ADD	$136, R0, R2
@@ -768774,7 +768039,7 @@ pc868:
 	MOVD	R7, (R4)(R6)
 	MOVWU	R1, R1
 	MOVD	R2, (R4)(R1)
-	MOVD	·_consts+5768(SB), R1
+	MOVD	·_consts+5752(SB), R1
 	MOVD	R2, (R4)(R1)
 	MOVD	R5, 240(R3)
 	MOVD R0, r0+48(FP)
@@ -768807,7 +768072,7 @@ pc1208:
 	MOVW	(R5)(R2), R3
 	ADD	$1, R3, R3
 	MOVW	R3, (R5)(R2)
-	MOVD	·_consts+5768(SB), R2
+	MOVD	·_consts+5752(SB), R2
 	MOVD	(R5)(R2), R2
 	ADD	$136, R1, R3
 	MOVWU	R3, R3
@@ -768818,7 +768083,7 @@ pc1208:
 	MOVD	R6, (R5)(R4)
 	MOVWU	R2, R2
 	MOVD	R3, (R5)(R2)
-	MOVD	·_consts+5768(SB), R2
+	MOVD	·_consts+5752(SB), R2
 	MOVD	R3, (R5)(R2)
 	MOVD	120(RSP), R2
 	MOVD	m+0(FP), R3
@@ -768947,7 +768212,7 @@ pc1444:
 	MOVD	R9, (R4)(R16)
 	MOVD	R19, (R4)(R17)
 	MOVD	(R4)(R20), R9
-	MOVD	·_consts+5760(SB), R10
+	MOVD	·_consts+5744(SB), R10
 	MOVW	(R4)(R10), R11
 	ADD	$1, R11, R11
 	MOVW	R11, (R4)(R10)
@@ -769037,7 +768302,7 @@ pc1944:
 	MOVW	(R4)(R1), R2
 	ADD	$1, R2, R2
 	MOVW	R2, (R4)(R1)
-	MOVD	·_consts+5768(SB), R1
+	MOVD	·_consts+5752(SB), R1
 	MOVD	(R4)(R1), R1
 	MOVD	88(RSP), R0
 	ADD	$136, R0, R2
@@ -769049,7 +768314,7 @@ pc1944:
 	MOVD	R7, (R4)(R6)
 	MOVWU	R1, R1
 	MOVD	R2, (R4)(R1)
-	MOVD	·_consts+5768(SB), R1
+	MOVD	·_consts+5752(SB), R1
 	MOVD	R2, (R4)(R1)
 	MOVD	R5, 240(R3)
 	MOVD R0, r0+48(FP)
@@ -769082,7 +768347,7 @@ pc2284:
 	MOVW	(R4)(R2), R3
 	ADD	$1, R3, R3
 	MOVW	R3, (R4)(R2)
-	MOVD	·_consts+5768(SB), R2
+	MOVD	·_consts+5752(SB), R2
 	MOVD	(R4)(R2), R2
 	ADD	$136, R1, R3
 	MOVWU	R3, R3
@@ -769093,7 +768358,7 @@ pc2284:
 	MOVD	R6, (R4)(R5)
 	MOVWU	R2, R2
 	MOVD	R3, (R4)(R2)
-	MOVD	·_consts+5768(SB), R2
+	MOVD	·_consts+5752(SB), R2
 	MOVD	R3, (R4)(R2)
 	MOVD	120(RSP), R2
 	MOVD	m+0(FP), R3
@@ -770317,7 +769582,7 @@ pc1412:
 	MOVD	32(R5), R6
 	MOVD	240(R5), R7
 	CBZ	R0, pc5276
-	MOVD	·_consts+5808(SB), R8
+	MOVD	·_consts+5792(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc5276
 	MOVD	$1, R9
@@ -770428,7 +769693,7 @@ pc1840:
 	MOVW	(R6)(R8), R8
 	CMPW	$2, R8
 	BEQ	pc1940
-	MOVD	·_consts+5800(SB), R8
+	MOVD	·_consts+5784(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1940
 	MOVD	$1, R9
@@ -770678,7 +769943,7 @@ pc2704:
 	MOVD	32(R5), R6
 	MOVD	240(R5), R7
 	CBZ	R0, pc2828
-	MOVD	·_consts+5808(SB), R8
+	MOVD	·_consts+5792(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc2828
 	MOVD	$1, R9
@@ -770704,7 +769969,7 @@ pc2828:
 	MOVD	384(RSP), R8
 	MOVD	(R6)(R8), R9
 	TBNZ	$2, R9, pc2920
-	MOVD	·_consts+5776(SB), R9
+	MOVD	·_consts+5760(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc2920
 	MOVD	$1, R8
@@ -770816,7 +770081,7 @@ pc3208:
 	MOVD	384(RSP), R8
 	MOVD	(R6)(R8), R9
 	TBNZ	$2, R9, pc3300
-	MOVD	·_consts+5776(SB), R9
+	MOVD	·_consts+5760(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc3300
 	MOVD	$1, R8
@@ -770968,7 +770233,7 @@ pc3700:
 	MOVD	(R6)(R10), R10
 	CMP	R10<<12, R8
 	BLE	pc3824
-	MOVD	·_consts+5784(SB), R8
+	MOVD	·_consts+5768(SB), R8
 	MOVBU	(R6)(R8), R10
 	CBNZW	R10, pc3824
 	MOVD	$1, R9
@@ -771313,7 +770578,7 @@ pc4804:
 	MOVD	240(R0), R6
 	JMP	pc5040
 pc4944:
-	MOVD	·_consts+5792(SB), R4
+	MOVD	·_consts+5776(SB), R4
 	MOVD	(R2)(R4), R2
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -771374,7 +770639,7 @@ pc5040:
 	MOVD	R3, R0
 	JMP	pc5236
 pc5124:
-	MOVD	·_consts+5792(SB), R4
+	MOVD	·_consts+5776(SB), R4
 	MOVD	(R5)(R4), R2
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R0)
@@ -771427,7 +770692,7 @@ pc5276:
 	MOVD	384(RSP), R8
 	MOVD	(R6)(R8), R9
 	TBNZ	$2, R9, pc5368
-	MOVD	·_consts+5776(SB), R9
+	MOVD	·_consts+5760(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc5368
 	MOVD	$1, R8
@@ -773092,7 +772357,7 @@ pc1960:
 	MOVW	(R5)(R8), R9
 	CMPW	$0, R9
 	BGT	pc2184
-	MOVD	·_consts+5816(SB), R8
+	MOVD	·_consts+5800(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBNZW	R9, pc2076
 	MOVD	$1, R7
@@ -773158,7 +772423,7 @@ pc2184:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -773592,7 +772857,7 @@ pc3664:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -774566,7 +773831,7 @@ pc7092:
 	MOVW	(R5)(R8), R9
 	CMPW	$0, R9
 	BGT	pc7316
-	MOVD	·_consts+5816(SB), R8
+	MOVD	·_consts+5800(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBNZW	R9, pc7208
 	MOVD	$1, R7
@@ -774632,7 +773897,7 @@ pc7316:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -775066,7 +774331,7 @@ pc8796:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -776036,7 +775301,7 @@ pc12208:
 	MOVW	(R5)(R8), R9
 	CMPW	$0, R9
 	BGT	pc12432
-	MOVD	·_consts+5816(SB), R8
+	MOVD	·_consts+5800(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBNZW	R9, pc12324
 	MOVD	$1, R7
@@ -776102,7 +775367,7 @@ pc12432:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -776536,7 +775801,7 @@ pc13912:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -777506,7 +776771,7 @@ pc17324:
 	MOVW	(R5)(R8), R9
 	CMPW	$0, R9
 	BGT	pc17548
-	MOVD	·_consts+5816(SB), R8
+	MOVD	·_consts+5800(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBNZW	R9, pc17440
 	MOVD	$1, R7
@@ -777572,7 +776837,7 @@ pc17548:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -778006,7 +777271,7 @@ pc19028:
 	MOVD	(R5)(R8), R9
 	ADD	$8, R9, R9
 	MOVWU	R9, R9
-	MOVD	·_consts+5824(SB), R10
+	MOVD	·_consts+5808(SB), R10
 	MOVD	64(R4), R11
 	SUB	$32, R11, R12
 	SUB	$8, R11, R13
@@ -779237,7 +778502,7 @@ pc168:
 	CBNZ	R4, pc420
 	MOVD	(R7)(R10), R9
 	TBNZ	$0, R9, pc272
-	MOVD	·_consts+5832(SB), R9
+	MOVD	·_consts+5816(SB), R9
 	MOVBU	(R7)(R9), R11
 	CBNZW	R11, pc272
 	MOVD	$1, R5
@@ -779448,7 +778713,7 @@ pc888:
 pc928:
 	MOVD	(R7)(R10), R11
 	TBNZ	$0, R11, pc1032
-	MOVD	·_consts+5832(SB), R11
+	MOVD	·_consts+5816(SB), R11
 	MOVBU	(R7)(R11), R12
 	CBNZW	R12, pc1032
 	MOVD	$1, R5
@@ -779794,7 +779059,7 @@ pc2084:
 	CBNZ	R4, pc2340
 	MOVD	(R7)(R10), R9
 	TBNZ	$0, R9, pc2192
-	MOVD	·_consts+5832(SB), R9
+	MOVD	·_consts+5816(SB), R9
 	MOVBU	(R7)(R9), R11
 	CBNZW	R11, pc2192
 	MOVD	$1, R5
@@ -780005,7 +779270,7 @@ pc2808:
 pc2848:
 	MOVD	(R7)(R10), R11
 	TBNZ	$0, R11, pc2952
-	MOVD	·_consts+5832(SB), R11
+	MOVD	·_consts+5816(SB), R11
 	MOVBU	(R7)(R11), R12
 	CBNZW	R12, pc2952
 	MOVD	$1, R5
@@ -780372,7 +779637,7 @@ pc4004:
 	CBZW	R0, pc5860
 	MOVW	R0, 132(RSP)
 	MOVD	R7, 288(RSP)
-	MOVD	·_consts+5840(SB), R8
+	MOVD	·_consts+5824(SB), R8
 	MOVBU	(R4)(R8), R9
 	MOVD	240(R3), R10
 	CBNZW	R9, pc4184
@@ -785474,7 +784739,7 @@ pc96:
 	NOP
 	CMP	$1, R13
 	BEQ	pc320
-	MOVD	·_consts+5848(SB), R13
+	MOVD	·_consts+5832(SB), R13
 	MOVBU	(R9)(R13), R14
 	CBNZW	R14, pc320
 	MOVD	R11, 184(RSP)
@@ -786831,7 +786096,7 @@ pc3080:
 	SUB	$1, R12, R12
 	MOVD	R12, (R3)(R9)
 	TBZ	$63, R12, pc3252
-	MOVD	·_consts+5864(SB), R9
+	MOVD	·_consts+5848(SB), R9
 	MOVBU	(R3)(R9), R12
 	CBNZW	R12, pc3252
 	MOVD	R7, 440(RSP)
@@ -786879,7 +786144,7 @@ pc3252:
 	MOVD	·_consts+368(SB), R7
 	MOVD	R12, (R3)(R7)
 pc3316:
-	MOVD	·_consts+5856(SB), R4
+	MOVD	·_consts+5840(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R10, R3
 	MOVD	R3, 240(R0)
@@ -787377,7 +786642,7 @@ pc5020:
 	SUB	$1, R12, R12
 	MOVD	R12, (R3)(R9)
 	TBZ	$63, R12, pc5192
-	MOVD	·_consts+5864(SB), R9
+	MOVD	·_consts+5848(SB), R9
 	MOVBU	(R3)(R9), R12
 	CBNZW	R12, pc5192
 	MOVD	R7, 448(RSP)
@@ -787425,7 +786690,7 @@ pc5192:
 	MOVD	·_consts+368(SB), R7
 	MOVD	R12, (R3)(R7)
 pc5256:
-	MOVD	·_consts+5856(SB), R4
+	MOVD	·_consts+5840(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R10, R3
 	MOVD	R3, 240(R0)
@@ -787942,7 +787207,7 @@ pc988:
 pc1152:
 	MOVD	R5, 272(RSP)
 	MOVD	R6, 360(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -788230,7 +787495,7 @@ pc2072:
 	MOVD	(R5)(R7), R7
 	CBZ	R7, pc2440
 	MOVD	R3, 376(RSP)
-	MOVD	·_consts+5880(SB), R3
+	MOVD	·_consts+5864(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -788299,7 +787564,7 @@ pc2328:
 	MOVD	R7, R4
 	JMP	pc2440
 pc2372:
-	MOVD	·_consts+5880(SB), R6
+	MOVD	·_consts+5864(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R3)
@@ -788541,7 +787806,7 @@ pc3172:
 	MOVW	(R5)(R8), R8
 	BIC	R8, R7, R7
 	MOVW	R7, (R5)(R6)
-	MOVD	·_consts+5872(SB), R6
+	MOVD	·_consts+5856(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R3)
@@ -790597,7 +789862,7 @@ pc1436:
 	MOVD	$1, R3
 	JMP	pc1604
 pc1496:
-	MOVD	·_consts+5888(SB), R8
+	MOVD	·_consts+5872(SB), R8
 	MOVBU	(R6)(R8), R10
 	CBZW	R10, pc1520
 	MOVD	ZR, R3
@@ -801128,7 +800393,7 @@ pc704:
 pc744:
 	MOVD	R5, 408(RSP)
 	MOVD	R6, 560(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -801402,7 +800667,7 @@ pc1592:
 	MOVW	(R3)(R8), R8
 	BIC	R8, R6, R6
 	MOVW	R6, (R3)(R5)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -802646,7 +801911,7 @@ pc5908:
 	MOVW	(R3)(R8), R8
 	BIC	R8, R6, R6
 	MOVW	R6, (R3)(R5)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -803479,7 +802744,7 @@ pc1000:
 pc1040:
 	MOVD	R5, 312(RSP)
 	MOVD	R6, 568(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -804321,7 +803586,7 @@ pc3900:
 	MOVW	(R3)(R5), R7
 	BIC	R6, R7, R6
 	MOVW	R6, (R3)(R5)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R3
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -804889,7 +804154,7 @@ pc5900:
 	MOVW	(R6)(R8), R8
 	BIC	R8, R4, R4
 	MOVW	R4, (R6)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R5)
@@ -805509,24 +804774,24 @@ pc76:
 	MOVD	ZR, (R7)(R11)
 	MOVD	$-61, R11
 	MOVW	R11, (R7)(R10)
-	MOVD	·_consts+5896(SB), R10
+	MOVD	·_consts+5880(SB), R10
 	MOVD	(R7)(R10), R10
 	SUB	$72, R8, R11
 	MOVWU	R11, R11
 	MOVD	R10, (R7)(R11)
-	MOVD	·_consts+5904(SB), R10
+	MOVD	·_consts+5888(SB), R10
 	MOVD	(R7)(R10), R10
 	SUB	$80, R8, R11
 	MOVWU	R11, R11
 	MOVD	R11, 328(RSP)
 	MOVD	R10, (R7)(R11)
-	MOVD	·_consts+5912(SB), R10
+	MOVD	·_consts+5896(SB), R10
 	MOVD	(R7)(R10), R10
 	SUB	$88, R8, R11
 	MOVWU	R11, R11
 	MOVD	R11, 320(RSP)
 	MOVD	R10, (R7)(R11)
-	MOVD	·_consts+5920(SB), R10
+	MOVD	·_consts+5904(SB), R10
 	MOVD	(R7)(R10), R10
 	MOVWU	R9, R9
 	MOVD	R9, 312(RSP)
@@ -806323,22 +805588,22 @@ pc76:
 	SUB	$64, R8, R13
 	MOVWU	R13, R13
 	MOVD	ZR, (R7)(R13)
-	MOVD	·_consts+5896(SB), R13
+	MOVD	·_consts+5880(SB), R13
 	MOVD	(R7)(R13), R13
 	SUB	$72, R8, R14
 	MOVWU	R14, R14
 	MOVD	R13, (R7)(R14)
-	MOVD	·_consts+5904(SB), R13
+	MOVD	·_consts+5888(SB), R13
 	MOVD	(R7)(R13), R13
 	SUB	$80, R8, R14
 	MOVWU	R14, R14
 	MOVD	R13, (R7)(R14)
-	MOVD	·_consts+5912(SB), R13
+	MOVD	·_consts+5896(SB), R13
 	MOVD	(R7)(R13), R13
 	SUB	$88, R8, R14
 	MOVWU	R14, R14
 	MOVD	R13, (R7)(R14)
-	MOVD	·_consts+5920(SB), R13
+	MOVD	·_consts+5904(SB), R13
 	MOVD	(R7)(R13), R13
 	MOVWU	R9, R14
 	MOVD	R13, (R7)(R14)
@@ -807573,7 +806838,7 @@ pc1272:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -807928,7 +807193,7 @@ pc2456:
 	MOVW	52(R7), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -808367,7 +807632,7 @@ pc3984:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -808722,7 +807987,7 @@ pc5168:
 	MOVW	52(R7), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -809673,7 +808938,7 @@ pc8376:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R3
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R6)
@@ -810033,7 +809298,7 @@ pc9580:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -810246,22 +809511,22 @@ pc10188:
 	MOVD	ZR, (R7)(R17)
 	MOVD	$-61, R17
 	MOVW	R17, (R7)(R11)
-	MOVD	·_consts+5896(SB), R17
+	MOVD	·_consts+5880(SB), R17
 	MOVD	(R7)(R17), R17
 	SUB	$72, R3, R19
 	MOVWU	R19, R19
 	MOVD	R17, (R7)(R19)
-	MOVD	·_consts+5904(SB), R17
+	MOVD	·_consts+5888(SB), R17
 	MOVD	(R7)(R17), R17
 	SUB	$80, R3, R19
 	MOVWU	R19, R19
 	MOVD	R17, (R7)(R19)
-	MOVD	·_consts+5912(SB), R17
+	MOVD	·_consts+5896(SB), R17
 	MOVD	(R7)(R17), R17
 	SUB	$88, R3, R19
 	MOVWU	R19, R19
 	MOVD	R17, (R7)(R19)
-	MOVD	·_consts+5920(SB), R17
+	MOVD	·_consts+5904(SB), R17
 	MOVD	(R7)(R17), R17
 	MOVWU	R4, R19
 	MOVD	R17, (R7)(R19)
@@ -810539,7 +809804,7 @@ pc11300:
 	MOVWU	R14, R14
 	MOVD	(R6)(R14), R14
 	CBNZ	R14, pc11484
-	MOVD	·_consts+5928(SB), R14
+	MOVD	·_consts+5912(SB), R14
 	MOVBU	(R6)(R14), R15
 	CBNZW	R15, pc11484
 	MOVD	$1, R5
@@ -810973,7 +810238,7 @@ pc12852:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -811329,7 +810594,7 @@ pc14040:
 	MOVW	52(R3), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -811566,7 +810831,7 @@ pc14820:
 	MOVWU	R14, R14
 	MOVD	(R6)(R14), R14
 	CBNZ	R14, pc15004
-	MOVD	·_consts+5928(SB), R14
+	MOVD	·_consts+5912(SB), R14
 	MOVBU	(R6)(R14), R15
 	CBNZW	R15, pc15004
 	MOVD	$1, R5
@@ -812000,7 +811265,7 @@ pc16372:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -812356,7 +811621,7 @@ pc17560:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -812704,7 +811969,7 @@ pc18732:
 	MOVWU	R16, R16
 	MOVD	(R6)(R16), R16
 	CBNZ	R16, pc18920
-	MOVD	·_consts+5928(SB), R16
+	MOVD	·_consts+5912(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc18920
 	MOVD	$1, R5
@@ -813146,7 +812411,7 @@ pc20312:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -813502,7 +812767,7 @@ pc21500:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -813946,7 +813211,7 @@ pc23052:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -814080,7 +813345,7 @@ pc23524:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -814354,7 +813619,7 @@ pc24504:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -814488,7 +813753,7 @@ pc24976:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -814824,7 +814089,7 @@ pc26180:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -815180,7 +814445,7 @@ pc27368:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -816133,7 +815398,7 @@ pc30584:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R3
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R6)
@@ -816493,7 +815758,7 @@ pc31788:
 	MOVW	(R7)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -816706,22 +815971,22 @@ pc32396:
 	MOVD	ZR, (R7)(R21)
 	MOVD	$-61, R14
 	MOVW	R14, (R7)(R11)
-	MOVD	·_consts+5896(SB), R14
+	MOVD	·_consts+5880(SB), R14
 	MOVD	(R7)(R14), R14
 	SUB	$72, R3, R19
 	MOVWU	R19, R19
 	MOVD	R14, (R7)(R19)
-	MOVD	·_consts+5904(SB), R14
+	MOVD	·_consts+5888(SB), R14
 	MOVD	(R7)(R14), R14
 	SUB	$80, R3, R19
 	MOVWU	R19, R19
 	MOVD	R14, (R7)(R19)
-	MOVD	·_consts+5912(SB), R14
+	MOVD	·_consts+5896(SB), R14
 	MOVD	(R7)(R14), R14
 	SUB	$88, R3, R19
 	MOVWU	R19, R19
 	MOVD	R14, (R7)(R19)
-	MOVD	·_consts+5920(SB), R14
+	MOVD	·_consts+5904(SB), R14
 	MOVD	(R7)(R14), R14
 	MOVWU	R4, R19
 	MOVD	R14, (R7)(R19)
@@ -817003,7 +816268,7 @@ pc33524:
 	MOVWU	R15, R15
 	MOVD	(R6)(R15), R15
 	CBNZ	R15, pc33712
-	MOVD	·_consts+5928(SB), R15
+	MOVD	·_consts+5912(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc33712
 	MOVD	$1, R5
@@ -817440,7 +816705,7 @@ pc35088:
 	MOVW	(R3)(R6), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -817796,7 +817061,7 @@ pc36276:
 	MOVW	52(R3), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -818037,7 +817302,7 @@ pc37072:
 	MOVWU	R15, R15
 	MOVD	(R6)(R15), R15
 	CBNZ	R15, pc37260
-	MOVD	·_consts+5928(SB), R15
+	MOVD	·_consts+5912(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc37260
 	MOVD	$1, R5
@@ -818474,7 +817739,7 @@ pc38636:
 	MOVW	(R3)(R6), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -818830,7 +818095,7 @@ pc39824:
 	MOVW	(R3)(R4), R6
 	BIC	R5, R6, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -819182,7 +818447,7 @@ pc41012:
 	MOVWU	R17, R17
 	MOVD	(R6)(R17), R17
 	CBNZ	R17, pc41204
-	MOVD	·_consts+5928(SB), R17
+	MOVD	·_consts+5912(SB), R17
 	MOVBU	(R6)(R17), R19
 	CBNZW	R19, pc41204
 	MOVD	$1, R5
@@ -819626,7 +818891,7 @@ pc42600:
 	MOVW	(R3)(R6), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -819982,7 +819247,7 @@ pc43788:
 	MOVW	52(R3), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -820428,7 +819693,7 @@ pc45348:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -820562,7 +819827,7 @@ pc45820:
 	MOVW	52(R7), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -820838,7 +820103,7 @@ pc46808:
 	MOVW	(R7)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -820972,7 +820237,7 @@ pc47280:
 	MOVW	52(R7), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R6)
@@ -823606,7 +822871,7 @@ pc3028:
 	MOVD	368(RSP), R0
 pc3068:
 	CBNZ	R0, pc3120
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R8)
@@ -823653,7 +822918,7 @@ pc3120:
 	MOVWU	R6, R6
 	MOVW	(R9)(R6), R6
 	CBNZW	R6, pc2648
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R1
 	SUB	$1, R10, R3
 	MOVD	R3, 240(R8)
@@ -823861,7 +823126,7 @@ pc604:
 	MOVD	(R6)(R14), R15
 	CMP	R15<<12, R11
 	BEQ	pc736
-	MOVD	·_consts+5936(SB), R11
+	MOVD	·_consts+5920(SB), R11
 	MOVBU	(R6)(R11), R15
 	CBNZW	R15, pc736
 	MOVD	$1, R7
@@ -824149,7 +823414,7 @@ pc84:
 	MOVD	(R7)(R13), R13
 	CMPW	$0, R14
 	BLE	pc300
-	MOVD	·_consts+5376(SB), R12
+	MOVD	·_consts+5360(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBZW	R13, pc208
 	MOVD	$-5, R14
@@ -827192,7 +826457,7 @@ pc2988:
 pc3152:
 	MOVD	R5, 208(RSP)
 	MOVD	R6, 496(RSP)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R7)(R4), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R2)
@@ -827381,7 +826646,7 @@ pc3752:
 	MOVW	(R6)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R6)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R0)
@@ -827526,7 +826791,7 @@ pc4244:
 	MOVWU	R7, R7
 	MOVD	(R8)(R7), R7
 	CBNZ	R7, pc4380
-	MOVD	·_consts+5944(SB), R7
+	MOVD	·_consts+5928(SB), R7
 	MOVBU	(R8)(R7), R11
 	CBNZW	R11, pc4380
 	MOVD	$1, R5
@@ -827865,7 +827130,7 @@ pc448:
 	MOVWU	R10, R10
 	MOVD	(R8)(R10), R10
 	CBNZ	R10, pc624
-	MOVD	·_consts+5944(SB), R10
+	MOVD	·_consts+5928(SB), R10
 	MOVBU	(R8)(R10), R15
 	CBNZW	R15, pc624
 	MOVD	$1, R5
@@ -828635,7 +827900,7 @@ pc3128:
 	MOVW	(R8)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R8)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R8)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R0)
@@ -829806,7 +829071,7 @@ pc1584:
 	MOVD	160(RSP), R0
 pc1624:
 	CBNZ	R0, pc1676
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R8)
@@ -829853,7 +829118,7 @@ pc1676:
 	MOVWU	R6, R6
 	MOVW	(R9)(R6), R6
 	CBNZW	R6, pc1180
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R1
 	SUB	$1, R10, R3
 	MOVD	R3, 240(R8)
@@ -829886,7 +829151,7 @@ pc1820:
 	MOVD	184(RSP), R0
 pc1860:
 	CBNZ	R0, pc1912
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R8)
@@ -829933,7 +829198,7 @@ pc1912:
 	MOVWU	R11, R11
 	MOVW	(R9)(R11), R11
 	CBNZW	R11, pc700
-	MOVD	·_consts+5856(SB), R3
+	MOVD	·_consts+5840(SB), R3
 	MOVD	(R9)(R3), R1
 	SUB	$1, R10, R3
 	MOVD	R3, 240(R8)
@@ -830084,7 +829349,7 @@ pc448:
 	LSL	R12, R13, R12
 	CMP	R12, R11
 	BLS	pc564
-	MOVD	·_consts+5952(SB), R11
+	MOVD	·_consts+5936(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc564
 	MOVD	$1, R8
@@ -830262,7 +829527,7 @@ pc1048:
 	LSL	R10, R11, R10
 	CMP	R10, R9
 	BLS	pc1156
-	MOVD	·_consts+5960(SB), R9
+	MOVD	·_consts+5944(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1156
 	MOVD	$1, R8
@@ -832954,7 +832219,7 @@ pc1128:
 	JMP	pc1864
 pc1168:
 	MOVW	R0, 124(RSP)
-	MOVD	·_consts+5968(SB), R3
+	MOVD	·_consts+5952(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R5)
@@ -832987,7 +832252,7 @@ pc1276:
 pc1280:
 	MOVW	R2, 124(RSP)
 	MOVW	R3, 120(RSP)
-	MOVD	·_consts+5968(SB), R3
+	MOVD	·_consts+5952(SB), R3
 	MOVD	(R7)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -843394,12 +842659,12 @@ pc104:
 pc352:
 	MOVD	$2, R17
 pc356:
-	MOVD	·_consts+5976(SB), R10
+	MOVD	·_consts+5960(SB), R10
 	MOVBU	(R8)(R10), R10
 	ADD	$22, R16, R19
 	MOVWU	R19, R19
 	MOVB	R10, (R8)(R19)
-	MOVD	·_consts+5984(SB), R10
+	MOVD	·_consts+5968(SB), R10
 	MOVHU	(R8)(R10), R10
 	ADD	$20, R16, R19
 	MOVWU	R19, R19
@@ -844797,7 +844062,7 @@ pc660:
 pc824:
 	MOVD	R5, 216(RSP)
 	MOVD	R6, 240(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -844965,7 +844230,7 @@ pc1240:
 	MOVWU	R5, R5
 	MOVBU	(R3)(R5), R5
 	TBZ	$2, R5, pc1500
-	MOVD	·_consts+5992(SB), R5
+	MOVD	·_consts+5976(SB), R5
 	MOVBU	(R3)(R5), R7
 	CBNZW	R7, pc1500
 	MOVD	R6, 288(RSP)
@@ -845416,7 +844681,7 @@ pc2936:
 	MOVW	(R7)(R8), R8
 	BIC	R8, R4, R4
 	MOVW	R4, (R7)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R7)(R3), R3
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R5)
@@ -852034,7 +851299,7 @@ pc472:
 pc512:
 	MOVD	R5, 304(RSP)
 	MOVD	R6, 352(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -852396,7 +851661,7 @@ pc1748:
 	MOVD	R14, 248(RSP)
 	MOVD	R7, 240(RSP)
 	MOVD	R12, 232(RSP)
-	MOVD	·_consts+6000(SB), R3
+	MOVD	·_consts+5984(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R5)
@@ -852699,7 +851964,7 @@ pc2752:
 	MOVW	(R6)(R9), R9
 	BIC	R9, R7, R7
 	MOVW	R7, (R6)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R5)
@@ -853247,7 +852512,7 @@ pc540:
 	MOVW	(R13)(R5), R5
 	BIC	R5, R4, R4
 	MOVW	R4, (R13)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R13)(R3), R3
 	SUB	$1, R14, R4
 	MOVD	R4, 240(R12)
@@ -853943,7 +853208,7 @@ pc2936:
 	MOVW	(R3)(R5), R7
 	BIC	R6, R7, R6
 	MOVW	R6, (R3)(R5)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -854155,7 +853420,7 @@ pc3628:
 	MOVW	(R3)(R6), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R2, R4
 	MOVD	R4, 240(R0)
@@ -855071,7 +854336,7 @@ pc1812:
 	MOVWU	R11, R11
 	MOVBU	(R6)(R11), R11
 	TBZ	$2, R11, pc1944
-	MOVD	·_consts+5992(SB), R11
+	MOVD	·_consts+5976(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc1944
 	MOVD	R9, 400(RSP)
@@ -855300,7 +854565,7 @@ pc2524:
 	MOVW	(R5)(R3), R7
 	BIC	R4, R7, R4
 	MOVW	R4, (R5)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R2)
@@ -855610,7 +854875,7 @@ pc3592:
 	MOVW	(R2)(R6), R6
 	BIC	R6, R5, R5
 	MOVW	R5, (R2)(R4)
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R2)(R4), R4
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -856298,7 +855563,7 @@ pc840:
 pc1004:
 	MOVD	R5, 192(RSP)
 	MOVD	R6, 240(RSP)
-	MOVD	·_consts+5872(SB), R5
+	MOVD	·_consts+5856(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R2)
@@ -856697,7 +855962,7 @@ pc2380:
 	MOVW	(R6)(R8), R8
 	BIC	R8, R4, R4
 	MOVW	R4, (R6)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R5)
@@ -856990,7 +856255,7 @@ pc3324:
 	MOVWU	R6, R6
 	MOVBU	(R4)(R6), R6
 	TBZ	$2, R6, pc3488
-	MOVD	·_consts+5992(SB), R6
+	MOVD	·_consts+5976(SB), R6
 	MOVBU	(R4)(R6), R8
 	CBNZW	R8, pc3488
 	MOVD	R7, 296(RSP)
@@ -861541,7 +860806,7 @@ pc184:
 	CALL ·gcasmFwdH_base_Wasm_trap_unreachable(SB)
 	JMP	pc7436
 pc404:
-	MOVD	·_consts+5872(SB), R21
+	MOVD	·_consts+5856(SB), R21
 	SUB	$64, R17, R4
 	SUB	$40, R17, R22
 	MOVWU	R22, R22
@@ -861833,7 +861098,7 @@ pc1432:
 	MOVWU	R24, R24
 	MOVBU	(R9)(R24), R24
 	TBZ	$0, R24, pc1528
-	MOVD	·_consts+6008(SB), R5
+	MOVD	·_consts+5992(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc1472
 	MOVD	$-30, R3
@@ -862014,7 +861279,7 @@ pc1932:
 	SUB	R7, R4, R4
 	MOVW	R4, (R5)(R3)
 pc2044:
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -862125,7 +861390,7 @@ pc2292:
 	SUB	R7, R4, R4
 	MOVW	R4, (R5)(R3)
 pc2408:
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -862237,7 +861502,7 @@ pc2656:
 	SUB	R7, R4, R4
 	MOVW	R4, (R5)(R3)
 pc2776:
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -862392,7 +861657,7 @@ pc3176:
 	SUB	R4, R7, R4
 	MOVW	R4, (R5)(R3)
 pc3288:
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -862834,7 +862099,7 @@ pc4824:
 	MOVD	R3, 416(RSP)
 	JMP	pc4940
 pc4852:
-	MOVD	·_consts+6016(SB), R3
+	MOVD	·_consts+6000(SB), R3
 	MOVD	(R9)(R3), R3
 	SUB	$1, R8, R4
 	MOVD	R4, 240(R0)
@@ -862888,7 +862153,7 @@ pc4980:
 	MOVD	R6, (R9)(R3)
 	MOVD	$256, R3
 	MOVD	R3, (R9)(R8)
-	MOVD	·_consts+6024(SB), R3
+	MOVD	·_consts+6008(SB), R3
 	MOVD	(R9)(R3), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R0)
@@ -863508,7 +862773,7 @@ pc7144:
 	MOVW	(R9)(R3), R5
 	BIC	R4, R5, R4
 	MOVW	R4, (R9)(R3)
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R9)(R3), R1
 	SUB	$1, R8, R3
 	MOVD	R3, 240(R0)
@@ -863608,7 +862873,7 @@ pc64:
 	MOVD	R7, 248(RSP)
 	MOVBU	(R6)(R7), R8
 	TBZ	$1, R8, pc164
-	MOVD	·_consts+6032(SB), R8
+	MOVD	·_consts+6016(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc164
 	MOVD	$1, R7
@@ -863996,7 +863261,7 @@ pc1444:
 	MOVD	248(RSP), R7
 	MOVBU	(R6)(R7), R9
 	TBZ	$1, R9, pc1548
-	MOVD	·_consts+6032(SB), R9
+	MOVD	·_consts+6016(SB), R9
 	MOVBU	(R6)(R9), R12
 	CBNZW	R12, pc1548
 	MOVD	$1, R7
@@ -864919,7 +864184,7 @@ pc172:
 	MOVWU	R13, R13
 	MOVBU	(R9)(R13), R13
 	TBZ	$1, R13, pc356
-	MOVD	·_consts+6040(SB), R13
+	MOVD	·_consts+6024(SB), R13
 	MOVBU	(R9)(R13), R16
 	CBNZW	R16, pc356
 	MOVD	$1, R5
@@ -865243,7 +864508,7 @@ pc1180:
 	MOVW	(R9)(R17), R16
 	ADD	$1, R16, R16
 	MOVW	R16, (R9)(R17)
-	MOVD	·_consts+6048(SB), R16
+	MOVD	·_consts+6032(SB), R16
 	MOVD	(R9)(R16), R16
 	MOVD	R16, (R9)(R19)
 	MOVD	(R9)(R20), R17
@@ -866409,7 +865674,7 @@ pc1436:
 	JMP	pc2248
 pc1540:
 	TBZ	$25, R12, pc1648
-	MOVD	·_consts+6056(SB), R7
+	MOVD	·_consts+6040(SB), R7
 	MOVBU	(R10)(R7), R12
 	CBNZW	R12, pc1648
 	MOVD	$1, R5
@@ -866487,7 +865752,7 @@ pc1648:
 	MOVW	(R10)(R7), R12
 	ADD	$1, R12, R12
 	MOVW	R12, (R10)(R7)
-	MOVD	·_consts+6048(SB), R7
+	MOVD	·_consts+6032(SB), R7
 	MOVD	(R10)(R7), R7
 	ADD	$1600, R4, R12
 	MOVWU	R12, R12
@@ -867391,7 +866656,7 @@ pc780:
 	MOVW R0, r0+24(FP)
 	RET	(R30)
 pc800:
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -867464,7 +866729,7 @@ pc1028:
 	MOVW R0, r0+24(FP)
 	RET	(R30)
 pc1064:
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -867574,7 +866839,7 @@ pc1368:
 	ADD	R10, R9, R9
 	NOP
 	MOVD	R9, (R6)(R8)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R8
 	CBZ	R8, pc2100
 	ADD	$24, R8, R1
@@ -867595,7 +866860,7 @@ pc1368:
 	MOVD	240(R0), R3
 	MOVD	144(RSP), R7
 pc1520:
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R8
 	ADD	$8, R8, R9
 	ADD	$24, R7, R10
@@ -867630,7 +866895,7 @@ pc1520:
 pc1644:
 	MOVD	224(RSP), R8
 	MOVD	R7, (R6)(R8)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R6)(R7), R7
 	MOVWU	R7, R7
 	MOVBU	(R6)(R7), R7
@@ -867640,7 +866905,7 @@ pc1644:
 	SUB	$16, R7, R8
 	MOVD	R8, 184(RSP)
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R2
 	SUB	$32, R7, R8
 	MOVD	R8, 64(R0)
@@ -867669,9 +866934,9 @@ pc1644:
 	MOVD	R9, 64(R6)
 	CMN	$4095, R0
 	BLO	pc1924
-	MOVD	·_consts+6072(SB), R2
+	MOVD	·_consts+6056(SB), R2
 	MOVD	R0, (R7)(R2)
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$24, R2, R1
 	MOVD	72(R6), R2
@@ -867694,7 +866959,7 @@ pc1644:
 	MOVD	m+0(FP), R6
 	MOVD	184(RSP), R9
 pc1888:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$8, R2, R3
 	MOVWU	R3, R4
@@ -867717,11 +866982,11 @@ pc1924:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+6072(SB), R5
+	MOVD	·_consts+6056(SB), R5
 	MOVD	240(R0), R6
 	MOVD	176(RSP), R7
 	MOVD	R7, (R4)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVWU	R5, R5
 	MOVD	(R4)(R5), R7
@@ -867751,7 +867016,7 @@ pc2080:
 	MOVW R0, r0+24(FP)
 	RET	(R30)
 pc2100:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -867782,7 +867047,7 @@ pc2156:
 	ADD	$32, R0, R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	R0, (R5)(R7)
 	MOVWU	R0, R7
 	MOVD	(R5)(R7), R8
@@ -867791,7 +867056,7 @@ pc2156:
 	MOVD	ZR, R0
 pc2236:
 	CBNZW	R0, pc2916
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$24, R7, R1
 	MOVD	72(R4), R7
@@ -867812,7 +867077,7 @@ pc2236:
 	MOVD	240(R0), R6
 	MOVD	R0, R4
 pc2316:
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$8, R7, R8
 	MOVWU	R8, R9
@@ -867850,7 +867115,7 @@ pc2316:
 pc2452:
 	MOVD	224(RSP), R7
 	MOVD	R11, (R5)(R7)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
@@ -867860,7 +867125,7 @@ pc2452:
 	SUB	$16, R7, R8
 	MOVD	R8, 184(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R5)(R8), R2
 	SUB	$32, R7, R8
 	MOVD	R8, 64(R4)
@@ -867890,9 +867155,9 @@ pc2452:
 	MOVD	R9, 64(R6)
 	CMN	$4095, R0
 	BLO	pc2736
-	MOVD	·_consts+6072(SB), R2
+	MOVD	·_consts+6056(SB), R2
 	MOVD	R0, (R7)(R2)
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$24, R2, R1
 	MOVD	72(R6), R2
@@ -867915,7 +867180,7 @@ pc2452:
 	MOVD	m+0(FP), R6
 	MOVD	184(RSP), R9
 pc2700:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$8, R2, R3
 	MOVWU	R3, R4
@@ -867938,11 +867203,11 @@ pc2736:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+6072(SB), R5
+	MOVD	·_consts+6056(SB), R5
 	MOVD	240(R0), R6
 	MOVD	176(RSP), R7
 	MOVD	R7, (R4)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVWU	R5, R5
 	MOVD	(R4)(R5), R7
@@ -868056,7 +867321,7 @@ pc3156:
 	MOVD	240(R0), R8
 	MOVD	R0, R6
 pc3220:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R1
 	SUB	$1, R8, R2
 	MOVD	R2, 240(R6)
@@ -868071,7 +867336,7 @@ pc3220:
 	MOVWU	R4, R5
 	MOVD	176(RSP), R6
 	MOVW	R6, (R2)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	ZR, (R2)(R5)
 	MOVD	64(R0), R5
 	MOVD	R5, 152(RSP)
@@ -868152,7 +867417,7 @@ pc3432:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R7
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	240(R0), R1
 	MOVD	(R7)(R2), R2
 	MOVD	176(RSP), R0
@@ -868220,7 +867485,7 @@ pc3748:
 	MOVD	240(R0), R8
 	MOVD	R0, R6
 pc3812:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R1
 	SUB	$1, R8, R2
 	MOVD	R2, 240(R6)
@@ -868235,7 +867500,7 @@ pc3812:
 	MOVWU	R4, R5
 	MOVD	176(RSP), R6
 	MOVW	R6, (R2)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	ZR, (R2)(R5)
 	MOVD	64(R0), R5
 	MOVD	R5, 152(RSP)
@@ -868316,7 +867581,7 @@ pc4024:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R7
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	240(R0), R1
 	MOVD	(R7)(R2), R2
 	MOVD	176(RSP), R0
@@ -868367,7 +867632,7 @@ pc4248:
 	ADD	R10, R9, R9
 	NOP
 	MOVD	R9, (R6)(R8)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R8
 	CBZ	R8, pc4980
 	ADD	$24, R8, R1
@@ -868388,7 +867653,7 @@ pc4248:
 	MOVD	240(R0), R3
 	MOVD	144(RSP), R7
 pc4400:
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R8
 	ADD	$8, R8, R9
 	ADD	$24, R7, R10
@@ -868423,7 +867688,7 @@ pc4400:
 pc4524:
 	MOVD	224(RSP), R8
 	MOVD	R7, (R6)(R8)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R6)(R7), R7
 	MOVWU	R7, R7
 	MOVBU	(R6)(R7), R7
@@ -868433,7 +867698,7 @@ pc4524:
 	SUB	$16, R7, R8
 	MOVD	R8, 184(RSP)
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R6)(R8), R2
 	SUB	$32, R7, R8
 	MOVD	R8, 64(R0)
@@ -868462,9 +867727,9 @@ pc4524:
 	MOVD	R9, 64(R6)
 	CMN	$4095, R0
 	BLO	pc4804
-	MOVD	·_consts+6072(SB), R2
+	MOVD	·_consts+6056(SB), R2
 	MOVD	R0, (R7)(R2)
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$24, R2, R1
 	MOVD	72(R6), R2
@@ -868487,7 +867752,7 @@ pc4524:
 	MOVD	m+0(FP), R6
 	MOVD	184(RSP), R9
 pc4768:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$8, R2, R3
 	MOVWU	R3, R4
@@ -868510,11 +867775,11 @@ pc4804:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+6072(SB), R5
+	MOVD	·_consts+6056(SB), R5
 	MOVD	240(R0), R6
 	MOVD	176(RSP), R7
 	MOVD	R7, (R4)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVWU	R5, R5
 	MOVD	(R4)(R5), R7
@@ -868544,7 +867809,7 @@ pc4960:
 	MOVW R0, r0+24(FP)
 	RET	(R30)
 pc4980:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -868575,7 +867840,7 @@ pc5036:
 	ADD	$32, R0, R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	R0, (R5)(R7)
 	MOVWU	R0, R7
 	MOVD	(R5)(R7), R8
@@ -868584,7 +867849,7 @@ pc5036:
 	MOVD	ZR, R0
 pc5116:
 	CBNZW	R0, pc5796
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$24, R7, R1
 	MOVD	72(R4), R7
@@ -868605,7 +867870,7 @@ pc5116:
 	MOVD	240(R0), R6
 	MOVD	R0, R4
 pc5196:
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$8, R7, R8
 	MOVD	144(RSP), R9
@@ -868643,7 +867908,7 @@ pc5196:
 pc5332:
 	MOVD	224(RSP), R7
 	MOVD	R9, (R5)(R7)
-	MOVD	·_consts+6064(SB), R7
+	MOVD	·_consts+6048(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
@@ -868653,7 +867918,7 @@ pc5332:
 	SUB	$16, R7, R8
 	MOVD	R8, 184(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+6064(SB), R8
+	MOVD	·_consts+6048(SB), R8
 	MOVD	(R5)(R8), R2
 	SUB	$32, R7, R8
 	MOVD	R8, 64(R4)
@@ -868683,9 +867948,9 @@ pc5332:
 	MOVD	R9, 64(R6)
 	CMN	$4095, R0
 	BLO	pc5616
-	MOVD	·_consts+6072(SB), R2
+	MOVD	·_consts+6056(SB), R2
 	MOVD	R0, (R7)(R2)
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$24, R2, R1
 	MOVD	72(R6), R2
@@ -868708,7 +867973,7 @@ pc5332:
 	MOVD	m+0(FP), R6
 	MOVD	184(RSP), R9
 pc5580:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R2
 	ADD	$8, R2, R3
 	MOVWU	R3, R4
@@ -868731,11 +867996,11 @@ pc5616:
 	MOVW 32(RSP), R0
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+6072(SB), R5
+	MOVD	·_consts+6056(SB), R5
 	MOVD	240(R0), R6
 	MOVD	176(RSP), R7
 	MOVD	R7, (R4)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVWU	R5, R5
 	MOVD	(R4)(R5), R7
@@ -868849,7 +868114,7 @@ pc6036:
 	MOVD	240(R0), R8
 	MOVD	R0, R6
 pc6100:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R1
 	SUB	$1, R8, R2
 	MOVD	R2, 240(R6)
@@ -868864,7 +868129,7 @@ pc6100:
 	MOVWU	R4, R5
 	MOVD	176(RSP), R6
 	MOVW	R6, (R2)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	ZR, (R2)(R5)
 	MOVD	64(R0), R5
 	MOVD	R5, 152(RSP)
@@ -868945,7 +868210,7 @@ pc6312:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R7
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	240(R0), R1
 	MOVD	(R7)(R2), R2
 	MOVD	176(RSP), R0
@@ -869013,7 +868278,7 @@ pc6628:
 	MOVD	240(R0), R8
 	MOVD	R0, R6
 pc6692:
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	(R7)(R2), R1
 	SUB	$1, R8, R2
 	MOVD	R2, 240(R6)
@@ -869028,7 +868293,7 @@ pc6692:
 	MOVWU	R4, R5
 	MOVD	176(RSP), R6
 	MOVW	R6, (R2)(R5)
-	MOVD	·_consts+6064(SB), R5
+	MOVD	·_consts+6048(SB), R5
 	MOVD	ZR, (R2)(R5)
 	MOVD	64(R0), R5
 	MOVD	R5, 152(RSP)
@@ -869109,7 +868374,7 @@ pc6904:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R7
-	MOVD	·_consts+6064(SB), R2
+	MOVD	·_consts+6048(SB), R2
 	MOVD	240(R0), R1
 	MOVD	(R7)(R2), R2
 	MOVD	176(RSP), R0
@@ -869192,7 +868457,7 @@ pc228:
 	MOVWU	R4, R4
 	MOVBU	(R6)(R4), R4
 	TBNZ	$0, R4, pc312
-	MOVD	·_consts+6048(SB), R4
+	MOVD	·_consts+6032(SB), R4
 	MOVD	(R6)(R4), R4
 	ADD	$48, R9, R12
 	MOVWU	R12, R12
@@ -871873,7 +871138,7 @@ pc1432:
 	MOVWU	R3, R3
 	MOVW	(R5)(R3), R3
 	CBZW	R3, pc2876
-	MOVD	·_consts+6048(SB), R9
+	MOVD	·_consts+6032(SB), R9
 	MOVD	(R5)(R9), R9
 	ADD	$64, R2, R11
 	MOVWU	R11, R11
@@ -872008,7 +871273,7 @@ pc1944:
 	MOVWU	R3, R3
 	MOVW	(R5)(R3), R3
 	CBZW	R3, pc2876
-	MOVD	·_consts+6048(SB), R9
+	MOVD	·_consts+6032(SB), R9
 	MOVD	(R5)(R9), R9
 	ADD	$64, R2, R11
 	MOVWU	R11, R11
@@ -872265,7 +871530,7 @@ pc2936:
 	MOVHU	(R5)(R9), R11
 	ADD	$1, R11, R11
 	MOVH	R11, (R5)(R9)
-	MOVD	·_consts+6048(SB), R9
+	MOVD	·_consts+6032(SB), R9
 	MOVD	(R5)(R9), R9
 	ADD	$44, R2, R11
 	MOVWU	R11, R11
@@ -878372,7 +877637,7 @@ pc1788:
 	MOVWU	R6, R6
 	MOVBU	(R7)(R6), R6
 	TBNZ	$5, R6, pc1892
-	MOVD	·_consts+6080(SB), R6
+	MOVD	·_consts+6064(SB), R6
 	MOVBU	(R7)(R6), R9
 	CBNZW	R9, pc1892
 	MOVD	$1, R5
@@ -880859,7 +880124,7 @@ pc3316:
 	MOVD	R5, (R6)(R4)
 	MOVD	$256, R4
 	MOVD	R4, (R6)(R10)
-	MOVD	·_consts+6088(SB), R4
+	MOVD	·_consts+6072(SB), R4
 	MOVD	(R6)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R3)
@@ -881040,7 +880305,7 @@ pc3900:
 	MOVD	R5, (R3)(R4)
 	MOVD	$256, R4
 	MOVD	R4, (R3)(R6)
-	MOVD	·_consts+6088(SB), R4
+	MOVD	·_consts+6072(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R7, R3
 	MOVD	R3, 240(R0)
@@ -881210,7 +880475,7 @@ pc4472:
 	MOVD	R5, (R6)(R9)
 	MOVD	$290, R5
 	MOVD	R5, (R6)(R4)
-	MOVD	·_consts+6088(SB), R4
+	MOVD	·_consts+6072(SB), R4
 	MOVD	(R6)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R3)
@@ -882977,7 +882242,7 @@ pc184:
 	MOVWU	R12, R12
 	MOVD	(R7)(R12), R12
 	CBNZ	R12, pc340
-	MOVD	·_consts+6096(SB), R12
+	MOVD	·_consts+6080(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBNZW	R13, pc340
 	MOVD	$1, R5
@@ -883040,7 +882305,7 @@ pc340:
 	MOVW	(R4)(R6), R6
 	CMPW	R6, R0
 	BLT	pc592
-	MOVD	·_consts+6104(SB), R5
+	MOVD	·_consts+6088(SB), R5
 	MOVBU	(R4)(R5), R6
 	CBZW	R6, pc512
 	MOVD	m+0(FP), R0
@@ -883209,7 +882474,7 @@ pc980:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZ	R0, pc1100
-	MOVD	·_consts+6112(SB), R6
+	MOVD	·_consts+6096(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc1156
 	MOVD	$1, R5
@@ -885423,7 +884688,7 @@ pc804:
 pc876:
 	SUB	R13, R15, R11
 	TBZ	$31, R11, pc1168
-	MOVD	·_consts+6120(SB), R11
+	MOVD	·_consts+6104(SB), R11
 	MOVBU	(R6)(R11), R17
 	CBNZW	R17, pc1168
 	MOVD	$1, R17
@@ -885562,7 +884827,7 @@ pc1344:
 	MOVWU	R3, R3
 	MOVD	(R6)(R3), R3
 	CBZ	R3, pc1408
-	MOVD	·_consts+5872(SB), R4
+	MOVD	·_consts+5856(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -885576,7 +884841,7 @@ pc1344:
 	MOVD	240(R0), R5
 	MOVD	l0+8(FP), R1
 pc1408:
-	MOVD	·_consts+5872(SB), R3
+	MOVD	·_consts+5856(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -885879,7 +885144,7 @@ gcasmdivd424:
 	MOVD	192(RSP), R7
 	JMP	pc544
 pc452:
-	MOVD	·_consts+6128(SB), R5
+	MOVD	·_consts+6112(SB), R5
 	MOVD	224(RSP), R6
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc484
@@ -890304,7 +889569,7 @@ pc5892:
 	CALL ·gcasmFwdH_base_Wasm_trap_unreachable(SB)
 	JMP	pc8816
 pc6044:
-	MOVD	·_consts+6136(SB), R8
+	MOVD	·_consts+6120(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc6132
 	MOVD	$1, R7
@@ -890614,7 +889879,7 @@ pc7056:
 	MOVD	(R6)(R8), R8
 	CMP	R14, R8
 	BEQ	pc7188
-	MOVD	·_consts+6144(SB), R8
+	MOVD	·_consts+6128(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc7172
 	MOVD	$1, R7
@@ -890664,7 +889929,7 @@ pc7204:
 pc7240:
 	CMP	R9, R14
 	BEQ	pc7360
-	MOVD	·_consts+6152(SB), R8
+	MOVD	·_consts+6136(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc7344
 	MOVD	$1, R7
@@ -892402,7 +891667,7 @@ pc4100:
 	MOVD	R9, 160(RSP)
 	MOVD	(R8)(R7), R10
 	CBNZ	R10, pc4208
-	MOVD	·_consts+6160(SB), R10
+	MOVD	·_consts+6144(SB), R10
 	MOVBU	(R8)(R10), R11
 	CBZW	R11, pc4136
 	MOVD	$1, R1
@@ -892657,7 +891922,7 @@ pc4952:
 	BNE	pc5352
 	ADD	$8, R6, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4936(SB), R8
+	MOVD	·_consts+4920(SB), R8
 	MOVD	(R4)(R8), R1
 	SUB	$1, R5, R5
 	MOVD	(R4)(R7), R4
@@ -892671,20 +891936,20 @@ pc4952:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+4944(SB), R4
+	MOVD	·_consts+4928(SB), R4
 	MOVW	(R3)(R4), R5
 	SUB	$1, R5, R5
 	MOVD	240(R0), R6
 	MOVW	R5, (R3)(R4)
-	MOVD	·_consts+4952(SB), R4
+	MOVD	·_consts+4936(SB), R4
 	MOVW	(R3)(R4), R7
 	ADD	$1, R7, R8
 	MOVW	R8, (R3)(R4)
 	CMPW	$4096, R7
 	BLT	pc5124
-	MOVD	·_consts+4952(SB), R4
+	MOVD	·_consts+4936(SB), R4
 	MOVW	ZR, (R3)(R4)
-	LDP	·_consts+4960(SB), (R4, R7)
+	LDP	·_consts+4944(SB), (R4, R7)
 	MOVD	(R3)(R4), R4
 	MOVW	R5, R5
 	NOP
@@ -893078,17 +892343,17 @@ pc844:
 	MOVD	R0, R1
 	MOVD	168(RSP), R0
 pc896:
-	MOVD	·_consts+6168(SB), R5
+	MOVD	·_consts+6152(SB), R5
 	MOVW	(R4)(R5), R5
 	TBNZ	$0, R5, pc2300
 pc912:
-	MOVD	·_consts+6048(SB), R11
+	MOVD	·_consts+6032(SB), R11
 	MOVD	(R4)(R11), R11
-	MOVD	·_consts+6176(SB), R12
+	MOVD	·_consts+6160(SB), R12
 	MOVWU	(R4)(R12), R12
 	MOVD	R12, (R4)(R7)
 	MOVD	R11, (R4)(R8)
-	MOVD	·_consts+6168(SB), R12
+	MOVD	·_consts+6152(SB), R12
 	MOVW	(R4)(R12), R12
 	CMPW	R12, R5
 	BNE	pc840
@@ -893480,7 +892745,7 @@ pc2300:
 	MOVD	R0, R1
 	MOVD	168(RSP), R0
 pc2352:
-	MOVD	·_consts+6168(SB), R5
+	MOVD	·_consts+6152(SB), R5
 	MOVW	(R4)(R5), R5
 	TBNZ	$0, R5, pc2300
 	JMP	pc912
@@ -895767,7 +895032,7 @@ pc2484:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
 	MOVD	240(R0), R4
-	MOVD	·_consts+6184(SB), R5
+	MOVD	·_consts+6168(SB), R5
 	MOVD	(R3)(R5), R2
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -896020,7 +895285,7 @@ pc3412:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+6192(SB), R4
+	MOVD	·_consts+6176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -896110,7 +895375,7 @@ pc3712:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+6192(SB), R4
+	MOVD	·_consts+6176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -897075,7 +896340,7 @@ pc568:
 	MOVD	240(R0), R3
 	MOVD	l0+8(FP), R1
 pc716:
-	MOVD	·_consts+6200(SB), R5
+	MOVD	·_consts+6184(SB), R5
 	MOVD	(R4)(R5), R4
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -899560,7 +898825,7 @@ pc72:
 	MOVWU	R6, R6
 	MOVD	R6, 336(RSP)
 	MOVD	ZR, (R5)(R6)
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -902953,7 +902218,7 @@ pc76:
 	MOVW	(R5)(R14), R7
 	MOVW	R7, 140(RSP)
 	MOVW	R7, (R5)(R6)
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R1
 	MOVD	R4, 240(R0)
 	MOVD	$3264, R2
@@ -902999,7 +902264,7 @@ pc348:
 	MOVW	R8, 136(RSP)
 	MOVD	R7, (R5)(R12)
 	MOVW	R10, (R5)(R11)
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	(R5)(R9), R5
 	MOVD	R5, 360(RSP)
@@ -907706,7 +906971,7 @@ pc528:
 	MOVD	R10, 232(RSP)
 	ADD	$1, R11, R11
 	MOVW	R11, (R6)(R10)
-	MOVD	·_consts+6208(SB), R11
+	MOVD	·_consts+6192(SB), R11
 	MOVD	64(R0), R12
 	SUB	$32, R12, R4
 	SUB	$8, R12, R13
@@ -908093,7 +907358,7 @@ pc1756:
 	JMP	pc2188
 pc1940:
 	MOVD	R3, 208(RSP)
-	MOVD	·_consts+6208(SB), R3
+	MOVD	·_consts+6192(SB), R3
 	MOVD	(R6)(R3), R1
 	SUB	$1, R4, R3
 	MOVD	R3, 240(R0)
@@ -911790,7 +911055,7 @@ pc72:
 	SUB	R12, R13, R12
 	JMP	pc572
 pc560:
-	MOVD	·_consts+6216(SB), R13
+	MOVD	·_consts+6200(SB), R13
 	MOVW	(R6)(R13), R12
 pc572:
 	MOVD	R4, 168(RSP)
@@ -911983,22 +911248,22 @@ pc1164:
 	ADD	$22, R5, R11
 	MOVWU	R11, R11
 	MOVH	R9, (R4)(R11)
-	MOVD	·_consts+6224(SB), R9
+	MOVD	·_consts+6208(SB), R9
 	MOVW	(R4)(R9), R9
 	ADD	$39, R5, R11
 	MOVWU	R11, R11
 	MOVW	R9, (R4)(R11)
-	MOVD	·_consts+6232(SB), R9
+	MOVD	·_consts+6216(SB), R9
 	MOVD	(R4)(R9), R9
 	ADD	$32, R5, R11
 	MOVWU	R11, R11
 	MOVD	R9, (R4)(R11)
-	MOVD	·_consts+6240(SB), R9
+	MOVD	·_consts+6224(SB), R9
 	MOVW	(R4)(R9), R9
 	ADD	$7, R5, R11
 	MOVWU	R11, R11
 	MOVW	R9, (R4)(R11)
-	MOVD	·_consts+6248(SB), R9
+	MOVD	·_consts+6232(SB), R9
 	MOVD	(R4)(R9), R9
 	MOVWU	R5, R11
 	MOVD	R9, (R4)(R11)
@@ -917996,7 +917261,7 @@ pc8900:
 	MOVD	(R4)(R11), R11
 	CMP	R11, R17
 	BNE	pc13344
-	MOVD	·_consts+6208(SB), R5
+	MOVD	·_consts+6192(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -921725,10 +920990,10 @@ pc292:
 	CBZ	R0, pc392
 	MOVD	R0, 152(RSP)
 	MOVD	R3, 208(RSP)
-	MOVD	·_consts+6256(SB), R5
-	MOVD	·_consts+4384(SB), R6
+	MOVD	·_consts+6240(SB), R5
+	MOVD	·_consts+4368(SB), R6
 	MOVWU	(R3)(R6), R6
-	LDP	·_consts+4368(SB), (R7, R8)
+	LDP	·_consts+4352(SB), (R7, R8)
 	MOVWU	(R3)(R8), R8
 	MOVW	(R3)(R5), R5
 	MOVD	R8, 144(RSP)
@@ -921866,7 +921131,7 @@ pc816:
 	MOVWU	R7, R7
 	MOVD	R7, 176(RSP)
 	SUB	$1, R1, R8
-	MOVD	·_consts+6256(SB), R9
+	MOVD	·_consts+6240(SB), R9
 	MOVW	R5, (R3)(R9)
 	MOVD	$2, R5
 	MOVD	R5, (R3)(R6)
@@ -921951,7 +921216,7 @@ pc1132:
 	MOVD	R7, (R2)(R9)
 pc1148:
 	MOVD	(R2)(R8), R7
-	LDP	·_consts+4368(SB), (R8, R9)
+	LDP	·_consts+4352(SB), (R8, R9)
 	MOVD	(R2)(R8), R8
 	MOVWU	(R2)(R9), R9
 	MOVD	(R2)(R6), R6
@@ -921959,7 +921224,7 @@ pc1148:
 	MOVD	$7046029254386353131, R10
 	ADD	R7, R10, R7
 	EOR	R7>>6, R6, R6
-	MOVD	·_consts+4384(SB), R7
+	MOVD	·_consts+4368(SB), R7
 	MOVWU	(R2)(R7), R7
 	EOR	R10, R6, R10
 	LSR	R7, R10, R7
@@ -922442,7 +921707,7 @@ pc1004:
 	MOVWU	R0, R8
 	MOVD	(R6)(R8), R9
 	TBNZ	$0, R9, pc1104
-	MOVD	·_consts+5832(SB), R9
+	MOVD	·_consts+5816(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1104
 	MOVD	R8, 328(RSP)
@@ -923028,7 +922293,7 @@ pc2856:
 	SUB	R11, R14, R11
 	JMP	pc3052
 pc3040:
-	MOVD	·_consts+6216(SB), R14
+	MOVD	·_consts+6200(SB), R14
 	MOVW	(R6)(R14), R11
 pc3052:
 	MOVD	R8, 128(RSP)
@@ -923161,7 +922426,7 @@ pc3380:
 	SUB	R12, R14, R12
 	JMP	pc3548
 pc3536:
-	MOVD	·_consts+6216(SB), R14
+	MOVD	·_consts+6200(SB), R14
 	MOVW	(R4)(R14), R12
 pc3548:
 	MOVD	R8, 112(RSP)
@@ -923280,7 +922545,7 @@ pc3908:
 	SUB	R10, R15, R10
 	JMP	pc3988
 pc3976:
-	MOVD	·_consts+6216(SB), R15
+	MOVD	·_consts+6200(SB), R15
 	MOVW	(R4)(R15), R10
 pc3988:
 	MOVD	328(RSP), R6
@@ -923411,7 +922676,7 @@ pc4400:
 	MOVWU	R5, R6
 	MOVD	(R4)(R6), R7
 	TBNZ	$0, R7, pc4496
-	MOVD	·_consts+5832(SB), R7
+	MOVD	·_consts+5816(SB), R7
 	MOVBU	(R4)(R7), R8
 	CBNZW	R8, pc4496
 	MOVD	R6, 336(RSP)
@@ -924263,7 +923528,7 @@ pc2440:
 	MOVD	(R3)(R12), R6
 	CMP	R6, R11
 	BNE	pc2608
-	MOVD	·_consts+6208(SB), R4
+	MOVD	·_consts+6192(SB), R4
 	MOVD	(R3)(R4), R3
 	SUB	$1, R1, R4
 	MOVD	R4, 240(R0)
@@ -934005,7 +933270,7 @@ pc424:
 	MOVWU	R7, R8
 	MOVD	(R2)(R8), R9
 	TBNZ	$0, R9, pc536
-	MOVD	·_consts+5832(SB), R9
+	MOVD	·_consts+5816(SB), R9
 	MOVBU	(R2)(R9), R10
 	CBNZW	R10, pc536
 	MOVD	R7, 192(RSP)
@@ -939529,7 +938794,7 @@ pc1572:
 	MOVD	R0, R3
 	MOVD	120(RSP), R9
 pc1708:
-	MOVD	·_consts+6264(SB), R4
+	MOVD	·_consts+6248(SB), R4
 	MOVD	(R7)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R3)
@@ -947388,7 +946653,7 @@ pc68:
 	MOVD	R9, R10
 	CMPW	$20, R10
 	BLO	pc212
-	MOVD	·_consts+5040(SB), R9
+	MOVD	·_consts+5024(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBZW	R10, pc140
 	MOVD	$-5, R9
@@ -947419,7 +946684,7 @@ pc140:
 pc212:
 	UBFIZ	$3, R9, $8, R9
 	ADD	R9<<1, R9, R9
-	MOVD	·_consts+5048(SB), R10
+	MOVD	·_consts+5032(SB), R10
 	ADD	R9, R10, R9
 	MOVWU	R9, R9
 	MOVW	(R6)(R9), R9
@@ -947430,7 +946695,7 @@ pc240:
 	MOVD	R10, 352(RSP)
 	MOVBU	(R6)(R10), R11
 	TBZ	$1, R11, pc352
-	MOVD	·_consts+6272(SB), R11
+	MOVD	·_consts+6256(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc352
 	MOVD	$1, R7
@@ -948047,7 +947312,7 @@ pc2344:
 	MOVD	352(RSP), R5
 	MOVBU	(R6)(R5), R7
 	TBZ	$1, R7, pc2448
-	MOVD	·_consts+6272(SB), R7
+	MOVD	·_consts+6256(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc2448
 	MOVD	$1, R5
@@ -951028,7 +950293,7 @@ pc1652:
 	CMPW	$5, R13
 	BHI	pc5432
 	CBNZW	R13, pc1720
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1720:
@@ -951037,7 +950302,7 @@ pc1720:
 	BHS	pc3552
 	CMPW	$1, R13
 	BNE	pc1760
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1760:
@@ -951046,7 +950311,7 @@ pc1760:
 	BHS	pc2632
 	CMPW	$2, R13
 	BNE	pc1800
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1800:
@@ -951055,7 +950320,7 @@ pc1800:
 	BHS	pc2192
 	CMPW	$3, R13
 	BNE	pc1840
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1840:
@@ -951064,14 +950329,14 @@ pc1840:
 	BHS	pc1992
 	CMPW	$4, R13
 	BNE	pc1880
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1880:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc1912
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1912:
@@ -951080,11 +950345,11 @@ pc1912:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc1952
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc1952:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951100,14 +950365,14 @@ pc1992:
 	BLS	pc2152
 	CMPW	$4, R13
 	BNE	pc2040
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2040:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc2072
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2072:
@@ -951116,11 +950381,11 @@ pc2072:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc2112
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2112:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951129,7 +950394,7 @@ pc2112:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc2152:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951145,7 +950410,7 @@ pc2192:
 	BLS	pc2592
 	CMPW	$3, R13
 	BNE	pc2240
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2240:
@@ -951154,14 +950419,14 @@ pc2240:
 	BHS	pc2392
 	CMPW	$4, R13
 	BNE	pc2280
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2280:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc2312
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2312:
@@ -951170,11 +950435,11 @@ pc2312:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc2352
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2352:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951190,14 +950455,14 @@ pc2392:
 	BLS	pc2552
 	CMPW	$4, R13
 	BNE	pc2440
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2440:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc2472
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2472:
@@ -951206,11 +950471,11 @@ pc2472:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc2512
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2512:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951219,7 +950484,7 @@ pc2512:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc2552:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951228,7 +950493,7 @@ pc2552:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc2592:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025976(R7), R15
 	SUB	R14, R9, R14
@@ -951244,7 +950509,7 @@ pc2632:
 	BLS	pc3512
 	CMPW	$2, R13
 	BNE	pc2680
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2680:
@@ -951253,7 +950518,7 @@ pc2680:
 	BHS	pc3072
 	CMPW	$3, R13
 	BNE	pc2720
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2720:
@@ -951262,14 +950527,14 @@ pc2720:
 	BHS	pc2872
 	CMPW	$4, R13
 	BNE	pc2760
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2760:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc2792
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2792:
@@ -951278,11 +950543,11 @@ pc2792:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc2832
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2832:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951298,14 +950563,14 @@ pc2872:
 	BLS	pc3032
 	CMPW	$4, R13
 	BNE	pc2920
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2920:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc2952
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2952:
@@ -951314,11 +950579,11 @@ pc2952:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc2992
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc2992:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951327,7 +950592,7 @@ pc2992:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc3032:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951343,7 +950608,7 @@ pc3072:
 	BLS	pc3472
 	CMPW	$3, R13
 	BNE	pc3120
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3120:
@@ -951352,14 +950617,14 @@ pc3120:
 	BHS	pc3272
 	CMPW	$4, R13
 	BNE	pc3160
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3160:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc3192
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3192:
@@ -951368,11 +950633,11 @@ pc3192:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc3232
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3232:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951388,14 +950653,14 @@ pc3272:
 	BLS	pc3432
 	CMPW	$4, R13
 	BNE	pc3320
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3320:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc3352
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3352:
@@ -951404,11 +950669,11 @@ pc3352:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc3392
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3392:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951417,7 +950682,7 @@ pc3392:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc3432:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951426,7 +950691,7 @@ pc3432:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc3472:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025976(R7), R15
 	SUB	R14, R9, R14
@@ -951435,7 +950700,7 @@ pc3472:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc3512:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025964(R7), R15
 	SUB	R14, R9, R14
@@ -951451,7 +950716,7 @@ pc3552:
 	BLS	pc5392
 	CMPW	$1, R13
 	BNE	pc3600
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3600:
@@ -951460,7 +950725,7 @@ pc3600:
 	BHS	pc4472
 	CMPW	$2, R13
 	BNE	pc3640
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3640:
@@ -951469,7 +950734,7 @@ pc3640:
 	BHS	pc4032
 	CMPW	$3, R13
 	BNE	pc3680
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3680:
@@ -951478,14 +950743,14 @@ pc3680:
 	BHS	pc3832
 	CMPW	$4, R13
 	BNE	pc3720
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3720:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc3752
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3752:
@@ -951494,11 +950759,11 @@ pc3752:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc3792
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3792:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951514,14 +950779,14 @@ pc3832:
 	BLS	pc3992
 	CMPW	$4, R13
 	BNE	pc3880
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3880:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc3912
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3912:
@@ -951530,11 +950795,11 @@ pc3912:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc3952
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc3952:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951543,7 +950808,7 @@ pc3952:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc3992:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951559,7 +950824,7 @@ pc4032:
 	BLS	pc4432
 	CMPW	$3, R13
 	BNE	pc4080
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4080:
@@ -951568,14 +950833,14 @@ pc4080:
 	BHS	pc4232
 	CMPW	$4, R13
 	BNE	pc4120
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4120:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc4152
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4152:
@@ -951584,11 +950849,11 @@ pc4152:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc4192
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4192:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951604,14 +950869,14 @@ pc4232:
 	BLS	pc4392
 	CMPW	$4, R13
 	BNE	pc4280
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4280:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc4312
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4312:
@@ -951620,11 +950885,11 @@ pc4312:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc4352
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4352:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951633,7 +950898,7 @@ pc4352:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc4392:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951642,7 +950907,7 @@ pc4392:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc4432:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025976(R7), R15
 	SUB	R14, R9, R14
@@ -951658,7 +950923,7 @@ pc4472:
 	BLS	pc5352
 	CMPW	$2, R13
 	BNE	pc4520
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4520:
@@ -951667,7 +950932,7 @@ pc4520:
 	BHS	pc4912
 	CMPW	$3, R13
 	BNE	pc4560
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4560:
@@ -951676,14 +950941,14 @@ pc4560:
 	BHS	pc4712
 	CMPW	$4, R13
 	BNE	pc4600
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4600:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc4632
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4632:
@@ -951692,11 +950957,11 @@ pc4632:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc4672
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4672:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951712,14 +950977,14 @@ pc4712:
 	BLS	pc4872
 	CMPW	$4, R13
 	BNE	pc4760
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4760:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc4792
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4792:
@@ -951728,11 +950993,11 @@ pc4792:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc4832
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4832:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951741,7 +951006,7 @@ pc4832:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc4872:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951757,7 +951022,7 @@ pc4912:
 	BLS	pc5312
 	CMPW	$3, R13
 	BNE	pc4960
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc4960:
@@ -951766,14 +951031,14 @@ pc4960:
 	BHS	pc5112
 	CMPW	$4, R13
 	BNE	pc5000
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5000:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc5032
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5032:
@@ -951782,11 +951047,11 @@ pc5032:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc5072
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5072:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951802,14 +951067,14 @@ pc5112:
 	BLS	pc5272
 	CMPW	$4, R13
 	BNE	pc5160
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5160:
 	MOVW	1026004(R7), R13
 	CMPW	R13, R9
 	BHS	pc5192
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5192:
@@ -951818,11 +951083,11 @@ pc5192:
 	SUB	$1, R14, R14
 	CMPW	R14, R9
 	BLS	pc5232
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R9
 	JMP	pc5636
 pc5232:
-	MOVD	·_consts+4392(SB), R14
+	MOVD	·_consts+4376(SB), R14
 	MOVW	(R7)(R14), R14
 	MOVW	1026000(R7), R15
 	SUB	R13, R9, R13
@@ -951831,7 +951096,7 @@ pc5232:
 	CSEL	EQ, R14, R13, R9
 	JMP	pc5636
 pc5272:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025988(R7), R15
 	SUB	R14, R9, R14
@@ -951840,7 +951105,7 @@ pc5272:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc5312:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025976(R7), R15
 	SUB	R14, R9, R14
@@ -951849,7 +951114,7 @@ pc5312:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc5352:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025964(R7), R15
 	SUB	R14, R9, R14
@@ -951858,7 +951123,7 @@ pc5352:
 	CSEL	EQ, R13, R14, R9
 	JMP	pc5636
 pc5392:
-	MOVD	·_consts+4392(SB), R13
+	MOVD	·_consts+4376(SB), R13
 	MOVW	(R7)(R13), R13
 	MOVW	1025952(R7), R15
 	SUB	R14, R9, R14
@@ -951898,7 +951163,7 @@ pc5432:
 	MOVD	m+0(FP), R6
 	MOVD	32(R6), R7
 	CBZ	R0, pc5584
-	MOVD	·_consts+4392(SB), R8
+	MOVD	·_consts+4376(SB), R8
 	MOVW	(R7)(R8), R8
 	MOVWU	R0, R9
 	MOVW	(R7)(R9), R9
@@ -951912,7 +951177,7 @@ pc5432:
 	CSEL	EQ, R8, R9, R8
 	JMP	pc5596
 pc5584:
-	MOVD	·_consts+4392(SB), R9
+	MOVD	·_consts+4376(SB), R9
 	MOVW	(R7)(R9), R8
 pc5596:
 	MOVD	240(R6), R10
@@ -952000,7 +951265,7 @@ pc5856:
 	CMPW	$5, R12
 	BHI	pc9632
 	CBNZW	R12, pc5920
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc5920:
@@ -952009,7 +951274,7 @@ pc5920:
 	BHS	pc7752
 	CMPW	$1, R12
 	BNE	pc5960
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc5960:
@@ -952018,7 +951283,7 @@ pc5960:
 	BHS	pc6832
 	CMPW	$2, R12
 	BNE	pc6000
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6000:
@@ -952027,7 +951292,7 @@ pc6000:
 	BHS	pc6392
 	CMPW	$3, R12
 	BNE	pc6040
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6040:
@@ -952036,14 +951301,14 @@ pc6040:
 	BHS	pc6192
 	CMPW	$4, R12
 	BNE	pc6080
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6080:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc6112
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6112:
@@ -952052,11 +951317,11 @@ pc6112:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc6152
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6152:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952072,14 +951337,14 @@ pc6192:
 	BLS	pc6352
 	CMPW	$4, R12
 	BNE	pc6240
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6240:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc6272
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6272:
@@ -952088,11 +951353,11 @@ pc6272:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc6312
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6312:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952101,7 +951366,7 @@ pc6312:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc6352:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952117,7 +951382,7 @@ pc6392:
 	BLS	pc6792
 	CMPW	$3, R12
 	BNE	pc6440
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6440:
@@ -952126,14 +951391,14 @@ pc6440:
 	BHS	pc6592
 	CMPW	$4, R12
 	BNE	pc6480
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6480:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc6512
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6512:
@@ -952142,11 +951407,11 @@ pc6512:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc6552
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6552:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952162,14 +951427,14 @@ pc6592:
 	BLS	pc6752
 	CMPW	$4, R12
 	BNE	pc6640
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6640:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc6672
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6672:
@@ -952178,11 +951443,11 @@ pc6672:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc6712
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6712:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952191,7 +951456,7 @@ pc6712:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc6752:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952200,7 +951465,7 @@ pc6752:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc6792:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026040(R7), R13
 	SUB	R5, R9, R9
@@ -952216,7 +951481,7 @@ pc6832:
 	BLS	pc7712
 	CMPW	$2, R12
 	BNE	pc6880
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6880:
@@ -952225,7 +951490,7 @@ pc6880:
 	BHS	pc7272
 	CMPW	$3, R12
 	BNE	pc6920
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6920:
@@ -952234,14 +951499,14 @@ pc6920:
 	BHS	pc7072
 	CMPW	$4, R12
 	BNE	pc6960
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6960:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc6992
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc6992:
@@ -952250,11 +951515,11 @@ pc6992:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc7032
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7032:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952270,14 +951535,14 @@ pc7072:
 	BLS	pc7232
 	CMPW	$4, R12
 	BNE	pc7120
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7120:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc7152
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7152:
@@ -952286,11 +951551,11 @@ pc7152:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc7192
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7192:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952299,7 +951564,7 @@ pc7192:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc7232:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952315,7 +951580,7 @@ pc7272:
 	BLS	pc7672
 	CMPW	$3, R12
 	BNE	pc7320
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7320:
@@ -952324,14 +951589,14 @@ pc7320:
 	BHS	pc7472
 	CMPW	$4, R12
 	BNE	pc7360
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7360:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc7392
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7392:
@@ -952340,11 +951605,11 @@ pc7392:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc7432
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7432:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952360,14 +951625,14 @@ pc7472:
 	BLS	pc7632
 	CMPW	$4, R12
 	BNE	pc7520
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7520:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc7552
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7552:
@@ -952376,11 +951641,11 @@ pc7552:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc7592
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7592:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952389,7 +951654,7 @@ pc7592:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc7632:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952398,7 +951663,7 @@ pc7632:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc7672:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026040(R7), R13
 	SUB	R5, R9, R9
@@ -952407,7 +951672,7 @@ pc7672:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc7712:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026028(R7), R13
 	SUB	R5, R9, R9
@@ -952423,7 +951688,7 @@ pc7752:
 	BLS	pc9592
 	CMPW	$1, R12
 	BNE	pc7800
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7800:
@@ -952432,7 +951697,7 @@ pc7800:
 	BHS	pc8672
 	CMPW	$2, R12
 	BNE	pc7840
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7840:
@@ -952441,7 +951706,7 @@ pc7840:
 	BHS	pc8232
 	CMPW	$3, R12
 	BNE	pc7880
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7880:
@@ -952450,14 +951715,14 @@ pc7880:
 	BHS	pc8032
 	CMPW	$4, R12
 	BNE	pc7920
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7920:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc7952
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7952:
@@ -952466,11 +951731,11 @@ pc7952:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc7992
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc7992:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952486,14 +951751,14 @@ pc8032:
 	BLS	pc8192
 	CMPW	$4, R12
 	BNE	pc8080
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8080:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc8112
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8112:
@@ -952502,11 +951767,11 @@ pc8112:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc8152
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8152:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952515,7 +951780,7 @@ pc8152:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc8192:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952531,7 +951796,7 @@ pc8232:
 	BLS	pc8632
 	CMPW	$3, R12
 	BNE	pc8280
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8280:
@@ -952540,14 +951805,14 @@ pc8280:
 	BHS	pc8432
 	CMPW	$4, R12
 	BNE	pc8320
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8320:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc8352
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8352:
@@ -952556,11 +951821,11 @@ pc8352:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc8392
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8392:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952576,14 +951841,14 @@ pc8432:
 	BLS	pc8592
 	CMPW	$4, R12
 	BNE	pc8480
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8480:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc8512
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8512:
@@ -952592,11 +951857,11 @@ pc8512:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc8552
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8552:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952605,7 +951870,7 @@ pc8552:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc8592:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952614,7 +951879,7 @@ pc8592:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc8632:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026040(R7), R13
 	SUB	R5, R9, R9
@@ -952630,7 +951895,7 @@ pc8672:
 	BLS	pc9552
 	CMPW	$2, R12
 	BNE	pc8720
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8720:
@@ -952639,7 +951904,7 @@ pc8720:
 	BHS	pc9112
 	CMPW	$3, R12
 	BNE	pc8760
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8760:
@@ -952648,14 +951913,14 @@ pc8760:
 	BHS	pc8912
 	CMPW	$4, R12
 	BNE	pc8800
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8800:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc8832
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8832:
@@ -952664,11 +951929,11 @@ pc8832:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc8872
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8872:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952684,14 +951949,14 @@ pc8912:
 	BLS	pc9072
 	CMPW	$4, R12
 	BNE	pc8960
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8960:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc8992
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc8992:
@@ -952700,11 +951965,11 @@ pc8992:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc9032
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9032:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952713,7 +951978,7 @@ pc9032:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc9072:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952729,7 +951994,7 @@ pc9112:
 	BLS	pc9512
 	CMPW	$3, R12
 	BNE	pc9160
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9160:
@@ -952738,14 +952003,14 @@ pc9160:
 	BHS	pc9312
 	CMPW	$4, R12
 	BNE	pc9200
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9200:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc9232
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9232:
@@ -952754,11 +952019,11 @@ pc9232:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc9272
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9272:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952774,14 +952039,14 @@ pc9312:
 	BLS	pc9472
 	CMPW	$4, R12
 	BNE	pc9360
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9360:
 	MOVW	1026068(R7), R5
 	CMPW	R5, R9
 	BHS	pc9392
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9392:
@@ -952790,11 +952055,11 @@ pc9392:
 	SUB	$1, R12, R12
 	CMPW	R12, R9
 	BLS	pc9432
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	JMP	pc9828
 pc9432:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026064(R7), R13
 	SUB	R5, R9, R9
@@ -952803,7 +952068,7 @@ pc9432:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc9472:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026052(R7), R13
 	SUB	R5, R9, R9
@@ -952812,7 +952077,7 @@ pc9472:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc9512:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026040(R7), R13
 	SUB	R5, R9, R9
@@ -952821,7 +952086,7 @@ pc9512:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc9552:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026028(R7), R13
 	SUB	R5, R9, R9
@@ -952830,7 +952095,7 @@ pc9552:
 	CSEL	EQ, R12, R9, R5
 	JMP	pc9828
 pc9592:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVW	1026016(R7), R13
 	SUB	R5, R9, R9
@@ -952870,7 +952135,7 @@ pc9632:
 	MOVD	m+0(FP), R6
 	MOVD	32(R6), R7
 	CBZ	R0, pc9784
-	MOVD	·_consts+4400(SB), R5
+	MOVD	·_consts+4384(SB), R5
 	MOVW	(R7)(R5), R5
 	MOVWU	R0, R8
 	MOVW	(R7)(R8), R8
@@ -952884,7 +952149,7 @@ pc9632:
 	CSEL	EQ, R5, R8, R5
 	JMP	pc9796
 pc9784:
-	MOVD	·_consts+4400(SB), R8
+	MOVD	·_consts+4384(SB), R8
 	MOVW	(R7)(R8), R5
 pc9796:
 	MOVD	240(R6), R8
@@ -956756,7 +956021,7 @@ pc1824:
 	MOVD	176(RSP), R1
 	CMP	R5, R1
 	BNE	pc1936
-	MOVD	·_consts+6280(SB), R5
+	MOVD	·_consts+6264(SB), R5
 	MOVBU	(R3)(R5), R7
 	CBNZW	R7, pc1936
 	MOVD	$1, R6
@@ -957554,7 +956819,7 @@ pc724:
 	MOVW	R6, (R3)(R7)
 	MOVD	R4, (R3)(R8)
 	MOVW	R6, (R3)(R9)
-	MOVD	·_consts+4480(SB), R4
+	MOVD	·_consts+4464(SB), R4
 	MOVW	(R3)(R4), R6
 	CMNW	$1, R6
 	MOVD	$1, R7
@@ -958637,7 +957902,7 @@ pc1048:
 	MOVD	136(RSP), R7
 	MOVD	R0, R5
 pc1096:
-	MOVD	·_consts+4600(SB), R8
+	MOVD	·_consts+4584(SB), R8
 	MOVW	(R4)(R8), R8
 	TBNZ	$0, R8, pc1356
 pc1112:
@@ -958655,7 +957920,7 @@ pc1112:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBNZ	R0, pc1176
-	MOVD	·_consts+4600(SB), R6
+	MOVD	·_consts+4584(SB), R6
 	MOVW	(R4)(R6), R6
 	MOVW	96(RSP), R7
 	CMPW	R6, R7
@@ -958727,7 +957992,7 @@ pc1356:
 	MOVD	136(RSP), R7
 	MOVD	R0, R5
 pc1400:
-	MOVD	·_consts+4600(SB), R8
+	MOVD	·_consts+4584(SB), R8
 	MOVW	(R4)(R8), R8
 	TBNZ	$0, R8, pc1356
 	JMP	pc1112
@@ -958872,12 +958137,12 @@ pc1844:
 	MOVD	288(RSP), R8
 	MOVD	R0, R1
 pc1888:
-	MOVD	·_consts+4616(SB), R5
+	MOVD	·_consts+4600(SB), R5
 	MOVW	(R4)(R5), R5
 	TBNZ	$0, R5, pc2372
 pc1904:
 	MOVW	R5, 100(RSP)
-	LDP	·_consts+4664(SB), (R9, R10)
+	LDP	·_consts+4648(SB), (R9, R10)
 	MOVD	(R4)(R9), R9
 	MOVWU	(R4)(R10), R10
 	MOVD	(R4)(R8), R11
@@ -958886,7 +958151,7 @@ pc1904:
 	MOVD	(R4)(R12), R12
 	LSR	$6, R11, R13
 	ADD	R12>>6, R13, R13
-	MOVD	·_consts+4680(SB), R14
+	MOVD	·_consts+4664(SB), R14
 	MOVWU	(R4)(R14), R14
 	LSR	R14, R13, R14
 	ADD	R13, R14, R13
@@ -958956,7 +958221,7 @@ pc2184:
 pc2192:
 	MOVD	ZR, R0
 pc2196:
-	MOVD	·_consts+4616(SB), R9
+	MOVD	·_consts+4600(SB), R9
 	MOVW	(R4)(R9), R9
 	CMPW	R9, R5
 	BNE	pc1840
@@ -959022,7 +958287,7 @@ pc2372:
 	MOVD	288(RSP), R8
 	MOVD	R0, R1
 pc2416:
-	MOVD	·_consts+4616(SB), R5
+	MOVD	·_consts+4600(SB), R5
 	MOVW	(R4)(R5), R5
 	TBNZ	$0, R5, pc2372
 	JMP	pc1904
@@ -959596,7 +958861,7 @@ pc1152:
 	MOVD	312(RSP), R4
 pc1296:
 	CBZ	R11, pc1352
-	MOVD	·_consts+4392(SB), R12
+	MOVD	·_consts+4376(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVWU	R11, R13
 	MOVW	(R7)(R13), R13
@@ -959609,7 +958874,7 @@ pc1296:
 	CSEL	EQ, R12, R9, R9
 	JMP	pc1364
 pc1352:
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R7)(R11), R9
 pc1364:
 	MOVD	R10, 64(R0)
@@ -959757,7 +959022,7 @@ pc1740:
 	MOVD	m+0(FP), R0
 pc1868:
 	CBZ	R6, pc1924
-	MOVD	·_consts+4400(SB), R11
+	MOVD	·_consts+4384(SB), R11
 	MOVW	(R7)(R11), R11
 	MOVWU	R6, R12
 	MOVW	(R7)(R12), R12
@@ -959770,7 +959035,7 @@ pc1868:
 	CSEL	EQ, R11, R6, R6
 	JMP	pc1936
 pc1924:
-	MOVD	·_consts+4400(SB), R9
+	MOVD	·_consts+4384(SB), R9
 	MOVW	(R7)(R9), R6
 pc1936:
 	MOVD	R10, 64(R0)
@@ -959799,7 +959064,7 @@ pc1980:
 	ADD	$1, R12, R13
 	MOVD	R13, (R7)(R11)
 	TBZ	$63, R12, pc2140
-	MOVD	·_consts+6288(SB), R12
+	MOVD	·_consts+6272(SB), R12
 	MOVBU	(R7)(R12), R13
 	CBNZW	R13, pc2140
 	MOVD	$1, R5
@@ -963449,7 +962714,7 @@ pc844:
 	MOVD	240(R0), R5
 	MOVD	l0+8(FP), R1
 pc912:
-	MOVD	·_consts+6296(SB), R3
+	MOVD	·_consts+6280(SB), R3
 	MOVD	(R6)(R3), R3
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -963865,7 +963130,7 @@ pc452:
 	MOVD	$-111, R2
 	JMP	pc1484
 pc476:
-	MOVD	·_consts+6296(SB), R9
+	MOVD	·_consts+6280(SB), R9
 	MOVD	64(R0), R10
 	SUB	$32, R10, R4
 	SUB	$8, R10, R11
@@ -972988,7 +972253,7 @@ pc876:
 	MOVD	$1, R0
 	JMP	pc1032
 pc888:
-	MOVD	·_consts+6304(SB), R11
+	MOVD	·_consts+6288(SB), R11
 	MOVBU	(R8)(R11), R13
 	CBZW	R13, pc912
 	MOVD	$1, R0
@@ -973342,7 +972607,7 @@ pc472:
 	RET	(R30)
 pc496:
 	CBNZW	R11, pc516
-	MOVD	·_consts+6320(SB), R12
+	MOVD	·_consts+6304(SB), R12
 	MOVBU	(R6)(R12), R12
 	TBNZ	$0, R12, pc528
 pc516:
@@ -973648,7 +972913,7 @@ pc1516:
 	MOVD	176(RSP), R5
 	JMP	pc1652
 pc1560:
-	MOVD	·_consts+6312(SB), R5
+	MOVD	·_consts+6296(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBZW	R7, pc1584
 	MOVD	176(RSP), R5
@@ -974754,11 +974019,11 @@ pc2088:
 	MOVD	384(RSP), R5
 	MOVD	R0, R6
 pc2128:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc3116
 pc2144:
-	MOVD	·_consts+4648(SB), R8
+	MOVD	·_consts+4632(SB), R8
 	MOVW	(R5)(R8), R8
 	CMPW	R8, R7
 	BNE	pc2084
@@ -974935,7 +974200,7 @@ pc2700:
 	MOVD	(R5)(R3), R6
 	MOVWU	R6, R6
 	MOVD	ZR, (R5)(R6)
-	MOVD	·_consts+6328(SB), R6
+	MOVD	·_consts+6312(SB), R6
 	MOVW	(R5)(R6), R6
 	CBZW	R6, pc2916
 	MOVD	$7046029254386353131, R6
@@ -975062,7 +974327,7 @@ pc3116:
 	MOVD	384(RSP), R5
 	MOVD	R0, R6
 pc3156:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc3116
 	JMP	pc2144
@@ -975285,11 +974550,11 @@ pc716:
 	MOVD	R0, R6
 	MOVD	128(RSP), R0
 pc760:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc3008
 pc776:
-	MOVD	·_consts+4648(SB), R8
+	MOVD	·_consts+4632(SB), R8
 	MOVW	(R5)(R8), R8
 	CMPW	R8, R7
 	BNE	pc716
@@ -975468,7 +974733,7 @@ pc1340:
 	MOVD	(R5)(R3), R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6328(SB), R7
+	MOVD	·_consts+6312(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc1560
 	MOVD	$7046029254386353131, R7
@@ -975570,11 +974835,11 @@ pc1692:
 	MOVD	R0, R3
 	MOVD	128(RSP), R0
 pc1736:
-	MOVD	·_consts+4648(SB), R6
+	MOVD	·_consts+4632(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc2736
 pc1752:
-	MOVD	·_consts+4648(SB), R8
+	MOVD	·_consts+4632(SB), R8
 	MOVW	(R5)(R8), R8
 	CMPW	R8, R6
 	BNE	pc1688
@@ -975753,7 +975018,7 @@ pc2316:
 	MOVD	(R5)(R3), R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6328(SB), R7
+	MOVD	·_consts+6312(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc692
 	MOVD	$7046029254386353131, R7
@@ -975881,7 +975146,7 @@ pc2736:
 	MOVD	R0, R3
 	MOVD	128(RSP), R0
 pc2780:
-	MOVD	·_consts+4648(SB), R6
+	MOVD	·_consts+4632(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc2736
 	JMP	pc1752
@@ -975965,7 +975230,7 @@ pc3008:
 	MOVD	R0, R6
 	MOVD	128(RSP), R0
 pc3052:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R5)(R7), R7
 	TBNZ	$0, R7, pc3008
 	JMP	pc776
@@ -976282,7 +975547,7 @@ pc4112:
 	MOVD	(R5)(R6), R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6328(SB), R7
+	MOVD	·_consts+6312(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc4368
 	MOVD	$7046029254386353131, R7
@@ -978049,7 +977314,7 @@ pc2120:
 	MOVD	(R6)(R14), R12
 	MOVD	R11, (R6)(R14)
 	CBZ	R12, pc2220
-	MOVD	·_consts+6336(SB), R11
+	MOVD	·_consts+6320(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc2220
 	MOVD	$1, R7
@@ -979295,7 +978560,7 @@ pc2288:
 	MOVW	(R6)(R15), R16
 	CMPW	$0, R16
 	BGT	pc2436
-	MOVD	·_consts+5520(SB), R16
+	MOVD	·_consts+5504(SB), R16
 	MOVBU	(R6)(R16), R17
 	CBNZW	R17, pc2436
 	MOVW	R14, 124(RSP)
@@ -979337,7 +978602,7 @@ pc2436:
 	BNE	pc2592
 	JMP	pc2528
 pc2460:
-	MOVD	·_consts+5512(SB), R14
+	MOVD	·_consts+5496(SB), R14
 	MOVBU	(R6)(R14), R15
 	CBNZW	R15, pc2528
 	MOVD	$1, R5
@@ -981005,7 +980270,7 @@ pc1344:
 	CMPW	R10, R9
 	BHS	pc1932
 	MOVW	R10, 108(RSP)
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R6
 	MOVD	288(RSP), R7
@@ -981141,7 +980406,7 @@ pc1952:
 	MOVD	176(RSP), R7
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4136(SB), R8
+	MOVD	·_consts+4120(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R6, R6
 	MOVW	(R5)(R7), R7
@@ -981566,7 +980831,7 @@ pc3372:
 	CMPW	R10, R9
 	BHS	pc3960
 	MOVW	R10, 108(RSP)
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R6
 	MOVD	288(RSP), R7
@@ -981702,7 +980967,7 @@ pc3980:
 	MOVD	176(RSP), R7
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4136(SB), R8
+	MOVD	·_consts+4120(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R6, R6
 	MOVW	(R5)(R7), R7
@@ -982121,7 +981386,7 @@ pc5384:
 	CMPW	R10, R9
 	BHS	pc5972
 	MOVW	R10, 108(RSP)
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R6
 	MOVD	288(RSP), R7
@@ -982257,7 +981522,7 @@ pc5992:
 	MOVD	176(RSP), R7
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4136(SB), R8
+	MOVD	·_consts+4120(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R6, R6
 	MOVW	(R5)(R7), R7
@@ -982696,7 +981961,7 @@ pc7472:
 	CMPW	R10, R9
 	BHS	pc8060
 	MOVW	R10, 108(RSP)
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R6
 	MOVD	288(RSP), R7
@@ -982832,7 +982097,7 @@ pc8080:
 	MOVD	176(RSP), R7
 	ADD	$32, R7, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4136(SB), R8
+	MOVD	·_consts+4120(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R6, R6
 	MOVW	(R5)(R7), R7
@@ -983024,7 +982289,7 @@ pc8720:
 	MOVW	R4, 108(RSP)
 	ADD	$88, R14, R4
 	MOVWU	R4, R4
-	MOVD	·_consts+4136(SB), R7
+	MOVD	·_consts+4120(SB), R7
 	MOVD	(R6)(R7), R1
 	SUB	$1, R5, R5
 	MOVW	(R6)(R4), R4
@@ -983161,7 +982426,7 @@ pc9312:
 	MOVWU	R4, R4
 	ADD	$88, R14, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4136(SB), R8
+	MOVD	·_consts+4120(SB), R8
 	MOVD	(R6)(R8), R1
 	SUB	$1, R5, R5
 	MOVW	(R6)(R4), R4
@@ -991757,7 +991022,7 @@ pc528:
 	MOVD	R13, R3
 	JMP	pc636
 pc540:
-	MOVD	·_consts+6320(SB), R13
+	MOVD	·_consts+6304(SB), R13
 	MOVBU	(R6)(R13), R13
 	TBNZ	$0, R13, pc564
 	MOVD	ZR, R3
@@ -993217,7 +992482,7 @@ pc528:
 	MOVD	R12, R2
 	JMP	pc632
 pc540:
-	MOVD	·_consts+6320(SB), R12
+	MOVD	·_consts+6304(SB), R12
 	MOVBU	(R5)(R12), R12
 	TBNZ	$0, R12, pc564
 	MOVD	ZR, R2
@@ -1005451,7 +1004716,7 @@ pc428:
 	MOVD	R7, 368(RSP)
 	SUB	$80, R7, R4
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+6344(SB), R8
+	MOVD	·_consts+6328(SB), R8
 	MOVW	(R6)(R8), R9
 	ADD	$1, R9, R9
 	MOVW	R9, (R6)(R8)
@@ -1005689,7 +1004954,7 @@ pc1232:
 	MOVD	R7, 152(RSP)
 	SUB	$80, R7, R4
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+6344(SB), R8
+	MOVD	·_consts+6328(SB), R8
 	MOVW	(R6)(R8), R9
 	ADD	$1, R9, R9
 	MOVW	R9, (R6)(R8)
@@ -1005874,7 +1005139,7 @@ pc1860:
 	MOVD	R8, 368(RSP)
 	SUB	$80, R8, R4
 	MOVD	R4, 64(R5)
-	MOVD	·_consts+6344(SB), R9
+	MOVD	·_consts+6328(SB), R9
 	MOVW	(R6)(R9), R10
 	ADD	$1, R10, R10
 	MOVW	R10, (R6)(R9)
@@ -1010491,7 +1009756,7 @@ pc548:
 	CMPW	$47, R3
 	BEQ	pc716
 pc564:
-	MOVD	·_consts+6352(SB), R3
+	MOVD	·_consts+6336(SB), R3
 	MOVHU	(R8)(R3), R3
 	MOVW	R3, 160(RSP)
 	SUB	$1, R7, R4
@@ -1013637,7 +1012902,7 @@ pc592:
 	MOVD	(R7)(R8), R8
 	MOVD	R8, 504(RSP)
 	MOVD	R4, 64(R5)
-	MOVD	·_consts+6344(SB), R8
+	MOVD	·_consts+6328(SB), R8
 	MOVW	(R7)(R8), R13
 	ADD	$1, R13, R13
 	MOVW	R13, (R7)(R8)
@@ -1017272,7 +1016537,7 @@ pc992:
 	MOVD	(R5)(R19), R19
 	CMP	R16, R19
 	BEQ	pc1272
-	MOVD	·_consts+6360(SB), R7
+	MOVD	·_consts+6344(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBZW	R9, pc1180
 	MOVD	$-22, R0
@@ -1017586,7 +1016851,7 @@ pc2200:
 	MOVD	(R4)(R11), R6
 	ADD	$24, R6, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+6368(SB), R8
+	MOVD	·_consts+6352(SB), R8
 	MOVD	(R4)(R8), R1
 	MOVD	(R4)(R6), R6
 	MOVD	R6, 272(RSP)
@@ -1021385,7 +1020650,7 @@ pc768:
 	MOVWU	R17, R17
 	MOVD	(R6)(R17), R17
 	CBNZ	R17, pc940
-	MOVD	·_consts+6376(SB), R17
+	MOVD	·_consts+6360(SB), R17
 	MOVBU	(R6)(R17), R20
 	CBNZW	R20, pc940
 	MOVD	R19, 192(RSP)
@@ -1021909,7 +1021174,7 @@ pc2712:
 	MOVW	(R5)(R9), R9
 	CMPW	R8, R9
 	BEQ	pc2860
-	MOVD	·_consts+6384(SB), R8
+	MOVD	·_consts+6368(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBNZW	R9, pc2860
 	MOVD	$1, R7
@@ -1022177,7 +1021442,7 @@ pc3808:
 	MOVD	416(RSP), R5
 	MOVD	R0, R1
 pc3840:
-	MOVD	·_consts+4600(SB), R3
+	MOVD	·_consts+4584(SB), R3
 	MOVW	(R5)(R3), R3
 	TBNZ	$0, R3, pc5040
 pc3856:
@@ -1022196,7 +1021461,7 @@ pc3856:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBNZ	R0, pc3924
-	MOVD	·_consts+4600(SB), R6
+	MOVD	·_consts+4584(SB), R6
 	MOVW	(R4)(R6), R6
 	MOVW	140(RSP), R7
 	CMPW	R6, R7
@@ -1022376,11 +1021641,11 @@ pc4456:
 	MOVD	408(RSP), R6
 	MOVD	R0, R4
 pc4496:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R6)(R7), R7
 	TBNZ	$0, R7, pc4956
 pc4512:
-	MOVD	·_consts+4648(SB), R8
+	MOVD	·_consts+4632(SB), R8
 	MOVW	(R6)(R8), R8
 	CMPW	R8, R7
 	BNE	pc4452
@@ -1022535,7 +1021800,7 @@ pc4956:
 	MOVD	408(RSP), R6
 	MOVD	R0, R4
 pc4996:
-	MOVD	·_consts+4648(SB), R7
+	MOVD	·_consts+4632(SB), R7
 	MOVW	(R6)(R7), R7
 	TBNZ	$0, R7, pc4956
 	JMP	pc4512
@@ -1022558,7 +1021823,7 @@ pc5040:
 	MOVD	416(RSP), R5
 	MOVD	R0, R1
 pc5068:
-	MOVD	·_consts+4600(SB), R3
+	MOVD	·_consts+4584(SB), R3
 	MOVW	(R5)(R3), R3
 	TBNZ	$0, R3, pc5040
 	JMP	pc3856
@@ -1024483,7 +1023748,7 @@ pc1060:
 	MOVD	R5, R6
 	JMP	pc1248
 pc1076:
-	MOVD	·_consts+6400(SB), R5
+	MOVD	·_consts+6384(SB), R5
 	MOVBU	(R7)(R5), R9
 	CBZW	R9, pc1100
 	MOVD	$-5, R7
@@ -1024510,7 +1023775,7 @@ pc1100:
 	MOVD	$-5, R7
 	JMP	pc1248
 pc1164:
-	MOVD	·_consts+6392(SB), R5
+	MOVD	·_consts+6376(SB), R5
 	MOVBU	(R7)(R5), R9
 	CBZW	R9, pc1188
 	MOVD	$-5, R7
@@ -1028963,7 +1028228,7 @@ pc4408:
 	ADD	$84, R10, R5
 	MOVWU	R5, R5
 	MOVW	(R8)(R5), R5
-	LDP	·_consts+6408(SB), (R6, R11)
+	LDP	·_consts+6392(SB), (R6, R11)
 	MOVBU	(R8)(R6), R6
 	MOVBU	(R8)(R11), R11
 	CMPW	$0, R6
@@ -1029043,7 +1028308,7 @@ pc4708:
 	ADD	$92, R10, R5
 	MOVWU	R5, R5
 	MOVBU	(R8)(R5), R5
-	MOVD	·_consts+6424(SB), R6
+	MOVD	·_consts+6408(SB), R6
 	MOVBU	(R8)(R6), R6
 	CMPW	R5, R6
 	BEQ	pc4992
@@ -1029192,7 +1028457,7 @@ pc5276:
 	ADD	$100, R10, R6
 	MOVWU	R6, R6
 	MOVBU	(R8)(R6), R6
-	MOVD	·_consts+6432(SB), R11
+	MOVD	·_consts+6416(SB), R11
 	MOVBU	(R8)(R11), R11
 	CMPW	R6, R11
 	BEQ	pc5540
@@ -1029263,7 +1028528,7 @@ pc5540:
 	ADD	$104, R10, R6
 	MOVWU	R6, R6
 	MOVW	(R8)(R6), R6
-	MOVD	·_consts+6440(SB), R11
+	MOVD	·_consts+6424(SB), R11
 	MOVBU	(R8)(R11), R11
 	CMPW	R6, R11
 	BEQ	pc5836
@@ -1029341,7 +1028606,7 @@ pc5836:
 	ADD	$108, R10, R6
 	MOVWU	R6, R6
 	MOVBU	(R8)(R6), R6
-	MOVD	·_consts+6448(SB), R11
+	MOVD	·_consts+6432(SB), R11
 	MOVBU	(R8)(R11), R11
 	CMPW	R6, R11
 	BEQ	pc6088
@@ -1030535,7 +1029800,7 @@ pc1124:
 	MOVD	104(RSP), R2
 	MOVD	R4, R6
 pc1132:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1031129,7 +1030394,7 @@ pc708:
 	MOVD	184(RSP), R2
 	MOVD	R4, R6
 pc716:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1032324,7 +1031589,7 @@ pc4712:
 	MOVD	264(RSP), R2
 	MOVD	R4, R6
 pc4720:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1032729,7 +1031994,7 @@ pc6116:
 	MOVD	264(RSP), R2
 	MOVD	R4, R6
 pc6124:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1034434,7 +1033699,7 @@ pc1948:
 	MOVD	176(RSP), R2
 	MOVD	R4, R6
 pc1956:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1038437,7 +1037702,7 @@ pc252:
 	ORR	R11, R10, R10
 pc276:
 	MOVD	R14, 288(RSP)
-	MOVD	·_consts+6464(SB), R11
+	MOVD	·_consts+6448(SB), R11
 	AND	$3, R4, R15
 	ADD	R15<<2, R11, R11
 	MOVWU	R11, R11
@@ -1039384,7 +1038649,7 @@ pc3436:
 pc3460:
 	MOVD	R10, 288(RSP)
 	MOVD	R15, 280(RSP)
-	MOVD	·_consts+6464(SB), R12
+	MOVD	·_consts+6448(SB), R12
 	AND	$3, R4, R16
 	ADD	R16<<2, R12, R12
 	MOVWU	R12, R12
@@ -1040833,7 +1040098,7 @@ pc1496:
 	MOVD	216(RSP), R2
 	MOVD	R4, R6
 pc1504:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1041835,7 +1041100,7 @@ pc1120:
 	MOVD	400(RSP), R2
 	MOVD	R4, R6
 pc1128:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1044266,7 +1043531,7 @@ pc1048:
 	MOVD	136(RSP), R2
 	MOVD	R4, R6
 pc1056:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1046714,7 +1045979,7 @@ pc1104:
 	MOVD	152(RSP), R2
 	MOVD	R4, R6
 pc1112:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1049040,7 +1048305,7 @@ pc532:
 	MOVD	ZR, R0
 	JMP	pc1892
 pc540:
-	MOVD	·_consts+6472(SB), R10
+	MOVD	·_consts+6456(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc640
 	MOVD	$1, R7
@@ -1049471,7 +1048736,7 @@ pc1996:
 	MOVD	$2147483648, R7
 	CMP	R7, R2
 	BLO	pc2124
-	MOVD	·_consts+6480(SB), R7
+	MOVD	·_consts+6464(SB), R7
 	MOVBU	(R6)(R7), R10
 	CBNZW	R10, pc2116
 	MOVD	$1, R8
@@ -1049588,7 +1048853,7 @@ pc76:
 	MOVD	$-1026, R3
 	JMP	pc288
 pc220:
-	MOVD	·_consts+6464(SB), R13
+	MOVD	·_consts+6448(SB), R13
 	UBFX	$5, R11, $27, R14
 	AND	$16, R14, R14
 	AND	$3, R11, R15
@@ -1049633,7 +1048898,7 @@ pc288:
 	MOVD	(R6)(R16), R16
 	CMP	R15, R16
 	BEQ	pc504
-	MOVD	·_consts+6488(SB), R15
+	MOVD	·_consts+6472(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc504
 	MOVD	R14, 160(RSP)
@@ -1054315,7 +1053580,7 @@ pc1300:
 	MOVD	240(R0), R6
 	MOVD	168(RSP), R2
 pc1328:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1056602,7 +1055867,7 @@ pc2104:
 	MOVD	208(RSP), R1
 	JMP	pc2212
 pc2144:
-	MOVD	·_consts+6496(SB), R7
+	MOVD	·_consts+6480(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc2212
 	MOVD	$1, R8
@@ -1057643,7 +1056908,7 @@ pc696:
 	MOVD	176(RSP), R8
 pc828:
 	CBZ	R2, pc884
-	MOVD	·_consts+4392(SB), R12
+	MOVD	·_consts+4376(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVWU	R2, R13
 	MOVW	(R7)(R13), R13
@@ -1057656,7 +1056921,7 @@ pc828:
 	CSEL	EQ, R12, R10, R10
 	JMP	pc896
 pc884:
-	MOVD	·_consts+4392(SB), R12
+	MOVD	·_consts+4376(SB), R12
 	MOVW	(R7)(R12), R10
 pc896:
 	MOVD	R11, 64(R0)
@@ -1057841,7 +1057106,7 @@ pc1452:
 	MOVD	176(RSP), R8
 pc1584:
 	CBZ	R2, pc1640
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R12
 	MOVWU	R2, R13
 	MOVW	(R7)(R13), R13
@@ -1057854,7 +1057119,7 @@ pc1584:
 	CSEL	EQ, R12, R10, R10
 	JMP	pc1652
 pc1640:
-	MOVD	·_consts+4400(SB), R12
+	MOVD	·_consts+4384(SB), R12
 	MOVW	(R7)(R12), R10
 pc1652:
 	MOVD	R11, 64(R0)
@@ -1058530,7 +1057795,7 @@ pc3916:
 	MOVD	176(RSP), R8
 pc4052:
 	CBZ	R2, pc4108
-	MOVD	·_consts+4392(SB), R5
+	MOVD	·_consts+4376(SB), R5
 	MOVW	(R7)(R5), R5
 	MOVWU	R2, R13
 	MOVW	(R7)(R13), R13
@@ -1058543,7 +1057808,7 @@ pc4052:
 	CSEL	EQ, R5, R11, R5
 	JMP	pc4120
 pc4108:
-	MOVD	·_consts+4392(SB), R11
+	MOVD	·_consts+4376(SB), R11
 	MOVW	(R7)(R11), R5
 pc4120:
 	MOVD	R12, 64(R0)
@@ -1059498,7 +1058763,7 @@ pc88:
 	SUB	$32, R4, R4
 	MOVD	R4, 160(RSP)
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	MOVD	(R6)(R14), R4
 	MOVD	R4, 152(RSP)
@@ -1059546,7 +1058811,7 @@ pc396:
 	ADD	$44, R0, R12
 	MOVWU	R12, R12
 	MOVW	R7, (R5)(R12)
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	(R5)(R7), R7
 	CMPW	$10, R7
 	BHI	pc824
@@ -1059589,19 +1058854,19 @@ pc584:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBZ	R0, pc804
-	MOVD	·_consts+5120(SB), R6
+	MOVD	·_consts+5104(SB), R6
 	MOVW	(R4)(R6), R6
 	CMPW	$10, R6
 	BHI	pc712
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$8, R0, R8
 	MOVWU	R8, R8
 	MOVD	R7, (R4)(R8)
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	R0, (R4)(R7)
 	ADD	$1, R6, R6
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	R6, (R4)(R7)
 	JMP	pc772
 pc712:
@@ -1059617,7 +1058882,7 @@ pc712:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+5120(SB), R3
+	MOVD	·_consts+5104(SB), R3
 	MOVD	240(R0), R5
 	MOVW	(R4)(R3), R6
 	MOVD	R0, R3
@@ -1059903,7 +1059168,7 @@ pc1684:
 	MOVD	240(R0), R6
 	MOVD	288(RSP), R2
 pc1712:
-	MOVD	·_consts+6456(SB), R4
+	MOVD	·_consts+6440(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R0)
@@ -1060549,7 +1059814,7 @@ pc460:
 	MOVD	R7, R6
 	JMP	pc2384
 pc544:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R8)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R5)
@@ -1060902,7 +1060167,7 @@ pc1600:
 pc1696:
 	CMPW	$5, R11
 	BEQ	pc1780
-	MOVD	·_consts+6504(SB), R7
+	MOVD	·_consts+6488(SB), R7
 	MOVBU	(R8)(R7), R9
 	CBNZW	R9, pc1772
 	MOVD	$1, R9
@@ -1062547,7 +1061812,7 @@ pc4884:
 	MOVD	$413152, R9
 	CMP	R9, R8
 	BEQ	pc5012
-	MOVD	·_consts+6512(SB), R6
+	MOVD	·_consts+6496(SB), R6
 	MOVBU	(R5)(R6), R8
 	CBNZW	R8, pc5348
 	MOVD	$1, R7
@@ -1062597,7 +1061862,7 @@ pc5012:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1104(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+6520(SB), R3
+	MOVD	·_consts+6504(SB), R3
 	MOVBU	(R2)(R3), R3
 	MOVD	240(R0), R4
 	CBZW	R3, pc5120
@@ -1063248,7 +1062513,7 @@ pc1792:
 	MOVD	$2147483648, R17
 	CMP	R17, R19
 	BLO	pc1944
-	MOVD	·_consts+5576(SB), R19
+	MOVD	·_consts+5560(SB), R19
 	MOVBU	(R6)(R19), R20
 	CBZW	R20, pc1828
 	MOVD	ZR, R24
@@ -1063604,7 +1062869,7 @@ pc2972:
 pc3044:
 	CMP	R17, R20
 	BLO	pc3192
-	MOVD	·_consts+5576(SB), R19
+	MOVD	·_consts+5560(SB), R19
 	MOVBU	(R6)(R19), R20
 	CBZW	R20, pc3076
 	MOVD	ZR, R25
@@ -1064117,7 +1063382,7 @@ pc496:
 	MOVW	(R6)(R12), R12
 	CMPW	$0, R12
 	BLE	pc680
-	MOVD	·_consts+5376(SB), R10
+	MOVD	·_consts+5360(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBZW	R11, pc588
 	MOVD	$-5, R12
@@ -1070299,7 +1069564,7 @@ pc2368:
 	MOVW	R9, (R4)(R6)
 	CMPW	$1, R8
 	BNE	pc2416
-	MOVD	·_consts+6528(SB), R6
+	MOVD	·_consts+6512(SB), R6
 	MOVD	(R4)(R6), R8
 	ADD	$1, R8, R8
 	MOVD	R8, (R4)(R6)
@@ -1070390,13 +1069655,13 @@ pc2680:
 	MOVWU	R6, R6
 	MOVD	(R3)(R6), R6
 	MOVD	R6, (R3)(R2)
-	MOVD	·_consts+6536(SB), R6
+	MOVD	·_consts+6520(SB), R6
 	MOVD	(R3)(R6), R6
 	CBZ	R6, pc2744
 	ADD	$16, R6, R7
 	MOVWU	R7, R7
 	MOVW	(R3)(R7), R8
-	MOVD	·_consts+6544(SB), R9
+	MOVD	·_consts+6528(SB), R9
 	MOVW	(R3)(R9), R9
 	CMPW	R8, R9
 	BHI	pc2872
@@ -1070842,7 +1070107,7 @@ pc68:
 	MOVD	(R6)(R8), R8
 	MOVD	R8, 200(RSP)
 	TBZ	$1, R10, pc208
-	MOVD	·_consts+6552(SB), R10
+	MOVD	·_consts+6536(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc208
 	MOVB	R7, 107(RSP)
@@ -1071055,7 +1070320,7 @@ pc808:
 pc844:
 	MOVD	$1, R7
 pc848:
-	MOVD	·_consts+6560(SB), R4
+	MOVD	·_consts+6544(SB), R4
 	ADD	$24, R8, R3
 	MOVD	64(R0), R8
 	SUB	$16, R8, R10
@@ -1071410,7 +1070675,7 @@ pc2116:
 	MOVD	312(RSP), R7
 	MOVBU	(R6)(R7), R9
 	TBZ	$1, R9, pc2220
-	MOVD	·_consts+6552(SB), R9
+	MOVD	·_consts+6536(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc2220
 	MOVD	$1, R7
@@ -1071606,11 +1070871,11 @@ pc84:
 	MOVD	224(RSP), R6
 	MOVW	108(RSP), R7
 pc256:
-	MOVD	·_consts+6568(SB), R9
+	MOVD	·_consts+6552(SB), R9
 	MOVW	(R8)(R9), R9
 	CMPW	R7, R9
 	BHS	pc320
-	MOVD	·_consts+6584(SB), R9
+	MOVD	·_consts+6568(SB), R9
 	MOVW	(R8)(R9), R9
 	CBZW	R9, pc304
 	MOVD	ZR, R1
@@ -1071962,7 +1071227,7 @@ pc1548:
 pc1572:
 	MOVW	R2, 96(RSP)
 	MOVW	R3, 92(RSP)
-	MOVD	·_consts+6576(SB), R6
+	MOVD	·_consts+6560(SB), R6
 	MOVD	R1, (R8)(R6)
 	SUB	$1, R5, R5
 	MOVD	R5, 240(R0)
@@ -1071982,7 +1071247,7 @@ pc1572:
 	MOVD	240(R0), R6
 	MOVW	96(RSP), R1
 	CBZW	R1, pc1660
-	MOVD	·_consts+6568(SB), R2
+	MOVD	·_consts+6552(SB), R2
 	MOVW	108(RSP), R3
 	MOVW	R3, (R5)(R2)
 pc1660:
@@ -1072028,13 +1071293,13 @@ pc1748:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc1804:
-	MOVD	·_consts+6576(SB), R9
+	MOVD	·_consts+6560(SB), R9
 	MOVD	(R8)(R9), R9
 	CBZ	R9, pc2728
 pc1820:
 	MOVD	R8, 304(RSP)
 	MOVD	R9, 264(RSP)
-	MOVD	·_consts+6576(SB), R10
+	MOVD	·_consts+6560(SB), R10
 	MOVD	ZR, (R8)(R10)
 	MOVD	R9, R3
 	JMP	pc1856
@@ -1072066,7 +1071331,7 @@ pc1916:
 	MOVD	(R8)(R9), R11
 	CBNZ	R11, pc1848
 	MOVD	R1, (R8)(R9)
-	MOVD	·_consts+6584(SB), R9
+	MOVD	·_consts+6568(SB), R9
 	MOVW	(R8)(R9), R9
 	CMPW	R10, R9
 	BHI	pc1740
@@ -1072318,7 +1071583,7 @@ pc2728:
 	MOVD	R0, R5
 	MOVD	m+0(FP), R0
 pc2776:
-	MOVD	·_consts+6576(SB), R9
+	MOVD	·_consts+6560(SB), R9
 	MOVD	(R8)(R9), R9
 	CBNZ	R9, pc2940
 	SUB	$8, R6, R9
@@ -1072359,7 +1071624,7 @@ pc2776:
 	MOVD	R10, (R8)(R13)
 	JMP	pc3004
 pc2940:
-	MOVD	·_consts+6576(SB), R9
+	MOVD	·_consts+6560(SB), R9
 	MOVD	(R8)(R9), R9
 	CBZ	R9, pc2728
 	JMP	pc1820
@@ -1072422,7 +1071687,7 @@ pc3160:
 	MOVW	R16, (R8)(R14)
 	MOVD	·_consts+368(SB), R14
 	MOVD	R15, (R8)(R14)
-	MOVD	·_consts+6576(SB), R14
+	MOVD	·_consts+6560(SB), R14
 	MOVD	(R8)(R14), R14
 	CBNZ	R14, pc3288
 	SUB	$1, R5, R1
@@ -1072431,7 +1071696,7 @@ pc3160:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn805(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R1
-	MOVD	·_consts+6576(SB), R2
+	MOVD	·_consts+6560(SB), R2
 	MOVD	240(R0), R3
 	MOVD	(R1)(R2), R2
 	CBZ	R2, pc2960
@@ -1072563,7 +1071828,7 @@ pc104:
 	MOVD	R7, 216(RSP)
 	MOVBU	(R6)(R7), R8
 	TBZ	$1, R8, pc224
-	MOVD	·_consts+6592(SB), R8
+	MOVD	·_consts+6576(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc224
 	MOVD	$1, R7
@@ -1072948,7 +1072213,7 @@ pc1408:
 	MOVD	216(RSP), R7
 	MOVBU	(R6)(R7), R9
 	TBZ	$1, R9, pc1516
-	MOVD	·_consts+6592(SB), R9
+	MOVD	·_consts+6576(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1516
 	MOVD	$1, R5
@@ -1073319,7 +1072584,7 @@ pc808:
 	MOVD	120(RSP), R5
 	LSL	R5, R13, R5
 	MOVD	R5, 136(RSP)
-	MOVD	·_consts+4456(SB), R5
+	MOVD	·_consts+4440(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R14, R4
 	MOVD	R4, 240(R0)
@@ -1073419,7 +1072684,7 @@ pc808:
 	MOVD	$4294967296, R7
 	CMP	R7, R6
 	BLO	pc1292
-	MOVD	·_consts+4896(SB), R7
+	MOVD	·_consts+4880(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc1292
 	MOVD	$1, R6
@@ -1073449,7 +1072714,7 @@ pc1292:
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
 	TBZ	$1, R7, pc1396
-	MOVD	·_consts+4904(SB), R7
+	MOVD	·_consts+4888(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc1396
 	MOVD	$1, R6
@@ -1073490,7 +1072755,7 @@ pc1396:
 	MVN	R6, R10
 	CMPW	R10, R9
 	BLS	pc1660
-	MOVD	·_consts+4912(SB), R9
+	MOVD	·_consts+4896(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc1660
 	MOVD	$1, R6
@@ -1073520,7 +1072785,7 @@ pc1396:
 	MOVD	136(RSP), R6
 	JMP	pc1660
 pc1560:
-	MOVD	·_consts+4912(SB), R9
+	MOVD	·_consts+4896(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc1660
 	MOVD	$1, R6
@@ -1073699,7 +1072964,7 @@ pc2200:
 	MOVD	R3, 64(R0)
 	JMP	pc3172
 pc2208:
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R5)(R4), R4
 	SUB	$1, R1, R5
 	MOVD	m+0(FP), R0
@@ -1073801,7 +1073066,7 @@ pc2208:
 	MOVD	$4294967296, R7
 	CMP	R7, R6
 	BLO	pc2688
-	MOVD	·_consts+4896(SB), R7
+	MOVD	·_consts+4880(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc2688
 	MOVD	$1, R6
@@ -1073831,7 +1073096,7 @@ pc2688:
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
 	TBZ	$1, R7, pc2792
-	MOVD	·_consts+4904(SB), R7
+	MOVD	·_consts+4888(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc2792
 	MOVD	$1, R6
@@ -1073872,7 +1073137,7 @@ pc2792:
 	MVN	R6, R10
 	CMPW	R10, R9
 	BLS	pc3056
-	MOVD	·_consts+4912(SB), R9
+	MOVD	·_consts+4896(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc3056
 	MOVD	$1, R6
@@ -1073902,7 +1073167,7 @@ pc2792:
 	MOVD	192(RSP), R6
 	JMP	pc3056
 pc2956:
-	MOVD	·_consts+4912(SB), R9
+	MOVD	·_consts+4896(SB), R9
 	MOVBU	(R5)(R9), R10
 	CBNZW	R10, pc3056
 	MOVD	$1, R6
@@ -1074000,14 +1073265,14 @@ pc84:
 	MOVW	R9, (R7)(R8)
 	MOVWU	R1, R8
 	MOVW	(R7)(R8), R9
-	MOVD	·_consts+6600(SB), R10
+	MOVD	·_consts+6584(SB), R10
 	MOVW	(R7)(R10), R10
 	CMPW	R10, R3
 	CSEL	LT, R3, R10, R10
 	CMPW	R9, R10
 	BLE	pc168
 	MOVD	R8, 344(RSP)
-	MOVD	·_consts+5120(SB), R9
+	MOVD	·_consts+5104(SB), R9
 	MOVW	(R7)(R9), R9
 	CMPW	$10, R9
 	BHI	pc488
@@ -1074053,19 +1073318,19 @@ pc248:
 	MOVD	32(R3), R4
 	MOVD	240(R3), R5
 	CBZ	R0, pc464
-	MOVD	·_consts+5120(SB), R6
+	MOVD	·_consts+5104(SB), R6
 	MOVW	(R4)(R6), R6
 	CMPW	$10, R6
 	BHI	pc368
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$8, R0, R8
 	MOVWU	R8, R8
 	MOVD	R7, (R4)(R8)
-	MOVD	·_consts+5128(SB), R7
+	MOVD	·_consts+5112(SB), R7
 	MOVD	R0, (R4)(R7)
 	ADD	$1, R6, R6
-	MOVD	·_consts+5120(SB), R7
+	MOVD	·_consts+5104(SB), R7
 	MOVW	R6, (R4)(R7)
 	JMP	pc428
 pc368:
@@ -1074081,7 +1073346,7 @@ pc368:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2681(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+5120(SB), R3
+	MOVD	·_consts+5104(SB), R3
 	MOVD	240(R0), R5
 	MOVW	(R4)(R3), R6
 	MOVD	R0, R3
@@ -1074152,10 +1073417,10 @@ gcasmdivs640:
 	CALL ·gcasmFwdH_base_I32_div_s(SB)
 	MOVW 16(RSP), R0
 gcasmdivd640:
-	MOVD	·_consts+6616(SB), R2
+	MOVD	·_consts+6600(SB), R2
 	MOVD	352(RSP), R3
 	MOVW	(R3)(R2), R2
-	MOVD	·_consts+6600(SB), R4
+	MOVD	·_consts+6584(SB), R4
 	MOVW	(R3)(R4), R4
 	MOVD	m+0(FP), R5
 	MOVD	64(R5), R6
@@ -1074262,7 +1073527,7 @@ pc960:
 	BGT	pc1056
 	ADD	$1, R7, R9
 	MOVH	R9, (R3)(R6)
-	MOVD	·_consts+6608(SB), R10
+	MOVD	·_consts+6592(SB), R10
 	MOVW	(R3)(R10), R10
 	AND	$65535, R9, R11
 	AND	$31, R10, R10
@@ -1074308,7 +1073573,7 @@ pc1056:
 	MOVD	R12, 304(RSP)
 	JMP	pc2676
 pc1192:
-	MOVD	·_consts+6608(SB), R8
+	MOVD	·_consts+6592(SB), R8
 	MOVW	(R7)(R8), R8
 	ADD	$32, R2, R9
 	MOVWU	R9, R9
@@ -1074320,7 +1073585,7 @@ pc1192:
 	MOVWU	R8, R8
 	NOP
 	MOVD	R8, (R7)(R9)
-	LDP	·_consts+6600(SB), (R8, R9)
+	LDP	·_consts+6584(SB), (R8, R9)
 	MOVW	(R7)(R9), R9
 	AND	$31, R9, R9
 	LSL	R9, R12, R9
@@ -1074379,7 +1073644,7 @@ pc1428:
 	ADD	$32, R4, R5
 	MOVWU	R5, R5
 	MOVD	(R7)(R5), R5
-	MOVD	·_consts+6608(SB), R10
+	MOVD	·_consts+6592(SB), R10
 	MOVWU	(R7)(R10), R10
 	ADD	$4, R4, R11
 	MOVWU	R11, R11
@@ -1076121,7 +1075386,7 @@ pc708:
 	MOVD	232(RSP), R8
 pc872:
 	CBZ	R20, pc928
-	MOVD	·_consts+4392(SB), R21
+	MOVD	·_consts+4376(SB), R21
 	MOVW	(R7)(R21), R21
 	MOVWU	R20, R22
 	MOVW	(R7)(R22), R22
@@ -1076134,7 +1075399,7 @@ pc872:
 	CSEL	EQ, R21, R15, R15
 	JMP	pc940
 pc928:
-	MOVD	·_consts+4392(SB), R20
+	MOVD	·_consts+4376(SB), R20
 	MOVW	(R7)(R20), R15
 pc940:
 	MOVW	R15, 156(RSP)
@@ -1076290,7 +1075555,7 @@ pc1304:
 	MOVD	232(RSP), R8
 pc1476:
 	CBZ	R22, pc1532
-	MOVD	·_consts+4400(SB), R23
+	MOVD	·_consts+4384(SB), R23
 	MOVW	(R7)(R23), R23
 	MOVWU	R22, R24
 	MOVW	(R7)(R24), R24
@@ -1076303,7 +1075568,7 @@ pc1476:
 	CSEL	EQ, R23, R20, R20
 	JMP	pc1544
 pc1532:
-	MOVD	·_consts+4400(SB), R22
+	MOVD	·_consts+4384(SB), R22
 	MOVW	(R7)(R22), R20
 pc1544:
 	MOVW	R20, 148(RSP)
@@ -1076456,7 +1075721,7 @@ pc1896:
 	MOVD	232(RSP), R8
 pc2068:
 	CBZ	R19, pc2124
-	MOVD	·_consts+4392(SB), R23
+	MOVD	·_consts+4376(SB), R23
 	MOVW	(R7)(R23), R23
 	MOVWU	R19, R24
 	MOVW	(R7)(R24), R24
@@ -1076469,7 +1075734,7 @@ pc2068:
 	CSEL	EQ, R23, R19, R19
 	JMP	pc2136
 pc2124:
-	MOVD	·_consts+4392(SB), R22
+	MOVD	·_consts+4376(SB), R22
 	MOVW	(R7)(R22), R19
 pc2136:
 	MOVD	R16, 64(R0)
@@ -1076620,7 +1075885,7 @@ pc2484:
 	MOVD	232(RSP), R8
 pc2652:
 	CBZ	R5, pc2708
-	MOVD	·_consts+4400(SB), R10
+	MOVD	·_consts+4384(SB), R10
 	MOVW	(R7)(R10), R10
 	MOVWU	R5, R17
 	MOVW	(R7)(R17), R17
@@ -1076633,7 +1075898,7 @@ pc2652:
 	CSEL	EQ, R10, R5, R5
 	JMP	pc2720
 pc2708:
-	MOVD	·_consts+4400(SB), R10
+	MOVD	·_consts+4384(SB), R10
 	MOVW	(R7)(R10), R5
 pc2720:
 	MOVD	R16, 64(R0)
@@ -1077039,7 +1076304,7 @@ pc536:
 	ADD	$128, R0, R7
 	MOVWU	R7, R7
 	MOVD	R6, (R5)(R7)
-	MOVD	·_consts+6048(SB), R6
+	MOVD	·_consts+6032(SB), R6
 	MOVD	(R5)(R6), R6
 	ADD	$80, R0, R7
 	MOVWU	R7, R7
@@ -1077470,7 +1076735,7 @@ pc332:
 	MOVD	R7, 64(R0)
 	MOVW	128(RSP), R1
 	TBNZ	$11, R1, pc2872
-	MOVD	·_consts+4160(SB), R8
+	MOVD	·_consts+4144(SB), R8
 	MOVD	(R5)(R8), R8
 	MOVD	·_consts+3392(SB), R9
 	MOVW	(R5)(R9), R9
@@ -1077800,7 +1077065,7 @@ pc1588:
 	ADD	$104, R8, R7
 	MOVWU	R7, R7
 	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+6048(SB), R7
+	MOVD	·_consts+6032(SB), R7
 	MOVD	(R5)(R7), R7
 	ADD	$96, R8, R9
 	MOVWU	R9, R9
@@ -1078486,7 +1077751,7 @@ pc264:
 	MOVWU	R5, R5
 	MOVD	(R4)(R5), R5
 	MOVD	R5, 224(RSP)
-	MOVD	·_consts+6608(SB), R6
+	MOVD	·_consts+6592(SB), R6
 	MOVW	(R4)(R6), R4
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -1078514,7 +1077779,7 @@ pc376:
 	ADD	$32, R0, R7
 	MOVWU	R7, R7
 	MOVD	(R6)(R7), R7
-	MOVD	·_consts+6608(SB), R8
+	MOVD	·_consts+6592(SB), R8
 	MOVW	(R6)(R8), R8
 	MOVW	168(RSP), R9
 	MOVWU	R9, R10
@@ -1078688,7 +1077953,7 @@ pc960:
 	ADD	$1, R15, R16
 	MOVD	R16, (R6)(R14)
 	TBZ	$63, R15, pc1116
-	MOVD	·_consts+6632(SB), R15
+	MOVD	·_consts+6616(SB), R15
 	MOVBU	(R6)(R15), R16
 	CBNZW	R16, pc1116
 	MOVD	$1, R8
@@ -1079385,7 +1078650,7 @@ pc3360:
 	MOVD	32(R0), R2
 	MOVD	240(R0), R5
 pc3392:
-	MOVD	·_consts+6608(SB), R3
+	MOVD	·_consts+6592(SB), R3
 	MOVW	(R2)(R3), R3
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1081256,7 +1080521,7 @@ pc768:
 	MOVD	ZR, R1
 	JMP	pc1056
 pc960:
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1081533,7 +1080798,7 @@ pc1872:
 	MOVD	ZR, R1
 	JMP	pc1996
 pc1888:
-	MOVD	·_consts+6648(SB), R8
+	MOVD	·_consts+6632(SB), R8
 	MOVBU	(R6)(R8), R12
 	CBNZW	R12, pc1988
 	MOVD	$1, R3
@@ -1082041,7 +1081306,7 @@ pc3508:
 	MOVW	R7, 104(RSP)
 	MOVD	R8, 248(RSP)
 	MOVD	R2, 240(RSP)
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R3)(R4), R1
 	SUB	$1, R12, R4
 	MOVD	R4, 240(R0)
@@ -1082356,7 +1081621,7 @@ pc4584:
 	MOVD	(R6)(R12), R14
 	CMP	R5, R14
 	BNE	pc4920
-	MOVD	·_consts+6640(SB), R5
+	MOVD	·_consts+6624(SB), R5
 	MOVBU	(R6)(R5), R12
 	CBNZW	R12, pc4708
 	MOVD	$1, R3
@@ -1084591,7 +1083856,7 @@ pc92:
 	CMN	$4095, R3
 	BLO	pc212
 	MOVD	32(R0), R6
-	MOVD	·_consts+6656(SB), R7
+	MOVD	·_consts+6640(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc156
 	MOVD	R5, 240(R0)
@@ -1084644,7 +1083909,7 @@ pc280:
 	JMP	pc384
 pc292:
 	TBNZ	$0, R5, pc380
-	MOVD	·_consts+6664(SB), R6
+	MOVD	·_consts+6648(SB), R6
 	MOVBU	(R8)(R6), R10
 	CBNZW	R10, pc380
 	MOVD	$1, R5
@@ -1084671,7 +1083936,7 @@ pc292:
 pc380:
 	MOVD	ZR, R1
 pc384:
-	MOVD	·_consts+6672(SB), R6
+	MOVD	·_consts+6656(SB), R6
 	LSL	$8, R5, R10
 	AND	$2048, R10, R10
 	MOVD	64(R7), R11
@@ -1084701,7 +1083966,7 @@ pc384:
 	MOVD	ZR, R2
 	JMP	pc692
 pc504:
-	MOVD	·_consts+4512(SB), R5
+	MOVD	·_consts+4496(SB), R5
 	MOVBU	(R8)(R5), R6
 	CBNZW	R6, pc584
 	MOVD	$1, R6
@@ -1084898,7 +1084163,7 @@ pc1188:
 	MOVD	72(R3), R10
 	ADD	$1440, R10, R10
 	MOVWU	R10, R10
-	MOVD	·_consts+6680(SB), R11
+	MOVD	·_consts+6664(SB), R11
 	SUB	$8, R8, R12
 	MOVWU	R12, R12
 	SUB	$16, R8, R13
@@ -1086105,7 +1085370,7 @@ pc608:
 	MOVD	ZR, (R5)(R7)
 	MOVD	(R5)(R6), R6
 	TBZ	$0, R6, pc852
-	MOVD	·_consts+4656(SB), R6
+	MOVD	·_consts+4640(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R3, R6
 	MOVD	R6, 240(R2)
@@ -1086616,7 +1085881,7 @@ pc2272:
 	MOVD	ZR, (R5)(R7)
 	MOVD	(R5)(R6), R6
 	TBZ	$0, R6, pc2512
-	MOVD	·_consts+4656(SB), R6
+	MOVD	·_consts+4640(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R3, R6
 	MOVD	R6, 240(R2)
@@ -1086904,7 +1086169,7 @@ pc3148:
 	MOVD	ZR, (R5)(R7)
 	MOVD	(R5)(R6), R6
 	TBZ	$0, R6, pc3396
-	MOVD	·_consts+4656(SB), R6
+	MOVD	·_consts+4640(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R3, R6
 	MOVD	R6, 240(R2)
@@ -1087152,7 +1086417,7 @@ pc3956:
 	MOVD	ZR, (R5)(R7)
 	MOVD	(R5)(R6), R6
 	TBZ	$0, R6, pc4196
-	MOVD	·_consts+4656(SB), R6
+	MOVD	·_consts+4640(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R3, R6
 	MOVD	R6, 240(R2)
@@ -1087419,7 +1086684,7 @@ pc4780:
 	MOVD	ZR, (R3)(R6)
 	MOVD	(R3)(R5), R5
 	TBZ	$0, R5, pc5020
-	MOVD	·_consts+4656(SB), R5
+	MOVD	·_consts+4640(SB), R5
 	MOVD	(R3)(R5), R5
 	SUB	$1, R4, R6
 	MOVD	R6, 240(R2)
@@ -1087942,7 +1087207,7 @@ pc6484:
 	MOVD	ZR, (R3)(R6)
 	MOVD	(R3)(R5), R5
 	TBZ	$0, R5, pc6720
-	MOVD	·_consts+4656(SB), R5
+	MOVD	·_consts+4640(SB), R5
 	MOVD	(R3)(R5), R5
 	SUB	$1, R4, R6
 	MOVD	R6, 240(R2)
@@ -1088239,7 +1087504,7 @@ pc7396:
 	MOVD	ZR, (R3)(R6)
 	MOVD	(R3)(R5), R5
 	TBZ	$0, R5, pc7640
-	MOVD	·_consts+4656(SB), R5
+	MOVD	·_consts+4640(SB), R5
 	MOVD	(R3)(R5), R5
 	SUB	$1, R4, R6
 	MOVD	R6, 240(R2)
@@ -1088494,7 +1087759,7 @@ pc8232:
 	MOVD	ZR, (R3)(R6)
 	MOVD	(R3)(R5), R5
 	TBZ	$0, R5, pc8468
-	MOVD	·_consts+4656(SB), R5
+	MOVD	·_consts+4640(SB), R5
 	MOVD	(R3)(R5), R5
 	SUB	$1, R4, R6
 	MOVD	R6, 240(R2)
@@ -1088704,7 +1087969,7 @@ pc92:
 	MOVWU	R5, R5
 	MOVHU	(R9)(R5), R5
 	CBZW	R5, pc268
-	MOVD	·_consts+6696(SB), R5
+	MOVD	·_consts+6680(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBNZW	R6, pc268
 	MOVD	$1, R6
@@ -1088842,7 +1088107,7 @@ pc488:
 	MOVW	(R9)(R26), R5
 	JMP	pc888
 pc684:
-	MOVD	·_consts+6688(SB), R5
+	MOVD	·_consts+6672(SB), R5
 	MOVBU	(R9)(R5), R6
 	CBZW	R6, pc708
 	MOVD	$-5, R1
@@ -1088984,7 +1088249,7 @@ pc1116:
 	MOVD	R7, 64(R8)
 	MOVBU	(R9)(R5), R11
 	TBZ	$1, R11, pc1260
-	MOVD	·_consts+5008(SB), R11
+	MOVD	·_consts+4992(SB), R11
 	MOVBU	(R9)(R11), R12
 	CBNZW	R12, pc1260
 	MOVD	$1, R5
@@ -1089841,7 +1089106,7 @@ pc84:
 	MOVWU	R8, R8
 	MOVBU	(R6)(R8), R8
 	TBZ	$1, R8, pc212
-	MOVD	·_consts+5008(SB), R8
+	MOVD	·_consts+4992(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc212
 	MOVD	$1, R7
@@ -1089928,7 +1089193,7 @@ pc264:
 	MOVD	R8, (R6)(R15)
 	MOVB	ZR, (R6)(R23)
 	TBZ	$31, R11, pc628
-	MOVD	·_consts+6704(SB), R8
+	MOVD	·_consts+6688(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc544
 	MOVD	$1, R7
@@ -1089952,7 +1089217,7 @@ pc264:
 	MOVW	l2+20(FP), R3
 	MOVD	232(RSP), R7
 pc544:
-	MOVD	·_consts+6712(SB), R8
+	MOVD	·_consts+6696(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc820
 	MOVD	$1, R7
@@ -1090015,7 +1089280,7 @@ gcasmdivd652:
 	MOVD	216(RSP), R5
 	CMP	R5, R0
 	BEQ	pc796
-	MOVD	·_consts+6712(SB), R5
+	MOVD	·_consts+6696(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBNZW	R6, pc796
 	MOVD	$1, R6
@@ -1090237,7 +1089502,7 @@ gcasmdivd1424:
 	JMP	pc1644
 pc1468:
 	ADD	$1, R2, R4
-	MOVD	·_consts+4976(SB), R5
+	MOVD	·_consts+4960(SB), R5
 	MOVD	288(RSP), R6
 	MOVD	(R6)(R5), R7
 	MOVD	184(RSP), R1
@@ -1090246,7 +1089511,7 @@ pc1468:
 	ADD	R9, R7, R7
 	HINT	$0
 	MOVD	R7, (R6)(R5)
-	MOVD	·_consts+4984(SB), R5
+	MOVD	·_consts+4968(SB), R5
 	MOVD	(R6)(R5), R7
 	ADD	R9, R7, R7
 	MOVD	R7, (R6)(R5)
@@ -1090790,7 +1090055,7 @@ pc1248:
 	MOVD	R11, 280(RSP)
 	JMP	pc3276
 pc1260:
-	MOVD	·_consts+6720(SB), R10
+	MOVD	·_consts+6704(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBZW	R11, pc1284
 	MOVD	$-86, R0
@@ -1090880,7 +1090145,7 @@ pc1508:
 	CBNZW	R0, pc1860
 	MOVW	l3+24(FP), R0
 	TBZ	$0, R0, pc1648
-	MOVD	·_consts+6728(SB), R9
+	MOVD	·_consts+6712(SB), R9
 	MOVD	(R7)(R9), R5
 	SUB	$1, R8, R7
 	MOVD	R7, 240(R6)
@@ -1091101,7 +1090366,7 @@ pc2056:
 	MOVD	(R5)(R8), R9
 	CMP	R7, R9
 	BEQ	pc2368
-	MOVD	·_consts+6736(SB), R7
+	MOVD	·_consts+6720(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBNZW	R9, pc2368
 	MOVD	$1, R6
@@ -1091701,7 +1090966,7 @@ pc64:
 	MOVD	R7, R5
 	MOVD	112(RSP), R7
 pc480:
-	MOVD	·_consts+6760(SB), R3
+	MOVD	·_consts+6744(SB), R3
 	MOVD	(R6)(R3), R3
 	ADD	$224, R1, R4
 	MOVD	$1566784, R8
@@ -1091760,7 +1091025,7 @@ pc616:
 	MOVD	$-22, R1
 	JMP	pc856
 pc676:
-	MOVD	·_consts+6752(SB), R8
+	MOVD	·_consts+6736(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc700
 	MOVD	$-22, R1
@@ -1091788,7 +1091053,7 @@ pc700:
 	MOVD	$-22, R1
 	JMP	pc856
 pc768:
-	MOVD	·_consts+6744(SB), R8
+	MOVD	·_consts+6728(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc792
 	MOVD	$-22, R1
@@ -1091821,7 +1091086,7 @@ pc856:
 	MOVW R0, r0+16(FP)
 	RET	(R30)
 pc880:
-	MOVD	·_consts+6768(SB), R3
+	MOVD	·_consts+6752(SB), R3
 	MOVD	(R6)(R3), R7
 	ADD	$272, R1, R8
 	MOVD	R8, (R6)(R3)
@@ -1092891,7 +1092156,7 @@ pc984:
 	MOVD	ZR, R2
 	JMP	pc1948
 pc992:
-	MOVD	·_consts+6776(SB), R8
+	MOVD	·_consts+6760(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc1016
 	MOVD	$10, R2
@@ -1097146,7 +1096411,7 @@ pc1784:
 	MOVD	$520158976, R7
 	TSTW	R7, R6
 	BEQ	pc1944
-	MOVD	·_consts+6784(SB), R6
+	MOVD	·_consts+6768(SB), R6
 	MOVBU	(R4)(R6), R7
 	CBNZW	R7, pc1944
 	MOVD	$1, R7
@@ -1097400,7 +1096665,7 @@ pc2660:
 	MOVD	$520158976, R7
 	TSTW	R7, R6
 	BEQ	pc2820
-	MOVD	·_consts+6784(SB), R6
+	MOVD	·_consts+6768(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc2820
 	MOVD	$1, R7
@@ -1097613,7 +1096878,7 @@ pc3408:
 	MOVD	$520158976, R6
 	TSTW	R6, R4
 	BEQ	pc3536
-	MOVD	·_consts+6784(SB), R6
+	MOVD	·_consts+6768(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc3536
 	MOVD	$1, R7
@@ -1097988,7 +1097253,7 @@ pc520:
 	MOVD	64(R0), R15
 	SUB	$32, R15, R16
 	MOVD	R16, 64(R0)
-	MOVD	·_consts+6792(SB), R16
+	MOVD	·_consts+6776(SB), R16
 	MOVBU	(R6)(R16), R16
 	ADD	$304, R13, R17
 	CMPW	$1, R16
@@ -1098057,7 +1097322,7 @@ pc796:
 	MOVD	64(R0), R15
 	SUB	$32, R15, R16
 	MOVD	R16, 64(R0)
-	MOVD	·_consts+6800(SB), R16
+	MOVD	·_consts+6784(SB), R16
 	MOVBU	(R6)(R16), R16
 	ADD	$320, R13, R17
 	CMPW	$1, R16
@@ -1098355,7 +1097620,7 @@ pc1808:
 	SUB	$1, R4, R4
 	MOVW	R4, (R2)(R3)
 	TBZ	$31, R4, pc1936
-	MOVD	·_consts+6808(SB), R6
+	MOVD	·_consts+6792(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc2020
 	MOVD	$1, R7
@@ -1098753,7 +1098018,7 @@ pc604:
 	MOVW	R10, 116(RSP)
 	MOVW	(R6)(R11), R11
 	CBZW	R11, pc788
-	MOVD	·_consts+6816(SB), R11
+	MOVD	·_consts+6800(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc788
 	MOVD	$1, R7
@@ -1099228,7 +1098493,7 @@ pc484:
 	MOVB	ZR, (R7)(R10)
 	MOVWU	R3, R11
 	MOVD	R8, (R7)(R11)
-	MOVD	·_consts+6824(SB), R11
+	MOVD	·_consts+6808(SB), R11
 	MOVD	(R7)(R11), R11
 	ADD	$1, R11, R11
 	ADD	$4, R5, R12
@@ -1100382,7 +1099647,7 @@ pc3100:
 	MOVWU	(R6)(R3), R7
 	ADD	R5, R7, R5
 	MOVD	R5, (R6)(R2)
-	MOVD	·_consts+4920(SB), R2
+	MOVD	·_consts+4904(SB), R2
 	MOVD	(R6)(R2), R5
 	MOVW	(R6)(R3), R3
 	UBFX	$9, R3, $23, R3
@@ -1100394,7 +1099659,7 @@ pc3100:
 	MOVD	ZR, (R6)(R2)
 	JMP	pc3300
 pc3248:
-	MOVD	·_consts+4928(SB), R2
+	MOVD	·_consts+4912(SB), R2
 	MOVD	(R6)(R2), R5
 	ADD	$48, R0, R7
 	MOVWU	R7, R7
@@ -1101021,7 +1100286,7 @@ pc1164:
 	MOVD	l0+8(FP), R5
 	MOVD	264(RSP), R12
 pc1336:
-	MOVD	·_consts+6832(SB), R6
+	MOVD	·_consts+6816(SB), R6
 	MOVD	(R3)(R6), R7
 	MOVD	(R3)(R12), R8
 	MOVD	R8, (R3)(R6)
@@ -1101064,7 +1100329,7 @@ pc1476:
 	MOVW	(R3)(R8), R7
 	CMPW	$0, R7
 	BGT	pc1612
-	MOVD	·_consts+6840(SB), R6
+	MOVD	·_consts+6824(SB), R6
 	MOVBU	(R3)(R6), R7
 	CBNZW	R7, pc1780
 	MOVD	$1, R5
@@ -1101101,7 +1100366,7 @@ pc1612:
 	MOVWU	R7, R7
 	MOVD	(R3)(R7), R7
 	TBZ	$63, R7, pc1688
-	MOVD	·_consts+6848(SB), R8
+	MOVD	·_consts+6832(SB), R8
 	MOVD	(R3)(R8), R8
 	ADD	$46, R5, R10
 	MOVWU	R10, R10
@@ -1101121,7 +1100386,7 @@ pc1688:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+6856(SB), R4
+	MOVD	·_consts+6840(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R2
 	MOVD	R2, 240(R0)
@@ -1104069,7 +1103334,7 @@ pc1660:
 	MOVD	(R4)(R6), R7
 	CBNZ	R7, pc1940
 	MOVD	R6, 280(RSP)
-	MOVD	·_consts+6864(SB), R5
+	MOVD	·_consts+6848(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R2)
@@ -1104116,7 +1103381,7 @@ pc1780:
 	MOVD	R5, R3
 	JMP	pc1940
 pc1880:
-	MOVD	·_consts+6864(SB), R6
+	MOVD	·_consts+6848(SB), R6
 	MOVD	(R3)(R6), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R4)
@@ -1104140,7 +1103405,7 @@ pc1940:
 	MOVH	R5, (R4)(R1)
 	JMP	pc2008
 pc1960:
-	MOVD	·_consts+6864(SB), R6
+	MOVD	·_consts+6848(SB), R6
 	MOVD	(R3)(R6), R1
 	SUB	$1, R5, R3
 	MOVD	R3, 240(R4)
@@ -1104613,7 +1103878,7 @@ pc3556:
 	MOVD	(R3)(R6), R7
 	CBNZ	R7, pc3820
 	MOVD	R6, 272(RSP)
-	MOVD	·_consts+6864(SB), R5
+	MOVD	·_consts+6848(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R2)
@@ -1104664,7 +1103929,7 @@ pc3660:
 	MOVD	R0, R7
 	JMP	pc3820
 pc3760:
-	MOVD	·_consts+6864(SB), R3
+	MOVD	·_consts+6848(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -1104688,7 +1103953,7 @@ pc3820:
 	MOVH	R7, (R3)(R6)
 	JMP	pc3896
 pc3840:
-	MOVD	·_consts+6864(SB), R3
+	MOVD	·_consts+6848(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -1104857,7 +1104122,7 @@ pc4388:
 	MOVD	(R3)(R6), R7
 	CBNZ	R7, pc4656
 	MOVD	R6, 272(RSP)
-	MOVD	·_consts+6864(SB), R5
+	MOVD	·_consts+6848(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R2)
@@ -1104909,7 +1104174,7 @@ pc4492:
 	MOVD	R1, R3
 	JMP	pc4656
 pc4596:
-	MOVD	·_consts+6864(SB), R3
+	MOVD	·_consts+6848(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -1104933,7 +1104198,7 @@ pc4656:
 	MOVH	R7, (R3)(R6)
 	JMP	pc4732
 pc4676:
-	MOVD	·_consts+6864(SB), R3
+	MOVD	·_consts+6848(SB), R3
 	MOVD	(R5)(R3), R1
 	SUB	$1, R6, R3
 	MOVD	R3, 240(R4)
@@ -1106454,7 +1105719,7 @@ pc1416:
 	MOVD	240(R0), R5
 	MOVD	232(RSP), R6
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+6872(SB), R6
+	MOVD	·_consts+6856(SB), R6
 	MOVD	(R4)(R6), R6
 	MOVD	384(RSP), R7
 	MOVD	R6, (R4)(R7)
@@ -1106665,7 +1105930,7 @@ pc2388:
 	SUB	$48, R5, R5
 	MOVD	R5, 176(RSP)
 	MOVD	R5, 64(R2)
-	MOVD	·_consts+4552(SB), R5
+	MOVD	·_consts+4536(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R2)
@@ -1108291,7 +1107556,7 @@ pc56:
 	MOVD	R9, 184(RSP)
 	SUB	$16, R9, R2
 	MOVD	R2, 64(R0)
-	MOVD	·_consts+6880(SB), R10
+	MOVD	·_consts+6864(SB), R10
 	SUB	$32, R4, R11
 	MOVD	R11, 200(RSP)
 	MOVD	(R3)(R10), R10
@@ -1109176,7 +1108441,7 @@ pc60:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc200
-	MOVD	·_consts+6888(SB), R8
+	MOVD	·_consts+6872(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc200
 	MOVD	$1, R7
@@ -1109205,7 +1108470,7 @@ pc200:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc300
-	MOVD	·_consts+6896(SB), R8
+	MOVD	·_consts+6880(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc300
 	MOVD	$1, R7
@@ -1109237,7 +1108502,7 @@ pc300:
 	MOVW	(R6)(R10), R11
 	CMPW	R9, R11
 	BEQ	pc484
-	MOVD	·_consts+6904(SB), R9
+	MOVD	·_consts+6888(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc484
 	MOVD	$1, R11
@@ -1109283,7 +1108548,7 @@ pc484:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc584
-	MOVD	·_consts+6888(SB), R8
+	MOVD	·_consts+6872(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc584
 	MOVD	$1, R7
@@ -1109312,7 +1108577,7 @@ pc584:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc684
-	MOVD	·_consts+6896(SB), R8
+	MOVD	·_consts+6880(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc684
 	MOVD	$1, R7
@@ -1109344,7 +1108609,7 @@ pc684:
 	MOVW	(R6)(R10), R11
 	CMPW	R9, R11
 	BEQ	pc872
-	MOVD	·_consts+6904(SB), R9
+	MOVD	·_consts+6888(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc872
 	MOVD	$1, R11
@@ -1109391,7 +1108656,7 @@ pc872:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc972
-	MOVD	·_consts+6888(SB), R8
+	MOVD	·_consts+6872(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc972
 	MOVD	$1, R7
@@ -1109420,7 +1108685,7 @@ pc972:
 	MOVD	(R6)(R9), R9
 	CMP	R8, R9
 	BEQ	pc1072
-	MOVD	·_consts+6896(SB), R8
+	MOVD	·_consts+6880(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1072
 	MOVD	$1, R7
@@ -1109452,7 +1108717,7 @@ pc1072:
 	MOVW	(R6)(R10), R11
 	CMPW	R9, R11
 	BEQ	pc1244
-	MOVD	·_consts+6904(SB), R9
+	MOVD	·_consts+6888(SB), R9
 	MOVBU	(R6)(R9), R11
 	CBNZW	R11, pc1244
 	MOVD	$1, R11
@@ -1112275,7 +1111540,7 @@ TEXT ·Fn6969(SB), $240-28
 	MOVD	m+0(FP), R0
 pc64:
 	MOVD	32(R0), R6
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	ADD	$288, R1, R8
 	MOVWU	R8, R8
 	MOVD	R8, 208(RSP)
@@ -1116087,12 +1115352,12 @@ gcasmdivd1856:
 	MOVD	384(RSP), R3
 	JMP	pc2052
 pc1888:
-	MOVD	·_consts+4976(SB), R2
+	MOVD	·_consts+4960(SB), R2
 	MOVD	384(RSP), R3
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
-	MOVD	·_consts+4984(SB), R2
+	MOVD	·_consts+4968(SB), R2
 	MOVD	(R3)(R2), R4
 	ADD	$1, R4, R4
 	MOVD	R4, (R3)(R2)
@@ -1118727,7 +1117992,7 @@ pc792:
 	ADD	$1, R2, R2
 	JMP	pc844
 pc808:
-	MOVD	·_consts+6912(SB), R5
+	MOVD	·_consts+6896(SB), R5
 	ADD	R5, R12, R5
 	MOVWU	R5, R5
 	MOVBU	(R4)(R5), R5
@@ -1128893,7 +1128158,7 @@ pc4884:
 	MOVD	ZR, R1
 	JMP	pc2632
 pc4896:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R0, R4
 	MOVD	m+0(FP), R0
@@ -1129137,7 +1128402,7 @@ pc5748:
 	MOVW	R14, 160(RSP)
 	JMP	pc6144
 pc5780:
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R1)(R4), R1
 	SUB	$1, R11, R4
 	MOVD	R4, 240(R0)
@@ -1133627,7 +1132892,7 @@ pc568:
 	MOVD	R6, (R4)(R3)
 	ADD	$8, R0, R3
 	MOVD	R3, 296(RSP)
-	MOVD	·_consts+6872(SB), R6
+	MOVD	·_consts+6856(SB), R6
 	MOVD	(R4)(R6), R6
 	ADD	$40, R0, R7
 	MOVWU	R7, R7
@@ -1136006,7 +1135271,7 @@ pc2156:
 	MOVD	176(RSP), R8
 pc2172:
 	CBZ	R8, pc1392
-	MOVD	·_consts+6048(SB), R7
+	MOVD	·_consts+6032(SB), R7
 	MOVD	224(RSP), R9
 	ADD	$528, R9, R10
 	MOVWU	R10, R11
@@ -1139673,7 +1138938,7 @@ pc148:
 	MOVD	ZR, (R6)(R7)
 	MOVD	·_consts+368(SB), R7
 	MOVD	R8, (R6)(R7)
-	MOVD	·_consts+6920(SB), R7
+	MOVD	·_consts+6904(SB), R7
 	MOVD	(R6)(R7), R7
 	CMP	$0, R7
 	MOVD	$-22, R8
@@ -1139719,7 +1138984,7 @@ pc332:
 	MOVD	ZR, (R5)(R7)
 	MOVD	·_consts+368(SB), R7
 	MOVD	R8, (R5)(R7)
-	MOVD	·_consts+6920(SB), R7
+	MOVD	·_consts+6904(SB), R7
 	MOVD	(R5)(R7), R7
 	CMP	$0, R7
 	MOVD	$-22, R8
@@ -1139764,7 +1139029,7 @@ pc500:
 	MOVD	ZR, R0
 	JMP	pc848
 pc528:
-	MOVD	·_consts+6928(SB), R7
+	MOVD	·_consts+6912(SB), R7
 	MOVW	(R5)(R7), R7
 	CBNZW	R7, pc560
 	NOP
@@ -1139778,7 +1139043,7 @@ pc560:
 	MOVD	ZR, (R5)(R7)
 	MOVD	·_consts+368(SB), R7
 	MOVD	R8, (R5)(R7)
-	MOVD	·_consts+6920(SB), R7
+	MOVD	·_consts+6904(SB), R7
 	MOVD	(R5)(R7), R7
 	CMP	$0, R7
 	MOVD	$-22, R8
@@ -1140262,7 +1139527,7 @@ pc356:
 pc536:
 	MOVD	R4, 152(RSP)
 	MOVD	R9, 96(RSP)
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1142035,7 +1141300,7 @@ pc1272:
 	CMP	$0, R3
 	BLE	pc1468
 	MOVD	32(R0), R4
-	MOVD	·_consts+6048(SB), R5
+	MOVD	·_consts+6032(SB), R5
 	MOVD	160(RSP), R6
 	ADD	$528, R6, R6
 	MOVWU	R6, R7
@@ -1142318,7 +1141583,7 @@ pc620:
 	MOVD	184(RSP), R7
 	MOVD	R7, 64(R0)
 pc740:
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R5)(R4), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R0)
@@ -1142402,7 +1141667,7 @@ pc792:
 	MOVBU	(R4)(R6), R7
 	ORR	$16, R7, R7
 	MOVB	R7, (R4)(R6)
-	MOVD	·_consts+6872(SB), R6
+	MOVD	·_consts+6856(SB), R6
 	MOVD	(R4)(R6), R6
 	ADD	$32, R1, R7
 	MOVWU	R7, R7
@@ -1142640,7 +1141905,7 @@ pc1612:
 	MOVD	R6, R3
 	JMP	pc2060
 pc1896:
-	MOVD	·_consts+6936(SB), R8
+	MOVD	·_consts+6920(SB), R8
 	MOVD	(R5)(R8), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1149919,7 +1149184,7 @@ pc76:
 	BNE	pc2388
 	ADD	$4, R2, R6
 	MOVWU	R6, R6
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R4, R4
 	MOVW	(R5)(R6), R5
@@ -1149937,7 +1149202,7 @@ pc76:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
 	MOVD	240(R0), R5
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1150715,7 +1149980,7 @@ pc484:
 	ORR	$4, R10, R10
 	MOVD	R10, (R5)(R9)
 	MOVD	(R5)(R6), R9
-	MOVD	·_consts+6944(SB), R10
+	MOVD	·_consts+6928(SB), R10
 	MOVD	(R5)(R10), R10
 	CMP	R9, R10
 	BNE	pc1684
@@ -1150751,7 +1150016,7 @@ pc588:
 	MOVD	$7377, R11
 	CMP	R11, R10
 	BEQ	pc728
-	MOVD	·_consts+6952(SB), R10
+	MOVD	·_consts+6936(SB), R10
 	MOVBU	(R5)(R10), R11
 	CBNZW	R11, pc728
 	MOVD	$1, R6
@@ -1150849,7 +1150114,7 @@ pc976:
 	MOVBU	(R5)(R11), R11
 	TSTW	$56, R11
 	BNE	pc1324
-	MOVD	·_consts+6960(SB), R6
+	MOVD	·_consts+6944(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBZW	R7, pc1140
 	MOVWU	R1, R6
@@ -1151187,7 +1150452,7 @@ pc2068:
 	ORR	$4, R10, R10
 	MOVD	R10, (R5)(R9)
 	MOVD	(R5)(R6), R9
-	MOVD	·_consts+6944(SB), R10
+	MOVD	·_consts+6928(SB), R10
 	MOVD	(R5)(R10), R10
 	CMP	R9, R10
 	BNE	pc3268
@@ -1151223,7 +1150488,7 @@ pc2172:
 	MOVD	$7377, R11
 	CMP	R11, R10
 	BEQ	pc2312
-	MOVD	·_consts+6952(SB), R10
+	MOVD	·_consts+6936(SB), R10
 	MOVBU	(R5)(R10), R11
 	CBNZW	R11, pc2312
 	MOVD	$1, R6
@@ -1151321,7 +1150586,7 @@ pc2560:
 	MOVBU	(R5)(R11), R11
 	TSTW	$56, R11
 	BNE	pc2908
-	MOVD	·_consts+6960(SB), R6
+	MOVD	·_consts+6944(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBZW	R7, pc2724
 	MOVWU	R1, R6
@@ -1159088,38 +1158353,42 @@ pc1860:
 	MOVW R2, 20(RSP)
 	MOVW R3, 24(RSP)
 	CALL ·gcasmFwdH_base_MemoryFill(SB)
-	MOVD	·_consts+6968(SB), R4
+	MOVD	·_consts+6952(SB), R4
 	MOVD	$32, R5
 	MOVD	480(RSP), R6
 	MOVW	R5, (R6)(R4)
-	MOVD	·_consts+6976(SB), R4
+	MOVD	·_consts+6960(SB), R4
 	MOVD	$6620516960021240235, R7
 	MOVD	R7, (R6)(R4)
-	MOVD	·_consts+6984(SB), R4
+	MOVD	·_consts+6968(SB), R4
 	MOVD	$-7276294671082564993, R8
 	MOVD	R8, (R6)(R4)
-	MOVD	·_consts+6992(SB), R4
+	MOVD	·_consts+6976(SB), R4
 	MOVD	$-6534734903820487822, R9
 	MOVD	R9, (R6)(R4)
-	MOVD	·_consts+7000(SB), R4
+	MOVD	·_consts+6984(SB), R4
 	MOVD	$-4942790177966209465, R10
 	MOVD	R10, (R6)(R4)
 	MOVD	416(RSP), R4
 	MOVD	(R6)(R4), R11
-	MOVD	·_consts+7008(SB), R12
+	MOVD	·_consts+6992(SB), R12
 	MOVD	R11, (R6)(R12)
 	MOVD	424(RSP), R11
 	MOVD	(R6)(R11), R12
-	MOVD	·_consts+7016(SB), R13
+	MOVD	·_consts+7000(SB), R13
 	MOVD	R12, (R6)(R13)
 	MOVD	432(RSP), R12
 	MOVD	(R6)(R12), R13
-	MOVD	·_consts+7024(SB), R14
+	MOVD	·_consts+7008(SB), R14
 	MOVD	R13, (R6)(R14)
 	MOVD	440(RSP), R13
 	MOVD	(R6)(R13), R14
-	MOVD	·_consts+7032(SB), R15
+	MOVD	·_consts+7016(SB), R15
 	MOVD	R14, (R6)(R15)
+	MOVD	·_consts+7024(SB), R14
+	MOVD	ZR, (R6)(R14)
+	MOVD	·_consts+7032(SB), R14
+	MOVD	ZR, (R6)(R14)
 	MOVD	·_consts+7040(SB), R14
 	MOVD	ZR, (R6)(R14)
 	MOVD	·_consts+7048(SB), R14
@@ -1159128,14 +1158397,10 @@ pc1860:
 	MOVD	ZR, (R6)(R14)
 	MOVD	·_consts+7064(SB), R14
 	MOVD	ZR, (R6)(R14)
-	MOVD	·_consts+7072(SB), R14
-	MOVD	ZR, (R6)(R14)
-	MOVD	·_consts+7080(SB), R14
-	MOVD	ZR, (R6)(R14)
 	MOVD	·_consts+368(SB), R14
 	MOVD	128(RSP), R15
 	MOVD	R15, (R6)(R14)
-	MOVD	·_consts+7088(SB), R14
+	MOVD	·_consts+7072(SB), R14
 	MOVD	$64, R15
 	MOVW	R15, (R6)(R14)
 	MOVD	ZR, (R6)(R13)
@@ -1159433,7 +1158698,7 @@ TEXT ·Fn7658(SB), $304-20
 	MOVD	m+0(FP), R0
 pc84:
 	MOVD	32(R0), R5
-	MOVD	·_consts+7096(SB), R6
+	MOVD	·_consts+7080(SB), R6
 	MOVBU	(R5)(R6), R7
 	CMPW	R7, R3
 	BEQ	pc1760
@@ -1159470,13 +1158735,13 @@ pc84:
 	MOVD	(R2)(R4), R4
 	TSTW	$251658240, R7
 	BEQ	pc432
-	LDP	·_consts+7104(SB), (R3, R7)
+	LDP	·_consts+7088(SB), (R3, R7)
 	MOVD	(R2)(R3), R3
 	EOR	R3, R0, R3
 	MOVD	(R2)(R7), R8
 	ADD	R8, R3, R8
 	EOR	R3@>48, R8, R3
-	LDP	·_consts+7120(SB), (R9, R10)
+	LDP	·_consts+7104(SB), (R9, R10)
 	MOVD	(R2)(R9), R9
 	MOVD	(R2)(R10), R10
 	ADD	R9, R10, R10
@@ -1159507,12 +1158772,12 @@ pc84:
 	NOP
 	NOP
 	MOVD	R10, (R2)(R7)
-	MOVD	·_consts+7120(SB), R7
-	MOVD	R9, (R2)(R7)
 	MOVD	·_consts+7104(SB), R7
+	MOVD	R9, (R2)(R7)
+	MOVD	·_consts+7088(SB), R7
 	NOP
 	MOVD	R8, (R2)(R7)
-	MOVD	·_consts+7128(SB), R7
+	MOVD	·_consts+7112(SB), R7
 	MOVD	R3, (R2)(R7)
 	MOVD	200(RSP), R11
 	JMP	pc1360
@@ -1159789,16 +1159054,16 @@ pc1360:
 	MOVW	(R2)(R3), R3
 	CMPW	$1, R3
 	BHI	pc1776
-	MOVD	·_consts+7136(SB), R3
+	MOVD	·_consts+7120(SB), R3
 	MOVD	(R2)(R3), R7
 	MOVD	R4, (R2)(R3)
-	MOVD	·_consts+7144(SB), R3
+	MOVD	·_consts+7128(SB), R3
 	MOVD	(R2)(R3), R8
 	SUB	R7, R4, R9
 	MOVD	R9, (R2)(R3)
 	ADD	R7, R8, R3
 	SUB	R3, R4, R7
-	MOVD	·_consts+7152(SB), R8
+	MOVD	·_consts+7136(SB), R8
 	MOVD	(R2)(R8), R10
 	MOVD	R7, (R2)(R8)
 	EOR	R9->63, R9, R8
@@ -1159863,11 +1159128,11 @@ pc1636:
 	MOVD	R6, 136(RSP)
 	MOVD	R3, 128(RSP)
 	MOVD	R4, 120(RSP)
-	MOVD	·_consts+7168(SB), R7
+	MOVD	·_consts+7152(SB), R7
 	MOVW	(R2)(R7), R7
 	JMP	pc1804
 pc1716:
-	MOVD	·_consts+7160(SB), R0
+	MOVD	·_consts+7144(SB), R0
 	MOVW	(R2)(R0), R4
 	CBZW	R3, pc1744
 	LSL	$6, R6, R3
@@ -1159912,7 +1159177,7 @@ pc1804:
 	MOVD	R0, R5
 pc1860:
 	ADD	R6, R7, R8
-	MOVD	·_consts+7168(SB), R9
+	MOVD	·_consts+7152(SB), R9
 	MOVW	(R2)(R9), R10
 	CMPW	$256, R8
 	MOVD	$256, R12
@@ -1159968,7 +1159233,7 @@ pc2060:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+5792(SB), R3
+	MOVD	·_consts+5776(SB), R3
 	MOVD	240(R0), R4
 	MOVD	(R2)(R3), R2
 	CBZ	R2, pc2140
@@ -1160035,7 +1159300,7 @@ pc2140:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+7176(SB), R5
+	MOVD	·_consts+7160(SB), R5
 	MOVD	240(R0), R6
 	MOVW	(R4)(R5), R5
 	CBZW	R5, pc2348
@@ -1160355,7 +1159620,7 @@ pc1004:
 	MOVD	$-14, R2
 	JMP	pc1880
 pc1024:
-	MOVD	·_consts+7168(SB), R5
+	MOVD	·_consts+7152(SB), R5
 	MOVW	(R6)(R5), R5
 	SUB	$40, R4, R7
 	MOVWU	R7, R7
@@ -1160441,11 +1159706,11 @@ pc1312:
 	MOVD	152(RSP), R8
 	SUB	$80, R8, R1
 	MOVD	R1, 64(R4)
-	MOVD	·_consts+5792(SB), R9
+	MOVD	·_consts+5776(SB), R9
 	MOVD	(R5)(R9), R9
 	CBZ	R9, pc1540
 	MOVD	R1, 112(RSP)
-	MOVD	·_consts+7184(SB), R10
+	MOVD	·_consts+7168(SB), R10
 	MOVBU	(R5)(R10), R5
 	CMPW	$1, R5
 	BEQ	pc1372
@@ -1160464,7 +1159729,7 @@ pc1372:
 	CMP	$120, R0
 	BLT	pc1444
 	MOVD	32(R1), R4
-	MOVD	·_consts+7184(SB), R5
+	MOVD	·_consts+7168(SB), R5
 	MOVB	ZR, (R4)(R5)
 	MOVD	R1, R4
 	MOVD	104(RSP), R9
@@ -1160537,19 +1159802,19 @@ pc1540:
 	MOVD	R7, (R3)(R4)
 	MOVD	488(RSP), R4
 	MOVD	(R3)(R4), R7
-	MOVD	·_consts+7192(SB), R8
+	MOVD	·_consts+7176(SB), R8
 	MOVD	R7, (R3)(R8)
 	MOVD	480(RSP), R7
 	MOVD	(R3)(R7), R8
-	MOVD	·_consts+7200(SB), R9
+	MOVD	·_consts+7184(SB), R9
 	MOVD	R8, (R3)(R9)
 	MOVD	472(RSP), R8
 	MOVD	(R3)(R8), R9
-	MOVD	·_consts+7208(SB), R10
+	MOVD	·_consts+7192(SB), R10
 	MOVD	R9, (R3)(R10)
 	MOVD	464(RSP), R9
 	MOVD	(R3)(R9), R10
-	MOVD	·_consts+7216(SB), R11
+	MOVD	·_consts+7200(SB), R11
 	MOVD	R10, (R3)(R11)
 	MOVD	·_consts+3288(SB), R10
 	MOVW	(R3)(R10), R10
@@ -1160695,7 +1159960,7 @@ pc2168:
 	MOVD	R6, 320(RSP)
 	MOVD	R7, 312(RSP)
 	MOVD	R2, 496(RSP)
-	MOVD	·_consts+7168(SB), R3
+	MOVD	·_consts+7152(SB), R3
 	MOVW	(R2)(R3), R3
 	CMP	$256, R1
 	MOVD	$256, R8
@@ -1160749,7 +1160014,7 @@ pc2372:
 	MOVD	R0, R5
 pc2428:
 	ADD	R8, R3, R9
-	MOVD	·_consts+7168(SB), R10
+	MOVD	·_consts+7152(SB), R10
 	MOVW	(R2)(R10), R11
 	CMPW	$256, R9
 	MOVD	$256, R12
@@ -1160804,7 +1160069,7 @@ pc2624:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+5792(SB), R3
+	MOVD	·_consts+5776(SB), R3
 	MOVD	240(R0), R4
 	MOVD	(R2)(R3), R2
 	CBZ	R2, pc2700
@@ -1160871,7 +1160136,7 @@ pc2700:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+7176(SB), R5
+	MOVD	·_consts+7160(SB), R5
 	MOVD	240(R0), R6
 	MOVW	(R4)(R5), R5
 	CBNZW	R5, pc2880
@@ -1161306,7 +1160571,7 @@ pc4260:
 	MOVD	R1, 176(RSP)
 	MOVD	R2, 168(RSP)
 	MOVD	R5, 496(RSP)
-	MOVD	·_consts+7168(SB), R3
+	MOVD	·_consts+7152(SB), R3
 	MOVW	(R5)(R3), R3
 	CMP	$256, R1
 	MOVD	$256, R8
@@ -1161366,7 +1160631,7 @@ pc4488:
 	MOVD	R0, R6
 pc4548:
 	ADD	R8, R3, R9
-	MOVD	·_consts+7168(SB), R11
+	MOVD	·_consts+7152(SB), R11
 	MOVW	(R5)(R11), R12
 	CMPW	$256, R9
 	MOVD	$256, R13
@@ -1161421,7 +1160686,7 @@ pc4744:
 	CALL github·com∕goccy∕linuxwasm2go∕p5·Fn7653(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+5792(SB), R3
+	MOVD	·_consts+5776(SB), R3
 	MOVD	240(R0), R4
 	MOVD	(R2)(R3), R2
 	CBZ	R2, pc4820
@@ -1161488,7 +1160753,7 @@ pc4820:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn1158(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
-	MOVD	·_consts+7176(SB), R5
+	MOVD	·_consts+7160(SB), R5
 	MOVD	240(R0), R6
 	MOVW	(R4)(R5), R5
 	CBNZW	R5, pc5000
@@ -1162115,7 +1161380,7 @@ pc1692:
 	MOVD	64(R2), R8
 	SUB	$32, R8, R11
 	MOVD	R11, 64(R2)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R7)(R11), R11
 	UBFX	$4, R11, $1, R11
 	CBZW	R11, pc1928
@@ -1162730,7 +1161995,7 @@ pc1800:
 	MOVD	64(R2), R9
 	SUB	$32, R9, R11
 	MOVD	R11, 64(R2)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R6)(R11), R11
 	LSR	$4, R11, R11
 	TBZ	$0, R11, pc2028
@@ -1163057,7 +1162322,7 @@ pc2952:
 	MOVD	64(R2), R9
 	SUB	$32, R9, R11
 	MOVD	R11, 64(R2)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R6)(R11), R11
 	LSR	$4, R11, R11
 	TBZ	$0, R11, pc3180
@@ -1163305,7 +1162570,7 @@ pc3844:
 	MOVD	64(R2), R9
 	SUB	$32, R9, R11
 	MOVD	R11, 64(R2)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R6)(R11), R11
 	LSR	$4, R11, R11
 	TBZ	$0, R11, pc4072
@@ -1163492,7 +1162757,7 @@ pc124:
 	MOVD	64(R0), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R0)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R9)(R12), R12
 	LSR	$4, R12, R12
 	TBZ	$0, R12, pc332
@@ -1164249,7 +1163514,7 @@ pc2736:
 	MOVD	64(R2), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R2)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R3)(R12), R12
 	LSR	$4, R12, R12
 	TBZ	$0, R12, pc2940
@@ -1164526,7 +1163791,7 @@ pc284:
 	MOVD	64(R0), R6
 	SUB	$32, R6, R8
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+7224(SB), R8
+	MOVD	·_consts+7208(SB), R8
 	MOVD	(R9)(R8), R8
 	LSR	$4, R8, R8
 	TBNZ	$0, R8, pc392
@@ -1164860,7 +1164125,7 @@ pc1224:
 	MOVD	64(R4), R8
 	SUB	$32, R8, R9
 	MOVD	R9, 64(R4)
-	MOVD	·_consts+7224(SB), R9
+	MOVD	·_consts+7208(SB), R9
 	MOVD	(R6)(R9), R9
 	LSR	$4, R9, R9
 	TBZ	$0, R9, pc1708
@@ -1164954,7 +1164219,7 @@ pc1816:
 	MOVD	64(R0), R7
 	SUB	$32, R7, R8
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+7224(SB), R8
+	MOVD	·_consts+7208(SB), R8
 	MOVD	(R2)(R8), R8
 	LSR	$4, R8, R8
 	TBZ	$0, R8, pc2044
@@ -1165038,7 +1164303,7 @@ pc2136:
 	MOVD	64(R0), R7
 	SUB	$32, R7, R10
 	MOVD	R10, 64(R0)
-	MOVD	·_consts+7224(SB), R10
+	MOVD	·_consts+7208(SB), R10
 	MOVD	(R8)(R10), R10
 	LSR	$4, R10, R10
 	TBNZ	$0, R10, pc2244
@@ -1165345,7 +1164610,7 @@ pc816:
 	MOVD	64(R0), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R0)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R7)(R12), R12
 	UBFX	$4, R12, $1, R12
 	CBZW	R12, pc1044
@@ -1165806,7 +1165071,7 @@ pc1384:
 	MOVD	64(R0), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R0)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R7)(R12), R12
 	LSR	$4, R12, R12
 	TBZ	$0, R12, pc1612
@@ -1165954,7 +1165219,7 @@ pc316:
 	MOVD	64(R0), R16
 	SUB	$32, R16, R17
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+7224(SB), R17
+	MOVD	·_consts+7208(SB), R17
 	MOVD	(R7)(R17), R17
 	LSR	$7, R17, R17
 	TBZ	$0, R17, pc516
@@ -1166044,7 +1165309,7 @@ pc648:
 	MOVD	64(R0), R13
 	SUB	$32, R13, R17
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+7224(SB), R17
+	MOVD	·_consts+7208(SB), R17
 	MOVD	(R7)(R17), R17
 	LSR	$7, R17, R17
 	TBZ	$0, R17, pc832
@@ -1166277,7 +1165542,7 @@ pc1432:
 	MOVB	R13, 119(RSP)
 	CMP	R10, R11
 	BEQ	pc1564
-	MOVD	·_consts+7232(SB), R11
+	MOVD	·_consts+7216(SB), R11
 	MOVBU	(R7)(R11), R14
 	CBNZW	R14, pc1564
 	MOVD	R10, 152(RSP)
@@ -1166406,7 +1165671,7 @@ pc1868:
 	MOVB	R13, 119(RSP)
 	CMP	R10, R11
 	BEQ	pc2000
-	MOVD	·_consts+7232(SB), R11
+	MOVD	·_consts+7216(SB), R11
 	MOVBU	(R7)(R11), R14
 	CBNZW	R14, pc2000
 	MOVD	R10, 192(RSP)
@@ -1166536,7 +1165801,7 @@ pc2308:
 	MOVB	R13, 119(RSP)
 	CMP	R10, R11
 	BEQ	pc2440
-	MOVD	·_consts+7232(SB), R11
+	MOVD	·_consts+7216(SB), R11
 	MOVBU	(R7)(R11), R14
 	CBNZW	R14, pc2440
 	MOVD	R10, 248(RSP)
@@ -1166643,7 +1165908,7 @@ pc2728:
 	MOVD	64(R0), R16
 	SUB	$32, R16, R17
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+7224(SB), R17
+	MOVD	·_consts+7208(SB), R17
 	MOVD	(R7)(R17), R17
 	LSR	$7, R17, R17
 	TBZ	$0, R17, pc2884
@@ -1166731,7 +1165996,7 @@ pc3020:
 	MOVD	64(R0), R12
 	SUB	$32, R12, R13
 	MOVD	R13, 64(R0)
-	MOVD	·_consts+7224(SB), R13
+	MOVD	·_consts+7208(SB), R13
 	MOVD	(R7)(R13), R13
 	LSR	$7, R13, R13
 	TBZ	$0, R13, pc3172
@@ -1168213,7 +1167478,7 @@ pc212:
 pc256:
 	MOVD	R10, 272(RSP)
 	MOVD	R11, 248(RSP)
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R4, R4
 	MOVD	(R5)(R6), R5
@@ -1168239,7 +1167504,7 @@ pc256:
 	JMP	pc1664
 pc344:
 	MOVD	R0, 160(RSP)
-	MOVD	·_consts+6872(SB), R3
+	MOVD	·_consts+6856(SB), R3
 	MOVD	(R5)(R3), R3
 	ADD	$32, R0, R7
 	MOVWU	R7, R7
@@ -1168319,7 +1167584,7 @@ pc532:
 	MOVWU	R4, R4
 	MOVD	$1575000, R5
 	MOVD	R5, (R3)(R4)
-	MOVD	·_consts+7240(SB), R4
+	MOVD	·_consts+7224(SB), R4
 	MOVD	(R3)(R4), R4
 	ADD	$360, R1, R5
 	MOVWU	R5, R5
@@ -1168408,7 +1167673,7 @@ pc932:
 	MOVD	64(R4), R9
 	SUB	$32, R9, R10
 	MOVD	R10, 64(R4)
-	MOVD	·_consts+7224(SB), R10
+	MOVD	·_consts+7208(SB), R10
 	MOVD	(R5)(R10), R10
 	UBFX	$2, R10, $1, R10
 	CBZW	R10, pc1128
@@ -1169114,7 +1168379,7 @@ pc3220:
 	SUB	$112, R4, R5
 	MOVD	R5, 176(RSP)
 	MOVD	R5, 64(R0)
-	MOVD	·_consts+7248(SB), R5
+	MOVD	·_consts+7232(SB), R5
 	MOVHU	(R2)(R5), R5
 	SUB	$8, R4, R6
 	MOVWU	R6, R6
@@ -1169142,7 +1168407,7 @@ pc3220:
 	MOVD	(R2)(R16), R16
 	MOVD	R16, 168(RSP)
 	MOVH	R5, (R2)(R6)
-	MOVD	·_consts+7256(SB), R5
+	MOVD	·_consts+7240(SB), R5
 	MOVD	(R2)(R5), R5
 	MOVD	R5, (R2)(R7)
 	MOVD	ZR, (R2)(R8)
@@ -1169245,7 +1168510,7 @@ pc3616:
 pc3848:
 	MOVD	l0+8(FP), R2
 	ADD	$48, R2, R3
-	MOVD	·_consts+7264(SB), R4
+	MOVD	·_consts+7248(SB), R4
 	MOVD	(R5)(R4), R7
 	MOVD	R3, (R5)(R4)
 	ADD	$56, R2, R2
@@ -1169661,7 +1168926,7 @@ pc5104:
 	SUB	$112, R4, R5
 	MOVD	R5, 176(RSP)
 	MOVD	R5, 64(R0)
-	MOVD	·_consts+7248(SB), R5
+	MOVD	·_consts+7232(SB), R5
 	MOVHU	(R2)(R5), R5
 	SUB	$8, R4, R6
 	MOVWU	R6, R6
@@ -1169689,7 +1168954,7 @@ pc5104:
 	MOVD	(R2)(R16), R16
 	MOVD	R16, 168(RSP)
 	MOVH	R5, (R2)(R6)
-	MOVD	·_consts+7256(SB), R5
+	MOVD	·_consts+7240(SB), R5
 	MOVD	(R2)(R5), R5
 	MOVD	R5, (R2)(R7)
 	MOVD	ZR, (R2)(R8)
@@ -1169790,7 +1169055,7 @@ pc5492:
 	MOVD	32(R0), R5
 	MOVD	240(R0), R6
 pc5724:
-	MOVD	·_consts+7264(SB), R2
+	MOVD	·_consts+7248(SB), R2
 	MOVD	(R5)(R2), R3
 	MOVD	l0+8(FP), R4
 	ADD	$48, R4, R7
@@ -1170882,7 +1170147,7 @@ pc88:
 	MOVD	R7, 216(RSP)
 	SUB	$16, R7, R8
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+7272(SB), R8
+	MOVD	·_consts+7256(SB), R8
 	MOVD	(R6)(R8), R8
 	CBNZ	R8, pc188
 	SUB	$1, R5, R5
@@ -1170999,10 +1170264,10 @@ pc412:
 	MOVWU	R12, R12
 	MOVD	(R6)(R12), R12
 	CBZ	R12, pc932
-	MOVD	·_consts+7280(SB), R12
+	MOVD	·_consts+7264(SB), R12
 	MOVD	(R6)(R12), R12
 	CBZ	R12, pc640
-	MOVD	·_consts+7288(SB), R12
+	MOVD	·_consts+7272(SB), R12
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc932
 	SUB	$1, R5, R5
@@ -1171059,10 +1170324,10 @@ pc640:
 	MOVD	240(RSP), R13
 	JMP	pc932
 pc728:
-	MOVD	·_consts+7280(SB), R12
+	MOVD	·_consts+7264(SB), R12
 	MOVD	(R6)(R12), R12
 	CBZ	R12, pc848
-	MOVD	·_consts+7288(SB), R12
+	MOVD	·_consts+7272(SB), R12
 	MOVD	(R6)(R12), R12
 	CBNZ	R12, pc932
 	SUB	$1, R5, R5
@@ -1171348,7 +1170613,7 @@ pc1668:
 	MOVD	$-12, R0
 	JMP	pc3980
 pc1700:
-	MOVD	·_consts+7296(SB), R8
+	MOVD	·_consts+7280(SB), R8
 	MOVD	(R5)(R8), R9
 	ADD	$1, R9, R10
 	MOVD	R10, (R5)(R8)
@@ -1172248,7 +1171513,7 @@ pc760:
 	MOVWU	R2, R20
 	MOVBU	(R5)(R20), R20
 	TBNZ	$2, R20, pc1012
-	MOVD	·_consts+7304(SB), R15
+	MOVD	·_consts+7288(SB), R15
 	MOVBU	(R5)(R15), R17
 	CBZW	R17, pc908
 	MOVD	$-22, R2
@@ -1172480,7 +1171745,7 @@ pc1500:
 	MOVD	R4, 176(RSP)
 	JMP	pc2992
 pc1700:
-	MOVD	·_consts+7304(SB), R14
+	MOVD	·_consts+7288(SB), R14
 	MOVBU	(R5)(R14), R15
 	CBZW	R15, pc1724
 	MOVD	$-22, R2
@@ -1172541,7 +1171806,7 @@ pc1832:
 	SUB	$16, R7, R7
 	MOVD	R7, 144(RSP)
 	MOVD	R7, 64(R5)
-	MOVD	·_consts+4456(SB), R7
+	MOVD	·_consts+4440(SB), R7
 	MOVD	(R4)(R7), R1
 	SUB	$1, R6, R4
 	MOVD	R4, 240(R5)
@@ -1172562,7 +1171827,7 @@ pc1832:
 	JMP	pc2608
 pc1956:
 	MOVD	R0, 136(RSP)
-	MOVD	·_consts+6872(SB), R3
+	MOVD	·_consts+6856(SB), R3
 	MOVD	(R5)(R3), R3
 	ADD	$32, R0, R7
 	MOVWU	R7, R7
@@ -1172659,7 +1171924,7 @@ pc2316:
 	MOVWU	R4, R4
 	MOVD	$1574944, R6
 	MOVD	R6, (R3)(R4)
-	MOVD	·_consts+7240(SB), R4
+	MOVD	·_consts+7224(SB), R4
 	MOVD	(R3)(R4), R4
 	ADD	$360, R1, R6
 	MOVWU	R6, R6
@@ -1177464,7 +1176729,7 @@ pc1844:
 	MOVD	$-11, R4
 	JMP	pc2108
 pc1852:
-	MOVD	·_consts+7312(SB), R8
+	MOVD	·_consts+7296(SB), R8
 	MOVBU	(R6)(R8), R17
 	CBNZW	R17, pc1972
 	MOVD	$1, R7
@@ -1184011,7 +1183276,7 @@ pc5056:
 	MOVB	R12, 107(RSP)
 	CMP	R1, R10
 	BEQ	pc5196
-	MOVD	·_consts+7232(SB), R10
+	MOVD	·_consts+7216(SB), R10
 	MOVBU	(R5)(R10), R13
 	CBNZW	R13, pc5196
 	MOVD	R1, 424(RSP)
@@ -1184143,7 +1183408,7 @@ pc5504:
 	MOVB	R12, 107(RSP)
 	CMP	R1, R10
 	BEQ	pc5644
-	MOVD	·_consts+7232(SB), R10
+	MOVD	·_consts+7216(SB), R10
 	MOVBU	(R5)(R10), R13
 	CBNZW	R13, pc5644
 	MOVD	R1, 456(RSP)
@@ -1187805,7 +1187070,7 @@ pc1608:
 	MOVD	64(R6), R9
 	SUB	$32, R9, R11
 	MOVD	R11, 64(R6)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R7)(R11), R11
 	LSR	$2, R11, R11
 	TBZ	$0, R11, pc1776
@@ -1187856,7 +1187121,7 @@ pc1800:
 	MOVD	64(R0), R6
 	SUB	$32, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+7224(SB), R7
+	MOVD	·_consts+7208(SB), R7
 	MOVD	(R2)(R7), R7
 	LSR	$2, R7, R7
 	TBZ	$0, R7, pc1952
@@ -1188064,7 +1187329,7 @@ pc2488:
 	MOVD	72(R0), R30
 	MOVWU	R16, R1
 	MOVD	R30, (R2)(R1)
-	MOVD	·_consts+7320(SB), R30
+	MOVD	·_consts+7304(SB), R30
 	MOVD	(R2)(R30), R1
 	ADD	$1, R1, R1
 	MOVD	R1, (R2)(R30)
@@ -1188073,7 +1187338,7 @@ pc2488:
 	MOVH	ZR, (R2)(R30)
 	MOVW	ZR, (R2)(R24)
 	MOVD	R1, (R2)(R26)
-	MOVD	·_consts+7328(SB), R24
+	MOVD	·_consts+7312(SB), R24
 	MOVW	(R2)(R24), R24
 	SUB	$42, R15, R26
 	MOVWU	R26, R26
@@ -1188106,7 +1187371,7 @@ pc2708:
 	MOVD	64(R0), R3
 	SUB	$32, R3, R5
 	MOVD	R5, 64(R0)
-	MOVD	·_consts+7224(SB), R5
+	MOVD	·_consts+7208(SB), R5
 	MOVD	(R2)(R5), R5
 	LSR	$2, R5, R5
 	TBZ	$0, R5, pc2912
@@ -1190593,7 +1189858,7 @@ pc568:
 	JMP	pc468
 pc596:
 	CBNZ	R8, pc704
-	MOVD	·_consts+7336(SB), R8
+	MOVD	·_consts+7320(SB), R8
 	MOVW	(R6)(R8), R10
 	ADD	$1, R10, R11
 	MOVW	R11, (R6)(R8)
@@ -1190655,7 +1189920,7 @@ pc704:
 	MOVBU	(R6)(R13), R13
 	MOVD	(R6)(R10), R14
 	TBZ	$0, R13, pc940
-	MOVD	·_consts+5288(SB), R12
+	MOVD	·_consts+5272(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc1120
 	MOVD	$1, R7
@@ -1190957,7 +1190222,7 @@ pc1852:
 	MOVBU	(R6)(R13), R13
 	MOVD	(R6)(R10), R14
 	TBZ	$0, R13, pc2004
-	MOVD	·_consts+5288(SB), R12
+	MOVD	·_consts+5272(SB), R12
 	MOVBU	(R6)(R12), R13
 	CBNZW	R13, pc2184
 	MOVD	$1, R7
@@ -1192598,7 +1191863,7 @@ pc4564:
 	MOVD	ZR, R1
 	JMP	pc908
 pc4588:
-	MOVD	·_consts+7336(SB), R3
+	MOVD	·_consts+7320(SB), R3
 	MOVW	(R9)(R3), R4
 	ADD	$1, R4, R5
 	MOVW	R5, (R9)(R3)
@@ -1192884,7 +1192149,7 @@ pc364:
 	MOVD	32(R6), R7
 	MOVD	240(R6), R8
 	CBNZW	R0, pc1236
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R7)(R4), R1
 	SUB	$1, R8, R4
 	MOVD	280(RSP), R5
@@ -1193042,7 +1192307,7 @@ pc936:
 	MOVWU	R7, R7
 	MOVBU	(R6)(R7), R7
 	TBZ	$0, R7, pc1060
-	MOVD	·_consts+4168(SB), R7
+	MOVD	·_consts+4152(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc988
 	MOVW	120(RSP), R3
@@ -1193373,7 +1192638,7 @@ pc1980:
 	JMP	pc2868
 pc2064:
 	MOVW	R0, 132(RSP)
-	MOVD	·_consts+5168(SB), R7
+	MOVD	·_consts+5152(SB), R7
 	MOVD	(R5)(R7), R1
 	CMN	$4096, R1
 	BLS	pc2096
@@ -1193390,7 +1192655,7 @@ pc2096:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+5176(SB), R4
+	MOVD	·_consts+5160(SB), R4
 	MOVD	(R2)(R4), R2
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R0)
@@ -1193529,7 +1192794,7 @@ pc2592:
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
 	TBZ	$0, R7, pc2708
-	MOVD	·_consts+4168(SB), R7
+	MOVD	·_consts+4152(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBZW	R8, pc2632
 	MOVW	132(RSP), R7
@@ -1194043,7 +1193308,7 @@ pc824:
 	MOVWU	R12, R12
 	MOVBU	(R6)(R12), R12
 	TBNZ	$2, R12, pc944
-	MOVD	·_consts+7304(SB), R9
+	MOVD	·_consts+7288(SB), R9
 	MOVBU	(R6)(R9), R12
 	CBZW	R12, pc860
 	MOVD	$-22, R2
@@ -1194089,7 +1193354,7 @@ pc944:
 	MOVD	R12, 184(RSP)
 	JMP	pc4756
 pc996:
-	MOVD	·_consts+7344(SB), R9
+	MOVD	·_consts+7328(SB), R9
 	MOVBU	(R6)(R9), R12
 	CBZW	R12, pc1020
 	MOVD	$-22, R2
@@ -1196917,7 +1196182,7 @@ pc716:
 	MOVD	$268435456, R9
 	CMPW	R9, R8
 	BLO	pc828
-	MOVD	·_consts+7352(SB), R8
+	MOVD	·_consts+7336(SB), R8
 	MOVBU	(R5)(R8), R9
 	CBZW	R9, pc760
 	MOVD	$-14, R1
@@ -1197438,7 +1196703,7 @@ pc2348:
 	MOVD	R0, R6
 	MOVD	240(RSP), R0
 pc2424:
-	MOVD	·_consts+7336(SB), R10
+	MOVD	·_consts+7320(SB), R10
 	MOVW	(R5)(R10), R11
 	ADD	$1, R11, R12
 	MOVW	R12, (R5)(R10)
@@ -1197860,7 +1197125,7 @@ pc416:
 pc460:
 	MOVD	ZR, R7
 pc464:
-	MOVD	·_consts+7360(SB), R8
+	MOVD	·_consts+7344(SB), R8
 	MOVW	(R4)(R8), R8
 	MOVD	$1000, R9
 	MULW	R9, R8, R8
@@ -1197988,7 +1197253,7 @@ pc872:
 	MOVD	64(R3), R13
 	SUB	$32, R13, R15
 	MOVD	R15, 64(R3)
-	MOVD	·_consts+7224(SB), R15
+	MOVD	·_consts+7208(SB), R15
 	MOVD	(R6)(R15), R15
 	LSR	$5, R15, R15
 	TBZ	$0, R15, pc1076
@@ -1198115,7 +1197380,7 @@ pc1300:
 	MOVD	64(R3), R8
 	SUB	$32, R8, R12
 	MOVD	R12, 64(R3)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R6)(R12), R12
 	LSR	$5, R12, R12
 	TBZ	$0, R12, pc1500
@@ -1198182,7 +1197447,7 @@ pc1548:
 	MOVD	64(R9), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R9)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R7)(R12), R12
 	LSR	$5, R12, R12
 	TBNZ	$0, R12, pc1612
@@ -1198278,7 +1197543,7 @@ pc1836:
 	MOVD	64(R3), R11
 	SUB	$32, R11, R12
 	MOVD	R12, 64(R3)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVD	(R6)(R12), R12
 	LSR	$5, R12, R12
 	TBZ	$0, R12, pc2096
@@ -1198328,7 +1197593,7 @@ pc2096:
 	MOVW	(R6)(R7), R7
 	CMPW	R7, R5
 	BEQ	pc2552
-	MOVD	·_consts+7368(SB), R5
+	MOVD	·_consts+7352(SB), R5
 	MOVBU	(R6)(R5), R7
 	CBNZW	R7, pc2552
 	MOVD	$1, R7
@@ -1199039,7 +1198304,7 @@ pc1936:
 	MOVD	64(R4), R10
 	SUB	$32, R10, R11
 	MOVD	R11, 64(R4)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R6)(R11), R11
 	TBZ	$0, R11, pc2120
 	MOVD	R10, 256(RSP)
@@ -1199688,7 +1198953,7 @@ pc648:
 	MOVD	64(R2), R8
 	SUB	$32, R8, R9
 	MOVD	R9, 64(R2)
-	MOVD	·_consts+7224(SB), R9
+	MOVD	·_consts+7208(SB), R9
 	MOVD	(R3)(R9), R9
 	LSR	$5, R9, R9
 	TBZ	$0, R9, pc792
@@ -1199995,7 +1199260,7 @@ pc1596:
 	MOVD	ZR, R0
 	JMP	pc2128
 pc1704:
-	MOVD	·_consts+7376(SB), R5
+	MOVD	·_consts+7360(SB), R5
 	MOVBU	(R3)(R5), R8
 	CBZW	R8, pc1728
 	MOVD	ZR, R0
@@ -1200173,7 +1199438,7 @@ pc2340:
 	MOVD	64(R3), R10
 	SUB	$32, R10, R11
 	MOVD	R11, 64(R3)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R4)(R11), R11
 	TBZ	$0, R11, pc2516
 	MOVW	R2, 112(RSP)
@@ -1202049,7 +1201314,7 @@ pc440:
 	ADD	$1, R12, R13
 	MOVD	R13, (R6)(R11)
 	TBZ	$63, R12, pc568
-	MOVD	·_consts+7384(SB), R11
+	MOVD	·_consts+7368(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc568
 	MOVD	R10, 112(RSP)
@@ -1202248,7 +1201513,7 @@ pc1132:
 	MOVD	64(R2), R8
 	SUB	$32, R8, R9
 	MOVD	R9, 64(R2)
-	MOVD	·_consts+7224(SB), R9
+	MOVD	·_consts+7208(SB), R9
 	MOVD	(R3)(R9), R9
 	UBFX	$2, R9, $1, R9
 	CBZW	R9, pc1296
@@ -1202825,7 +1202090,7 @@ pc1324:
 	MOVD	64(R2), R6
 	SUB	$32, R6, R7
 	MOVD	R7, 64(R2)
-	MOVD	·_consts+7224(SB), R7
+	MOVD	·_consts+7208(SB), R7
 	MOVD	(R3)(R7), R7
 	LSR	$4, R7, R7
 	TBZ	$0, R7, pc1572
@@ -1203082,7 +1202347,7 @@ pc2160:
 	MOVD	R8, 216(RSP)
 	SUB	$32, R8, R9
 	MOVD	R9, 64(R3)
-	MOVD	·_consts+7224(SB), R9
+	MOVD	·_consts+7208(SB), R9
 	MOVD	(R4)(R9), R9
 	LSR	$4, R9, R9
 	TBZ	$0, R9, pc2492
@@ -1203575,7 +1202840,7 @@ pc3940:
 	MOVD	64(R0), R10
 	SUB	$32, R10, R11
 	MOVD	R11, 64(R0)
-	MOVD	·_consts+7224(SB), R11
+	MOVD	·_consts+7208(SB), R11
 	MOVD	(R7)(R11), R11
 	LSR	$4, R11, R11
 	TBZ	$0, R11, pc4248
@@ -1203941,7 +1203206,7 @@ pc432:
 pc456:
 	MOVD	R11, 264(RSP)
 	MOVD	R9, 120(RSP)
-	MOVD	·_consts+7360(SB), R16
+	MOVD	·_consts+7344(SB), R16
 	MOVW	(R6)(R16), R16
 	MOVD	$1000, R17
 	MULW	R17, R16, R16
@@ -1204418,7 +1203683,7 @@ pc256:
 	MOVWU	R10, R10
 	MOVD	(R6)(R10), R10
 	CBZ	R10, pc440
-	MOVD	·_consts+7392(SB), R10
+	MOVD	·_consts+7376(SB), R10
 	MOVBU	(R6)(R10), R11
 	CBNZW	R11, pc440
 	MOVD	R9, 216(RSP)
@@ -1205048,7 +1204313,7 @@ pc100:
 	MOVD	ZR, (R7)(R19)
 	MOVD	72(R0), R20
 	MOVD	R20, (R7)(R10)
-	MOVD	·_consts+7320(SB), R10
+	MOVD	·_consts+7304(SB), R10
 	MOVD	(R7)(R10), R20
 	ADD	$1, R20, R20
 	MOVD	R20, (R7)(R10)
@@ -1205057,7 +1204322,7 @@ pc100:
 	MOVH	ZR, (R7)(R10)
 	MOVW	ZR, (R7)(R17)
 	MOVD	R20, (R7)(R19)
-	MOVD	·_consts+7328(SB), R10
+	MOVD	·_consts+7312(SB), R10
 	MOVW	(R7)(R10), R10
 	SUB	$42, R8, R17
 	MOVWU	R17, R17
@@ -1206411,7 +1205676,7 @@ pc584:
 	MOVD	(R6)(R13), R13
 	CMPW	$4, R3
 	BLO	pc944
-	MOVD	·_consts+7400(SB), R11
+	MOVD	·_consts+7384(SB), R11
 	MOVBU	(R6)(R11), R14
 	CBZW	R14, pc640
 	MOVD	ZR, R11
@@ -1206510,7 +1205775,7 @@ pc944:
 	NOP
 	MOVD	(R6)(R11), R11
 	CBNZ	R11, pc1296
-	MOVD	·_consts+7408(SB), R11
+	MOVD	·_consts+7392(SB), R11
 	MOVBU	(R6)(R11), R14
 	CBZW	R14, pc992
 	MOVD	ZR, R11
@@ -1206741,10 +1206006,10 @@ pc1760:
 	MOVD	64(R4), R9
 	SUB	$32, R9, R2
 	MOVD	R2, 64(R4)
-	MOVD	·_consts+7416(SB), R10
+	MOVD	·_consts+7400(SB), R10
 	MOVD	(R5)(R10), R10
 	CBZ	R10, pc2080
-	MOVD	·_consts+7424(SB), R10
+	MOVD	·_consts+7408(SB), R10
 	MOVD	(R5)(R10), R10
 	CBZ	R10, pc2080
 	ADD	$8, R7, R7
@@ -1206946,7 +1206211,7 @@ pc64:
 	SUB	$1, R8, R9
 	MOVWU	R9, R9
 	MOVB	ZR, (R7)(R9)
-	MOVD	·_consts+7440(SB), R9
+	MOVD	·_consts+7424(SB), R9
 	MOVW	(R7)(R9), R9
 	SUB	$8, R8, R10
 	MOVWU	R10, R10
@@ -1207014,7 +1206279,7 @@ pc280:
 	MOVD	64(R0), R15
 	SUB	$32, R15, R17
 	MOVD	R17, 64(R0)
-	MOVD	·_consts+7224(SB), R17
+	MOVD	·_consts+7208(SB), R17
 	MOVD	(R7)(R17), R17
 	UBFX	$5, R17, $1, R17
 	CBZW	R17, pc548
@@ -1207240,7 +1206505,7 @@ pc1112:
 pc1156:
 	MOVD	ZR, R7
 pc1160:
-	MOVD	·_consts+7360(SB), R8
+	MOVD	·_consts+7344(SB), R8
 	MOVW	(R4)(R8), R8
 	MOVD	$1000, R9
 	MULW	R9, R8, R8
@@ -1207666,14 +1206931,14 @@ pc556:
 	MOVD	ZR, (R5)(R16)
 	MOVD	72(R0), R21
 	MOVD	R21, (R5)(R17)
-	MOVD	·_consts+7320(SB), R17
+	MOVD	·_consts+7304(SB), R17
 	MOVD	(R5)(R17), R21
 	ADD	$1, R21, R21
 	MOVD	R21, (R5)(R17)
 	MOVH	ZR, (R5)(R19)
 	MOVW	ZR, (R5)(R15)
 	MOVD	R21, (R5)(R16)
-	MOVD	·_consts+7328(SB), R15
+	MOVD	·_consts+7312(SB), R15
 	MOVW	(R5)(R15), R15
 	MOVH	R15, (R5)(R20)
 	MOVD	R11, (R5)(R12)
@@ -1209232,7 +1208497,7 @@ pc164:
 	SUB	$48, R7, R9
 	MOVD	R9, 120(RSP)
 	MOVD	R9, 64(R3)
-	MOVD	·_consts+7224(SB), R12
+	MOVD	·_consts+7208(SB), R12
 	MOVBU	(R4)(R12), R12
 	MOVW	(R4)(R6), R2
 	MOVW	R2, 104(RSP)
@@ -1209247,7 +1208512,7 @@ pc164:
 	MOVWU	R6, R6
 	MOVD	(R4)(R6), R6
 	CBNZ	R6, pc712
-	MOVD	·_consts+7448(SB), R6
+	MOVD	·_consts+7432(SB), R6
 	MOVBU	(R4)(R6), R10
 	CBNZW	R10, pc712
 	MOVD	$1, R10
@@ -1210289,7 +1209554,7 @@ pc2180:
 	MOVWU	R4, R4
 	ADD	$128, R11, R7
 	MOVWU	R7, R7
-	MOVD	·_consts+4552(SB), R8
+	MOVD	·_consts+4536(SB), R8
 	MOVD	(R6)(R8), R1
 	SUB	$1, R5, R5
 	MOVW	(R6)(R4), R4
@@ -1210328,7 +1209593,7 @@ pc2304:
 	MOVW	(R5)(R9), R9
 	CMPW	R8, R9
 	BNE	pc2424
-	MOVD	·_consts+7456(SB), R7
+	MOVD	·_consts+7440(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc2592
 	MOVD	$1, R8
@@ -1215760,7 +1215025,7 @@ pc1768:
 pc1952:
 	ADD	$12, R6, R20
 	MOVWU	R20, R20
-	MOVD	·_consts+7296(SB), R21
+	MOVD	·_consts+7280(SB), R21
 	MOVD	(R5)(R21), R22
 	MOVWU	R19, R23
 	ADD	R23, R22, R23
@@ -1216502,7 +1215767,7 @@ pc708:
 	ADD	$1, R10, R11
 	MOVD	R11, (R6)(R9)
 	TBZ	$63, R10, pc1020
-	MOVD	·_consts+7464(SB), R9
+	MOVD	·_consts+7448(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc1020
 	MOVD	$1, R7
@@ -1216557,10 +1215822,10 @@ pc1020:
 	MOVD	R1, 264(RSP)
 	MOVD	336(RSP), R6
 	MOVD	ZR, (R5)(R6)
-	MOVD	·_consts+7472(SB), R7
+	MOVD	·_consts+7456(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc1188
-	MOVD	·_consts+7480(SB), R7
+	MOVD	·_consts+7464(SB), R7
 	MOVW	(R5)(R7), R8
 	ADD	$1, R8, R9
 	MOVW	R9, (R5)(R7)
@@ -1217376,7 +1216641,7 @@ pc3620:
 	ADD	$1, R10, R11
 	MOVD	R11, (R6)(R9)
 	TBZ	$63, R10, pc3932
-	MOVD	·_consts+7464(SB), R9
+	MOVD	·_consts+7448(SB), R9
 	MOVBU	(R6)(R9), R10
 	CBNZW	R10, pc3932
 	MOVD	$1, R7
@@ -1217431,10 +1216696,10 @@ pc3932:
 	MOVD	R1, 264(RSP)
 	MOVD	336(RSP), R6
 	MOVD	ZR, (R5)(R6)
-	MOVD	·_consts+7472(SB), R7
+	MOVD	·_consts+7456(SB), R7
 	MOVW	(R5)(R7), R7
 	CBZW	R7, pc4100
-	MOVD	·_consts+7480(SB), R7
+	MOVD	·_consts+7464(SB), R7
 	MOVW	(R5)(R7), R8
 	ADD	$1, R8, R9
 	MOVW	R9, (R5)(R7)
@@ -1219280,7 +1218545,7 @@ pc56:
 pc192:
 	CBNZ	R8, pc824
 pc196:
-	MOVD	·_consts+4456(SB), R5
+	MOVD	·_consts+4440(SB), R5
 	MOVD	(R4)(R5), R4
 	SUB	$1, R1, R5
 	MOVD	R5, 240(R0)
@@ -1219386,7 +1218651,7 @@ pc400:
 	MOVWU	R5, R5
 	MOVD	$567024, R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+6880(SB), R5
+	MOVD	·_consts+6864(SB), R5
 	MOVD	(R4)(R5), R5
 	ADD	$48, R1, R6
 	MOVWU	R6, R6
@@ -1219493,13 +1218758,13 @@ pc916:
 	CBNZW	R0, pc1104
 	MOVD	224(RSP), R2
 	MOVD	R2, 64(R4)
-	MOVD	·_consts+7488(SB), R7
+	MOVD	·_consts+7472(SB), R7
 	MOVD	(R3)(R7), R7
 	CBNZ	R7, pc960
 	MOVD	$-19, R0
 	JMP	pc1820
 pc960:
-	MOVD	·_consts+6880(SB), R8
+	MOVD	·_consts+6864(SB), R8
 	MOVD	(R3)(R8), R8
 	CBNZ	R8, pc984
 	MOVD	$-22, R0
@@ -1219517,7 +1218782,7 @@ pc984:
 	SUB	$32, R6, R11
 	MOVWU	R11, R11
 	MOVD	ZR, (R3)(R11)
-	MOVD	·_consts+6880(SB), R12
+	MOVD	·_consts+6864(SB), R12
 	MOVD	(R3)(R12), R12
 	MOVWU	R12, R13
 	MOVD	(R3)(R13), R13
@@ -1219699,17 +1218964,17 @@ pc1660:
 	MOVD	(R3)(R13), R15
 	MOVD	$1576296, R16
 	MOVD	R16, (R3)(R13)
-	MOVD	·_consts+7496(SB), R13
+	MOVD	·_consts+7480(SB), R13
 	MOVD	R15, (R3)(R13)
-	MOVD	·_consts+7504(SB), R13
+	MOVD	·_consts+7488(SB), R13
 	ADD	$72, R5, R5
 	MOVD	R5, (R3)(R13)
 	MOVWU	R15, R5
 	MOVD	R16, (R3)(R5)
-	MOVD	·_consts+7512(SB), R5
+	MOVD	·_consts+7496(SB), R5
 	MOVD	(R3)(R5), R5
 	CBZ	R5, pc2344
-	MOVD	·_consts+6880(SB), R5
+	MOVD	·_consts+6864(SB), R5
 	MOVD	(R3)(R5), R5
 	CBZ	R5, pc1792
 	MOVWU	R5, R13
@@ -1219735,7 +1219000,7 @@ pc1812:
 pc1820:
 	MOVD	R6, 64(R4)
 	CBZW	R0, pc1880
-	MOVD	·_consts+6880(SB), R2
+	MOVD	·_consts+6864(SB), R2
 	MOVD	(R3)(R2), R2
 	CBZ	R2, pc1104
 	MOVWU	R2, R6
@@ -1219979,7 +1219244,7 @@ pc2544:
 	JMP	pc2516
 pc2660:
 	CBZ	R1, pc2764
-	MOVD	·_consts+7512(SB), R6
+	MOVD	·_consts+7496(SB), R6
 	MOVD	(R4)(R6), R4
 	SUB	$1, R3, R3
 	MOVD	R3, 240(R2)
@@ -1222178,7 +1221443,7 @@ pc4152:
 	MOVD	R9, 304(RSP)
 	MOVD	(R6)(R9), R10
 	CBZ	R10, pc4240
-	MOVD	·_consts+7520(SB), R11
+	MOVD	·_consts+7504(SB), R11
 	MOVD	(R6)(R11), R11
 	CBZ	R11, pc4232
 	MOVWU	R11, R12
@@ -1222528,7 +1221793,7 @@ pc64:
 	SUB	$16, R6, R6
 	MOVD	R6, 496(RSP)
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -1222599,7 +1221864,7 @@ pc140:
 	MOVWU	R7, R7
 	MOVD	$565856, R8
 	MOVD	R8, (R5)(R7)
-	MOVD	·_consts+7520(SB), R8
+	MOVD	·_consts+7504(SB), R8
 	MOVD	(R5)(R8), R8
 	ADD	$48, R3, R9
 	MOVWU	R9, R9
@@ -1222698,7 +1221963,7 @@ pc672:
 	CBNZW	R1, pc756
 	MOVD	l0+8(FP), R1
 	CBZ	R1, pc748
-	MOVD	·_consts+7520(SB), R5
+	MOVD	·_consts+7504(SB), R5
 	MOVD	(R2)(R5), R5
 	CBZ	R5, pc740
 	MOVWU	R5, R6
@@ -1222978,7 +1222243,7 @@ pc1536:
 	SUB	$16, R4, R4
 	MOVD	R4, 368(RSP)
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+4192(SB), R4
+	MOVD	·_consts+4176(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R3, R4
 	MOVD	R4, 240(R0)
@@ -1223144,7 +1222409,7 @@ pc2148:
 	SUB	$16, R7, R7
 	MOVD	R7, 336(RSP)
 	MOVD	R7, 64(R4)
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1223344,7 +1222609,7 @@ pc2720:
 	ADD	$176, R7, R10
 	MOVWU	R10, R10
 	MOVD	R9, (R5)(R10)
-	MOVD	·_consts+7520(SB), R9
+	MOVD	·_consts+7504(SB), R9
 	MOVD	(R5)(R9), R9
 	CBNZ	R9, pc2900
 	MOVD	$-22, R1
@@ -1223576,7 +1222841,7 @@ pc3584:
 	MOVD	R2, R5
 	JMP	pc6744
 pc3656:
-	MOVD	·_consts+7520(SB), R5
+	MOVD	·_consts+7504(SB), R5
 	MOVD	(R2)(R5), R5
 	CBNZ	R5, pc3700
 	MOVD	R0, R4
@@ -1223715,7 +1222980,7 @@ pc4076:
 	MOVD	408(RSP), R7
 	MOVD	l0+8(FP), R10
 pc4124:
-	MOVD	·_consts+7520(SB), R6
+	MOVD	·_consts+7504(SB), R6
 	MOVD	(R5)(R6), R6
 	CBZ	R6, pc4196
 	MOVWU	R6, R8
@@ -1223993,7 +1223258,7 @@ pc4956:
 pc5040:
 	CBZW	R0, pc5096
 	MOVW	R0, 156(RSP)
-	MOVD	·_consts+7520(SB), R6
+	MOVD	·_consts+7504(SB), R6
 	MOVD	(R5)(R6), R6
 	CBZ	R6, pc5324
 	MOVWU	R6, R9
@@ -1224075,7 +1223340,7 @@ pc5164:
 	MOVD	616(RSP), R8
 	MOVD	l0+8(FP), R10
 pc5324:
-	MOVD	·_consts+7520(SB), R6
+	MOVD	·_consts+7504(SB), R6
 	MOVD	(R5)(R6), R6
 	CBZ	R6, pc3816
 	MOVWU	R6, R9
@@ -1224357,7 +1223622,7 @@ pc6220:
 pc6252:
 	MOVD	$-22, R1
 pc6256:
-	MOVD	·_consts+7520(SB), R5
+	MOVD	·_consts+7504(SB), R5
 	MOVD	(R2)(R5), R5
 	CBNZ	R5, pc6296
 	MOVD	R0, R4
@@ -1224546,7 +1223811,7 @@ pc84:
 	MOVD	ZR, R8
 	JMP	pc552
 pc116:
-	MOVD	·_consts+7520(SB), R9
+	MOVD	·_consts+7504(SB), R9
 	MOVD	(R6)(R9), R9
 	CBNZ	R9, pc140
 	MOVD	ZR, R8
@@ -1224682,7 +1223947,7 @@ pc552:
 	MOVD	ZR, R2
 	JMP	pc1196
 pc580:
-	MOVD	·_consts+7520(SB), R11
+	MOVD	·_consts+7504(SB), R11
 	MOVD	(R6)(R11), R11
 	CBNZ	R11, pc604
 	MOVD	ZR, R2
@@ -1225015,7 +1224280,7 @@ pc1680:
 	TBZ	$0, R12, pc2120
 	ORR	$2, R12, R10
 	MOVD	R10, (R6)(R4)
-	MOVD	·_consts+7528(SB), R4
+	MOVD	·_consts+7512(SB), R4
 	MOVBU	(R6)(R4), R4
 	CMPW	$1, R4
 	BNE	pc2048
@@ -1225339,7 +1224604,7 @@ pc2756:
 	MOVD	344(RSP), R8
 pc2800:
 	CBZ	R8, pc2852
-	MOVD	·_consts+7520(SB), R9
+	MOVD	·_consts+7504(SB), R9
 	MOVD	(R6)(R9), R9
 	CBZ	R9, pc2852
 	MOVWU	R9, R10
@@ -1228977,7 +1228242,7 @@ pc536:
 	MOVD	(R10)(R13), R13
 	CBZ	R13, pc712
 	MOVD	R13, 216(RSP)
-	MOVD	·_consts+7536(SB), R14
+	MOVD	·_consts+7520(SB), R14
 	MOVD	(R10)(R14), R14
 	MOVD	R14, 208(RSP)
 	MOVD	R14, R2
@@ -1230269,7 +1229534,7 @@ pc532:
 	MOVD	(R5)(R11), R11
 	CBZ	R11, pc580
 	MOVD	R11, 168(RSP)
-	MOVD	·_consts+7536(SB), R10
+	MOVD	·_consts+7520(SB), R10
 	MOVD	(R5)(R10), R10
 	MOVD	R10, 160(RSP)
 	MOVD	R10, R3
@@ -1230343,7 +1229608,7 @@ pc784:
 	BNE	pc716
 	JMP	pc1100
 pc824:
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -1231093,7 +1230358,7 @@ pc320:
 	JMP	pc656
 pc440:
 	MOVW	R1, 144(RSP)
-	MOVD	·_consts+4552(SB), R4
+	MOVD	·_consts+4536(SB), R4
 	MOVD	(R2)(R4), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1231170,7 +1230435,7 @@ pc656:
 	MOVD	240(R0), R3
 	MOVD	368(RSP), R4
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+7544(SB), R5
+	MOVD	·_consts+7528(SB), R5
 	MOVW	172(RSP), R6
 	MOVW	R6, (R2)(R5)
 	TBNZ	$31, R6, pc2776
@@ -1231194,7 +1230459,7 @@ pc656:
 	MOVD	240(R1), R7
 	CBZW	R0, pc944
 	MOVW	R0, 168(RSP)
-	MOVD	·_consts+7544(SB), R5
+	MOVD	·_consts+7528(SB), R5
 	MOVD	72(R1), R8
 	MOVW	(R6)(R5), R5
 	MOVW	R5, 132(RSP)
@@ -1231315,7 +1230580,7 @@ pc1008:
 	MOVD	$512, R8
 	CSEL	NE, R5, R8, R5
 	MOVW	R5, (R7)(R4)
-	MOVD	·_consts+4136(SB), R4
+	MOVD	·_consts+4120(SB), R4
 	MOVD	(R7)(R4), R1
 	MOVD	m+0(FP), R0
 	MOVD	R6, 240(R0)
@@ -1231436,7 +1230701,7 @@ pc1456:
 	CMN	$4095, R0
 	BHS	pc2400
 	MOVD	R6, 400(RSP)
-	MOVD	·_consts+7544(SB), R8
+	MOVD	·_consts+7528(SB), R8
 	MOVW	(R5)(R8), R8
 	MOVWU	R0, R9
 	MOVW	R8, (R5)(R9)
@@ -1231507,7 +1230772,7 @@ pc1456:
 	MOVD	$18014398509481984, R12
 	CMP	R12, R9
 	BLO	pc2048
-	MOVD	·_consts+7552(SB), R3
+	MOVD	·_consts+7536(SB), R3
 	MOVBU	(R5)(R3), R4
 	CBZW	R4, pc1956
 	MOVD	$18014398509481983, R9
@@ -1231570,11 +1230835,11 @@ pc2048:
 	ADD	$64, R8, R6
 	MOVWU	R6, R6
 	SUB	$1, R4, R4
-	MOVD	·_consts+7560(SB), R7
+	MOVD	·_consts+7544(SB), R7
 	MOVHU	(R3)(R7), R7
 	MOVD	392(RSP), R8
 	MOVH	R7, (R3)(R8)
-	MOVD	·_consts+7568(SB), R7
+	MOVD	·_consts+7552(SB), R7
 	MOVD	(R3)(R7), R7
 	SUB	$16, R5, R8
 	MOVWU	R8, R8
@@ -1231723,7 +1230988,7 @@ pc2688:
 	MOVD	R0, R5
 	JMP	pc2748
 pc2716:
-	MOVD	·_consts+7576(SB), R6
+	MOVD	·_consts+7560(SB), R6
 	MOVW	(R4)(R6), R7
 	ADD	$1, R7, R7
 	MOVW	R7, (R4)(R6)
@@ -1232759,7 +1232024,7 @@ pc1744:
 	CBNZ	R7, pc1056
 	JMP	pc352
 pc1760:
-	MOVD	·_consts+7584(SB), R5
+	MOVD	·_consts+7568(SB), R5
 	MOVBU	(R7)(R5), R6
 	CBZW	R6, pc1792
 	MOVD	m+0(FP), R0
@@ -1232826,7 +1232091,7 @@ pc64:
 	MOVD	$2560, R5
 	MOVD	296(RSP), R6
 	MOVW	R5, (R6)(R4)
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R6)(R4), R1
 	MOVD	264(RSP), R4
 	SUB	$1, R4, R4
@@ -1232970,7 +1232235,7 @@ pc612:
 	MOVWU	R1, R3
 	MOVD	$572992, R4
 	MOVD	R4, (R7)(R3)
-	MOVD	·_consts+7592(SB), R3
+	MOVD	·_consts+7576(SB), R3
 	MOVW	(R7)(R3), R3
 	ADD	$328, R2, R4
 	MOVWU	R4, R4
@@ -1233036,7 +1232301,7 @@ pc876:
 	MOVD	(R5)(R9), R10
 	MOVWU	R7, R7
 	MOVD	R10, (R5)(R7)
-	MOVD	·_consts+7600(SB), R10
+	MOVD	·_consts+7584(SB), R10
 	MOVW	(R5)(R10), R10
 	CBNZW	R10, pc936
 	ADD	$320, R0, R10
@@ -1233084,7 +1232349,7 @@ pc936:
 	MOVWU	R6, R6
 	MOVD	$573128, R10
 	MOVD	R10, (R5)(R6)
-	MOVD	·_consts+7600(SB), R6
+	MOVD	·_consts+7584(SB), R6
 	MOVW	(R5)(R6), R6
 	ADD	$8, R0, R10
 	MOVWU	R10, R10
@@ -1233382,7 +1232647,7 @@ pc2120:
 	MOVWU	R1, R3
 	MOVD	$572992, R4
 	MOVD	R4, (R7)(R3)
-	MOVD	·_consts+7592(SB), R3
+	MOVD	·_consts+7576(SB), R3
 	MOVW	(R7)(R3), R3
 	ADD	$328, R2, R4
 	MOVWU	R4, R4
@@ -1233448,7 +1232713,7 @@ pc2384:
 	MOVD	(R5)(R9), R10
 	MOVWU	R7, R7
 	MOVD	R10, (R5)(R7)
-	MOVD	·_consts+7600(SB), R10
+	MOVD	·_consts+7584(SB), R10
 	MOVW	(R5)(R10), R10
 	CBNZW	R10, pc2444
 	ADD	$320, R0, R10
@@ -1233496,7 +1232761,7 @@ pc2444:
 	MOVWU	R6, R6
 	MOVD	$573128, R10
 	MOVD	R10, (R5)(R6)
-	MOVD	·_consts+7600(SB), R6
+	MOVD	·_consts+7584(SB), R6
 	MOVW	(R5)(R6), R6
 	ADD	$8, R0, R10
 	MOVWU	R10, R10
@@ -1235199,7 +1234464,7 @@ pc212:
 	MOVD	R7, 448(RSP)
 	JMP	pc5180
 pc264:
-	MOVD	·_consts+7608(SB), R3
+	MOVD	·_consts+7592(SB), R3
 	MOVBU	(R7)(R3), R4
 	CBZW	R4, pc288
 	MOVD	$-22, R2
@@ -1235488,7 +1234753,7 @@ pc1260:
 	MOVD	$2147483648, R11
 	CMP	R11, R10
 	BLO	pc1376
-	MOVD	·_consts+5576(SB), R10
+	MOVD	·_consts+5560(SB), R10
 	MOVBU	(R7)(R10), R12
 	CBZW	R12, pc1296
 	MOVD	ZR, R14
@@ -1235783,7 +1235048,7 @@ pc2236:
 pc2276:
 	CMP	R11, R10
 	BLO	pc2388
-	MOVD	·_consts+5576(SB), R10
+	MOVD	·_consts+5560(SB), R10
 	MOVBU	(R7)(R10), R12
 	CBZW	R12, pc2308
 	MOVD	ZR, R15
@@ -1238206,7 +1237471,7 @@ pc3080:
 	ADD	$24, R5, R5
 	MOVWU	R5, R5
 	MOVW	ZR, (R3)(R5)
-	MOVD	·_consts+7600(SB), R5
+	MOVD	·_consts+7584(SB), R5
 	MOVW	(R3)(R5), R5
 	CBNZW	R5, pc3140
 	MOVD	296(RSP), R5
@@ -1238890,7 +1238155,7 @@ pc5096:
 pc5352:
 	MOVD	296(RSP), R5
 	MOVW	ZR, (R3)(R5)
-	MOVD	·_consts+7600(SB), R5
+	MOVD	·_consts+7584(SB), R5
 	MOVW	(R3)(R5), R5
 	CBNZW	R5, pc5404
 	MOVD	288(RSP), R5
@@ -1239991,7 +1239256,7 @@ pc1888:
 	MOVWU	R11, R11
 	MOVW	(R2)(R11), R11
 	CBNZW	R11, pc2028
-	MOVD	·_consts+7616(SB), R11
+	MOVD	·_consts+7600(SB), R11
 	MOVBU	(R2)(R11), R12
 	CBNZW	R12, pc2028
 	MOVD	R6, 296(RSP)
@@ -1240078,7 +1239343,7 @@ pc2148:
 	SUB	$1, R5, R7
 	MOVW	R7, (R2)(R4)
 	TBZ	$31, R7, pc2376
-	MOVD	·_consts+6808(SB), R5
+	MOVD	·_consts+6792(SB), R5
 	MOVBU	(R2)(R5), R7
 	CBNZW	R7, pc2448
 	MOVD	R4, 296(RSP)
@@ -1240437,7 +1239702,7 @@ pc3360:
 	MOVD	(R2)(R11), R12
 	ADD	$8, R12, R13
 	MOVWU	R13, R13
-	MOVD	·_consts+7624(SB), R14
+	MOVD	·_consts+7608(SB), R14
 	MOVD	(R2)(R14), R14
 	SUB	$8, R9, R15
 	MOVWU	R15, R15
@@ -1240446,7 +1239711,7 @@ pc3360:
 	MOVD	(R2)(R13), R13
 	MOVD	R13, 144(RSP)
 	MOVD	R14, (R2)(R15)
-	MOVD	·_consts+7632(SB), R14
+	MOVD	·_consts+7616(SB), R14
 	MOVD	(R2)(R14), R14
 	MOVD	R14, (R2)(R16)
 	MOVD	$18014398509481984, R14
@@ -1240455,7 +1239720,7 @@ pc3360:
 	MOVD	R3, R2
 	JMP	pc3660
 pc3504:
-	MOVD	·_consts+7552(SB), R14
+	MOVD	·_consts+7536(SB), R14
 	MOVBU	(R2)(R14), R15
 	CBNZW	R15, pc3656
 	MOVD	$1, R4
@@ -1240949,7 +1240214,7 @@ pc116:
 	MOVD	240(R1), R4
 	CBZW	R0, pc592
 	MOVD	32(R1), R5
-	MOVD	·_consts+7640(SB), R6
+	MOVD	·_consts+7624(SB), R6
 	MOVB	ZR, (R5)(R6)
 	MOVD	72(R1), R6
 	MOVD	11348984(R5), R7
@@ -1240969,7 +1240234,7 @@ pc116:
 	MOVD	240(R0), R4
 	MOVD	R0, R1
 pc280:
-	MOVD	·_consts+7648(SB), R6
+	MOVD	·_consts+7632(SB), R6
 	MOVW	(R5)(R6), R6
 	CMPW	$1, R6
 	BEQ	pc420
@@ -1240979,7 +1240244,7 @@ pc280:
 	CMPW	$2, R6
 	BHI	pc376
 	MOVD	R5, 456(RSP)
-	MOVD	·_consts+7656(SB), R6
+	MOVD	·_consts+7640(SB), R6
 	MOVWU	(R5)(R6), R6
 	MOVWU	1579744(R5), R7
 	MOVD	1579736(R5), R8
@@ -1241037,7 +1240302,7 @@ pc452:
 	MOVD	240(R1), R4
 	MOVW	108(RSP), R0
 pc528:
-	MOVD	·_consts+7680(SB), R6
+	MOVD	·_consts+7664(SB), R6
 	MOVW	(R5)(R6), R2
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R1)
@@ -1241142,12 +1240407,12 @@ pc904:
 	MOVD	ZR, R8
 pc912:
 	CBZ	R8, pc1668
-	MOVD	·_consts+7648(SB), R6
+	MOVD	·_consts+7632(SB), R6
 	MOVW	(R5)(R6), R6
 	CMPW	$3, R6
 	BNE	pc1276
 	MOVD	R8, 360(RSP)
-	MOVD	·_consts+7664(SB), R6
+	MOVD	·_consts+7648(SB), R6
 	MOVW	(R5)(R6), R6
 	TBNZ	$0, R6, pc1872
 	ADD	$48, R8, R6
@@ -1241629,7 +1240894,7 @@ pc2608:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R1
 	MOVD	32(R1), R3
-	MOVD	·_consts+7672(SB), R2
+	MOVD	·_consts+7656(SB), R2
 	MOVD	(R3)(R2), R4
 	MOVD	360(RSP), R5
 	ADD	$88, R5, R6
@@ -1241757,7 +1241022,7 @@ pc3044:
 	MOVD	416(RSP), R2
 	MOVD	216(RSP), R3
 	SUB	R3, R2, R4
-	MOVD	·_consts+4976(SB), R5
+	MOVD	·_consts+4960(SB), R5
 	MOVD	464(RSP), R6
 	MOVD	(R6)(R5), R7
 	MOVD	200(RSP), R1
@@ -1241766,7 +1241031,7 @@ pc3044:
 	ADD	R9, R7, R7
 	HINT	$0
 	MOVD	R7, (R6)(R5)
-	MOVD	·_consts+4984(SB), R5
+	MOVD	·_consts+4968(SB), R5
 	MOVD	(R6)(R5), R7
 	ADD	R9, R7, R7
 	MOVD	R7, (R6)(R5)
@@ -1241833,7 +1241098,7 @@ pc3288:
 	SUB	$16, R2, R3
 	MOVWU	R3, R3
 	MOVD	(R5)(R3), R3
-	MOVD	·_consts+7672(SB), R4
+	MOVD	·_consts+7656(SB), R4
 	MOVD	(R5)(R4), R6
 	SUB	R3, R6, R3
 	MOVD	240(R1), R6
@@ -1241955,7 +1241220,7 @@ pc3712:
 	MOVD	400(RSP), R2
 	MOVD	304(RSP), R3
 	SUB	R3, R2, R4
-	MOVD	·_consts+4976(SB), R5
+	MOVD	·_consts+4960(SB), R5
 	MOVD	464(RSP), R6
 	MOVD	(R6)(R5), R7
 	MOVD	288(RSP), R1
@@ -1241964,7 +1241229,7 @@ pc3712:
 	ADD	R9, R7, R7
 	HINT	$0
 	MOVD	R7, (R6)(R5)
-	MOVD	·_consts+4984(SB), R5
+	MOVD	·_consts+4968(SB), R5
 	MOVD	(R6)(R5), R7
 	ADD	R9, R7, R7
 	MOVD	R7, (R6)(R5)
@@ -1242195,7 +1241460,7 @@ pc68:
 	MOVD	64(R0), R6
 	SUB	$32, R6, R3
 	MOVD	R3, 64(R0)
-	MOVD	·_consts+7688(SB), R7
+	MOVD	·_consts+7672(SB), R7
 	MOVD	(R5)(R7), R7
 	CBZW	R1, pc112
 	TBZ	$63, R7, pc112
@@ -1242204,14 +1241469,14 @@ pc68:
 pc112:
 	MOVD	72(R0), R8
 	ADD	$1504, R8, R9
-	MOVD	·_consts+7664(SB), R10
-	MOVD	·_consts+7696(SB), R11
+	MOVD	·_consts+7648(SB), R10
+	MOVD	·_consts+7680(SB), R11
 	MOVD	(R5)(R11), R11
 	MOVWU	R9, R9
 	MOVD	(R5)(R9), R12
 	MOVW	(R5)(R10), R10
 	MOVD	R11, (R5)(R9)
-	MOVD	·_consts+7704(SB), R11
+	MOVD	·_consts+7688(SB), R11
 	MOVBU	(R5)(R11), R11
 	CBZW	R11, pc224
 	MOVD	R5, 544(RSP)
@@ -1244116,9 +1243381,9 @@ pc172:
 	MOVD	$-12, R1
 	JMP	pc620
 pc196:
-	MOVD	·_consts+7712(SB), R10
+	MOVD	·_consts+7696(SB), R10
 	MOVD	(R6)(R10), R10
-	MOVD	·_consts+7672(SB), R11
+	MOVD	·_consts+7656(SB), R11
 	MOVD	(R6)(R11), R6
 	ADD	R9>>12, R6, R6
 	CMP	R6, R10
@@ -1244291,7 +1243556,7 @@ pc732:
 	ADD	$8, R2, R2
 	MOVWU	R2, R2
 	MOVW	R0, (R8)(R2)
-	MOVD	·_consts+7672(SB), R2
+	MOVD	·_consts+7656(SB), R2
 	MOVD	(R8)(R2), R4
 	ADD	R3>>12, R4, R3
 	MOVD	R3, (R8)(R2)
@@ -1244430,7 +1243695,7 @@ pc1232:
 	MOVD	256(RSP), R2
 	MOVD	192(RSP), R3
 	SUB	R3, R2, R4
-	MOVD	·_consts+4976(SB), R5
+	MOVD	·_consts+4960(SB), R5
 	MOVD	288(RSP), R6
 	MOVD	(R6)(R5), R7
 	MOVD	176(RSP), R1
@@ -1244439,7 +1243704,7 @@ pc1232:
 	ADD	R9, R7, R7
 	HINT	$0
 	MOVD	R7, (R6)(R5)
-	MOVD	·_consts+4984(SB), R5
+	MOVD	·_consts+4968(SB), R5
 	MOVD	(R6)(R5), R7
 	ADD	R9, R7, R7
 	MOVD	R7, (R6)(R5)
@@ -1244612,7 +1243877,7 @@ pc156:
 	MOVD	$-22, R3
 	JMP	pc1456
 pc192:
-	MOVD	·_consts+7720(SB), R9
+	MOVD	·_consts+7704(SB), R9
 	MOVW	(R7)(R9), R9
 	CMPW	$4095, R9
 	BHI	pc1116
@@ -1244641,7 +1243906,7 @@ pc192:
 	ADD	$1, R9, R10
 	MOVD	R10, (R6)(R7)
 	TBZ	$63, R9, pc384
-	MOVD	·_consts+7728(SB), R7
+	MOVD	·_consts+7712(SB), R7
 	MOVBU	(R6)(R7), R9
 	CBNZW	R9, pc384
 	MOVD	$1, R9
@@ -1244866,7 +1244131,7 @@ pc992:
 pc1056:
 	MOVD	152(RSP), R1
 pc1060:
-	MOVD	·_consts+7720(SB), R2
+	MOVD	·_consts+7704(SB), R2
 	MOVW	(R4)(R2), R6
 	ADD	$1, R6, R6
 	MOVW	R6, (R4)(R2)
@@ -1245071,7 +1244336,7 @@ pc1668:
 	MOVD	(R6)(R4), R2
 	MOVD	ZR, (R6)(R7)
 	MOVD	ZR, (R6)(R8)
-	MOVD	·_consts+7672(SB), R3
+	MOVD	·_consts+7656(SB), R3
 	MOVD	(R6)(R3), R4
 	SUB	R2, R4, R2
 	MOVD	R2, (R6)(R3)
@@ -1245197,7 +1244462,7 @@ pc2168:
 	MOVD	256(RSP), R2
 	MOVD	208(RSP), R3
 	SUB	R3, R2, R4
-	MOVD	·_consts+4976(SB), R5
+	MOVD	·_consts+4960(SB), R5
 	MOVD	288(RSP), R6
 	MOVD	(R6)(R5), R7
 	MOVD	192(RSP), R1
@@ -1245206,7 +1244471,7 @@ pc2168:
 	ADD	R9, R7, R7
 	HINT	$0
 	MOVD	R7, (R6)(R5)
-	MOVD	·_consts+4984(SB), R5
+	MOVD	·_consts+4968(SB), R5
 	MOVD	(R6)(R5), R7
 	ADD	R9, R7, R7
 	MOVD	R7, (R6)(R5)
@@ -1246405,7 +1245670,7 @@ pc68:
 	ADD	$24, R1, R4
 	MOVWU	R4, R4
 	MOVD	R4, 304(RSP)
-	MOVD	·_consts+7736(SB), R7
+	MOVD	·_consts+7720(SB), R7
 	MOVD	(R6)(R7), R7
 	ADD	$8, R7, R7
 	MOVWU	R7, R7
@@ -1246555,14 +1245820,14 @@ pc752:
 	ADD	$120, R0, R7
 	MOVWU	R7, R7
 	MOVH	R6, (R5)(R7)
-	MOVD	·_consts+7744(SB), R6
+	MOVD	·_consts+7728(SB), R6
 	MOVD	(R5)(R6), R7
 	ADD	$1, R7, R7
 	MOVD	R7, (R5)(R6)
 	ADD	$56, R0, R6
 	MOVWU	R6, R6
 	MOVD	R7, (R5)(R6)
-	MOVD	·_consts+7736(SB), R6
+	MOVD	·_consts+7720(SB), R6
 	MOVD	64(R2), R7
 	MOVD	R7, 224(RSP)
 	SUB	$32, R7, R8
@@ -1246573,7 +1245838,7 @@ pc752:
 	AND	$61440, R9, R9
 	CMPW	$16384, R9
 	BNE	pc976
-	MOVD	·_consts+4512(SB), R6
+	MOVD	·_consts+4496(SB), R6
 	MOVBU	(R5)(R6), R8
 	CBNZW	R8, pc968
 	MOVD	$1, R7
@@ -1246991,7 +1246256,7 @@ pc2212:
 	MOVD	168(RSP), R0
 	MOVD	m+0(FP), R3
 pc2340:
-	MOVD	·_consts+7752(SB), R2
+	MOVD	·_consts+7736(SB), R2
 	MOVD	(R4)(R2), R2
 	ADD	$88, R0, R6
 	ADD	$8, R2, R7
@@ -1247003,7 +1246268,7 @@ pc2340:
 	MOVD	R8, (R4)(R7)
 	MOVWU	R6, R7
 	MOVD	R2, (R4)(R7)
-	MOVD	·_consts+7752(SB), R2
+	MOVD	·_consts+7736(SB), R2
 	MOVD	R6, (R4)(R2)
 	MOVD	11349016(R4), R2
 	MOVD	72(R3), R6
@@ -1247375,7 +1246640,7 @@ pc276:
 	ADD	$1, R12, R13
 	MOVD	R13, (R6)(R10)
 	TBZ	$63, R12, pc424
-	MOVD	·_consts+7760(SB), R10
+	MOVD	·_consts+7744(SB), R10
 	MOVBU	(R6)(R10), R12
 	CBNZW	R12, pc424
 	MOVD	$1, R7
@@ -1247638,7 +1246903,7 @@ pc1216:
 	ADD	$1, R14, R15
 	MOVD	R15, (R6)(R12)
 	TBZ	$63, R14, pc1380
-	MOVD	·_consts+7760(SB), R12
+	MOVD	·_consts+7744(SB), R12
 	MOVBU	(R6)(R12), R14
 	CBNZW	R14, pc1380
 	MOVD	$1, R7
@@ -1247860,7 +1247125,7 @@ pc2024:
 	ADD	$1, R12, R14
 	MOVD	R14, (R6)(R11)
 	TBZ	$63, R12, pc2176
-	MOVD	·_consts+7760(SB), R11
+	MOVD	·_consts+7744(SB), R11
 	MOVBU	(R6)(R11), R12
 	CBNZW	R12, pc2176
 	MOVD	$1, R7
@@ -1248441,7 +1247706,7 @@ pc4012:
 	ADD	$1, R12, R13
 	MOVD	R13, (R6)(R10)
 	TBZ	$63, R12, pc4164
-	MOVD	·_consts+7760(SB), R10
+	MOVD	·_consts+7744(SB), R10
 	MOVBU	(R6)(R10), R12
 	CBNZW	R12, pc4164
 	MOVD	$1, R7
@@ -1250032,7 +1249297,7 @@ pc2064:
 	MOVD	$2147483648, R7
 	CMP	R7, R6
 	BLO	pc2224
-	MOVD	·_consts+4632(SB), R6
+	MOVD	·_consts+4616(SB), R6
 	MOVBU	(R4)(R6), R7
 	CBZW	R7, pc2136
 	SUB	$1, R5, R2
@@ -1250581,7 +1249846,7 @@ pc3760:
 	MOVD	336(RSP), R7
 	MOVD	(R5)(R7), R8
 	CBNZ	R8, pc4008
-	MOVD	·_consts+7336(SB), R8
+	MOVD	·_consts+7320(SB), R8
 	MOVW	(R5)(R8), R9
 	ADD	$1, R9, R10
 	MOVW	R10, (R5)(R8)
@@ -1250623,7 +1249888,7 @@ pc3996:
 	MOVD	R8, (R5)(R7)
 pc4008:
 	MOVD	R8, 256(RSP)
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1250936,7 +1250201,7 @@ pc5048:
 	MOVWU	R8, R8
 	MOVBU	(R7)(R8), R8
 	TBZ	$0, R8, pc5148
-	MOVD	·_consts+4168(SB), R8
+	MOVD	·_consts+4152(SB), R8
 	MOVBU	(R7)(R8), R9
 	CBNZW	R9, pc5264
 	MOVD	$1, R6
@@ -1251150,7 +1250415,7 @@ pc5784:
 	MOVD	$2147483648, R7
 	CMP	R7, R6
 	BLO	pc5944
-	MOVD	·_consts+4632(SB), R6
+	MOVD	·_consts+4616(SB), R6
 	MOVBU	(R4)(R6), R7
 	CBZW	R7, pc5856
 	SUB	$1, R5, R2
@@ -1258790,7 +1258055,7 @@ pc3748:
 	SUB	$64, R6, R10
 	MOVD	(R8)(R9), R11
 	MOVD	R10, 64(R0)
-	MOVD	·_consts+7768(SB), R12
+	MOVD	·_consts+7752(SB), R12
 	MOVBU	(R8)(R12), R13
 	CBNZW	R13, pc3976
 	MOVD	R9, 288(RSP)
@@ -1259914,7 +1259179,7 @@ pc152:
 pc184:
 	CBNZW	R7, pc292
 	MOVD	72(R0), R6
-	MOVD	·_consts+7776(SB), R7
+	MOVD	·_consts+7760(SB), R7
 	MOVD	(R4)(R7), R4
 	CMP	R6, R4
 	BEQ	pc240
@@ -1260155,7 +1259420,7 @@ pc948:
 	MOVD	240(R0), R6
 pc1040:
 	MOVD	72(R0), R3
-	MOVD	·_consts+7776(SB), R4
+	MOVD	·_consts+7760(SB), R4
 	MOVD	(R2)(R4), R2
 	CMP	R3, R2
 	BEQ	pc1092
@@ -1260619,7 +1259884,7 @@ pc2512:
 	MOVD	240(R0), R6
 pc2604:
 	MOVD	72(R0), R3
-	MOVD	·_consts+7776(SB), R4
+	MOVD	·_consts+7760(SB), R4
 	MOVD	(R2)(R4), R2
 	CMP	R3, R2
 	BEQ	pc2656
@@ -1262006,11 +1261271,11 @@ pc2164:
 	MOVD	(R4)(R2), R6
 	MOVD	R6, 160(RSP)
 	MOVD	ZR, (R4)(R2)
-	MOVD	·_consts+7784(SB), R2
+	MOVD	·_consts+7768(SB), R2
 	MOVD	(R4)(R2), R2
 	MOVWU	R1, R6
 	MOVD	R2, (R4)(R6)
-	MOVD	·_consts+7784(SB), R2
+	MOVD	·_consts+7768(SB), R2
 	MOVD	R1, (R4)(R2)
 	SUB	$1, R7, R2
 	MOVD	R2, 240(R3)
@@ -1262217,17 +1261482,17 @@ pc2896:
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc2988
-	MOVD	·_consts+7808(SB), R9
+	MOVD	·_consts+7792(SB), R9
 	MOVW	(R4)(R9), R9
 	CMPW	$0, R9
 	BLE	pc3116
-	MOVD	·_consts+7816(SB), R9
+	MOVD	·_consts+7800(SB), R9
 	MOVD	(R4)(R9), R9
 	CMP	R8, R9
 	BNE	pc3116
 pc2988:
 	ADD	$8, R5, R2
-	MOVD	·_consts+7792(SB), R6
+	MOVD	·_consts+7776(SB), R6
 	MOVD	(R4)(R6), R8
 	MOVD	R2, (R4)(R6)
 	ADD	$16, R5, R6
@@ -1262241,7 +1261506,7 @@ pc2988:
 	ADD	$40, R5, R2
 	MOVWU	R2, R2
 	MOVW	ZR, (R4)(R2)
-	MOVD	·_consts+7800(SB), R2
+	MOVD	·_consts+7784(SB), R2
 	MOVBU	(R4)(R2), R2
 	CBNZW	R2, pc3164
 	SUB	$1, R1, R2
@@ -1262338,16 +1261603,16 @@ pc3336:
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc3428
-	MOVD	·_consts+7808(SB), R9
+	MOVD	·_consts+7792(SB), R9
 	MOVW	(R4)(R9), R9
 	CMPW	$0, R9
 	BLE	pc3556
-	MOVD	·_consts+7816(SB), R9
+	MOVD	·_consts+7800(SB), R9
 	MOVD	(R4)(R9), R9
 	CMP	R8, R9
 	BNE	pc3556
 pc3428:
-	MOVD	·_consts+7792(SB), R2
+	MOVD	·_consts+7776(SB), R2
 	MOVD	(R4)(R2), R6
 	ADD	$8, R5, R8
 	MOVD	R8, (R4)(R2)
@@ -1262362,7 +1261627,7 @@ pc3428:
 	ADD	$40, R5, R2
 	MOVWU	R2, R2
 	MOVW	ZR, (R4)(R2)
-	MOVD	·_consts+7800(SB), R2
+	MOVD	·_consts+7784(SB), R2
 	MOVBU	(R4)(R2), R2
 	CBNZW	R2, pc3604
 	SUB	$1, R1, R2
@@ -1263272,7 +1262537,7 @@ pc1248:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc1500
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc1500
 	MOVD	$1, R7
@@ -1263547,7 +1262812,7 @@ pc2192:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc2444
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc2444
 	MOVD	$1, R7
@@ -1263921,7 +1263186,7 @@ pc3408:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc3700
 	MOVD	32(R2), R5
-	MOVD	·_consts+7824(SB), R6
+	MOVD	·_consts+7808(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc3700
 	MOVD	$1, R7
@@ -1265543,7 +1264808,7 @@ pc1136:
 	MOVW	128(RSP), R3
 	JMP	pc1404
 pc1260:
-	MOVD	·_consts+7832(SB), R5
+	MOVD	·_consts+7816(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBZW	R6, pc1300
 	MOVD	R2, R0
@@ -1265707,7 +1264972,7 @@ pc1704:
 	MOVD	R2, R3
 	JMP	pc1972
 pc1828:
-	MOVD	·_consts+7832(SB), R5
+	MOVD	·_consts+7816(SB), R5
 	MOVBU	(R3)(R5), R6
 	CBZW	R6, pc1868
 	MOVW	120(RSP), R1
@@ -1266763,7 +1266028,7 @@ pc5280:
 	MOVD	240(R0), R6
 pc5376:
 	MOVD	72(R0), R3
-	MOVD	·_consts+7776(SB), R4
+	MOVD	·_consts+7760(SB), R4
 	MOVD	(R2)(R4), R2
 	CMP	R3, R2
 	BEQ	pc5428
@@ -1266907,7 +1266172,7 @@ pc68:
 	SUB	$64, R6, R6
 	MOVD	R6, 144(RSP)
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+7840(SB), R6
+	MOVD	·_consts+7824(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -1267104,7 +1266369,7 @@ pc748:
 	MOVD	136(RSP), R6
 	ADD	$176, R6, R1
 	MOVD	R1, 160(RSP)
-	MOVD	·_consts+6872(SB), R7
+	MOVD	·_consts+6856(SB), R7
 	MOVD	(R4)(R7), R7
 	ADD	$208, R6, R6
 	MOVWU	R6, R6
@@ -1267642,7 +1266907,7 @@ pc2684:
 pc2696:
 	ADD	$176, R0, R1
 	MOVD	R1, 160(RSP)
-	MOVD	·_consts+6872(SB), R6
+	MOVD	·_consts+6856(SB), R6
 	MOVD	(R3)(R6), R6
 	ADD	$208, R0, R7
 	MOVWU	R7, R7
@@ -1268180,7 +1267445,7 @@ pc4628:
 pc4640:
 	ADD	$176, R0, R1
 	MOVD	R1, 160(RSP)
-	MOVD	·_consts+6872(SB), R6
+	MOVD	·_consts+6856(SB), R6
 	MOVD	(R3)(R6), R6
 	ADD	$208, R0, R7
 	MOVWU	R7, R7
@@ -1268482,10 +1267747,10 @@ pc56:
 	MOVD	R4, 296(RSP)
 	SUB	$16, R4, R2
 	MOVD	R2, 64(R0)
-	MOVD	·_consts+7848(SB), R5
+	MOVD	·_consts+7832(SB), R5
 	MOVBU	(R3)(R5), R5
 	CBZW	R5, pc180
-	MOVD	·_consts+7856(SB), R4
+	MOVD	·_consts+7840(SB), R4
 	MOVD	(R3)(R4), R4
 	MOVWU	R2, R5
 	MOVD	R4, (R3)(R5)
@@ -1268520,7 +1267785,7 @@ pc180:
 	MOVD	240(R2), R3
 	CBNZW	R0, pc280
 	MOVD	32(R2), R5
-	MOVD	·_consts+7520(SB), R6
+	MOVD	·_consts+7504(SB), R6
 	MOVD	(R5)(R6), R6
 	CBZ	R6, pc272
 	MOVWU	R6, R7
@@ -1268667,7 +1267932,7 @@ pc448:
 	MOVD	$-16, R1
 	JMP	pc788
 pc724:
-	MOVD	·_consts+6936(SB), R5
+	MOVD	·_consts+6920(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R9, R5
 	MOVD	R5, 240(R0)
@@ -1268845,7 +1268110,7 @@ pc1208:
 pc1340:
 	CBNZ	R10, pc1972
 pc1344:
-	MOVD	·_consts+4456(SB), R4
+	MOVD	·_consts+4440(SB), R4
 	MOVD	(R6)(R4), R1
 	SUB	$1, R7, R4
 	MOVD	R4, 240(R5)
@@ -1268951,7 +1268216,7 @@ pc1548:
 	MOVWU	R5, R5
 	MOVD	$567024, R6
 	MOVD	R6, (R4)(R5)
-	MOVD	·_consts+6880(SB), R5
+	MOVD	·_consts+6864(SB), R5
 	MOVD	(R4)(R5), R5
 	ADD	$48, R1, R6
 	MOVWU	R6, R6
@@ -1269059,7 +1268324,7 @@ pc2068:
 	CBNZW	R0, pc2748
 	MOVD	328(RSP), R7
 	MOVD	R7, 64(R4)
-	MOVD	·_consts+7848(SB), R8
+	MOVD	·_consts+7832(SB), R8
 	MOVBU	(R3)(R8), R8
 	CBZW	R8, pc2112
 	MOVD	$-19, R0
@@ -1269127,7 +1268392,7 @@ pc2112:
 	MOVD	R5, R3
 pc2396:
 	MOVD	1584672(R3), R5
-	MOVD	·_consts+7856(SB), R6
+	MOVD	·_consts+7840(SB), R6
 	MOVD	(R3)(R6), R6
 	MOVD	328(RSP), R7
 	MOVWU	R7, R8
@@ -1269188,7 +1268453,7 @@ pc2604:
 	MOVD	600(RSP), R6
 	MOVWU	R6, R6
 	MOVD	R5, (R3)(R6)
-	MOVD	·_consts+7856(SB), R5
+	MOVD	·_consts+7840(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVD	608(RSP), R6
 	SUB	$32, R6, R7
@@ -1269276,7 +1268541,7 @@ pc2912:
 	MOVD	R3, R7
 	MOVW	168(RSP), R0
 pc2928:
-	MOVD	·_consts+7520(SB), R8
+	MOVD	·_consts+7504(SB), R8
 	MOVD	(R6)(R8), R8
 	CBZ	R8, pc2980
 	MOVWU	R8, R9
@@ -1269293,7 +1268558,7 @@ pc2980:
 	MOVD	R6, R5
 	MOVD	R7, R3
 pc2992:
-	MOVD	·_consts+7520(SB), R4
+	MOVD	·_consts+7504(SB), R4
 	MOVD	(R5)(R4), R4
 	CBZ	R4, pc280
 	MOVWU	R4, R6
@@ -1269378,7 +1268643,7 @@ pc3224:
 	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn8375(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+7520(SB), R4
+	MOVD	·_consts+7504(SB), R4
 	MOVD	240(R0), R5
 	MOVD	(R3)(R4), R4
 	CBZ	R4, pc3336
@@ -1269788,7 +1269053,7 @@ pc4596:
 	MOVD	(R2)(R3), R3
 	CBZ	R3, pc4760
 	MOVD	R3, 480(RSP)
-	MOVD	·_consts+6936(SB), R5
+	MOVD	·_consts+6920(SB), R5
 	MOVD	(R2)(R5), R1
 	ADD	$96, R3, R5
 	MOVWU	R5, R5
@@ -1269947,7 +1269212,7 @@ pc5092:
 	MOVD	R6, 11351408(R4)
 	MOVD	$35184570269696, R6
 	MOVD	R6, 11351432(R4)
-	MOVD	·_consts+6936(SB), R6
+	MOVD	·_consts+6920(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1270080,7 +1269345,7 @@ pc5644:
 	CBNZW	R1, pc8156
 	SUB	$64, R5, R6
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+7848(SB), R7
+	MOVD	·_consts+7832(SB), R7
 	MOVBU	(R3)(R7), R7
 	CBZW	R7, pc5688
 	MOVD	$-19, R1
@@ -1270148,7 +1269413,7 @@ pc5688:
 	MOVD	R5, R3
 pc5972:
 	MOVD	1581824(R3), R5
-	MOVD	·_consts+7856(SB), R6
+	MOVD	·_consts+7840(SB), R6
 	MOVD	(R3)(R6), R6
 	MOVD	216(RSP), R7
 	MOVWU	R7, R8
@@ -1270207,7 +1269472,7 @@ pc6172:
 	MOVD	576(RSP), R6
 	MOVWU	R6, R6
 	MOVD	R5, (R3)(R6)
-	MOVD	·_consts+7856(SB), R5
+	MOVD	·_consts+7840(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVD	608(RSP), R6
 	SUB	$48, R6, R7
@@ -1270252,7 +1269517,7 @@ pc6308:
 	MOVD 40(RSP), R0
 	MOVD	m+0(FP), R5
 	MOVD	32(R5), R6
-	MOVD	·_consts+7864(SB), R7
+	MOVD	·_consts+7848(SB), R7
 	MOVD	240(R5), R8
 	MOVD	R0, (R6)(R7)
 	CBZ	R0, pc6376
@@ -1270264,7 +1269529,7 @@ pc6376:
 	SUB	$16, R3, R2
 	MOVD	R2, 64(R5)
 	MOVD	1581824(R6), R4
-	MOVD	·_consts+7856(SB), R7
+	MOVD	·_consts+7840(SB), R7
 	MOVD	(R6)(R7), R7
 	MOVWU	R2, R9
 	MOVD	R7, (R6)(R9)
@@ -1270343,7 +1269608,7 @@ pc6648:
 	MOVD	600(RSP), R2
 	MOVD	$588560, R1
 pc6700:
-	MOVD	·_consts+7856(SB), R5
+	MOVD	·_consts+7840(SB), R5
 	MOVD	(R3)(R5), R5
 	MOVWU	R2, R6
 	MOVD	R5, (R3)(R6)
@@ -1270373,27 +1269638,27 @@ pc6788:
 	CBNZW	R0, pc7696
 	MOVD	328(RSP), R2
 	MOVD	R2, 64(R5)
-	MOVD	·_consts+7848(SB), R3
+	MOVD	·_consts+7832(SB), R3
 	MOVBU	(R6)(R3), R3
 	CBZW	R3, pc6832
 	MOVD	$-19, R0
 	JMP	pc7296
 pc6832:
-	MOVD	·_consts+7872(SB), R2
+	MOVD	·_consts+7856(SB), R2
 	MOVD	$4449, R3
 	MOVD	R3, (R6)(R2)
-	MOVD	·_consts+7880(SB), R2
+	MOVD	·_consts+7864(SB), R2
 	MOVD	$4448, R3
 	MOVD	R3, (R6)(R2)
-	MOVD	·_consts+7888(SB), R2
+	MOVD	·_consts+7872(SB), R2
 	MOVD	$593152, R3
 	MOVD	R3, (R6)(R2)
-	LDP	·_consts+7896(SB), (R2, R3)
+	LDP	·_consts+7880(SB), (R2, R3)
 	MOVD	(R6)(R2), R2
 	MOVD	R2, (R6)(R3)
-	MOVD	·_consts+7912(SB), R2
+	MOVD	·_consts+7896(SB), R2
 	MOVD	ZR, (R6)(R2)
-	LDP	·_consts+7920(SB), (R2, R3)
+	LDP	·_consts+7904(SB), (R2, R3)
 	MOVD	(R6)(R2), R2
 	MOVD	R2, (R6)(R3)
 	SUB	$1, R8, R2
@@ -1270406,8 +1269671,8 @@ pc6832:
 	MOVW 24(RSP), R0
 	MOVD	m+0(FP), R2
 	MOVD	32(R2), R3
-	MOVD	·_consts+7896(SB), R4
-	MOVD	·_consts+7856(SB), R5
+	MOVD	·_consts+7880(SB), R4
+	MOVD	·_consts+7840(SB), R5
 	MOVD	240(R2), R6
 	MOVD	(R3)(R4), R4
 	MOVD	(R3)(R5), R5
@@ -1270498,7 +1269763,7 @@ pc7296:
 	MOVD	R4, 64(R5)
 	CBZW	R0, pc7624
 	MOVW	R0, 184(RSP)
-	MOVD	·_consts+7864(SB), R2
+	MOVD	·_consts+7848(SB), R2
 	MOVD	(R6)(R2), R1
 	SUB	$1, R8, R2
 	MOVD	R2, 240(R5)
@@ -1270514,7 +1269779,7 @@ pc7296:
 	SUB	$16, R4, R5
 	MOVD	R5, 64(R0)
 	MOVD	1581824(R2), R6
-	MOVD	·_consts+7856(SB), R7
+	MOVD	·_consts+7840(SB), R7
 	MOVD	(R2)(R7), R7
 	MOVWU	R5, R8
 	MOVD	R7, (R2)(R8)
@@ -1270650,7 +1269915,7 @@ pc7848:
 	MOVW	180(RSP), R0
 	MOVD	m+0(FP), R5
 pc7888:
-	MOVD	·_consts+6936(SB), R4
+	MOVD	·_consts+6920(SB), R4
 	MOVD	(R6)(R4), R1
 	MOVW	11351432(R6), R2
 	MOVWU	11351436(R6), R3
@@ -1270738,7 +1270003,7 @@ pc8156:
 	SUB	$16, R5, R2
 	MOVD	R2, 64(R0)
 	MOVD	1584672(R3), R6
-	MOVD	·_consts+7856(SB), R7
+	MOVD	·_consts+7840(SB), R7
 	MOVD	(R3)(R7), R7
 	MOVWU	R2, R8
 	MOVD	R7, (R3)(R8)
@@ -1270816,7 +1270081,7 @@ pc8428:
 	MOVD	R0, R4
 	MOVW	176(RSP), R0
 pc8476:
-	MOVD	·_consts+6880(SB), R2
+	MOVD	·_consts+6864(SB), R2
 	MOVD	(R3)(R2), R2
 	CBZ	R2, pc2748
 	MOVWU	R2, R6
@@ -1272095,7 +1271360,7 @@ pc732:
 	MOVW	R7, 148(RSP)
 	MOVD	R8, 240(RSP)
 	MOVD	R9, 232(RSP)
-	MOVD	·_consts+4136(SB), R6
+	MOVD	·_consts+4120(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R3)
@@ -1279855,7 +1279120,7 @@ pc64:
 	MOVWU	R6, R6
 	MOVBU	(R5)(R6), R6
 	TBNZ	$1, R6, pc1956
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -1280079,7 +1279344,7 @@ pc668:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R4
 	MOVD	240(R0), R5
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1280495,7 +1279760,7 @@ pc2120:
 	ADD	$2, R10, R12
 	MOVWU	R12, R12
 	MOVBU	(R5)(R12), R12
-	MOVD	·_consts+7944(SB), R13
+	MOVD	·_consts+7928(SB), R13
 	ADD	R12, R13, R13
 	MOVWU	R13, R13
 	MOVBU	(R5)(R13), R13
@@ -1281765,14 +1281030,14 @@ pc76:
 	MOVD	R10, 288(RSP)
 	MOVD	R14, 176(RSP)
 	MOVD	R11, 280(RSP)
-	MOVD	·_consts+7952(SB), R12
+	MOVD	·_consts+7936(SB), R12
 	MOVWU	(R5)(R12), R12
 	MOVD	·_consts+368(SB), R15
 	SUB	R14, R13, R16
 	MOVD	R16, 152(RSP)
 	MOVD	(R5)(R15), R17
 	MOVD	ZR, (R5)(R15)
-	MOVD	·_consts+7960(SB), R15
+	MOVD	·_consts+7944(SB), R15
 	MOVD	(R5)(R15), R15
 	ADD	R16, R15, R15
 	ADD	$64, R15, R15
@@ -1281784,9 +1281049,9 @@ pc76:
 pc284:
 	MOVD	·_consts+368(SB), R6
 	MOVD	R17, (R5)(R6)
-	MOVD	·_consts+7960(SB), R6
+	MOVD	·_consts+7944(SB), R6
 	MOVD	R15, (R5)(R6)
-	MOVD	·_consts+4552(SB), R6
+	MOVD	·_consts+4536(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R0)
@@ -1282065,7 +1281330,7 @@ pc1184:
 	MOVD	ZR, (R5)(R2)
 	MOVD	·_consts+368(SB), R2
 	MOVD	R3, (R5)(R2)
-	MOVD	·_consts+7960(SB), R2
+	MOVD	·_consts+7944(SB), R2
 	MOVD	(R5)(R2), R3
 	MOVD	176(RSP), R7
 	ADD	R7, R3, R7
@@ -1282494,7 +1281759,7 @@ pc64:
 	MOVD	64(R4), R7
 	SUB	$16, R7, R1
 	MOVD	R1, 64(R4)
-	MOVD	·_consts+7520(SB), R9
+	MOVD	·_consts+7504(SB), R9
 	MOVD	(R6)(R9), R9
 	CBZ	R9, pc264
 	MOVD	R7, 152(RSP)
@@ -1282721,7 +1281986,7 @@ pc888:
 	MOVD	232(RSP), R8
 	MOVD	168(RSP), R9
 pc1020:
-	MOVD	·_consts+7968(SB), R7
+	MOVD	·_consts+7952(SB), R7
 	MOVBU	(R6)(R7), R7
 	CMPW	$1, R7
 	BEQ	pc1056
@@ -1283865,7 +1283130,7 @@ pc2776:
 	MOVD	ZR, (R2)(R5)
 	MOVD	·_consts+368(SB), R5
 	MOVD	R6, (R2)(R5)
-	MOVD	·_consts+7960(SB), R5
+	MOVD	·_consts+7944(SB), R5
 	MOVD	(R2)(R5), R6
 	SUB	R4, R6, R4
 	SUB	$1, R3, R3
@@ -1287164,15 +1286429,15 @@ pc688:
 	MOVBU	(R4)(R11), R11
 	CBZW	R11, pc732
 	MOVD	R4, 392(RSP)
-	MOVD	·_consts+7976(SB), R12
+	MOVD	·_consts+7960(SB), R12
 	MOVD	$1, R13
 	MOVW	R13, (R4)(R12)
 	ADD	$1, R10, R12
 	JMP	pc988
 pc732:
-	MOVD	·_consts+7976(SB), R2
+	MOVD	·_consts+7960(SB), R2
 	MOVW	ZR, (R4)(R2)
-	MOVD	·_consts+7984(SB), R2
+	MOVD	·_consts+7968(SB), R2
 	MOVD	(R4)(R2), R1
 	SUB	$1, R7, R2
 	MOVD	R2, 240(R3)
@@ -1287182,7 +1286447,7 @@ pc732:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+7984(SB), R3
+	MOVD	·_consts+7968(SB), R3
 	MOVD	240(R0), R4
 	MOVD	ZR, (R2)(R3)
 	JMP	pc876
@@ -1287271,11 +1286536,11 @@ pc1060:
 	JMP	pc1100
 pc1080:
 	ADD	$1, R13, R13
-	MOVD	·_consts+7976(SB), R7
+	MOVD	·_consts+7960(SB), R7
 	MOVW	R13, (R4)(R7)
 	JMP	pc972
 pc1100:
-	MOVD	·_consts+7984(SB), R7
+	MOVD	·_consts+7968(SB), R7
 	MOVD	(R4)(R7), R4
 	CBZ	R4, pc1176
 	SUB	$1, R1, R2
@@ -1287287,10 +1286552,10 @@ pc1100:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
-	MOVD	·_consts+7984(SB), R3
+	MOVD	·_consts+7968(SB), R3
 	MOVD	240(R0), R1
 	MOVD	ZR, (R2)(R3)
-	MOVD	·_consts+7976(SB), R3
+	MOVD	·_consts+7960(SB), R3
 	MOVW	(R2)(R3), R13
 	MOVD	R0, R3
 pc1176:
@@ -1287306,7 +1286571,7 @@ pc1176:
 	MOVD 32(RSP), R0
 	MOVD	m+0(FP), R3
 	MOVD	32(R3), R4
-	MOVD	·_consts+7984(SB), R5
+	MOVD	·_consts+7968(SB), R5
 	MOVD	240(R3), R6
 	MOVD	R0, (R4)(R5)
 	CBZ	R0, pc1252
@@ -1287317,7 +1286582,7 @@ pc1176:
 	MOVD	ZR, R2
 	JMP	pc1400
 pc1252:
-	MOVD	·_consts+7976(SB), R2
+	MOVD	·_consts+7960(SB), R2
 	MOVW	ZR, (R4)(R2)
 	MOVD	11351496(R4), R2
 	MOVD	72(R3), R5
@@ -1287644,7 +1286909,7 @@ pc2344:
 	ORR	$524288, R0, R0
 	JMP	pc1988
 pc2360:
-	MOVD	·_consts+7984(SB), R6
+	MOVD	·_consts+7968(SB), R6
 	MOVD	(R5)(R6), R6
 	MOVD	304(RSP), R7
 	ADD	R7<<3, R6, R6
@@ -1287666,7 +1286931,7 @@ pc2360:
 	CBNZ	R10, pc1372
 	JMP	pc2604
 pc2448:
-	MOVD	·_consts+7976(SB), R5
+	MOVD	·_consts+7960(SB), R5
 	MOVWU	(R4)(R5), R7
 	CMP	R7, R2
 	BLO	pc2484
@@ -1288055,7 +1287320,7 @@ pc52:
 	MOVD	ZR, (R4)(R7)
 	MOVD	R6, (R4)(R8)
 	MOVD	R6, (R4)(R9)
-	MOVD	·_consts+7992(SB), R7
+	MOVD	·_consts+7976(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	$1585960, R11
 	CMP	R11, R7
@@ -1288161,7 +1287426,7 @@ pc224:
 	MOVD	R3, R4
 	MOVD	R14, R1
 pc520:
-	MOVD	·_consts+8000(SB), R7
+	MOVD	·_consts+7984(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	$1585976, R11
 	CMP	R11, R7
@@ -1288267,7 +1287532,7 @@ pc616:
 	MOVD	R3, R4
 	MOVD	R12, R1
 pc916:
-	MOVD	·_consts+8008(SB), R7
+	MOVD	·_consts+7992(SB), R7
 	MOVD	(R4)(R7), R7
 	MOVD	$1586016, R11
 	CMP	R11, R7
@@ -1288372,7 +1287637,7 @@ pc1012:
 	MOVD	R3, R4
 	MOVD	R12, R1
 pc1308:
-	MOVD	·_consts+8016(SB), R7
+	MOVD	·_consts+8000(SB), R7
 	MOVW	(R4)(R7), R7
 	CBZW	R7, pc1340
 	MOVD	R4, 256(RSP)
@@ -1288584,7 +1287849,7 @@ pc1980:
 	ADD	$24, R4, R4
 	CMPW	$1, R5
 	BNE	pc2120
-	MOVD	·_consts+8024(SB), R5
+	MOVD	·_consts+8008(SB), R5
 	MOVD	(R2)(R5), R2
 	SUB	$1, R3, R5
 	MOVD	R5, 240(R0)
@@ -1288601,7 +1287866,7 @@ pc1980:
 	MOVD	240(R0), R5
 	JMP	pc2164
 pc2120:
-	MOVD	·_consts+8032(SB), R5
+	MOVD	·_consts+8016(SB), R5
 	MOVD	(R2)(R5), R2
 	SUB	$1, R3, R5
 	MOVD	R5, 240(R0)
@@ -1288661,7 +1287926,7 @@ pc2236:
 	ADD	$24, R4, R4
 	CMPW	$1, R5
 	BNE	pc2376
-	MOVD	·_consts+8024(SB), R5
+	MOVD	·_consts+8008(SB), R5
 	MOVD	(R2)(R5), R2
 	SUB	$1, R3, R5
 	MOVD	R5, 240(R0)
@@ -1288678,7 +1287943,7 @@ pc2236:
 	MOVD	240(R0), R5
 	JMP	pc2420
 pc2376:
-	MOVD	·_consts+8032(SB), R5
+	MOVD	·_consts+8016(SB), R5
 	MOVD	(R2)(R5), R2
 	SUB	$1, R3, R5
 	MOVD	R5, 240(R0)
@@ -1291232,7 +1290497,7 @@ pc1648:
 	MOVBU	(R5)(R7), R6
 	MOVB	R6, 143(RSP)
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R5)(R6), R1
 	MOVD	R4, 240(R0)
 	MOVD	$3072, R2
@@ -1291545,7 +1290810,7 @@ pc2744:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 152(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+7936(SB), R7
+	MOVD	·_consts+7920(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	R6, 240(R4)
 	MOVD	R4, R0
@@ -1292346,7 +1291611,7 @@ pc5528:
 	MOVBU	(R5)(R7), R6
 	MOVB	R6, 143(RSP)
 	MOVD	R8, 64(R0)
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R5)(R6), R1
 	MOVD	R4, 240(R0)
 	MOVD	$3072, R2
@@ -1292658,7 +1291923,7 @@ pc6620:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 152(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+7936(SB), R7
+	MOVD	·_consts+7920(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	R6, 240(R4)
 	MOVD	R4, R0
@@ -1294479,7 +1293744,7 @@ pc5092:
 	MOVHU	(R5)(R10), R6
 	MOVH	R6, 142(RSP)
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R5)(R6), R1
 	MOVD	R4, 240(R0)
 	MOVD	$3072, R2
@@ -1295072,7 +1294337,7 @@ pc480:
 	BEQ	pc1616
 	JMP	pc2920
 pc528:
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R5)(R6), R1
 	SUB	$1, R4, R4
 	MOVD	432(RSP), R6
@@ -1295104,7 +1294369,7 @@ pc528:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 172(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+7936(SB), R7
+	MOVD	·_consts+7920(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	R6, 240(R4)
 	MOVD	R4, R0
@@ -1295847,7 +1295112,7 @@ pc2936:
 	BEQ	pc4276
 	JMP	pc5600
 pc3184:
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R5
 	MOVD	432(RSP), R6
@@ -1295878,7 +1295143,7 @@ pc3184:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 172(RSP)
 	MOVD	R8, 64(R4)
-	MOVD	·_consts+7936(SB), R7
+	MOVD	·_consts+7920(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	R6, 240(R4)
 	MOVD	R4, R0
@@ -1297522,7 +1296787,7 @@ pc2148:
 	MOVD	R6, 200(RSP)
 	SUB	$16, R6, R6
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+7936(SB), R6
+	MOVD	·_consts+7920(SB), R6
 	MOVD	(R4)(R6), R1
 	SUB	$1, R5, R4
 	MOVD	R4, 240(R0)
@@ -1297857,7 +1297122,7 @@ pc76:
 	MOVHU	(R11)(R4), R4
 	MOVH	R4, 142(RSP)
 	MOVD	R5, 64(R0)
-	MOVD	·_consts+7936(SB), R4
+	MOVD	·_consts+7920(SB), R4
 	MOVD	(R11)(R4), R1
 	MOVD	R6, 240(R0)
 	MOVD	$3072, R2
@@ -1298160,7 +1297425,7 @@ pc1272:
 	MOVD	R8, 600(RSP)
 	SUB	$96, R12, R4
 	MOVD	R4, 64(R0)
-	MOVD	·_consts+7936(SB), R4
+	MOVD	·_consts+7920(SB), R4
 	MOVD	(R11)(R4), R1
 	SUB	$1, R10, R4
 	MOVD	R4, 240(R0)
@@ -1298483,7 +1297748,7 @@ pc2344:
 	MOVW	(R5)(R7), R7
 	MOVW	R7, 156(RSP)
 	MOVD	R9, 64(R4)
-	MOVD	·_consts+7936(SB), R7
+	MOVD	·_consts+7920(SB), R7
 	MOVD	(R5)(R7), R1
 	MOVD	R6, 240(R4)
 	MOVD	$652352, R5
@@ -1298816,7 +1298081,7 @@ pc3532:
 	MOVW	(R11)(R5), R4
 	MOVW	R4, 196(RSP)
 	MOVD	R6, 64(R0)
-	MOVD	·_consts+7936(SB), R4
+	MOVD	·_consts+7920(SB), R4
 	MOVD	(R11)(R4), R1
 	MOVD	R7, 240(R0)
 	MOVD	$3072, R2
@@ -1299894,7 +1299159,7 @@ pc732:
 	BEQ	pc860
 	MOVW	132(RSP), R1
 	CBZW	R1, pc944
-	MOVD	·_consts+8040(SB), R8
+	MOVD	·_consts+8024(SB), R8
 	MOVBU	(R5)(R8), R11
 	CBNZW	R11, pc944
 	MOVD	$1, R7
@@ -1300081,7 +1299346,7 @@ pc1368:
 	BEQ	pc1496
 	MOVW	112(RSP), R1
 	CBZW	R1, pc1580
-	MOVD	·_consts+8040(SB), R8
+	MOVD	·_consts+8024(SB), R8
 	MOVBU	(R5)(R8), R11
 	CBNZW	R11, pc1580
 	MOVD	$1, R7
@@ -1300162,7 +1299427,7 @@ pc1636:
 	ADD	$16, R6, R6
 	MOVWU	R6, R6
 	MOVW	R7, (R5)(R6)
-	MOVD	·_consts+5792(SB), R6
+	MOVD	·_consts+5776(SB), R6
 	MOVD	(R5)(R6), R6
 	ADD	$16, R8, R7
 	MOVWU	R7, R7
@@ -1300360,7 +1299625,7 @@ pc2312:
 	BEQ	pc2440
 	MOVW	120(RSP), R1
 	CBZW	R1, pc2524
-	MOVD	·_consts+8040(SB), R8
+	MOVD	·_consts+8024(SB), R8
 	MOVBU	(R5)(R8), R11
 	CBNZW	R11, pc2524
 	MOVD	$1, R7
@@ -1309746,7 +1309011,7 @@ pc668:
 	MOVWU	R3, R3
 	ADD	$520, R1, R7
 	MOVD	R7, (R4)(R3)
-	MOVD	·_consts+6872(SB), R3
+	MOVD	·_consts+6856(SB), R3
 	MOVD	(R4)(R3), R3
 	ADD	$160, R6, R6
 	MOVWU	R6, R6
@@ -1310056,7 +1309321,7 @@ pc1776:
 	JMP	pc1948
 pc1880:
 	MOVD	R8, 336(RSP)
-	MOVD	·_consts+6936(SB), R5
+	MOVD	·_consts+6920(SB), R5
 	MOVD	(R4)(R5), R1
 	SUB	$1, R7, R5
 	MOVD	R5, 240(R0)
@@ -1310191,7 +1309456,7 @@ pc2304:
 	MOVW	(R4)(R5), R5
 	CBZW	R5, pc2728
 	MOVW	R0, 128(RSP)
-	MOVD	·_consts+6936(SB), R5
+	MOVD	·_consts+6920(SB), R5
 	MOVD	(R4)(R5), R5
 	MOVD	R5, 224(RSP)
 	MOVD	248(RSP), R6
@@ -1311687,7 +1310952,7 @@ pc56:
 	SUB	$16, R5, R5
 	MOVD	R5, 184(RSP)
 	MOVD	R5, 64(R2)
-	MOVD	·_consts+7840(SB), R5
+	MOVD	·_consts+7824(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R4, R4
 	MOVD	R4, 240(R2)
@@ -1311712,7 +1310977,7 @@ pc180:
 	MOVWU	R7, R7
 	MOVD	$10, R8
 	MOVW	R8, (R5)(R7)
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1311802,7 +1311067,7 @@ pc312:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8048(SB), R4
+	MOVD	·_consts+8032(SB), R4
 	MOVW	(R2)(R4), R5
 	ADD	$1, R5, R5
 	MOVW	R5, (R2)(R4)
@@ -1311863,7 +1311128,7 @@ pc724:
 	SUB	$16, R7, R7
 	MOVD	R7, 280(RSP)
 	MOVD	R7, 64(R4)
-	MOVD	·_consts+7840(SB), R7
+	MOVD	·_consts+7824(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1311888,7 +1311153,7 @@ pc804:
 	MOVWU	R7, R7
 	MOVD	$10, R8
 	MOVW	R8, (R5)(R7)
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1311978,7 +1311243,7 @@ pc936:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8048(SB), R4
+	MOVD	·_consts+8032(SB), R4
 	MOVW	(R2)(R4), R5
 	ADD	$1, R5, R5
 	MOVW	R5, (R2)(R4)
@@ -1312040,7 +1311305,7 @@ pc1352:
 	SUB	$16, R7, R7
 	MOVD	R7, 224(RSP)
 	MOVD	R7, 64(R4)
-	MOVD	·_consts+7840(SB), R7
+	MOVD	·_consts+7824(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1312065,7 +1311330,7 @@ pc1432:
 	MOVWU	R7, R7
 	MOVD	$10, R8
 	MOVW	R8, (R5)(R7)
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1312155,7 +1311420,7 @@ pc1564:
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R2
 	MOVD	240(R0), R3
-	MOVD	·_consts+8048(SB), R4
+	MOVD	·_consts+8032(SB), R4
 	MOVW	(R2)(R4), R5
 	ADD	$1, R5, R5
 	MOVW	R5, (R2)(R4)
@@ -1312224,11 +1311489,11 @@ pc1852:
 	MOVD	$1, R3
 	JMP	pc3252
 pc2028:
+	MOVD	·_consts+8040(SB), R7
+	MOVD	ZR, (R5)(R7)
+	MOVD	·_consts+8048(SB), R7
+	MOVD	ZR, (R5)(R7)
 	MOVD	·_consts+8056(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8064(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8072(SB), R7
 	MOVD	ZR, (R5)(R7)
 	ADD	$992, R0, R7
 	MOVWU	R7, R7
@@ -1312336,11 +1311601,11 @@ pc2340:
 	MOVW R0, r0+8(FP)
 	RET	(R30)
 pc2384:
+	MOVD	·_consts+8040(SB), R7
+	MOVD	ZR, (R5)(R7)
+	MOVD	·_consts+8048(SB), R7
+	MOVD	ZR, (R5)(R7)
 	MOVD	·_consts+8056(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8064(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8072(SB), R7
 	MOVD	ZR, (R5)(R7)
 	MOVD	240(RSP), R0
 	CBZ	R0, pc2592
@@ -1312456,11 +1311721,11 @@ pc2720:
 	MOVW R0, r0+8(FP)
 	RET	(R30)
 pc2768:
+	MOVD	·_consts+8040(SB), R7
+	MOVD	ZR, (R5)(R7)
+	MOVD	·_consts+8048(SB), R7
+	MOVD	ZR, (R5)(R7)
 	MOVD	·_consts+8056(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8064(SB), R7
-	MOVD	ZR, (R5)(R7)
-	MOVD	·_consts+8072(SB), R7
 	MOVD	ZR, (R5)(R7)
 	MOVD	304(RSP), R0
 	CBZ	R0, pc2972
@@ -1312948,7 +1312213,7 @@ pc4400:
 	JMP	pc4860
 pc4532:
 	MOVD	R10, 312(RSP)
-	MOVD	·_consts+7840(SB), R7
+	MOVD	·_consts+7824(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1313062,7 +1312327,7 @@ pc4860:
 	MOVW	ZR, (R5)(R9)
 	JMP	pc5248
 pc4948:
-	MOVD	·_consts+7840(SB), R7
+	MOVD	·_consts+7824(SB), R7
 	MOVD	(R5)(R7), R1
 	SUB	$1, R6, R5
 	MOVD	R5, 240(R4)
@@ -1313358,11 +1312623,11 @@ pc5904:
 	MOVD	160(RSP), R7
 pc6040:
 	MOVD	R7, 64(R4)
-	MOVD	·_consts+8056(SB), R7
+	MOVD	·_consts+8040(SB), R7
 	MOVD	R1, (R5)(R7)
-	MOVD	·_consts+8072(SB), R7
+	MOVD	·_consts+8056(SB), R7
 	MOVD	R2, (R5)(R7)
-	MOVD	·_consts+8064(SB), R7
+	MOVD	·_consts+8048(SB), R7
 	MOVD	R0, (R5)(R7)
 	SUB	$1, R6, R6
 	MOVD	R6, 240(R4)
@@ -1313385,11 +1312650,11 @@ pc6040:
 	CBZW	R0, pc6648
 	MOVW	R0, 140(RSP)
 	MOVD	32(R6), R4
+	MOVD	·_consts+8040(SB), R5
+	MOVD	ZR, (R4)(R5)
+	MOVD	·_consts+8048(SB), R5
+	MOVD	ZR, (R4)(R5)
 	MOVD	·_consts+8056(SB), R5
-	MOVD	ZR, (R4)(R5)
-	MOVD	·_consts+8064(SB), R5
-	MOVD	ZR, (R4)(R5)
-	MOVD	·_consts+8072(SB), R5
 	MOVD	ZR, (R4)(R5)
 	MOVD	304(RSP), R3
 	ADD	$992, R3, R5
@@ -1313571,15 +1312836,15 @@ pc6648:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+8056(SB), R4
+	MOVD	·_consts+8040(SB), R4
 	MOVD	304(RSP), R5
 	ADD	$992, R5, R6
 	MOVWU	R6, R6
 	MOVD	240(R0), R7
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8064(SB), R4
+	MOVD	·_consts+8048(SB), R4
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8072(SB), R4
+	MOVD	·_consts+8056(SB), R4
 	MOVD	ZR, (R3)(R4)
 	MOVBU	(R3)(R6), R4
 	CMPW	$1, R4
@@ -1313827,15 +1313092,15 @@ pc7472:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+8056(SB), R4
+	MOVD	·_consts+8040(SB), R4
 	MOVD	240(RSP), R5
 	ADD	$992, R5, R6
 	MOVWU	R6, R6
 	MOVD	240(R0), R7
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8064(SB), R4
+	MOVD	·_consts+8048(SB), R4
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8072(SB), R4
+	MOVD	·_consts+8056(SB), R4
 	MOVD	ZR, (R3)(R4)
 	MOVBU	(R3)(R6), R4
 	CMPW	$1, R4
@@ -1314103,15 +1313368,15 @@ pc8316:
 	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn1251(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R3
-	MOVD	·_consts+8056(SB), R4
+	MOVD	·_consts+8040(SB), R4
 	MOVD	192(RSP), R5
 	ADD	$992, R5, R6
 	MOVWU	R6, R6
 	MOVD	240(R0), R7
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8064(SB), R4
+	MOVD	·_consts+8048(SB), R4
 	MOVD	ZR, (R3)(R4)
-	MOVD	·_consts+8072(SB), R4
+	MOVD	·_consts+8056(SB), R4
 	MOVD	ZR, (R3)(R4)
 	MOVBU	(R3)(R6), R4
 	CMPW	$1, R4
@@ -1318309,7 +1317574,7 @@ pc548:
 	MOVD	$-14, R1
 	JMP	pc4280
 pc556:
-	MOVD	·_consts+8080(SB), R8
+	MOVD	·_consts+8064(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc632
 	MOVD	$1, R7
@@ -1318391,7 +1317656,7 @@ pc836:
 	CBZW	R9, pc4660
 	UDIVW	R9, R3, R9
 	TBZ	$31, R3, pc932
-	MOVD	·_consts+8080(SB), R8
+	MOVD	·_consts+8064(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc924
 	MOVD	$1, R7
@@ -1318682,7 +1317947,7 @@ pc1824:
 	MOVD	$-14, R1
 	JMP	pc4280
 pc1832:
-	MOVD	·_consts+8080(SB), R8
+	MOVD	·_consts+8064(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc1908
 	MOVD	$1, R7
@@ -1318758,7 +1318023,7 @@ pc2088:
 	CBZW	R12, pc4492
 	UDIVW	R12, R3, R9
 	TBZ	$31, R3, pc2184
-	MOVD	·_consts+8080(SB), R8
+	MOVD	·_consts+8064(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBNZW	R9, pc2176
 	MOVD	$1, R7
@@ -1319172,7 +1318437,7 @@ pc3484:
 	MOVD	$-14, R1
 	JMP	pc4280
 pc3492:
-	MOVD	·_consts+8080(SB), R6
+	MOVD	·_consts+8064(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc3564
 	MOVD	$1, R7
@@ -1319248,7 +1318513,7 @@ pc3748:
 	CBZW	R7, pc4332
 	UDIVW	R7, R6, R7
 	TBZ	$31, R6, pc3840
-	MOVD	·_consts+8080(SB), R6
+	MOVD	·_consts+8064(SB), R6
 	MOVBU	(R2)(R6), R7
 	CBNZW	R7, pc3832
 	MOVD	$1, R7
@@ -1321297,7 +1320562,7 @@ pc80:
 	MOVWU	R8, R8
 	MOVHU	(R5)(R8), R9
 	TBZ	$2, R9, pc256
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$0, R3
 	BLE	pc248
@@ -1321514,7 +1320779,7 @@ pc960:
 	AND	$3, R3, R3
 	CMPW	$1, R3
 	BEQ	pc1136
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$2, R3
 	BLT	pc1128
@@ -1321562,7 +1320827,7 @@ pc1136:
 	MOVW	(R5)(R8), R8
 	CMPW	R3, R8
 	BLS	pc1320
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$2, R3
 	BLT	pc1312
@@ -1321614,7 +1320879,7 @@ pc1320:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc1524
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$2, R5
 	BLT	pc1516
@@ -1321875,7 +1321140,7 @@ pc2348:
 	AND	$3, R5, R5
 	CMPW	$1, R5
 	BEQ	pc2536
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc2528
@@ -1321926,7 +1321191,7 @@ pc2536:
 	MOVW	(R4)(R7), R7
 	CMPW	R5, R7
 	BLS	pc2732
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc2724
@@ -1321982,7 +1321247,7 @@ pc2732:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc2940
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$2, R5
 	BLT	pc2932
@@ -1322061,7 +1321326,7 @@ pc3044:
 	MOVWU	R10, R10
 	MOVBU	(R5)(R10), R11
 	TBZ	$6, R11, pc3200
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$0, R3
 	BLE	pc3192
@@ -1322100,7 +1321365,7 @@ pc3192:
 pc3200:
 	MOVHU	(R5)(R10), R11
 	TBZ	$8, R11, pc3348
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$0, R3
 	BLE	pc3340
@@ -1322318,7 +1321583,7 @@ pc4056:
 	AND	$3, R3, R3
 	CMPW	$1, R3
 	BEQ	pc4232
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$2, R3
 	BLT	pc4224
@@ -1322366,7 +1321631,7 @@ pc4232:
 	MOVW	(R5)(R8), R8
 	CMPW	R3, R8
 	BLS	pc4416
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$2, R3
 	BLT	pc4408
@@ -1322418,7 +1321683,7 @@ pc4416:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc4620
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$2, R5
 	BLT	pc4612
@@ -1322679,7 +1321944,7 @@ pc5444:
 	AND	$3, R5, R5
 	CMPW	$1, R5
 	BEQ	pc5632
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc5624
@@ -1322730,7 +1321995,7 @@ pc5632:
 	MOVW	(R4)(R7), R7
 	CMPW	R5, R7
 	BLS	pc5828
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc5820
@@ -1322786,7 +1322051,7 @@ pc5828:
 	MOVD	32(R2), R3
 	MOVD	240(R2), R4
 	CBNZW	R0, pc6036
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$2, R5
 	BLT	pc6028
@@ -1322863,7 +1322128,7 @@ pc6120:
 pc6140:
 	CMPW	$2, R10
 	BNE	pc6288
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$0, R3
 	BLE	pc6280
@@ -1322900,7 +1322165,7 @@ pc6280:
 	MOVD	$-22, R1
 	JMP	pc6480
 pc6288:
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R5)(R3), R3
 	CMPW	$0, R3
 	BLE	pc6476
@@ -1323314,7 +1322579,7 @@ pc872:
 	MOVD	224(RSP), R13
 	MOVD	216(RSP), R14
 pc984:
-	MOVD	·_consts+8088(SB), R15
+	MOVD	·_consts+8072(SB), R15
 	MOVW	(R6)(R15), R15
 	CMPW	$5, R15
 	BLT	pc1164
@@ -1323796,7 +1323061,7 @@ pc68:
 	MOVD	R6, 144(RSP)
 	SUB	$64, R6, R7
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+8096(SB), R7
+	MOVD	·_consts+8080(SB), R7
 	MOVD	(R5)(R7), R7
 	SUB	$40, R6, R8
 	MOVWU	R8, R8
@@ -1323814,13 +1323079,13 @@ pc68:
 	MOVD	$718528, R7
 	MOVD	R7, (R5)(R8)
 	MOVD	R2, (R5)(R9)
-	MOVD	·_consts+8104(SB), R7
+	MOVD	·_consts+8088(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVD	R7, (R5)(R10)
-	MOVD	·_consts+8112(SB), R7
+	MOVD	·_consts+8096(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVD	R7, (R5)(R11)
-	MOVD	·_consts+8120(SB), R7
+	MOVD	·_consts+8104(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVD	R7, (R5)(R12)
 	MOVW	R3, (R5)(R13)
@@ -1324252,7 +1323517,7 @@ pc184:
 	MOVWU	R10, R10
 	MOVD	(R7)(R10), R10
 	CBZ	R10, pc356
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc348
@@ -1324302,7 +1323567,7 @@ pc380:
 	MOVW	(R7)(R10), R10
 	MOVD	(R7)(R11), R11
 	CBNZ	R11, pc548
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc540
@@ -1324345,7 +1323610,7 @@ pc548:
 	MOVW	(R7)(R12), R12
 	CMPW	R10, R12
 	BHI	pc712
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc704
@@ -1324395,7 +1323660,7 @@ pc712:
 	HINT	$0
 	LSR	R13, R12, R12
 	TBNZ	$0, R12, pc904
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc896
@@ -1324437,7 +1323702,7 @@ pc904:
 	MOVWU	R11, R11
 	MOVD	(R7)(R11), R11
 	CBNZ	R11, pc1064
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc1056
@@ -1324503,7 +1323768,7 @@ pc1064:
 	MOVWU	R8, R8
 	MOVW	(R3)(R8), R8
 	CBZW	R8, pc1352
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$0, R5
 	BLE	pc1344
@@ -1324560,7 +1323825,7 @@ pc1352:
 	MOVWU	R8, R8
 	MOVBU	(R3)(R8), R8
 	TBZ	$1, R8, pc1516
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$0, R5
 	BLE	pc1508
@@ -1324643,7 +1323908,7 @@ pc1516:
 	MOVD	136(RSP), R0
 	MOVD	m+0(FP), R2
 pc1680:
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc1848
@@ -1324710,7 +1323975,7 @@ pc1892:
 	MOVWU	R10, R10
 	MOVD	(R7)(R10), R10
 	CBZ	R10, pc2064
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc2056
@@ -1324760,7 +1324025,7 @@ pc2088:
 	MOVW	(R7)(R10), R10
 	MOVD	(R7)(R11), R11
 	CBNZ	R11, pc2256
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc2248
@@ -1324803,7 +1324068,7 @@ pc2256:
 	MOVW	(R7)(R12), R12
 	CMPW	R10, R12
 	BHI	pc2420
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc2412
@@ -1324853,7 +1324118,7 @@ pc2420:
 	HINT	$0
 	LSR	R13, R12, R12
 	TBNZ	$0, R12, pc2612
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc2604
@@ -1324895,7 +1324160,7 @@ pc2612:
 	MOVWU	R11, R11
 	MOVD	(R7)(R11), R11
 	CBNZ	R11, pc2772
-	MOVD	·_consts+8128(SB), R3
+	MOVD	·_consts+8112(SB), R3
 	MOVW	(R7)(R3), R3
 	CMPW	$0, R3
 	BLE	pc2764
@@ -1324961,7 +1324226,7 @@ pc2772:
 	MOVWU	R8, R8
 	MOVW	(R3)(R8), R8
 	CBZW	R8, pc3060
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$0, R5
 	BLE	pc3052
@@ -1325018,7 +1324283,7 @@ pc3060:
 	MOVWU	R8, R8
 	MOVBU	(R3)(R8), R8
 	TBZ	$1, R8, pc3224
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R3)(R5), R5
 	CMPW	$0, R5
 	BLE	pc3216
@@ -1325101,7 +1324366,7 @@ pc3224:
 	MOVD	136(RSP), R0
 	MOVD	m+0(FP), R2
 pc3388:
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$2, R5
 	BLT	pc3556
@@ -1325220,7 +1324485,7 @@ pc72:
 	MOVD	R7, 64(R0)
 	MOVD	(R4)(R8), R8
 	TBNZ	$3, R8, pc308
-	MOVD	·_consts+8088(SB), R8
+	MOVD	·_consts+8072(SB), R8
 	MOVW	(R4)(R8), R8
 	CMPW	$0, R8
 	BLE	pc300
@@ -1325299,7 +1324564,7 @@ pc444:
 	MOVW	(R4)(R8), R8
 	CMPW	$1, R8
 	BEQ	pc664
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BLE	pc604
@@ -1325358,7 +1324623,7 @@ pc664:
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc936
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BGT	pc756
@@ -1325575,7 +1324840,7 @@ pc1364:
 	NOP
 	CMP	R13, R12
 	BHS	pc1688
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BGT	pc1508
@@ -1325678,7 +1324943,7 @@ pc1688:
 	MOVD	128(RSP), R8
 	MOVW	68(RSP), R11
 pc1800:
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$3, R7
 	BLT	pc1972
@@ -1325767,7 +1325032,7 @@ pc1980:
 	MOVD	m+0(FP), R3
 pc2136:
 	CBNZW	R0, pc2324
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$3, R5
 	BLT	pc2320
@@ -1325821,7 +1325086,7 @@ pc2324:
 	MOVD	R8, R3
 	JMP	pc4624
 pc2344:
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BLE	pc2480
@@ -1325891,7 +1325156,7 @@ pc2584:
 	MOVW	(R4)(R8), R8
 	CMPW	$1, R8
 	BEQ	pc2804
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BLE	pc2744
@@ -1325950,7 +1325215,7 @@ pc2804:
 	MOVWU	R8, R8
 	MOVD	(R4)(R8), R8
 	CBZ	R8, pc3076
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BGT	pc2896
@@ -1326167,7 +1325432,7 @@ pc3504:
 	NOP
 	CMP	R13, R12
 	BHS	pc3828
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BGT	pc3648
@@ -1326270,7 +1325535,7 @@ pc3828:
 	MOVD	128(RSP), R8
 	MOVW	68(RSP), R11
 pc3940:
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$3, R7
 	BLT	pc4112
@@ -1326359,7 +1325624,7 @@ pc4120:
 	MOVD	m+0(FP), R3
 pc4276:
 	CBNZW	R0, pc4464
-	MOVD	·_consts+8088(SB), R5
+	MOVD	·_consts+8072(SB), R5
 	MOVW	(R4)(R5), R5
 	CMPW	$3, R5
 	BLT	pc4460
@@ -1326413,7 +1325678,7 @@ pc4464:
 	MOVD	R8, R3
 	JMP	pc4624
 pc4484:
-	MOVD	·_consts+8088(SB), R7
+	MOVD	·_consts+8072(SB), R7
 	MOVW	(R4)(R7), R7
 	CMPW	$0, R7
 	BLE	pc4620
@@ -1326586,7 +1325851,7 @@ pc296:
 	EOR	$8, R4, R4
 	MOVD	240(R0), R5
 	MOVH	R4, (R2)(R3)
-	MOVD	·_consts+8088(SB), R3
+	MOVD	·_consts+8072(SB), R3
 	MOVW	(R2)(R3), R3
 	CMPW	$3, R3
 	BLT	pc524
@@ -1326640,7 +1325905,7 @@ pc524:
 	CALL github·com∕goccy∕linuxwasm2go∕p0·Fn2666(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R5
-	MOVD	·_consts+8088(SB), R6
+	MOVD	·_consts+8072(SB), R6
 	MOVW	(R5)(R6), R6
 	MOVD	240(R0), R7
 	CMPW	$3, R6
@@ -1328392,7 +1327657,7 @@ pc624:
 	SUB	$64, R7, R7
 	MOVD	R7, 352(RSP)
 	MOVD	R7, 64(R0)
-	MOVD	·_consts+4552(SB), R7
+	MOVD	·_consts+4536(SB), R7
 	MOVD	(R6)(R7), R1
 	SUB	$1, R5, R5
 	MOVD	R5, 240(R0)
@@ -1328627,7 +1327892,7 @@ pc1328:
 	MOVD	296(RSP), R7
 	MOVD	R7, 64(R0)
 pc1448:
-	MOVD	·_consts+8136(SB), R8
+	MOVD	·_consts+8120(SB), R8
 	MOVW	(R5)(R8), R8
 	CBNZW	R8, pc2468
 	MOVD	400(RSP), R7
@@ -1328754,7 +1328019,7 @@ pc1604:
 	MOVD	$-16, R1
 	JMP	pc1944
 pc1880:
-	MOVD	·_consts+6936(SB), R5
+	MOVD	·_consts+6920(SB), R5
 	MOVD	(R3)(R5), R1
 	SUB	$1, R9, R5
 	MOVD	R5, 240(R0)
@@ -1329400,7 +1328665,7 @@ pc844:
 	SUB	$8, R7, R11
 	MOVWU	R11, R11
 	MOVW	ZR, (R6)(R11)
-	MOVD	·_consts+8144(SB), R11
+	MOVD	·_consts+8128(SB), R11
 	MOVW	(R6)(R11), R11
 	CMPW	$0, R11
 	BLE	pc1840
@@ -1329494,7 +1328759,7 @@ pc1172:
 	CSEL	HI, R11, R15, R16
 pc1184:
 	CBZW	R16, pc1220
-	MOVD	·_consts+8144(SB), R15
+	MOVD	·_consts+8128(SB), R15
 	MOVW	(R6)(R15), R11
 pc1200:
 	ADD	$1, R12, R12
@@ -1331038,7 +1330303,7 @@ pc1424:
 	JMP	pc456
 pc1456:
 	TBZ	$31, R8, pc1552
-	MOVD	·_consts+8152(SB), R8
+	MOVD	·_consts+8136(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc1484
 	MOVD	$-14, R1
@@ -1331137,7 +1330402,7 @@ pc92:
 	BNE	pc480
 	CMPW	$131072, R3
 	BHI	pc472
-	MOVD	·_consts+8160(SB), R10
+	MOVD	·_consts+8144(SB), R10
 	MOVW	(R6)(R10), R10
 	ADD	$272, R9, R11
 	MOVWU	R11, R11
@@ -1331264,7 +1330529,7 @@ pc548:
 	MOVD	$2147483648, R9
 	CMP	R9, R8
 	BLO	pc652
-	MOVD	·_consts+8152(SB), R8
+	MOVD	·_consts+8136(SB), R8
 	MOVBU	(R6)(R8), R9
 	CBZW	R9, pc584
 	MOVD	$-14, R1
@@ -1331613,7 +1330878,7 @@ pc1748:
 	MOVD	272(RSP), R9
 	MOVD	264(RSP), R10
 pc1816:
-	MOVD	·_consts+8168(SB), R11
+	MOVD	·_consts+8152(SB), R11
 	MOVD	(R6)(R11), R11
 	CBZ	R11, pc2088
 	JMP	pc1876
@@ -1331820,7 +1331085,7 @@ pc2504:
 	MOVW	R20, (R6)(R15)
 	JMP	pc2924
 pc2572:
-	MOVD	·_consts+4192(SB), R7
+	MOVD	·_consts+4176(SB), R7
 	MOVD	(R6)(R7), R1
 	SUB	$1, R5, R5
 	MOVD	R5, 240(R4)
@@ -1332519,7 +1331784,7 @@ pc1192:
 	MOVD	R0, R4
 	MOVW	104(RSP), R8
 pc1284:
-	MOVD	·_consts+8176(SB), R7
+	MOVD	·_consts+8160(SB), R7
 	MOVD	(R5)(R7), R7
 	MOVD	$1591200, R9
 	CMP	R9, R7
@@ -1332718,7 +1331983,7 @@ pc1908:
 	MOVD	240(R0), R1
 	MOVD	R0, R4
 pc1988:
-	MOVD	·_consts+4456(SB), R6
+	MOVD	·_consts+4440(SB), R6
 	MOVD	(R5)(R6), R5
 	SUB	$1, R1, R6
 	MOVD	R6, 240(R4)
@@ -1333496,7 +1332761,7 @@ pc364:
 	MOVD	(R5)(R6), R3
 	CBNZ	R3, pc1672
 pc372:
-	MOVD	·_consts+8184(SB), R3
+	MOVD	·_consts+8168(SB), R3
 	MOVD	(R5)(R3), R3
 	MOVD	$1591216, R4
 	CMP	R4, R3
@@ -1339953,7 +1339218,7 @@ pc584:
 	SUB	$10, R8, R11
 	CMNW	$10, R11
 	BHI	pc712
-	MOVD	·_consts+8192(SB), R7
+	MOVD	·_consts+8176(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc632
 	MOVD	$-2, R2
@@ -1340858,7 +1340123,7 @@ pc312:
 	MOVW	R6, (R5)(R2)
 	JMP	pc552
 pc380:
-	MOVD	·_consts+8200(SB), R6
+	MOVD	·_consts+8184(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc552
 	MOVD	$1, R7
@@ -1340884,7 +1340149,7 @@ pc380:
 	MOVD	R6, R5
 	JMP	pc552
 pc468:
-	MOVD	·_consts+8208(SB), R6
+	MOVD	·_consts+8192(SB), R6
 	MOVBU	(R5)(R6), R7
 	CBNZW	R7, pc552
 	MOVD	$1, R7
@@ -1340927,7 +1340192,7 @@ pc588:
 	MOVWU	R7, R7
 	MOVD	(R6)(R7), R7
 	CBNZ	R7, pc712
-	MOVD	·_consts+8216(SB), R7
+	MOVD	·_consts+8200(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc656
 	MOVD	R5, 240(R0)
@@ -1340993,7 +1340258,7 @@ pc792:
 	MOVW	R4, (R6)(R3)
 	JMP	pc1032
 pc860:
-	MOVD	·_consts+8200(SB), R7
+	MOVD	·_consts+8184(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1032
 	MOVD	$1, R8
@@ -1341019,7 +1340284,7 @@ pc860:
 	MOVD	R7, R5
 	JMP	pc1032
 pc948:
-	MOVD	·_consts+8208(SB), R7
+	MOVD	·_consts+8192(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1032
 	MOVD	$1, R8
@@ -1341059,7 +1340324,7 @@ pc1068:
 	SUB	$10, R8, R10
 	CMNW	$10, R10
 	BHI	pc1228
-	MOVD	·_consts+8192(SB), R8
+	MOVD	·_consts+8176(SB), R8
 	MOVBU	(R6)(R8), R8
 	CBNZW	R8, pc1180
 	MOVD	R9, 104(RSP)
@@ -1341191,7 +1340456,7 @@ pc1524:
 	MOVW	R4, (R6)(R3)
 	JMP	pc1764
 pc1592:
-	MOVD	·_consts+8200(SB), R7
+	MOVD	·_consts+8184(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1764
 	MOVD	$1, R8
@@ -1341217,7 +1340482,7 @@ pc1592:
 	MOVD	R7, R5
 	JMP	pc1764
 pc1680:
-	MOVD	·_consts+8208(SB), R7
+	MOVD	·_consts+8192(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBNZW	R8, pc1764
 	MOVD	$1, R8
@@ -1351569,7 +1350834,7 @@ pc3000:
 	MOVD	$-14, R1
 	JMP	pc2840
 pc3008:
-	MOVD	·_consts+8232(SB), R7
+	MOVD	·_consts+8216(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc3032
 	MOVD	$-14, R2
@@ -1352907,7 +1352172,7 @@ pc2764:
 	MOVD	$-14, R2
 	JMP	pc3056
 pc2772:
-	MOVD	·_consts+8232(SB), R7
+	MOVD	·_consts+8216(SB), R7
 	MOVBU	(R6)(R7), R8
 	CBZW	R8, pc2796
 	MOVD	$-14, R2
@@ -1354153,7 +1353418,7 @@ pc872:
 	MOVD	$1, R2
 	JMP	pc920
 pc900:
-	MOVD	·_consts+8240(SB), R10
+	MOVD	·_consts+8224(SB), R10
 	ADD	R2<<2, R10, R2
 	MOVWU	R2, R2
 	MOVW	(R4)(R2), R2
@@ -1361541,7 +1360806,7 @@ pc1604:
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
 	TBZ	$0, R7, pc1708
-	MOVD	·_consts+4168(SB), R7
+	MOVD	·_consts+4152(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc1832
 	MOVD	$1, R8
@@ -1361607,7 +1360872,7 @@ pc1832:
 	MOVWU	R7, R7
 	MOVBU	(R5)(R7), R7
 	TBZ	$0, R7, pc1920
-	MOVD	·_consts+4168(SB), R7
+	MOVD	·_consts+4152(SB), R7
 	MOVBU	(R5)(R7), R8
 	CBNZW	R8, pc2000
 	MOVD	$1, R8
@@ -1362854,7 +1362119,7 @@ pc2512:
 	MOVD	224(RSP), R8
 	JMP	pc2832
 pc2652:
-	MOVD	·_consts+8248(SB), R7
+	MOVD	·_consts+8232(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBNZW	R9, pc2736
 	MOVD	$1, R8
@@ -1362881,7 +1362146,7 @@ pc2736:
 	MOVD	$-95, R0
 	JMP	pc2832
 pc2744:
-	MOVD	·_consts+8248(SB), R7
+	MOVD	·_consts+8232(SB), R7
 	MOVBU	(R5)(R7), R9
 	CBNZW	R9, pc2828
 	MOVD	$1, R8
@@ -1363526,7 +1362791,7 @@ pc1020:
 	MOVWU	R5, R5
 	MOVD	(R7)(R5), R5
 	CBNZ	R13, pc1120
-	MOVD	·_consts+8256(SB), R5
+	MOVD	·_consts+8240(SB), R5
 	MOVBU	(R7)(R5), R9
 	CBNZW	R9, pc1196
 	MOVD	$1, R8
@@ -1367003,7 +1366268,7 @@ pc84:
 	MOVW	R13, (R6)(R12)
 	MOVD	·_consts+368(SB), R12
 	MOVD	R11, (R6)(R12)
-	MOVD	·_consts+8264(SB), R11
+	MOVD	·_consts+8248(SB), R11
 	MOVW	(R6)(R11), R11
 	CMPW	R13, R11
 	BGT	pc268
@@ -1367153,7 +1366418,7 @@ pc728:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367205,7 +1366470,7 @@ pc944:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367293,7 +1366558,7 @@ pc1292:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367374,7 +1366639,7 @@ pc1612:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367444,7 +1366709,7 @@ pc1900:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367539,7 +1366804,7 @@ pc2276:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367624,7 +1366889,7 @@ pc2612:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367700,7 +1366965,7 @@ pc2924:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367781,7 +1367046,7 @@ pc3244:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367858,7 +1367123,7 @@ pc3560:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367905,7 +1367170,7 @@ pc3756:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1367979,7 +1367244,7 @@ pc4060:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
@@ -1368026,7 +1367291,7 @@ pc4256:
 	MOVW	R3, (R6)(R4)
 	MOVD	·_consts+368(SB), R4
 	MOVD	R2, (R6)(R4)
-	MOVD	·_consts+8264(SB), R2
+	MOVD	·_consts+8248(SB), R2
 	MOVW	(R6)(R2), R2
 	MOVD	ZR, R4
 	SUB	R2, R4, R2
