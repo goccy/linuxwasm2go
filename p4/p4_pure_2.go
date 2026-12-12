@@ -3870,19 +3870,19 @@ L5:
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+120)) = v65
 	v80 = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint32(v64)+116)) = v80
-	v84 = *(*int64)(unsafe.Add(mBase, _consts[1173]))
+	v84 = *(*int64)(unsafe.Add(mBase, _consts[1171]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+104)) = v84
-	v88 = *(*int64)(unsafe.Add(mBase, _consts[1174]))
+	v88 = *(*int64)(unsafe.Add(mBase, _consts[1172]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+96)) = v88
-	v92 = *(*int64)(unsafe.Add(mBase, _consts[1175]))
+	v92 = *(*int64)(unsafe.Add(mBase, _consts[1173]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+88)) = v92
-	v96 = *(*int64)(unsafe.Add(mBase, _consts[1176]))
+	v96 = *(*int64)(unsafe.Add(mBase, _consts[1174]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+80)) = v96
-	v100 = *(*int64)(unsafe.Add(mBase, _consts[1177]))
+	v100 = *(*int64)(unsafe.Add(mBase, _consts[1175]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+72)) = v100
-	v104 = *(*int64)(unsafe.Add(mBase, _consts[1178]))
+	v104 = *(*int64)(unsafe.Add(mBase, _consts[1176]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+64)) = v104
-	v108 = *(*int64)(unsafe.Add(mBase, _consts[1179]))
+	v108 = *(*int64)(unsafe.Add(mBase, _consts[1177]))
 	*(*int64)(unsafe.Add(mBase, uint32(v64)+56)) = v108
 	m.StepsLeft = __steps - 1
 	v115 = Fn11257(m, l2, v12+int64(120), int32(1), v61, v65, int32(4095))
@@ -3900,19 +3900,19 @@ L6:
 L7:
 	;
 	v288 = base.I32_wrap_i64(v12)
-	v290 = *(*int64)(unsafe.Add(mBase, _consts[1180]))
+	v290 = *(*int64)(unsafe.Add(mBase, _consts[1178]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+104)) = v290
-	v294 = *(*int64)(unsafe.Add(mBase, _consts[1181]))
+	v294 = *(*int64)(unsafe.Add(mBase, _consts[1179]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+96)) = v294
-	v298 = *(*int64)(unsafe.Add(mBase, _consts[1182]))
+	v298 = *(*int64)(unsafe.Add(mBase, _consts[1180]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+88)) = v298
-	v302 = *(*int64)(unsafe.Add(mBase, _consts[1183]))
+	v302 = *(*int64)(unsafe.Add(mBase, _consts[1181]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+80)) = v302
-	v306 = *(*int64)(unsafe.Add(mBase, _consts[1184]))
+	v306 = *(*int64)(unsafe.Add(mBase, _consts[1182]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+72)) = v306
-	v310 = *(*int64)(unsafe.Add(mBase, _consts[1185]))
+	v310 = *(*int64)(unsafe.Add(mBase, _consts[1183]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+64)) = v310
-	v314 = *(*int64)(unsafe.Add(mBase, _consts[1186]))
+	v314 = *(*int64)(unsafe.Add(mBase, _consts[1184]))
 	*(*int64)(unsafe.Add(mBase, uint32(v288)+56)) = v314
 	v319 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(8)))))
 	m.StepsLeft = __steps - 1
@@ -4353,7 +4353,7 @@ L66:
 	v376 = v12 + int64(16)
 	v377 = int64(0)
 	v385 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374+int64(1912)))))
-	v387 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+	v387 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 	v392 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v385+v387<<(uint(int64(3))%64)))))
 	v396 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v392+int64(4)))))
 	if v396 == int32(0) {
@@ -4378,7 +4378,7 @@ L69:
 	v399 = Fn11222(m, v374, v376)
 	mBase = m.M
 	__steps = m.StepsLeft
-	v401 = *(*int64)(unsafe.Add(mBase, _consts[1187]))
+	v401 = *(*int64)(unsafe.Add(mBase, _consts[1185]))
 	v407 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v401+base.I64_extend_i32_u(v399)<<(uint(int64(3))%64)))))
 	if v407 == int64(0) {
 		v494 = v377
@@ -4754,7 +4754,7 @@ L125:
 	v607 = m.G0
 	v609 = v607 - int64(16)
 	m.G0 = v609
-	v612 = *(*int32)(unsafe.Add(mBase, _consts[1188]))
+	v612 = *(*int32)(unsafe.Add(mBase, _consts[1186]))
 	if v612 <= int32(0) {
 		goto L127
 	} else {
@@ -5143,7 +5143,7 @@ L181:
 	v899 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1))))
 	v901 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v769))))
 	v906 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v899+int64(1912)))))
-	v908 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v908 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v913 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v906+v908<<(uint(int64(3))%64)))))
 	v915 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v913))))
 	m.StepsLeft = __steps - 1
@@ -5803,7 +5803,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 						v145 = v12 + int64(56)
 						v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 						v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-						v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+						v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 						v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 						v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 						if v160 != 0 {
@@ -5834,7 +5834,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 							v145 = v12 + int64(56)
 							v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 							v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 							v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 							v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 							if v160 != 0 {
@@ -5866,7 +5866,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v145 = v12 + int64(56)
 								v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 								v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 								v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 								v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 								if v160 != 0 {
@@ -5889,7 +5889,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v145 = v12 + int64(56)
 								v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 								v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 								v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 								v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 								if v160 != 0 {
@@ -5917,7 +5917,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -5979,7 +5979,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 							v145 = v12 + int64(56)
 							v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 							v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 							v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 							v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 							if v160 != 0 {
@@ -6010,7 +6010,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v145 = v12 + int64(56)
 								v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 								v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 								v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 								v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 								if v160 != 0 {
@@ -6042,7 +6042,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -6065,7 +6065,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -6093,7 +6093,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 										v145 = v12 + int64(56)
 										v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 										v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 										v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 										v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 										if v160 != 0 {
@@ -6240,7 +6240,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v204 = m.G0
 								v206 = v204 - int64(16)
 								m.G0 = v206
-								v209 = *(*int32)(unsafe.Add(mBase, _consts[1189]))
+								v209 = *(*int32)(unsafe.Add(mBase, _consts[1187]))
 								if v209 <= int32(0) {
 								} else {
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v206))+8)) = int64(0)
@@ -6505,7 +6505,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 							v145 = v12 + int64(56)
 							v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 							v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+							v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 							v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 							v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 							if v160 != 0 {
@@ -6536,7 +6536,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v145 = v12 + int64(56)
 								v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 								v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 								v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 								v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 								if v160 != 0 {
@@ -6568,7 +6568,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -6591,7 +6591,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -6619,7 +6619,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 										v145 = v12 + int64(56)
 										v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 										v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 										v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 										v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 										if v160 != 0 {
@@ -6681,7 +6681,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v145 = v12 + int64(56)
 								v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 								v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+								v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 								v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 								v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 								if v160 != 0 {
@@ -6712,7 +6712,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v145 = v12 + int64(56)
 									v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 									v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+									v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 									v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 									v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 									if v160 != 0 {
@@ -6744,7 +6744,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 										v145 = v12 + int64(56)
 										v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 										v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 										v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 										v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 										if v160 != 0 {
@@ -6767,7 +6767,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 										v145 = v12 + int64(56)
 										v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 										v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+										v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 										v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 										v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 										if v160 != 0 {
@@ -6795,7 +6795,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 											v145 = v12 + int64(56)
 											v147 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v145))))
 											v151 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147+int64(1912)))))
-											v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1158])))
+											v153 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1156])))
 											v158 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v151+v153<<(uint(int64(3))%64)))))
 											v160 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v158))))
 											if v160 != 0 {
@@ -6942,7 +6942,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v204 = m.G0
 									v206 = v204 - int64(16)
 									m.G0 = v206
-									v209 = *(*int32)(unsafe.Add(mBase, _consts[1189]))
+									v209 = *(*int32)(unsafe.Add(mBase, _consts[1187]))
 									if v209 <= int32(0) {
 									} else {
 										*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v206))+8)) = int64(0)
@@ -7290,7 +7290,7 @@ func Fn11278(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 							v204 = m.G0
 							v206 = v204 - int64(16)
 							m.G0 = v206
-							v209 = *(*int32)(unsafe.Add(mBase, _consts[1189]))
+							v209 = *(*int32)(unsafe.Add(mBase, _consts[1187]))
 							if v209 <= int32(0) {
 							} else {
 								*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v206))+8)) = int64(0)
@@ -10561,7 +10561,7 @@ L60:
 	goto L59
 L61:
 	;
-	v391 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1190])))
+	v391 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1188])))
 	if v391 != 0 {
 		goto L60
 	} else {
@@ -10586,7 +10586,7 @@ L63:
 L64:
 	;
 	v393 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1190])) = uint8(v393)
+	*(*uint8)(unsafe.Add(mBase, _consts[1188])) = uint8(v393)
 	v397 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(814752), int32(376), v397, v397)
@@ -10788,12 +10788,12 @@ func Fn11297(m *base.Module, l0 int64, l1 int32, l2 int64) int32 {
 	}
 	if v14&v17 != 0 {
 		v19 = int32(-17)
-		v21 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1191])))
+		v21 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1189])))
 		if v21 != 0 {
 			v314 = v19
 		} else {
 			v23 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1191])) = uint8(v23)
+			*(*uint8)(unsafe.Add(mBase, _consts[1189])) = uint8(v23)
 			v27 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(814487), int32(1141), v27, v27)
@@ -12987,9 +12987,9 @@ func Fn11300(m *base.Module, l0 int64, l1 int64) int32 {
 	_ = v651
 	v13 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(56))))))
 	v17 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v19 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1192])))
+	v19 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1190])))
 	v24 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v17+v19<<(uint(int64(3))%64)))))
-	v26 = *(*int64)(unsafe.Add(mBase, _consts[1193]))
+	v26 = *(*int64)(unsafe.Add(mBase, _consts[1191]))
 	if v26 == int64(0) {
 		goto L3
 	} else {
@@ -13005,7 +13005,7 @@ L2:
 	goto L1
 L3:
 	;
-	v31 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1194])))
+	v31 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1192])))
 	if v31 != 0 {
 		v636 = int32(-95)
 		goto L2
@@ -13025,7 +13025,7 @@ L5:
 L6:
 	;
 	v33 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1194])) = uint8(v33)
+	*(*uint8)(unsafe.Add(mBase, _consts[1192])) = uint8(v33)
 	v37 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(814487), int32(1194), v37, v37)
@@ -13035,7 +13035,7 @@ L6:
 	goto L1
 L7:
 	;
-	v45 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1195])))
+	v45 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1193])))
 	if v45 != 0 {
 		v636 = int32(-22)
 		goto L2
@@ -13055,7 +13055,7 @@ L9:
 L10:
 	;
 	v47 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1195])) = uint8(v47)
+	*(*uint8)(unsafe.Add(mBase, _consts[1193])) = uint8(v47)
 	v51 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(814487), int32(1198), v51, v51)
@@ -13077,7 +13077,7 @@ L11:
 	}
 L12:
 	;
-	v92 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1196])))
+	v92 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1194])))
 	if v92 != 0 {
 		v636 = int32(-22)
 		goto L2
@@ -13090,7 +13090,7 @@ L13:
 	if __steps < 0 {
 		__steps = base.StepsOut(m, __steps)
 	}
-	v78 = *(*int32)(unsafe.Add(mBase, uint32(v67*int32(72))+uint32(_consts[1197])))
+	v78 = *(*int32)(unsafe.Add(mBase, uint32(v67*int32(72))+uint32(_consts[1195])))
 	if v58 != v78 {
 		goto L15
 	} else {
@@ -13128,7 +13128,7 @@ L19:
 L20:
 	;
 	v94 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1196])) = uint8(v94)
+	*(*uint8)(unsafe.Add(mBase, _consts[1194])) = uint8(v94)
 	v98 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(814487), int32(1210), v98, v98)
@@ -13487,7 +13487,7 @@ L69:
 L70:
 	;
 	v283 = int32(-95)
-	v285 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1198])))
+	v285 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1196])))
 	if v285 != 0 {
 		v513 = v283
 		goto L29
@@ -13497,7 +13497,7 @@ L70:
 L71:
 	;
 	v287 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1198])) = uint8(v287)
+	*(*uint8)(unsafe.Add(mBase, _consts[1196])) = uint8(v287)
 	v291 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(814487), int32(1244), v291, v291)
@@ -14472,7 +14472,7 @@ L34:
 	goto L21
 L35:
 	;
-	v203 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
+	v203 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1197])))
 	if v203 != 0 {
 		goto L27
 	} else {
@@ -14481,7 +14481,7 @@ L35:
 L36:
 	;
 	v205 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v205)
+	*(*uint8)(unsafe.Add(mBase, _consts[1197])) = uint8(v205)
 	v209 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(815448), int32(11709), v209, v209)
@@ -14627,7 +14627,7 @@ L59:
 	;
 	v389 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 	v393 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v389+int64(1912)))))
-	v395 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v395 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v400 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v393+v395<<(uint(int64(3))%64)))))
 	v404 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v400+int64(24)))))
 	v406 = v400 + int64(16)
@@ -14884,13 +14884,13 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 			m.StepsLeft = __steps
 			return
 		} else {
-			v185 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+			v185 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 			if v185 != 0 {
 				m.StepsLeft = __steps
 				return
 			} else {
 				v187 = int32(1)
-				*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v187)
+				*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v187)
 				v191 = int64(0)
 				m.StepsLeft = __steps - 1
 				Fn264(m, int64(815744), int32(1275), v191, v191)
@@ -14907,7 +14907,7 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 		} else {
 			v18 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 			v22 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v18+int64(1912)))))
-			v24 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+			v24 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 			v29 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v22+v24<<(uint(int64(3))%64)))))
 			v33 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v29+int64(24)))))
 			v35 = v29 + int64(16)
@@ -14970,13 +14970,13 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 			m.StepsLeft = __steps
 			return
 		} else {
-			v134 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+			v134 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 			if v134 != 0 {
 				m.StepsLeft = __steps
 				return
 			} else {
 				v136 = int32(1)
-				*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v136)
+				*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v136)
 				v140 = int64(0)
 				m.StepsLeft = __steps - 1
 				Fn264(m, int64(815744), int32(1275), v140, v140)
@@ -15003,11 +15003,11 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 		*(*int32)(unsafe.Add(mBase, uint32(v209))) = v211 - int32(1)
 		if v211 != 0 {
 		} else {
-			v216 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+			v216 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 			if v216 != 0 {
 			} else {
 				v218 = int32(1)
-				*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v218)
+				*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v218)
 				v222 = int64(0)
 				m.StepsLeft = __steps - 1
 				Fn264(m, int64(815744), int32(1275), v222, v222)
@@ -15045,7 +15045,7 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 				} else {
 					v283 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 					v287 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v283+int64(1912)))))
-					v289 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+					v289 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 					v294 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v287+v289<<(uint(int64(3))%64)))))
 					v298 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(32)))))
 					v302 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(44))))))
@@ -15170,7 +15170,7 @@ func Fn11335(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) {
 				} else {
 					v283 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 					v287 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v283+int64(1912)))))
-					v289 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+					v289 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 					v294 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v287+v289<<(uint(int64(3))%64)))))
 					v298 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(32)))))
 					v302 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(44))))))
@@ -16596,7 +16596,7 @@ L3:
 	goto L6
 L4:
 	;
-	v442 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1202])))
+	v442 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1200])))
 	if v442 != 0 {
 		goto L1
 	} else {
@@ -17107,7 +17107,7 @@ L73:
 L74:
 	;
 	v444 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1202])) = uint8(v444)
+	*(*uint8)(unsafe.Add(mBase, _consts[1200])) = uint8(v444)
 	v448 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(815448), int32(10475), v448, v448)
@@ -18056,7 +18056,7 @@ L85:
 	v376 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(8)))))
 	v378 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 	v382 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v378+int64(1912)))))
-	v384 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v384 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v389 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v382+v384<<(uint(int64(3))%64)))))
 	v391 = v389 + int64(16)
 	v393 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v391))))
@@ -19280,7 +19280,7 @@ func Fn11406(m *base.Module, l0 int64, l1 int32) int64 {
 		}
 		v137 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 		v141 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v137+int64(1912)))))
-		v143 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+		v143 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 		v148 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v141+v143<<(uint(int64(3))%64)))))
 		v151 = base.I32_wrap_i64(v148 + int64(24))
 		v152 = *(*int64)(unsafe.Add(mBase, uint32(v151)))
@@ -19584,19 +19584,19 @@ L1:
 L2:
 	;
 	v38 = base.I32_wrap_i64(v16)
-	v40 = *(*int64)(unsafe.Add(mBase, _consts[1203]))
+	v40 = *(*int64)(unsafe.Add(mBase, _consts[1201]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+56)) = v40
-	v44 = *(*int64)(unsafe.Add(mBase, _consts[1204]))
+	v44 = *(*int64)(unsafe.Add(mBase, _consts[1202]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+48)) = v44
-	v48 = *(*int64)(unsafe.Add(mBase, _consts[1205]))
+	v48 = *(*int64)(unsafe.Add(mBase, _consts[1203]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+40)) = v48
-	v52 = *(*int64)(unsafe.Add(mBase, _consts[1206]))
+	v52 = *(*int64)(unsafe.Add(mBase, _consts[1204]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+32)) = v52
-	v56 = *(*int64)(unsafe.Add(mBase, _consts[1207]))
+	v56 = *(*int64)(unsafe.Add(mBase, _consts[1205]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+24)) = v56
-	v60 = *(*int64)(unsafe.Add(mBase, _consts[1208]))
+	v60 = *(*int64)(unsafe.Add(mBase, _consts[1206]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+16)) = v60
-	v64 = *(*int64)(unsafe.Add(mBase, _consts[1209]))
+	v64 = *(*int64)(unsafe.Add(mBase, _consts[1207]))
 	*(*int64)(unsafe.Add(mBase, uint32(v38)+8)) = v64
 	v66 = int64(8)
 	v69 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+v66))))
@@ -19648,7 +19648,7 @@ L9:
 	v85 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v83)))))
 	v86 = int64(-2)
 	v90 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v92 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v92 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v97 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v90+v92<<(uint(int64(3))%64)))))
 	v99 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v97))))
 	if v99 == v97 {
@@ -20084,7 +20084,7 @@ L76:
 	;
 	v431 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v412))))
 	v436 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v438 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v438 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v443 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v436+v438<<(uint(int64(3))%64)))))
 	v445 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v443))))
 	m.StepsLeft = __steps - 1
@@ -20279,7 +20279,7 @@ func Fn11413(m *base.Module, l0 int64, l1 int32, l2 int64) int64 {
 	_ = v210
 	var v212 int64
 	_ = v212
-	v11 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v11 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v14 = Fn2677(m, v11, int32(3520), int64(80))
 	mBase = m.M
@@ -20325,7 +20325,7 @@ func Fn11413(m *base.Module, l0 int64, l1 int32, l2 int64) int64 {
 		v113 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v110))))
 		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v14+v106)))) = v113
 		v118 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31+int64(1912)))))
-		v120 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+		v120 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 		v125 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v118+v120<<(uint(int64(3))%64)))))
 		v128 = base.I32_wrap_i64(v125 + int64(24))
 		v129 = *(*int64)(unsafe.Add(mBase, uint32(v128)))
@@ -20768,7 +20768,7 @@ L13:
 	v88 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v86)))))
 	v89 = int64(-2)
 	v93 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v71+int64(1912)))))
-	v95 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v95 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v100 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v93+v95<<(uint(int64(3))%64)))))
 	v102 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v100))))
 	if v102 == v100 {
@@ -21409,7 +21409,7 @@ L111:
 L112:
 	;
 	v655 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v71+int64(1912)))))
-	v657 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v657 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v662 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v655+v657<<(uint(int64(3))%64)))))
 	v664 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v662))))
 	m.StepsLeft = __steps - 1
@@ -21994,7 +21994,7 @@ func Fn11416(m *base.Module, l0 int64, l1 int64) int32 {
 	v31 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(24)))))
 	v35 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31+int64(48)))))
 	v39 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v35+int64(1912)))))
-	v41 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v41 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v46 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v39+v41<<(uint(int64(3))%64)))))
 	v53 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v35+int64(1904)))))
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(68))))) = v53
@@ -23417,7 +23417,7 @@ func Fn11422(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64) int32 {
 			}
 		}
 		v185 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v181+int64(1912)))))
-		v187 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+		v187 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 		v192 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v185+v187<<(uint(int64(3))%64)))))
 		v195 = base.I32_wrap_i64(v192 + int64(24))
 		v196 = *(*int64)(unsafe.Add(mBase, uint32(v195)))
@@ -23734,7 +23734,7 @@ L2:
 L3:
 	;
 	v54 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v56 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v56 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v61 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v54+v56<<(uint(int64(3))%64)))))
 	v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v61))))
 	if v61 == v63 {
@@ -24188,7 +24188,7 @@ L72:
 	;
 	v431 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(52)))))
 	v436 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v438 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v438 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v443 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v436+v438<<(uint(int64(3))%64)))))
 	v445 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v443))))
 	m.StepsLeft = __steps - 1
@@ -24410,7 +24410,7 @@ L1:
 	v46 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(24)))))
 	v50 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v46+int64(48)))))
 	v54 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v50+int64(1912)))))
-	v56 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v56 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v61 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v54+v56<<(uint(int64(3))%64)))))
 	v63 = l1 + int64(68)
 	v68 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v50+int64(1904)))))
@@ -24952,7 +24952,7 @@ L9:
 	v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(52)))))
 	v71 = int64(-2)
 	v75 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30+int64(1912)))))
-	v77 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v77 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v75+v77<<(uint(int64(3))%64)))))
 	v84 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v82))))
 	if v84 == v82 {
@@ -25612,7 +25612,7 @@ L108:
 	}
 L109:
 	;
-	v604 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+	v604 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 	if v604 != 0 {
 		goto L104
 	} else {
@@ -25621,7 +25621,7 @@ L109:
 L110:
 	;
 	v606 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v606)
+	*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v606)
 	v610 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(815744), int32(1275), v610, v610)
@@ -25798,16 +25798,16 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 	var v327 int64
 	_ = v327
 	v15 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v17 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v17 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v22 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15+v17<<(uint(int64(3))%64)))))
 	v26 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(32)))))
 	if v26&int32(-3) == int32(12) {
 	} else {
-		v32 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1210])))
+		v32 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1208])))
 		if v32 != 0 {
 		} else {
 			v34 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1210])) = uint8(v34)
+			*(*uint8)(unsafe.Add(mBase, _consts[1208])) = uint8(v34)
 			v38 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(601), v38, v38)
@@ -25837,7 +25837,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 	v82 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v80))))
 	if v82 == v80 {
 		v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-		v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+		v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 		v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 		v196 = base.I32_wrap_i64(v193 + int64(24))
 		v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -25919,7 +25919,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 		v95 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+v88))))
 		if v91 != v95 {
 			v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-			v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+			v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 			v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 			v196 = base.I32_wrap_i64(v193 + int64(24))
 			v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26001,7 +26001,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 				v104 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v42))))
 				if v102 != v104 {
 					v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-					v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+					v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 					v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 					v196 = base.I32_wrap_i64(v193 + int64(24))
 					v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26082,7 +26082,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 					v113 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+v106)))))
 					if v109 != v113 {
 						v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-						v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+						v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 						v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 						v196 = base.I32_wrap_i64(v193 + int64(24))
 						v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26161,7 +26161,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 						v118 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v87+int64(60)))))
 						if base.Ui32(int32(123)) < base.Ui32(v118) {
 							v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-							v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+							v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 							v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 							v196 = base.I32_wrap_i64(v193 + int64(24))
 							v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26239,11 +26239,11 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 						} else {
 							v124 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(60)))))
 							if v124 != int32(1) {
-								v128 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1211])))
+								v128 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1209])))
 								if v128 != 0 {
 								} else {
 									v130 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, _consts[1211])) = uint8(v130)
+									*(*uint8)(unsafe.Add(mBase, _consts[1209])) = uint8(v130)
 									v134 = int64(0)
 									m.StepsLeft = __steps - 1
 									Fn264(m, int64(815448), int32(513), v134, v134)
@@ -26251,7 +26251,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 									__steps = m.StepsLeft
 								}
 								v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-								v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+								v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 								v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 								v196 = base.I32_wrap_i64(v193 + int64(24))
 								v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26371,7 +26371,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v87)))) = v80
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v167)))) = v87
 									v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-									v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+									v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 									v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 									v196 = base.I32_wrap_i64(v193 + int64(24))
 									v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26453,7 +26453,7 @@ func Fn11429(m *base.Module, l0 int64, l1 int64) {
 				}
 			default:
 				v186 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-				v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+				v188 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 				v193 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v186+v188<<(uint(int64(3))%64)))))
 				v196 = base.I32_wrap_i64(v193 + int64(24))
 				v197 = *(*int64)(unsafe.Add(mBase, uint32(v196)))
@@ -26708,7 +26708,7 @@ L5:
 	v38 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v36)))))
 	v39 = int64(-2)
 	v43 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v21+int64(1912)))))
-	v45 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v45 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v50 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v43+v45<<(uint(int64(3))%64)))))
 	v52 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v50))))
 	if v52 == v50 {
@@ -27494,7 +27494,7 @@ L16:
 	v103 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v101)))))
 	v104 = int64(-2)
 	v108 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(1912)))))
-	v110 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v110 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v115 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v108+v110<<(uint(int64(3))%64)))))
 	v117 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v115))))
 	if v117 == v115 {
@@ -27974,7 +27974,7 @@ L91:
 	;
 	v580 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(52)))))
 	v585 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(1912)))))
-	v587 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v587 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v592 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v585+v587<<(uint(int64(3))%64)))))
 	v594 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v592))))
 	m.StepsLeft = __steps - 1
@@ -28008,7 +28008,7 @@ L96:
 	mBase = m.M
 	__steps = m.StepsLeft
 	v663 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(1912)))))
-	v665 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v665 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v670 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v663+v665<<(uint(int64(3))%64)))))
 	v672 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v670))))
 	m.StepsLeft = __steps - 1
@@ -28206,7 +28206,7 @@ func Fn11442(m *base.Module, l0 int64, l1 int64) int32 {
 	v41 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(24)))))
 	v45 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v41+int64(48)))))
 	v49 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v45+int64(1912)))))
-	v51 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v51 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v56 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49+v51<<(uint(int64(3))%64)))))
 	v58 = l1 + int64(68)
 	v61 = v45 + int64(1904)
@@ -30498,7 +30498,7 @@ L10:
 	v84 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v82)))))
 	v85 = int64(-2)
 	v89 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v91 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v91 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v96 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v89+v91<<(uint(int64(3))%64)))))
 	v98 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v96))))
 	if v98 == v96 {
@@ -30850,7 +30850,7 @@ L64:
 	;
 	v362 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v343))))
 	v367 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v23+int64(1912)))))
-	v369 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1151])))
+	v369 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1149])))
 	v374 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v367+v369<<(uint(int64(3))%64)))))
 	v376 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v374))))
 	m.StepsLeft = __steps - 1
@@ -32853,7 +32853,7 @@ L10:
 	}
 L11:
 	;
-	v62 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v62 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v65 = Fn2677(m, v62, int32(4197824), int64(72))
 	mBase = m.M
@@ -32954,7 +32954,7 @@ L23:
 	goto L21
 L24:
 	;
-	v119 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v119 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v122 = Fn2677(m, v119, int32(4197824), int64(72))
 	mBase = m.M
@@ -33567,7 +33567,7 @@ func Fn11469(m *base.Module, l0 int64, l1 int64, l2 int32) int32 {
 	v18 = l1 + int64(232)
 	v20 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v18))))
 	v24 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v20+int64(1912)))))
-	v26 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v26 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v31 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24+v26<<(uint(int64(3))%64)))))
 	v33 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31))))
 	if v31 == v33 {
@@ -33921,7 +33921,7 @@ L52:
 	}
 L53:
 	;
-	v256 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v256 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v259 = Fn2677(m, v256, int32(4197824), int64(72))
 	mBase = m.M
@@ -34300,7 +34300,7 @@ func Fn11473(m *base.Module, l0 int64) {
 	var v350 int64
 	_ = v350
 	v14 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v16 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v16 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v21 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v14+v16<<(uint(int64(3))%64)))))
 	v23 = v21 + int64(128)
 	v26 = base.I32_wrap_i64(v23)
@@ -34327,11 +34327,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v48 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v46))))
 	if v48 == v46 {
 	} else {
-		v51 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1212])))
+		v51 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1210])))
 		if v51 != 0 {
 		} else {
 			v53 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1212])) = uint8(v53)
+			*(*uint8)(unsafe.Add(mBase, _consts[1210])) = uint8(v53)
 			v57 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12198), v57, v57)
@@ -34343,11 +34343,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v61))))
 	if v63 == v61 {
 	} else {
-		v66 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1213])))
+		v66 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1211])))
 		if v66 != 0 {
 		} else {
 			v68 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1213])) = uint8(v68)
+			*(*uint8)(unsafe.Add(mBase, _consts[1211])) = uint8(v68)
 			v72 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12199), v72, v72)
@@ -34359,17 +34359,17 @@ func Fn11473(m *base.Module, l0 int64) {
 	v78 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v76))))
 	if v78 != v76 {
 		v88 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-		v90 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+		v90 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 		v95 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88+v90<<(uint(int64(3))%64)))))
 		v97 = v95 + int64(16)
 		v99 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v97))))
 		if v99 == v97 {
 		} else {
-			v102 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1214])))
+			v102 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1212])))
 			if v102 != 0 {
 			} else {
 				v104 = int32(1)
-				*(*uint8)(unsafe.Add(mBase, _consts[1214])) = uint8(v104)
+				*(*uint8)(unsafe.Add(mBase, _consts[1212])) = uint8(v104)
 				v108 = int64(0)
 				m.StepsLeft = __steps - 1
 				Fn264(m, int64(815448), int32(10716), v108, v108)
@@ -34391,12 +34391,12 @@ func Fn11473(m *base.Module, l0 int64) {
 				if v127 != 0 {
 					v140 = v123
 				} else {
-					v129 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1215])))
+					v129 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1213])))
 					if v129 != 0 {
 						v140 = v123
 					} else {
 						v131 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, _consts[1215])) = uint8(v131)
+						*(*uint8)(unsafe.Add(mBase, _consts[1213])) = uint8(v131)
 						v135 = int64(0)
 						m.StepsLeft = __steps - 1
 						Fn264(m, int64(815448), int32(10718), v135, v135)
@@ -34467,7 +34467,7 @@ func Fn11473(m *base.Module, l0 int64) {
 	mBase = m.M
 	__steps = m.StepsLeft
 	v202 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v204 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v204 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v209 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v202+v204<<(uint(int64(3))%64)))))
 	v211 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v209))))
 	if v209 != v211 {
@@ -34524,11 +34524,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v283 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v21))))
 	if v283 == v21 {
 	} else {
-		v286 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1216])))
+		v286 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1214])))
 		if v286 != 0 {
 		} else {
 			v288 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1216])) = uint8(v288)
+			*(*uint8)(unsafe.Add(mBase, _consts[1214])) = uint8(v288)
 			v292 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12211), v292, v292)
@@ -34539,11 +34539,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v296 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v76))))
 	if v296 == v76 {
 	} else {
-		v299 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1217])))
+		v299 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1215])))
 		if v299 != 0 {
 		} else {
 			v301 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1217])) = uint8(v301)
+			*(*uint8)(unsafe.Add(mBase, _consts[1215])) = uint8(v301)
 			v305 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12212), v305, v305)
@@ -34555,11 +34555,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v311 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v309))))
 	if v311 == v309 {
 	} else {
-		v314 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1218])))
+		v314 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1216])))
 		if v314 != 0 {
 		} else {
 			v316 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1218])) = uint8(v316)
+			*(*uint8)(unsafe.Add(mBase, _consts[1216])) = uint8(v316)
 			v320 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12213), v320, v320)
@@ -34571,11 +34571,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v326 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v324))))
 	if v326 == v324 {
 	} else {
-		v329 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1219])))
+		v329 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1217])))
 		if v329 != 0 {
 		} else {
 			v331 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1219])) = uint8(v331)
+			*(*uint8)(unsafe.Add(mBase, _consts[1217])) = uint8(v331)
 			v335 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12214), v335, v335)
@@ -34587,11 +34587,11 @@ func Fn11473(m *base.Module, l0 int64) {
 	v341 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v339))))
 	if v341 == v339 {
 	} else {
-		v344 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1220])))
+		v344 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1218])))
 		if v344 != 0 {
 		} else {
 			v346 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1220])) = uint8(v346)
+			*(*uint8)(unsafe.Add(mBase, _consts[1218])) = uint8(v346)
 			v350 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(815448), int32(12215), v350, v350)
@@ -34848,7 +34848,7 @@ func Fn11475(m *base.Module, l0 int64) {
 	v19 = base.I32_wrap_i64(v17)
 	*(*int64)(unsafe.Add(mBase, uint32(v19)+8)) = v17
 	*(*int64)(unsafe.Add(mBase, uint32(v19))) = v17
-	v24 = *(*int64)(unsafe.Add(mBase, _consts[1221]))
+	v24 = *(*int64)(unsafe.Add(mBase, _consts[1219]))
 	if v24 != int64(1602096) {
 		goto L1
 	} else {
@@ -34857,7 +34857,7 @@ func Fn11475(m *base.Module, l0 int64) {
 L1:
 	;
 	v27 = int32(1602104)
-	v28 = *(*int64)(unsafe.Add(mBase, _consts[1222]))
+	v28 = *(*int64)(unsafe.Add(mBase, _consts[1220]))
 	v29 = base.I32_wrap_i64(v17)
 	v30 = *(*int64)(unsafe.Add(mBase, uint32(v29)))
 	v31 = int64(8)
@@ -34866,8 +34866,8 @@ L1:
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28)))) = v30
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30+v31)))) = v28
 	v44 = int64(1602096)
-	*(*int64)(unsafe.Add(mBase, _consts[1221])) = v44
-	*(*int64)(unsafe.Add(mBase, _consts[1222])) = v44
+	*(*int64)(unsafe.Add(mBase, _consts[1219])) = v44
+	*(*int64)(unsafe.Add(mBase, _consts[1220])) = v44
 	goto L3
 L2:
 	;
@@ -34910,7 +34910,7 @@ L7:
 	v87 = v57 + int64(16)
 	v89 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v87))))
 	v93 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v89+int64(1912)))))
-	v95 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v95 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v100 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v93+v95<<(uint(int64(3))%64)))))
 	v102 = v100 + int64(128)
 	v105 = base.I32_wrap_i64(v102)
@@ -35119,7 +35119,7 @@ L34:
 	}
 L35:
 	;
-	v212 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+	v212 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 	if v212 != 0 {
 		goto L28
 	} else {
@@ -35128,7 +35128,7 @@ L35:
 L36:
 	;
 	v214 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v214)
+	*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v214)
 	v218 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(815744), int32(1275), v218, v218)
@@ -35148,7 +35148,7 @@ L37:
 	}
 L38:
 	;
-	v246 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+	v246 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 	if v246 != 0 {
 		goto L26
 	} else {
@@ -35157,7 +35157,7 @@ L38:
 L39:
 	;
 	v248 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v248)
+	*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v248)
 	v252 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(815744), int32(1275), v252, v252)
@@ -35674,11 +35674,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 						*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 						if v327 != 0 {
 						} else {
-							v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+							v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 							if v332 != 0 {
 							} else {
 								v334 = int32(1)
-								*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+								*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 								v338 = int64(0)
 								m.StepsLeft = __steps - 1
 								Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -35719,11 +35719,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 							*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 							if v327 != 0 {
 							} else {
-								v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+								v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 								if v332 != 0 {
 								} else {
 									v334 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+									*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 									v338 = int64(0)
 									m.StepsLeft = __steps - 1
 									Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -35765,11 +35765,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 								*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 								if v327 != 0 {
 								} else {
-									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 									if v332 != 0 {
 									} else {
 										v334 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+										*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 										v338 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -35855,11 +35855,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 								*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 								if v327 != 0 {
 								} else {
-									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 									if v332 != 0 {
 									} else {
 										v334 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+										*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 										v338 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -35882,7 +35882,7 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 					} else {
 						v195 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 						v199 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v195+int64(1912)))))
-						v201 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+						v201 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 						v206 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v199+v201<<(uint(int64(3))%64)))))
 						v210 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v206+int64(24)))))
 						v212 = v206 + int64(16)
@@ -35947,11 +35947,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 								*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 								if v327 != 0 {
 								} else {
-									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+									v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 									if v332 != 0 {
 									} else {
 										v334 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+										*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 										v338 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -36022,11 +36022,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 					*(*int32)(unsafe.Add(mBase, uint32(v159))) = v161 - int32(1)
 					if v161 != 0 {
 					} else {
-						v166 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1223])))
+						v166 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1221])))
 						if v166 != 0 {
 						} else {
 							v168 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, _consts[1223])) = uint8(v168)
+							*(*uint8)(unsafe.Add(mBase, _consts[1221])) = uint8(v168)
 							v172 = int64(0)
 							m.StepsLeft = __steps - 1
 							Fn264(m, int64(819312), int32(1275), v172, v172)
@@ -36053,11 +36053,11 @@ func Fn11480(m *base.Module, l0 int64, l1 int64, l2 int32) {
 									*(*int32)(unsafe.Add(mBase, uint32(v325))) = v327 - int32(1)
 									if v327 != 0 {
 									} else {
-										v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+										v332 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 										if v332 != 0 {
 										} else {
 											v334 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v334)
+											*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v334)
 											v338 = int64(0)
 											m.StepsLeft = __steps - 1
 											Fn264(m, int64(815744), int32(1275), v338, v338)
@@ -36285,10 +36285,10 @@ func Fn11490(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 					v238 = int32(2)
 				default:
 					v54 = v29 + int64(40)
-					v56 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1224])))
+					v56 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1222])))
 					if v56 == int32(0) {
 						v60 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, _consts[1224])) = uint8(v60)
+						*(*uint8)(unsafe.Add(mBase, _consts[1222])) = uint8(v60)
 						v64 = int64(0)
 						m.StepsLeft = __steps - 1
 						Fn264(m, int64(819668), int32(134), v64, v64)
@@ -36311,14 +36311,14 @@ func Fn11490(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 						v238 = int32(2)
 					default:
 						v218 = v14 + int64(8)
-						v220 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1224])))
+						v220 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1222])))
 						if v220 != 0 {
 							v236 = v218
 							v237 = v14
 							v238 = v71
 						} else {
 							v222 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, _consts[1224])) = uint8(v222)
+							*(*uint8)(unsafe.Add(mBase, _consts[1222])) = uint8(v222)
 							v226 = int64(0)
 							m.StepsLeft = __steps - 1
 							Fn264(m, int64(819668), int32(134), v226, v226)
@@ -36870,7 +36870,7 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 				v197 = v69
 				v208 = v197
 			} else {
-				v98 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v82)<<(uint(int64(2))%64)))+uint32(_consts[1225])))
+				v98 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v82)<<(uint(int64(2))%64)))+uint32(_consts[1223])))
 				v103 = base.B2i32(base.Ui32(int32(80)) < base.Ui32(v98<<(uint(int32(2))%32)+v63))
 				if base.Ui32(int32(80)) < base.Ui32(v98<<(uint(int32(2))%32)+v63) {
 					v104 = int32(-34)
@@ -37102,11 +37102,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																	*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 																	if v428 != 0 {
 																	} else {
-																		v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																		v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																		if v433 != 0 {
 																		} else {
 																			v435 = int32(1)
-																			*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																			*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																			v439 = int64(0)
 																			m.StepsLeft = __steps - 1
 																			Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -37134,9 +37134,9 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 								v774 = v453
 							case 1, 2:
 								v458 = base.I32_wrap_i64(v15)
-								v460 = *(*int64)(unsafe.Add(mBase, _consts[1226]))
+								v460 = *(*int64)(unsafe.Add(mBase, _consts[1224]))
 								*(*int64)(unsafe.Add(mBase, uint32(v458)+24)) = v460
-								v464 = *(*int64)(unsafe.Add(mBase, _consts[1227]))
+								v464 = *(*int64)(unsafe.Add(mBase, _consts[1225]))
 								*(*int64)(unsafe.Add(mBase, uint32(v458)+16)) = v464
 								v466 = int32(-22)
 								v470 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(32)))))
@@ -37180,11 +37180,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																	*(*int32)(unsafe.Add(mBase, uint32(v524))) = v526 - int32(1)
 																	if v526 != 0 {
 																	} else {
-																		v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																		v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																		if v531 != 0 {
 																		} else {
 																			v533 = int32(1)
-																			*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v533)
+																			*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v533)
 																			v537 = int64(0)
 																			m.StepsLeft = __steps - 1
 																			Fn264(m, int64(815744), int32(1275), v537, v537)
@@ -37234,7 +37234,7 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 														v731 = v603
 														v742 = v731
 													} else {
-														v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1225])))
+														v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1223])))
 														v637 = base.B2i32(base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295))
 														if base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295) {
 															v638 = int32(-34)
@@ -37440,11 +37440,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 															*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 															if v428 != 0 {
 															} else {
-																v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																if v433 != 0 {
 																} else {
 																	v435 = int32(1)
-																	*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																	*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																	v439 = int64(0)
 																	m.StepsLeft = __steps - 1
 																	Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -37544,11 +37544,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																		*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 																		if v428 != 0 {
 																		} else {
-																			v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																			v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																			if v433 != 0 {
 																			} else {
 																				v435 = int32(1)
-																				*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																				*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																				v439 = int64(0)
 																				m.StepsLeft = __steps - 1
 																				Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -37576,9 +37576,9 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 									v774 = v453
 								case 1, 2:
 									v458 = base.I32_wrap_i64(v15)
-									v460 = *(*int64)(unsafe.Add(mBase, _consts[1226]))
+									v460 = *(*int64)(unsafe.Add(mBase, _consts[1224]))
 									*(*int64)(unsafe.Add(mBase, uint32(v458)+24)) = v460
-									v464 = *(*int64)(unsafe.Add(mBase, _consts[1227]))
+									v464 = *(*int64)(unsafe.Add(mBase, _consts[1225]))
 									*(*int64)(unsafe.Add(mBase, uint32(v458)+16)) = v464
 									v466 = int32(-22)
 									v470 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(32)))))
@@ -37622,11 +37622,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																		*(*int32)(unsafe.Add(mBase, uint32(v524))) = v526 - int32(1)
 																		if v526 != 0 {
 																		} else {
-																			v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																			v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																			if v531 != 0 {
 																			} else {
 																				v533 = int32(1)
-																				*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v533)
+																				*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v533)
 																				v537 = int64(0)
 																				m.StepsLeft = __steps - 1
 																				Fn264(m, int64(815744), int32(1275), v537, v537)
@@ -37676,7 +37676,7 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 															v731 = v603
 															v742 = v731
 														} else {
-															v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1225])))
+															v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1223])))
 															v637 = base.B2i32(base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295))
 															if base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295) {
 																v638 = int32(-34)
@@ -37882,11 +37882,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 																if v428 != 0 {
 																} else {
-																	v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																	v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																	if v433 != 0 {
 																	} else {
 																		v435 = int32(1)
-																		*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																		*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																		v439 = int64(0)
 																		m.StepsLeft = __steps - 1
 																		Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -37985,11 +37985,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																			*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 																			if v428 != 0 {
 																			} else {
-																				v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																				v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																				if v433 != 0 {
 																				} else {
 																					v435 = int32(1)
-																					*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																					*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																					v439 = int64(0)
 																					m.StepsLeft = __steps - 1
 																					Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -38017,9 +38017,9 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 										v774 = v453
 									case 1, 2:
 										v458 = base.I32_wrap_i64(v15)
-										v460 = *(*int64)(unsafe.Add(mBase, _consts[1226]))
+										v460 = *(*int64)(unsafe.Add(mBase, _consts[1224]))
 										*(*int64)(unsafe.Add(mBase, uint32(v458)+24)) = v460
-										v464 = *(*int64)(unsafe.Add(mBase, _consts[1227]))
+										v464 = *(*int64)(unsafe.Add(mBase, _consts[1225]))
 										*(*int64)(unsafe.Add(mBase, uint32(v458)+16)) = v464
 										v466 = int32(-22)
 										v470 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(32)))))
@@ -38063,11 +38063,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																			*(*int32)(unsafe.Add(mBase, uint32(v524))) = v526 - int32(1)
 																			if v526 != 0 {
 																			} else {
-																				v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																				v531 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																				if v531 != 0 {
 																				} else {
 																					v533 = int32(1)
-																					*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v533)
+																					*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v533)
 																					v537 = int64(0)
 																					m.StepsLeft = __steps - 1
 																					Fn264(m, int64(815744), int32(1275), v537, v537)
@@ -38117,7 +38117,7 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																v731 = v603
 																v742 = v731
 															} else {
-																v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1225])))
+																v632 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v616)<<(uint(int64(2))%64)))+uint32(_consts[1223])))
 																v637 = base.B2i32(base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295))
 																if base.Ui32(int32(80)) < base.Ui32(v632<<(uint(int32(2))%32)+v295) {
 																	v638 = int32(-34)
@@ -38323,11 +38323,11 @@ func Fn11506(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 																	*(*int32)(unsafe.Add(mBase, uint32(v426))) = v428 - int32(1)
 																	if v428 != 0 {
 																	} else {
-																		v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1201])))
+																		v433 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1199])))
 																		if v433 != 0 {
 																		} else {
 																			v435 = int32(1)
-																			*(*uint8)(unsafe.Add(mBase, _consts[1201])) = uint8(v435)
+																			*(*uint8)(unsafe.Add(mBase, _consts[1199])) = uint8(v435)
 																			v439 = int64(0)
 																			m.StepsLeft = __steps - 1
 																			Fn264(m, int64(815744), int32(1275), v439, v439)
@@ -39161,7 +39161,7 @@ L46:
 	}
 L47:
 	;
-	v297 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v281)<<(uint(int64(2))%64)))+uint32(_consts[1225])))
+	v297 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v281)<<(uint(int64(2))%64)))+uint32(_consts[1223])))
 	v302 = base.B2i32(base.Ui32(int32(80)) < base.Ui32(v297<<(uint(int32(2))%32)+v262))
 	if base.Ui32(int32(80)) < base.Ui32(v297<<(uint(int32(2))%32)+v262) {
 		goto L48
@@ -42181,7 +42181,7 @@ L31:
 	;
 	v176 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(42))))))
 	v177 = int32(-2)
-	v179 = *(*int64)(unsafe.Add(mBase, _consts[1228]))
+	v179 = *(*int64)(unsafe.Add(mBase, _consts[1226]))
 	if v179 == int64(1601944) {
 		v318 = v177
 		goto L32
@@ -42701,7 +42701,7 @@ func Fn11604(m *base.Module, l0 int64) {
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+72)) = v53
 	*(*int64)(unsafe.Add(mBase, uint32(v32))) = int64(4294967297)
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+40)) = v40
-	v65 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v65 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+56)) = v23
 	v73 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31+int64(1912)))))
 	v78 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v73+v65<<(uint(int64(3))%64)))))
@@ -43307,7 +43307,7 @@ func Fn11609(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32 {
 	v46 = int32(1) << (uint(base.B2i32(v43 == v17)) % 32)
 	*(*uint8)(unsafe.Add(mBase, uint32(v28)+48)) = uint8(v46)
 	v52 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v54 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v54 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v59 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v52+v54<<(uint(int64(3))%64)))))
 	v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v59+int64(152)))))
 	*(*int64)(unsafe.Add(mBase, uint32(v28)+56)) = v63
@@ -44348,7 +44348,7 @@ L5:
 	}
 L6:
 	;
-	v30 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1229])))
+	v30 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1227])))
 	if v30 != 0 {
 		goto L5
 	} else {
@@ -44357,7 +44357,7 @@ L6:
 L7:
 	;
 	v32 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1229])) = uint8(v32)
+	*(*uint8)(unsafe.Add(mBase, _consts[1227])) = uint8(v32)
 	v36 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(825790), int32(379), v36, v36)
@@ -44574,7 +44574,7 @@ L37:
 	}
 L38:
 	;
-	v236 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1230])))
+	v236 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1228])))
 	if v236 != 0 {
 		goto L35
 	} else {
@@ -44583,7 +44583,7 @@ L38:
 L39:
 	;
 	v238 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1230])) = uint8(v238)
+	*(*uint8)(unsafe.Add(mBase, _consts[1228])) = uint8(v238)
 	v242 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(428683), int32(1208), v242, v242)
@@ -44850,7 +44850,7 @@ L76:
 	}
 L77:
 	;
-	v554 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1230])))
+	v554 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1228])))
 	if v554 != 0 {
 		goto L74
 	} else {
@@ -44859,7 +44859,7 @@ L77:
 L78:
 	;
 	v556 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1230])) = uint8(v556)
+	*(*uint8)(unsafe.Add(mBase, _consts[1228])) = uint8(v556)
 	v560 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(428683), int32(1208), v560, v560)
@@ -45235,7 +45235,7 @@ func Fn11656(m *base.Module, l0 int64, l1 int64, l2 int64) int64 {
 	v23 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(192)))))
 	v27 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1908))))))
 	v31 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v33 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1200])))
+	v33 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1198])))
 	v38 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31+v33<<(uint(int64(3))%64)))))
 	v42 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v38+int64(152)))))
 	v44 = l1 + int64(296)
@@ -49139,7 +49139,7 @@ L2:
 	}
 L3:
 	;
-	v716 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1231])))
+	v716 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1229])))
 	if v716 != 0 {
 		goto L1
 	} else {
@@ -49656,7 +49656,7 @@ L72:
 L73:
 	;
 	v718 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1231])) = uint8(v718)
+	*(*uint8)(unsafe.Add(mBase, _consts[1229])) = uint8(v718)
 	v722 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(826490), int32(2142), v722, v722)
@@ -50368,11 +50368,11 @@ func Fn11690(m *base.Module, l0 int64, l1 int64) {
 	v13 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v11))))
 	if v13 == v11 {
 	} else {
-		v16 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1232])))
+		v16 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1230])))
 		if v16 != 0 {
 		} else {
 			v18 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, _consts[1232])) = uint8(v18)
+			*(*uint8)(unsafe.Add(mBase, _consts[1230])) = uint8(v18)
 			v22 = int64(0)
 			m.StepsLeft = __steps - 1
 			Fn264(m, int64(826490), int32(2387), v22, v22)
@@ -52551,7 +52551,7 @@ func Fn11742(m *base.Module, l0 int64) int32 {
 	var v181 int64
 	_ = v181
 	v6 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1912)))))
-	v8 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1233])))
+	v8 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1231])))
 	v13 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v6+v8<<(uint(int64(3))%64)))))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v13)))) = v13
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v13+int64(8))))) = v13
@@ -53430,7 +53430,7 @@ L27:
 	v207 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v205))))
 	v210 = v201 + base.I32_wrap_i64(v203-v207)
 	*(*int32)(unsafe.Add(mBase, uint32(v199))) = v210
-	v214 = *(*int32)(unsafe.Add(mBase, _consts[1234]))
+	v214 = *(*int32)(unsafe.Add(mBase, _consts[1232]))
 	if base.Ui32(v210) < base.Ui32(v214) {
 		goto L30
 	} else {
@@ -53458,7 +53458,7 @@ L32:
 	;
 	*(*int32)(unsafe.Add(mBase, uint32(v199))) = v216
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v205)))) = v203
-	v221 = *(*int32)(unsafe.Add(mBase, _consts[1235]))
+	v221 = *(*int32)(unsafe.Add(mBase, _consts[1233]))
 	if base.Ui32(v216) < base.Ui32(v221) {
 		goto L26
 	} else {
@@ -56572,7 +56572,7 @@ L3:
 	}
 L4:
 	;
-	v39 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1236])))
+	v39 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1234])))
 	if v39 != 0 {
 		v78 = int32(0)
 		goto L7
@@ -56730,7 +56730,7 @@ L24:
 	goto L18
 L25:
 	;
-	v148 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v148 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v154 = Fn2659(m, v148, v119&int32(64)<<(uint(int32(11))%32)|v81)
 	mBase = m.M
@@ -57258,7 +57258,7 @@ L89:
 	goto L83
 L90:
 	;
-	v697 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v697 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v703 = Fn2659(m, v697, v668&int32(64)<<(uint(int32(11))%32)|v630)
 	mBase = m.M
@@ -59375,7 +59375,7 @@ L37:
 	}
 L38:
 	;
-	v184 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1237])))
+	v184 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1235])))
 	if v184 != 0 {
 		goto L32
 	} else {
@@ -59384,7 +59384,7 @@ L38:
 L39:
 	;
 	v186 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1237])) = uint8(v186)
+	*(*uint8)(unsafe.Add(mBase, _consts[1235])) = uint8(v186)
 	v190 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831166), int32(57), v190, v190)
@@ -59877,7 +59877,7 @@ L8:
 	goto L2
 L9:
 	;
-	v80 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v80 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v86 = Fn2659(m, v80, v51&int32(64)<<(uint(int32(11))%32)|v13)
 	mBase = m.M
@@ -61604,9 +61604,9 @@ func Fn11902(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int32, l
 			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v64)))) = uint16(v69)
 		} else {
 			v71 = int32(1044008)
-			v73 = *(*int32)(unsafe.Add(mBase, _consts[1111]))
+			v73 = *(*int32)(unsafe.Add(mBase, _consts[1109]))
 			v74 = int32(1)
-			*(*int32)(unsafe.Add(mBase, _consts[1111])) = v73 + v74
+			*(*int32)(unsafe.Add(mBase, _consts[1109])) = v73 + v74
 			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v64)))) = uint16(v74)
 		}
 		v83 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v26+int64(16)))))
@@ -61629,7 +61629,7 @@ func Fn11902(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int32, l
 				*(*int64)(unsafe.Add(mBase, uint32(v108)+32)) = v103
 				v112 = v107 & int32(1)
 				*(*uint8)(unsafe.Add(mBase, uint32(v108)+44)) = uint8(v112)
-				v115 = *(*int32)(unsafe.Add(mBase, _consts[1112]))
+				v115 = *(*int32)(unsafe.Add(mBase, _consts[1110]))
 				if int32(0) < v115 {
 					m.StepsLeft = __steps - 1
 					v118 = Fn1601(m)
@@ -61749,8 +61749,8 @@ func Fn11902(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int32, l
 			v251 = int32(0)
 			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v62+int64(824))))) = uint16(v251)
 			v253 = int32(1044008)
-			v255 = *(*int32)(unsafe.Add(mBase, _consts[1111]))
-			*(*int32)(unsafe.Add(mBase, _consts[1111])) = v255 - int32(1)
+			v255 = *(*int32)(unsafe.Add(mBase, _consts[1109]))
+			*(*int32)(unsafe.Add(mBase, _consts[1109])) = v255 - int32(1)
 		}
 		if (v192|base.B2i32(v197 != int64(0)))&int32(1) == int32(0) {
 			v299 = int64(-111)
@@ -61946,7 +61946,7 @@ L1:
 	;
 	v42 = l0 + int64(8)
 	v47 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(14))))))
-	v49 = *(*int32)(unsafe.Add(mBase, _consts[1238]))
+	v49 = *(*int32)(unsafe.Add(mBase, _consts[1236]))
 	v53 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v40+int64(552)))))
 	v56 = v49 + v53 - int32(559038725)
 	v60 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(12))))))
@@ -61971,7 +61971,7 @@ L1:
 	}
 L2:
 	;
-	v27 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1239])))
+	v27 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1237])))
 	if v27 != 0 {
 		v40 = v15
 		goto L1
@@ -61981,7 +61981,7 @@ L2:
 L3:
 	;
 	v29 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1239])) = uint8(v29)
+	*(*uint8)(unsafe.Add(mBase, _consts[1237])) = uint8(v29)
 	v33 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831624), int32(717), v33, v33)
@@ -62031,7 +62031,7 @@ L9:
 	}
 L10:
 	;
-	v116 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1240])))
+	v116 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1238])))
 	if v116 != 0 {
 		goto L9
 	} else {
@@ -62040,7 +62040,7 @@ L10:
 L11:
 	;
 	v118 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1240])) = uint8(v118)
+	*(*uint8)(unsafe.Add(mBase, _consts[1238])) = uint8(v118)
 	v122 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831624), int32(726), v122, v122)
@@ -62624,7 +62624,7 @@ L4:
 	goto L5
 L5:
 	;
-	v180 = *(*int32)(unsafe.Add(mBase, _consts[1241]))
+	v180 = *(*int32)(unsafe.Add(mBase, _consts[1239]))
 	if v180 <= int32(0) {
 		goto L24
 	} else {
@@ -62660,8 +62660,8 @@ L8:
 L9:
 	;
 	v80 = int32(1608584)
-	v82 = *(*int32)(unsafe.Add(mBase, _consts[1242]))
-	*(*int32)(unsafe.Add(mBase, _consts[1242])) = v82 + int32(1)
+	v82 = *(*int32)(unsafe.Add(mBase, _consts[1240]))
+	*(*int32)(unsafe.Add(mBase, _consts[1240])) = v82 + int32(1)
 	v86 = int32(1638512)
 	v87 = *(*int64)(unsafe.Add(mBase, _consts[46]))
 	*(*int64)(unsafe.Add(mBase, _consts[46])) = int64(0)
@@ -62820,7 +62820,7 @@ L31:
 	Fn1107(m, int64(11345736))
 	mBase = m.M
 	__steps = m.StepsLeft
-	v367 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v367 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v370 = Fn2677(m, v367, int32(2080), int64(48))
 	mBase = m.M
@@ -63330,7 +63330,7 @@ L110:
 	goto L111
 L111:
 	;
-	v773 = *(*int64)(unsafe.Add(mBase, _consts[980]))
+	v773 = *(*int64)(unsafe.Add(mBase, _consts[978]))
 	m.StepsLeft = __steps - 1
 	v776 = Fn2677(m, v773, int32(2336), int64(1072))
 	mBase = m.M
@@ -66772,7 +66772,7 @@ func Fn11946(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 					} else {
 						v117 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15+int64(19))))))
 						if int32(0) <= v117 {
-							v121 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+							v121 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 							if v121 != int64(0) {
 								v184 = v60 | int32(65)
 							} else {
@@ -67047,7 +67047,7 @@ func Fn11946(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 				} else {
 					v117 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15+int64(19))))))
 					if int32(0) <= v117 {
-						v121 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+						v121 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 						if v121 != int64(0) {
 							v184 = v60 | int32(65)
 						} else {
@@ -68873,7 +68873,7 @@ L8:
 	goto L4
 L9:
 	;
-	v75 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1244])))
+	v75 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1242])))
 	if v75 == int32(0) {
 		goto L12
 	} else {
@@ -68894,7 +68894,7 @@ L11:
 L12:
 	;
 	v79 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1244])) = uint8(v79)
+	*(*uint8)(unsafe.Add(mBase, _consts[1242])) = uint8(v79)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v43)))) = int64(831936)
 	m.StepsLeft = __steps - 1
 	Fn1158(m, int64(831895), v43)
@@ -69175,7 +69175,7 @@ L49:
 	}
 L50:
 	;
-	v213 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1245])))
+	v213 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1243])))
 	if v213 != 0 {
 		goto L49
 	} else {
@@ -69184,7 +69184,7 @@ L50:
 L51:
 	;
 	v215 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1245])) = uint8(v215)
+	*(*uint8)(unsafe.Add(mBase, _consts[1243])) = uint8(v215)
 	v219 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(831834), int32(1707), v219, v219)
@@ -69262,7 +69262,7 @@ L60:
 	goto L56
 L61:
 	;
-	v273 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1244])))
+	v273 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1242])))
 	if v273 == int32(0) {
 		goto L64
 	} else {
@@ -69283,7 +69283,7 @@ L63:
 L64:
 	;
 	v277 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1244])) = uint8(v277)
+	*(*uint8)(unsafe.Add(mBase, _consts[1242])) = uint8(v277)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v241)))) = int64(831936)
 	m.StepsLeft = __steps - 1
 	Fn1158(m, int64(831895), v241)
@@ -69452,7 +69452,7 @@ L87:
 	v481 = int64(0)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v370+int64(24))))) = v481
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v370+int64(96))))) = v481
-	v492 = *(*int32)(unsafe.Add(mBase, _consts[1246]))
+	v492 = *(*int32)(unsafe.Add(mBase, _consts[1244]))
 	if int32(0) < v492 {
 		goto L99
 	} else {
@@ -69573,7 +69573,7 @@ L104:
 	goto L101
 L105:
 	;
-	v526 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1247])))
+	v526 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1245])))
 	if v526 != 0 {
 		goto L99
 	} else {
@@ -69582,7 +69582,7 @@ L105:
 L106:
 	;
 	v528 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1247])) = uint8(v528)
+	*(*uint8)(unsafe.Add(mBase, _consts[1245])) = uint8(v528)
 	v532 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(733488), int32(7456), v532, v532)
@@ -69611,9 +69611,9 @@ L109:
 	mBase = m.M
 	__steps = m.StepsLeft
 	v554 = int32(1591680)
-	v556 = *(*int32)(unsafe.Add(mBase, _consts[1248]))
+	v556 = *(*int32)(unsafe.Add(mBase, _consts[1246]))
 	v558 = v556 + v552
-	*(*int32)(unsafe.Add(mBase, _consts[1248])) = v558
+	*(*int32)(unsafe.Add(mBase, _consts[1246])) = v558
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v556)<<(uint(int64(3))%64)+int64(1591688))))) = v370
 	if v558 == int32(128) {
 		goto L110
@@ -69622,12 +69622,12 @@ L109:
 	}
 L110:
 	;
-	v570 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v570 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	Fn2689(m, v570, int64(32), int64(1592456))
 	mBase = m.M
 	__steps = m.StepsLeft
-	*(*int32)(unsafe.Add(mBase, _consts[1248])) = int32(96)
+	*(*int32)(unsafe.Add(mBase, _consts[1246])) = int32(96)
 	goto L112
 L111:
 	;
@@ -69679,7 +69679,7 @@ L117:
 	v656 = int64(0)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v370+int64(24))))) = v656
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v404)))) = v656
-	v665 = *(*int32)(unsafe.Add(mBase, _consts[1246]))
+	v665 = *(*int32)(unsafe.Add(mBase, _consts[1244]))
 	if int32(0) < v665 {
 		goto L129
 	} else {
@@ -69800,7 +69800,7 @@ L134:
 	goto L131
 L135:
 	;
-	v699 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1247])))
+	v699 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1245])))
 	if v699 != 0 {
 		goto L129
 	} else {
@@ -69809,7 +69809,7 @@ L135:
 L136:
 	;
 	v701 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1247])) = uint8(v701)
+	*(*uint8)(unsafe.Add(mBase, _consts[1245])) = uint8(v701)
 	v705 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(733488), int32(7456), v705, v705)
@@ -69838,9 +69838,9 @@ L139:
 	mBase = m.M
 	__steps = m.StepsLeft
 	v727 = int32(1591680)
-	v729 = *(*int32)(unsafe.Add(mBase, _consts[1248]))
+	v729 = *(*int32)(unsafe.Add(mBase, _consts[1246]))
 	v731 = v729 + v725
-	*(*int32)(unsafe.Add(mBase, _consts[1248])) = v731
+	*(*int32)(unsafe.Add(mBase, _consts[1246])) = v731
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v729)<<(uint(int64(3))%64)+int64(1591688))))) = v370
 	if v731 == int32(128) {
 		goto L140
@@ -69849,12 +69849,12 @@ L139:
 	}
 L140:
 	;
-	v743 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v743 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	Fn2689(m, v743, int64(32), int64(1592456))
 	mBase = m.M
 	__steps = m.StepsLeft
-	*(*int32)(unsafe.Add(mBase, _consts[1248])) = int32(96)
+	*(*int32)(unsafe.Add(mBase, _consts[1246])) = int32(96)
 	goto L142
 L141:
 	;
@@ -69919,7 +69919,7 @@ L149:
 	goto L145
 L150:
 	;
-	v813 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1244])))
+	v813 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1242])))
 	if v813 == int32(0) {
 		goto L153
 	} else {
@@ -69940,7 +69940,7 @@ L152:
 L153:
 	;
 	v817 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1244])) = uint8(v817)
+	*(*uint8)(unsafe.Add(mBase, _consts[1242])) = uint8(v817)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v781)))) = int64(831936)
 	m.StepsLeft = __steps - 1
 	Fn1158(m, int64(831895), v781)
@@ -70263,7 +70263,7 @@ L198:
 	goto L194
 L199:
 	;
-	v1116 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1244])))
+	v1116 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1242])))
 	if v1116 == int32(0) {
 		goto L202
 	} else {
@@ -70284,7 +70284,7 @@ L201:
 L202:
 	;
 	v1120 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1244])) = uint8(v1120)
+	*(*uint8)(unsafe.Add(mBase, _consts[1242])) = uint8(v1120)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1084)))) = int64(831936)
 	m.StepsLeft = __steps - 1
 	Fn1158(m, int64(831895), v1084)
@@ -72373,10 +72373,10 @@ func Fn12001(m *base.Module, l0 int64) {
 					v226 = base.I32_wrap_i64(base.I64_extend_i32_u(v82*int32(10000)) + v91 - v96)
 				} else {
 					v102 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1064)))))
-					v104 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1249])))
+					v104 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1247])))
 					if v104 == int32(0) {
 						v108 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, _consts[1249])) = uint8(v108)
+						*(*uint8)(unsafe.Add(mBase, _consts[1247])) = uint8(v108)
 						v113 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1324)))))
 						v117 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1128))))))
 						v121 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1336)))))
@@ -72446,10 +72446,10 @@ func Fn12001(m *base.Module, l0 int64) {
 						v226 = base.I32_wrap_i64(base.I64_extend_i32_u(v82*int32(10000)) + v91 - v96)
 					} else {
 						v102 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1064)))))
-						v104 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1249])))
+						v104 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1247])))
 						if v104 == int32(0) {
 							v108 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, _consts[1249])) = uint8(v108)
+							*(*uint8)(unsafe.Add(mBase, _consts[1247])) = uint8(v108)
 							v113 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1324)))))
 							v117 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1128))))))
 							v121 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1336)))))
@@ -73070,7 +73070,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 							v254 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 							if v254 < v245 {
 							} else {
-								v258 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+								v258 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 								if v258 == int64(0) {
 								} else {
 									v264 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -73180,7 +73180,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 							v125 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 							if v125 < v116 {
 							} else {
-								v129 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+								v129 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 								if v129 == int64(0) {
 								} else {
 									v135 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -73309,7 +73309,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 						v125 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 						if v125 < v116 {
 						} else {
-							v129 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+							v129 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 							if v129 == int64(0) {
 							} else {
 								v135 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -73413,7 +73413,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 								v254 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 								if v254 < v245 {
 								} else {
-									v258 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+									v258 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 									if v258 == int64(0) {
 									} else {
 										v264 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -73523,7 +73523,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 								v125 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 								if v125 < v116 {
 								} else {
-									v129 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+									v129 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 									if v129 == int64(0) {
 									} else {
 										v135 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -73652,7 +73652,7 @@ func Fn12020(m *base.Module, l0 int64, l1 int32) {
 							v125 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 							if v125 < v116 {
 							} else {
-								v129 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+								v129 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 								if v129 == int64(0) {
 								} else {
 									v135 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -77549,11 +77549,11 @@ func Fn12030(m *base.Module, l0 int64, l1 int32, l2 int32) {
 								} else {
 									if v112 != 0 {
 									} else {
-										v130 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+										v130 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 										if v130 != 0 {
 										} else {
 											v132 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v132)
+											*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v132)
 											v136 = int64(0)
 											m.StepsLeft = __steps - 1
 											Fn264(m, int64(832936), int32(1533), v136, v136)
@@ -77570,11 +77570,11 @@ func Fn12030(m *base.Module, l0 int64, l1 int32, l2 int32) {
 							} else {
 								if v112 != 0 {
 								} else {
-									v130 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+									v130 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 									if v130 != 0 {
 									} else {
 										v132 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v132)
+										*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v132)
 										v136 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(832936), int32(1533), v136, v136)
@@ -77803,11 +77803,11 @@ func Fn12038(m *base.Module, l0 int64) int32 {
 				__steps = m.StepsLeft
 				if int32(0) < v77 {
 				} else {
-					v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+					v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 					if v81 != 0 {
 					} else {
 						v83 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v83)
+						*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v83)
 						v87 = int64(0)
 						m.StepsLeft = __steps - 1
 						Fn264(m, int64(832936), int32(1533), v87, v87)
@@ -77887,11 +77887,11 @@ func Fn12038(m *base.Module, l0 int64) int32 {
 								__steps = m.StepsLeft
 								if int32(0) < v77 {
 								} else {
-									v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+									v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 									if v81 != 0 {
 									} else {
 										v83 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v83)
+										*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v83)
 										v87 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(832936), int32(1533), v87, v87)
@@ -77982,11 +77982,11 @@ func Fn12038(m *base.Module, l0 int64) int32 {
 								__steps = m.StepsLeft
 								if int32(0) < v77 {
 								} else {
-									v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+									v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 									if v81 != 0 {
 									} else {
 										v83 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v83)
+										*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v83)
 										v87 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(832936), int32(1533), v87, v87)
@@ -78054,11 +78054,11 @@ func Fn12038(m *base.Module, l0 int64) int32 {
 							__steps = m.StepsLeft
 							if int32(0) < v77 {
 							} else {
-								v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1250])))
+								v81 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1248])))
 								if v81 != 0 {
 								} else {
 									v83 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, _consts[1250])) = uint8(v83)
+									*(*uint8)(unsafe.Add(mBase, _consts[1248])) = uint8(v83)
 									v87 = int64(0)
 									m.StepsLeft = __steps - 1
 									Fn264(m, int64(832936), int32(1533), v87, v87)
@@ -78948,7 +78948,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 					v222 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 					if v222 < v213 {
 					} else {
-						v226 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+						v226 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 						if v226 == int64(0) {
 						} else {
 							v232 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79058,7 +79058,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 					v90 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 					if v90 < v81 {
 					} else {
-						v94 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+						v94 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 						if v94 == int64(0) {
 						} else {
 							v100 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79187,7 +79187,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 				v90 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 				if v90 < v81 {
 				} else {
-					v94 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+					v94 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 					if v94 == int64(0) {
 					} else {
 						v100 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79291,7 +79291,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 						v222 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 						if v222 < v213 {
 						} else {
-							v226 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+							v226 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 							if v226 == int64(0) {
 							} else {
 								v232 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79401,7 +79401,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 						v90 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 						if v90 < v81 {
 						} else {
-							v94 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+							v94 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 							if v94 == int64(0) {
 							} else {
 								v100 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79530,7 +79530,7 @@ func Fn12077(m *base.Module, l0 int64) int32 {
 					v90 = int32(*(*int8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(19))))))
 					if v90 < v81 {
 					} else {
-						v94 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+						v94 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 						if v94 == int64(0) {
 						} else {
 							v100 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1364))))))
@@ -79877,7 +79877,7 @@ func Fn12079(m *base.Module, l0 int64) {
 						v172 = v169 + int32(base.Ui32(v143)>>(uint(int32(12))%32))
 						*(*int32)(unsafe.Add(mBase, uint32(v167))) = v172
 						*(*int64)(unsafe.Add(mBase, _consts[46])) = v159
-						v177 = *(*int32)(unsafe.Add(mBase, _consts[1033]))
+						v177 = *(*int32)(unsafe.Add(mBase, _consts[1031]))
 						if v172 < v177 {
 						} else {
 							v179 = int32(1638512)
@@ -80017,7 +80017,7 @@ func Fn12079(m *base.Module, l0 int64) {
 			m.StepsLeft = __steps
 			return
 		} else {
-			v25 = *(*int64)(unsafe.Add(mBase, _consts[1243]))
+			v25 = *(*int64)(unsafe.Add(mBase, _consts[1241]))
 			if v25 == int64(0) {
 				v93 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(504)))))
 				m.StepsLeft = __steps - 1
@@ -80058,7 +80058,7 @@ func Fn12079(m *base.Module, l0 int64) {
 							v172 = v169 + int32(base.Ui32(v143)>>(uint(int32(12))%32))
 							*(*int32)(unsafe.Add(mBase, uint32(v167))) = v172
 							*(*int64)(unsafe.Add(mBase, _consts[46])) = v159
-							v177 = *(*int32)(unsafe.Add(mBase, _consts[1033]))
+							v177 = *(*int32)(unsafe.Add(mBase, _consts[1031]))
 							if v172 < v177 {
 							} else {
 								v179 = int32(1638512)
@@ -80239,7 +80239,7 @@ func Fn12079(m *base.Module, l0 int64) {
 								v172 = v169 + int32(base.Ui32(v143)>>(uint(int32(12))%32))
 								*(*int32)(unsafe.Add(mBase, uint32(v167))) = v172
 								*(*int64)(unsafe.Add(mBase, _consts[46])) = v159
-								v177 = *(*int32)(unsafe.Add(mBase, _consts[1033]))
+								v177 = *(*int32)(unsafe.Add(mBase, _consts[1031]))
 								if v172 < v177 {
 								} else {
 									v179 = int32(1638512)
@@ -84881,7 +84881,7 @@ func Fn12105(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l
 	v347 = base.I32_wrap_i64(v344 + int64(8))
 	v349 = *(*int32)(unsafe.Add(mBase, uint32(v347)))
 	*(*int32)(unsafe.Add(mBase, uint32(v347))) = v349 + int32(512)
-	v354 = *(*int64)(unsafe.Add(mBase, _consts[1251]))
+	v354 = *(*int64)(unsafe.Add(mBase, _consts[1249]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v354+int64(48))))) = v50
 	v365 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(18))))))
 	if v365 == int32(6) {
@@ -84901,7 +84901,7 @@ func Fn12105(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l
 		v395 = v394
 	}
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v354+int64(464))))) = v395
-	v399 = *(*int32)(unsafe.Add(mBase, _consts[1252]))
+	v399 = *(*int32)(unsafe.Add(mBase, _consts[1250]))
 	if int32(0) < v399 {
 		v407 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(18))))))
 		if v407 == int32(6) {
@@ -85688,7 +85688,7 @@ L31:
 	goto L27
 L32:
 	;
-	v154 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1253])))
+	v154 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1251])))
 	if v154 != 0 {
 		goto L15
 	} else {
@@ -85697,7 +85697,7 @@ L32:
 L33:
 	;
 	v156 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1253])) = uint8(v156)
+	*(*uint8)(unsafe.Add(mBase, _consts[1251])) = uint8(v156)
 	v160 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(833976), int32(2426), v160, v160)
@@ -91418,7 +91418,7 @@ L131:
 L132:
 	;
 	v678 = m.G1
-	v680 = *(*int64)(unsafe.Add(mBase, _consts[972]))
+	v680 = *(*int64)(unsafe.Add(mBase, _consts[970]))
 	if v678 != v680 {
 		goto L136
 	} else {
@@ -91563,7 +91563,7 @@ L152:
 	}
 L153:
 	;
-	v738 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1254])))
+	v738 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1252])))
 	if v738 != 0 {
 		goto L151
 	} else {
@@ -91572,7 +91572,7 @@ L153:
 L154:
 	;
 	v740 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1254])) = uint8(v740)
+	*(*uint8)(unsafe.Add(mBase, _consts[1252])) = uint8(v740)
 	v744 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(833976), int32(3590), v744, v744)
@@ -92607,9 +92607,9 @@ L47:
 	goto L48
 L48:
 	;
-	v304 = *(*int64)(unsafe.Add(mBase, _consts[1255]))
+	v304 = *(*int64)(unsafe.Add(mBase, _consts[1253]))
 	v308 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v34+int64(552)))))
-	v314 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
+	v314 = *(*int32)(unsafe.Add(mBase, _consts[1254]))
 	v322 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v304+base.I64_extend_i32_u(int32(base.Ui32((v308^v131)*int32(1640531527))>>(uint(int32(32)-v314)%32)))<<(uint(int64(3))%64)))))
 	if v322 != int64(0) {
 		goto L50
@@ -94375,7 +94375,7 @@ L169:
 	if __steps < 0 {
 		__steps = base.StepsOut(m, __steps)
 	}
-	v814 = *(*int32)(unsafe.Add(mBase, _consts[1257]))
+	v814 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
 	if v814&int32(1) != 0 {
 		goto L171
 	} else {
@@ -94410,7 +94410,7 @@ L173:
 	*(*int64)(unsafe.Add(mBase, uint32(v843)+8)) = v857
 	v861 = *(*int64)(unsafe.Add(mBase, uint32(v844)))
 	*(*int64)(unsafe.Add(mBase, uint32(v843))) = v861
-	v864 = *(*int32)(unsafe.Add(mBase, _consts[1257]))
+	v864 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
 	if v864 != v839 {
 		goto L169
 	} else {
@@ -94422,7 +94422,7 @@ L174:
 	if __steps < 0 {
 		__steps = base.StepsOut(m, __steps)
 	}
-	v829 = *(*int32)(unsafe.Add(mBase, _consts[1257]))
+	v829 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
 	if v829&int32(1) != 0 {
 		goto L174
 	} else {
@@ -95178,8 +95178,8 @@ L1:
 	return v669
 L2:
 	;
-	v468 = *(*int64)(unsafe.Add(mBase, _consts[1255]))
-	v470 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
+	v468 = *(*int64)(unsafe.Add(mBase, _consts[1253]))
+	v470 = *(*int32)(unsafe.Add(mBase, _consts[1254]))
 	v475 = v468
 	v478 = v7
 	goto L94
@@ -95295,8 +95295,8 @@ L17:
 L18:
 	;
 	v210 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v27+int64(552)))))
-	v212 = *(*int64)(unsafe.Add(mBase, _consts[1255]))
-	v214 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
+	v212 = *(*int64)(unsafe.Add(mBase, _consts[1253]))
+	v214 = *(*int32)(unsafe.Add(mBase, _consts[1254]))
 	v215 = m.G1
 	v218 = base.I32_wrap_i64(v215 + int64(8))
 	v220 = *(*int32)(unsafe.Add(mBase, uint32(v218)))
@@ -96336,7 +96336,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 		if l1 == int64(0) {
 			v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(126))))))
 			if v62&int32(12) != int32(4) {
-				v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+				v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 				m.StepsLeft = __steps - 1
 				v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 				mBase = m.M
@@ -96358,7 +96358,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 				v68 = l1 + int64(432)
 				v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v68))))
 				if v70 != int32(1) {
-					v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+					v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 					m.StepsLeft = __steps - 1
 					v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 					mBase = m.M
@@ -96397,7 +96397,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 			if v40&int32(1) == int32(0) {
 				v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(126))))))
 				if v62&int32(12) != int32(4) {
-					v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+					v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 					m.StepsLeft = __steps - 1
 					v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 					mBase = m.M
@@ -96419,7 +96419,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 					v68 = l1 + int64(432)
 					v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v68))))
 					if v70 != int32(1) {
-						v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+						v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 						m.StepsLeft = __steps - 1
 						v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 						mBase = m.M
@@ -96455,7 +96455,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 				if v48 == int64(0) {
 					v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(126))))))
 					if v62&int32(12) != int32(4) {
-						v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+						v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 						m.StepsLeft = __steps - 1
 						v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 						mBase = m.M
@@ -96477,7 +96477,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 						v68 = l1 + int64(432)
 						v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v68))))
 						if v70 != int32(1) {
-							v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+							v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 							m.StepsLeft = __steps - 1
 							v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 							mBase = m.M
@@ -96512,7 +96512,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 					if v40&int32(8) != 0 {
 						v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(126))))))
 						if v62&int32(12) != int32(4) {
-							v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+							v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 							m.StepsLeft = __steps - 1
 							v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 							mBase = m.M
@@ -96534,7 +96534,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 							v68 = l1 + int64(432)
 							v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v68))))
 							if v70 != int32(1) {
-								v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+								v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 								m.StepsLeft = __steps - 1
 								v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 								mBase = m.M
@@ -96573,7 +96573,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 						if v53 == int32(0) {
 							v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(126))))))
 							if v62&int32(12) != int32(4) {
-								v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+								v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 								m.StepsLeft = __steps - 1
 								v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 								mBase = m.M
@@ -96595,7 +96595,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 								v68 = l1 + int64(432)
 								v70 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v68))))
 								if v70 != int32(1) {
-									v91 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+									v91 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 									m.StepsLeft = __steps - 1
 									v97 = Fn2659(m, v91, v62&int32(64)<<(uint(int32(11))%32)|v24)
 									mBase = m.M
@@ -96765,7 +96765,7 @@ func Fn12160(m *base.Module, l0 int64, l1 int64) {
 						v320 = v317 + int32(base.Ui32(v291)>>(uint(int32(12))%32))
 						*(*int32)(unsafe.Add(mBase, uint32(v315))) = v320
 						*(*int64)(unsafe.Add(mBase, _consts[46])) = v307
-						v325 = *(*int32)(unsafe.Add(mBase, _consts[1033]))
+						v325 = *(*int32)(unsafe.Add(mBase, _consts[1031]))
 						if v320 < v325 {
 						} else {
 							v327 = int32(1638512)
@@ -98916,7 +98916,7 @@ L82:
 	goto L76
 L83:
 	;
-	v435 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v435 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v441 = Fn2659(m, v435, v406&int32(64)<<(uint(int32(11))%32)|v368)
 	mBase = m.M
@@ -99953,7 +99953,7 @@ L3:
 	v88 = m.G0
 	v90 = v88 - int64(16)
 	m.G0 = v90
-	v93 = *(*int32)(unsafe.Add(mBase, _consts[1258]))
+	v93 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
 	if v93 <= int32(0) {
 		goto L5
 	} else {
@@ -99968,7 +99968,7 @@ L4:
 L5:
 	;
 	v116 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(552)))))
-	v118 = *(*int32)(unsafe.Add(mBase, _consts[1259]))
+	v118 = *(*int32)(unsafe.Add(mBase, _consts[1257]))
 	m.G0 = v90 + int64(16)
 	v122 = int32(16)
 	v127 = v116 + v118 - int32(559038725)
@@ -100127,7 +100127,7 @@ L26:
 	}
 L27:
 	;
-	v306 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
+	v306 = *(*int32)(unsafe.Add(mBase, _consts[1258]))
 	if int32(0) < v306 {
 		goto L32
 	} else {
@@ -100903,7 +100903,7 @@ L38:
 	goto L2
 L39:
 	;
-	v334 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1261])))
+	v334 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1259])))
 	if v334 != 0 {
 		goto L38
 	} else {
@@ -101035,7 +101035,7 @@ L60:
 L61:
 	;
 	v336 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1261])) = uint8(v336)
+	*(*uint8)(unsafe.Add(mBase, _consts[1259])) = uint8(v336)
 	v340 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(836052), int32(2035), v340, v340)
@@ -102073,7 +102073,7 @@ L11:
 	goto L12
 L12:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, _consts[1262]))
+	v54 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
 	if v54 <= int32(0) {
 		goto L4
 	} else {
@@ -103183,7 +103183,7 @@ L55:
 	goto L54
 L56:
 	;
-	v213 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1263])))
+	v213 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1261])))
 	if v213 == int32(0) {
 		goto L57
 	} else {
@@ -103204,7 +103204,7 @@ L58:
 	goto L59
 L59:
 	;
-	v227 = *(*int32)(unsafe.Add(mBase, _consts[1262]))
+	v227 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
 	v229 = v227
 	goto L60
 L60:
@@ -103232,7 +103232,7 @@ L62:
 L63:
 	;
 	v239 = int32(11380224)
-	v241 = *(*int32)(unsafe.Add(mBase, _consts[1262]))
+	v241 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
 	if v229 == v241 {
 		goto L64
 	} else {
@@ -103248,7 +103248,7 @@ L65:
 	goto L66
 L66:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1262])) = v243
+	*(*int32)(unsafe.Add(mBase, _consts[1260])) = v243
 	if v229 != v241 {
 		v229 = v241
 		goto L60
@@ -103359,7 +103359,7 @@ L84:
 	goto L83
 L85:
 	;
-	v335 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1263])))
+	v335 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1261])))
 	if v335 == int32(0) {
 		goto L86
 	} else {
@@ -103380,7 +103380,7 @@ L87:
 	goto L88
 L88:
 	;
-	v349 = *(*int32)(unsafe.Add(mBase, _consts[1262]))
+	v349 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
 	v351 = v349
 	goto L89
 L89:
@@ -103408,7 +103408,7 @@ L91:
 L92:
 	;
 	v361 = int32(11380224)
-	v363 = *(*int32)(unsafe.Add(mBase, _consts[1262]))
+	v363 = *(*int32)(unsafe.Add(mBase, _consts[1260]))
 	if v351 == v363 {
 		goto L93
 	} else {
@@ -103424,7 +103424,7 @@ L94:
 	goto L95
 L95:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1262])) = v365
+	*(*int32)(unsafe.Add(mBase, _consts[1260])) = v365
 	if v351 != v363 {
 		v351 = v363
 		goto L89
@@ -104379,7 +104379,7 @@ func Fn12235(m *base.Module, l0 int64) {
 	v73 = m.G0
 	v75 = v73 - int64(16)
 	m.G0 = v75
-	v78 = *(*int32)(unsafe.Add(mBase, _consts[1258]))
+	v78 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
 	if v78 <= v9 {
 		goto L2
 	} else {
@@ -104397,7 +104397,7 @@ L1:
 L2:
 	;
 	v101 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v21+int64(552)))))
-	v103 = *(*int32)(unsafe.Add(mBase, _consts[1259]))
+	v103 = *(*int32)(unsafe.Add(mBase, _consts[1257]))
 	m.G0 = v75 + int64(16)
 	v107 = int32(16)
 	v112 = v101 + v103 - int32(559038725)
@@ -106302,7 +106302,7 @@ L1:
 	}
 L2:
 	;
-	v30 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1264])))
+	v30 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1262])))
 	if v30 == int64(0) {
 		goto L1
 	} else {
@@ -108555,7 +108555,7 @@ func Fn12272(m *base.Module, l0 int64, l1 int64) int64 {
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v16+int64(32))))) = int32(-1)
 	v27 = int64(8)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v16+v27)))) = int64(1610752)
-	v36 = *(*int64)(unsafe.Add(mBase, _consts[1265]))
+	v36 = *(*int64)(unsafe.Add(mBase, _consts[1263]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v16+v10)))) = v36
 	v38 = m.G1
 	v41 = base.I32_wrap_i64(v38 + v27)
@@ -113773,7 +113773,7 @@ func Fn12292(m *base.Module, l0 int64) int64 {
 L1:
 	;
 	v42 = int32(-12)
-	v44 = *(*int64)(unsafe.Add(mBase, _consts[557]))
+	v44 = *(*int64)(unsafe.Add(mBase, _consts[555]))
 	m.StepsLeft = __steps - 1
 	v47 = Fn2677(m, v44, int32(3520), int64(360))
 	mBase = m.M
@@ -113800,7 +113800,7 @@ L5:
 	goto L2
 L6:
 	;
-	v28 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1266])))
+	v28 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1264])))
 	if v28 != 0 {
 		goto L1
 	} else {
@@ -113809,7 +113809,7 @@ L6:
 L7:
 	;
 	v30 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1266])) = uint8(v30)
+	*(*uint8)(unsafe.Add(mBase, _consts[1264])) = uint8(v30)
 	v32 = base.I32_wrap_i64(v16)
 	v33 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v32))) = v33
@@ -114031,11 +114031,11 @@ L37:
 	v222 = *(*int32)(unsafe.Add(mBase, uint32(v220)))
 	*(*int32)(unsafe.Add(mBase, uint32(v220))) = v222 + int32(512)
 	v226 = int32(1610856)
-	v227 = *(*int64)(unsafe.Add(mBase, _consts[1267]))
+	v227 = *(*int64)(unsafe.Add(mBase, _consts[1265]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v85+int64(24))))) = int64(1610856)
 	v234 = v85 + int64(16)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v234)))) = v227
-	*(*int64)(unsafe.Add(mBase, _consts[1267])) = v234
+	*(*int64)(unsafe.Add(mBase, _consts[1265])) = v234
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v227+v218)))) = v234
 	v247 = m.G1
 	v249 = v247 + v218
@@ -114402,7 +114402,7 @@ L88:
 L89:
 	;
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v440)))) = int32(1)
-	v468 = *(*int64)(unsafe.Add(mBase, _consts[1268]))
+	v468 = *(*int64)(unsafe.Add(mBase, _consts[1266]))
 	if l0 == v468 {
 		goto L97
 	} else {
@@ -114674,7 +114674,7 @@ L123:
 	goto L120
 L124:
 	;
-	v625 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1269])))
+	v625 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1267])))
 	if v625 != 0 {
 		goto L119
 	} else {
@@ -114683,7 +114683,7 @@ L124:
 L125:
 	;
 	v627 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1269])) = uint8(v627)
+	*(*uint8)(unsafe.Add(mBase, _consts[1267])) = uint8(v627)
 	v629 = base.I32_wrap_i64(v613)
 	v630 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v629))) = v630
@@ -114760,7 +114760,7 @@ L136:
 	}
 L137:
 	;
-	v749 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1270])))
+	v749 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1268])))
 	if v749 != 0 {
 		goto L136
 	} else {
@@ -114769,7 +114769,7 @@ L137:
 L138:
 	;
 	v751 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1270])) = uint8(v751)
+	*(*uint8)(unsafe.Add(mBase, _consts[1268])) = uint8(v751)
 	v753 = base.I32_wrap_i64(v744)
 	v754 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v753))) = v754
@@ -115275,7 +115275,7 @@ L8:
 	goto L5
 L9:
 	;
-	v55 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1271])))
+	v55 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1269])))
 	if v55 != 0 {
 		goto L4
 	} else {
@@ -115284,7 +115284,7 @@ L9:
 L10:
 	;
 	v57 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1271])) = uint8(v57)
+	*(*uint8)(unsafe.Add(mBase, _consts[1269])) = uint8(v57)
 	v59 = base.I32_wrap_i64(v19)
 	v60 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v59)+32)) = v60
@@ -115471,7 +115471,7 @@ L37:
 	goto L34
 L38:
 	;
-	v181 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1272])))
+	v181 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1270])))
 	if v181 != 0 {
 		goto L33
 	} else {
@@ -115480,7 +115480,7 @@ L38:
 L39:
 	;
 	v183 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1272])) = uint8(v183)
+	*(*uint8)(unsafe.Add(mBase, _consts[1270])) = uint8(v183)
 	v185 = base.I32_wrap_i64(v19)
 	v186 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v185)+16)) = v186
@@ -115758,7 +115758,7 @@ L78:
 	goto L75
 L79:
 	;
-	v426 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1272])))
+	v426 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1270])))
 	if v426 != 0 {
 		goto L74
 	} else {
@@ -115767,7 +115767,7 @@ L79:
 L80:
 	;
 	v428 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1272])) = uint8(v428)
+	*(*uint8)(unsafe.Add(mBase, _consts[1270])) = uint8(v428)
 	v430 = base.I32_wrap_i64(v19)
 	v431 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v430))) = v431
@@ -116516,7 +116516,7 @@ L5:
 	goto L2
 L6:
 	;
-	v39 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1273])))
+	v39 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1271])))
 	if v39 != 0 {
 		goto L1
 	} else {
@@ -116525,7 +116525,7 @@ L6:
 L7:
 	;
 	v41 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1273])) = uint8(v41)
+	*(*uint8)(unsafe.Add(mBase, _consts[1271])) = uint8(v41)
 	v43 = base.I32_wrap_i64(v17)
 	v44 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v43)+16)) = v44
@@ -116950,7 +116950,7 @@ L68:
 	goto L65
 L69:
 	;
-	v439 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1274])))
+	v439 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1272])))
 	if v439 != 0 {
 		goto L64
 	} else {
@@ -116959,7 +116959,7 @@ L69:
 L70:
 	;
 	v441 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1274])) = uint8(v441)
+	*(*uint8)(unsafe.Add(mBase, _consts[1272])) = uint8(v441)
 	v443 = base.I32_wrap_i64(v17)
 	v444 = int64(837860)
 	*(*int64)(unsafe.Add(mBase, uint32(v443))) = v444
@@ -116987,7 +116987,7 @@ L73:
 	goto L74
 L74:
 	;
-	v482 = *(*int64)(unsafe.Add(mBase, _consts[1096]))
+	v482 = *(*int64)(unsafe.Add(mBase, _consts[1094]))
 	v483 = int64(0)
 	v487 = m.G0
 	v489 = v487 - int64(16)
@@ -118867,7 +118867,7 @@ func Fn12317(m *base.Module, l0 int64) int32 {
 	_ = v795
 	var v799 int64
 	_ = v799
-	v11 = *(*int64)(unsafe.Add(mBase, _consts[980]))
+	v11 = *(*int64)(unsafe.Add(mBase, _consts[978]))
 	m.StepsLeft = __steps - 1
 	v14 = Fn2677(m, v11, int32(3264), int64(2048))
 	mBase = m.M
@@ -119047,7 +119047,7 @@ L28:
 	}
 L29:
 	;
-	v85 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1275])))
+	v85 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1273])))
 	if base.Ui64(int64(3)) < base.Ui64(v85) {
 		goto L28
 	} else {
@@ -119070,7 +119070,7 @@ L31:
 	goto L28
 L32:
 	;
-	v119 = *(*int64)(unsafe.Add(mBase, _consts[1276]))
+	v119 = *(*int64)(unsafe.Add(mBase, _consts[1274]))
 	base.MemoryCopy(m, base.I32_wrap_i64(v24), base.I32_wrap_i64(v119), int32(152))
 	v125 = int64(11363664)
 	goto L31
@@ -121427,7 +121427,7 @@ L169:
 L170:
 	;
 	v905 = v871 - int64(-64)
-	v907 = *(*int64)(unsafe.Add(mBase, _consts[591]))
+	v907 = *(*int64)(unsafe.Add(mBase, _consts[589]))
 	v908 = v907
 	goto L173
 L171:
@@ -121448,7 +121448,7 @@ L173:
 	}
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v905)))) = v908
 	v913 = int32(11364672)
-	v915 = *(*int64)(unsafe.Add(mBase, _consts[591]))
+	v915 = *(*int64)(unsafe.Add(mBase, _consts[589]))
 	if v915 == v908 {
 		goto L175
 	} else {
@@ -121471,7 +121471,7 @@ L176:
 	goto L177
 L177:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[591])) = v917
+	*(*int64)(unsafe.Add(mBase, _consts[589])) = v917
 	if v915 != v908 {
 		v908 = v915
 		goto L173
@@ -121483,7 +121483,7 @@ L178:
 	goto L174
 L179:
 	;
-	v924 = *(*int64)(unsafe.Add(mBase, _consts[592]))
+	v924 = *(*int64)(unsafe.Add(mBase, _consts[590]))
 	m.StepsLeft = __steps - 1
 	v926 = Fn489(m, int32(1), v924, int64(1592728))
 	mBase = m.M
@@ -122639,7 +122639,7 @@ L47:
 	}
 L48:
 	;
-	v272 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1277])))
+	v272 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1275])))
 	if v272 != 0 {
 		goto L47
 	} else {
@@ -122648,7 +122648,7 @@ L48:
 L49:
 	;
 	v274 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1277])) = uint8(v274)
+	*(*uint8)(unsafe.Add(mBase, _consts[1275])) = uint8(v274)
 	v278 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(840495), int32(159), v278, v278)
@@ -122665,7 +122665,7 @@ L50:
 	}
 L51:
 	;
-	v288 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1278])))
+	v288 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1276])))
 	if v288 != 0 {
 		goto L50
 	} else {
@@ -122674,7 +122674,7 @@ L51:
 L52:
 	;
 	v290 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1278])) = uint8(v290)
+	*(*uint8)(unsafe.Add(mBase, _consts[1276])) = uint8(v290)
 	v294 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(840495), int32(160), v294, v294)
@@ -122691,7 +122691,7 @@ L53:
 	}
 L54:
 	;
-	v304 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1279])))
+	v304 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1277])))
 	if v304 != 0 {
 		goto L53
 	} else {
@@ -122700,7 +122700,7 @@ L54:
 L55:
 	;
 	v306 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1279])) = uint8(v306)
+	*(*uint8)(unsafe.Add(mBase, _consts[1277])) = uint8(v306)
 	v310 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(840495), int32(161), v310, v310)
@@ -122717,7 +122717,7 @@ L56:
 	}
 L57:
 	;
-	v320 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1280])))
+	v320 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1278])))
 	if v320 != 0 {
 		goto L56
 	} else {
@@ -122726,7 +122726,7 @@ L57:
 L58:
 	;
 	v322 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1280])) = uint8(v322)
+	*(*uint8)(unsafe.Add(mBase, _consts[1278])) = uint8(v322)
 	v326 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(840495), int32(162), v326, v326)
@@ -126288,7 +126288,7 @@ L5:
 	goto L2
 L6:
 	;
-	v27 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1281])))
+	v27 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1279])))
 	if v27 != 0 {
 		goto L1
 	} else {
@@ -126297,7 +126297,7 @@ L6:
 L7:
 	;
 	v29 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1281])) = uint8(v29)
+	*(*uint8)(unsafe.Add(mBase, _consts[1279])) = uint8(v29)
 	v31 = base.I32_wrap_i64(v13)
 	v32 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v31))) = v32
@@ -126659,7 +126659,7 @@ L55:
 	goto L50
 L56:
 	;
-	v377 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1282])))
+	v377 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1280])))
 	if v377 != 0 {
 		goto L55
 	} else {
@@ -126668,7 +126668,7 @@ L56:
 L57:
 	;
 	v379 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1282])) = uint8(v379)
+	*(*uint8)(unsafe.Add(mBase, _consts[1280])) = uint8(v379)
 	v383 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(842088), int32(1556), v383, v383)
@@ -129054,7 +129054,7 @@ L5:
 	goto L2
 L6:
 	;
-	v24 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1283])))
+	v24 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1281])))
 	if v24 != 0 {
 		goto L1
 	} else {
@@ -129063,7 +129063,7 @@ L6:
 L7:
 	;
 	v26 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1283])) = uint8(v26)
+	*(*uint8)(unsafe.Add(mBase, _consts[1281])) = uint8(v26)
 	v28 = base.I32_wrap_i64(v12)
 	v29 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v28))) = v29
@@ -129282,7 +129282,7 @@ L32:
 	goto L27
 L33:
 	;
-	v186 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1282])))
+	v186 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1280])))
 	if v186 != 0 {
 		goto L32
 	} else {
@@ -129291,7 +129291,7 @@ L33:
 L34:
 	;
 	v188 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1282])) = uint8(v188)
+	*(*uint8)(unsafe.Add(mBase, _consts[1280])) = uint8(v188)
 	v192 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(842088), int32(1556), v192, v192)
@@ -132556,12 +132556,12 @@ func Fn12381(m *base.Module, l0 int64, l1 int64, l2 int32) {
 									v688 = Fn14117(m, v679, v683, v687, v668)
 									mBase = m.M
 									__steps = m.StepsLeft
-									v690 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
+									v690 = *(*int64)(unsafe.Add(mBase, _consts[1282]))
 									v692 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 									v693 = base.I32_wrap_i64(v692)
-									v695 = *(*int32)(unsafe.Add(mBase, _consts[1285]))
+									v695 = *(*int32)(unsafe.Add(mBase, _consts[1283]))
 									v700 = base.I64_extend_i32_u(v695&base.I32_wrap_i64(v688)) << (uint(int64(2)) % 64)
-									v702 = *(*int64)(unsafe.Add(mBase, _consts[1286]))
+									v702 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
 									v703 = v700 + v702
 									v705 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v703))))
 									if v693 == v705 {
@@ -132613,12 +132613,12 @@ func Fn12381(m *base.Module, l0 int64, l1 int64, l2 int32) {
 										v688 = Fn14117(m, v679, v683, v687, v668)
 										mBase = m.M
 										__steps = m.StepsLeft
-										v690 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
+										v690 = *(*int64)(unsafe.Add(mBase, _consts[1282]))
 										v692 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 										v693 = base.I32_wrap_i64(v692)
-										v695 = *(*int32)(unsafe.Add(mBase, _consts[1285]))
+										v695 = *(*int32)(unsafe.Add(mBase, _consts[1283]))
 										v700 = base.I64_extend_i32_u(v695&base.I32_wrap_i64(v688)) << (uint(int64(2)) % 64)
-										v702 = *(*int64)(unsafe.Add(mBase, _consts[1286]))
+										v702 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
 										v703 = v700 + v702
 										v705 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v703))))
 										if v693 == v705 {
@@ -133712,12 +133712,12 @@ func Fn12381(m *base.Module, l0 int64, l1 int64, l2 int32) {
 								v688 = Fn14117(m, v679, v683, v687, v668)
 								mBase = m.M
 								__steps = m.StepsLeft
-								v690 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
+								v690 = *(*int64)(unsafe.Add(mBase, _consts[1282]))
 								v692 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 								v693 = base.I32_wrap_i64(v692)
-								v695 = *(*int32)(unsafe.Add(mBase, _consts[1285]))
+								v695 = *(*int32)(unsafe.Add(mBase, _consts[1283]))
 								v700 = base.I64_extend_i32_u(v695&base.I32_wrap_i64(v688)) << (uint(int64(2)) % 64)
-								v702 = *(*int64)(unsafe.Add(mBase, _consts[1286]))
+								v702 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
 								v703 = v700 + v702
 								v705 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v703))))
 								if v693 == v705 {
@@ -133769,12 +133769,12 @@ func Fn12381(m *base.Module, l0 int64, l1 int64, l2 int32) {
 									v688 = Fn14117(m, v679, v683, v687, v668)
 									mBase = m.M
 									__steps = m.StepsLeft
-									v690 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
+									v690 = *(*int64)(unsafe.Add(mBase, _consts[1282]))
 									v692 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 									v693 = base.I32_wrap_i64(v692)
-									v695 = *(*int32)(unsafe.Add(mBase, _consts[1285]))
+									v695 = *(*int32)(unsafe.Add(mBase, _consts[1283]))
 									v700 = base.I64_extend_i32_u(v695&base.I32_wrap_i64(v688)) << (uint(int64(2)) % 64)
-									v702 = *(*int64)(unsafe.Add(mBase, _consts[1286]))
+									v702 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
 									v703 = v700 + v702
 									v705 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v703))))
 									if v693 == v705 {
@@ -135010,7 +135010,7 @@ L107:
 	}
 L108:
 	;
-	v508 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v508 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v511 = Fn2677(m, v508, int32(2080), int64(48))
 	mBase = m.M
@@ -135873,7 +135873,7 @@ L12:
 	goto L9
 L13:
 	;
-	v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
+	v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1285])))
 	if v44 != 0 {
 		goto L8
 	} else {
@@ -135882,7 +135882,7 @@ L13:
 L14:
 	;
 	v46 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v46)
+	*(*uint8)(unsafe.Add(mBase, _consts[1285])) = uint8(v46)
 	v48 = base.I32_wrap_i64(v14)
 	v49 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v48))) = v49
@@ -136463,7 +136463,7 @@ L98:
 	goto L97
 L99:
 	;
-	v547 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1032])))
+	v547 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1030])))
 	if v547 != 0 {
 		goto L98
 	} else {
@@ -136485,7 +136485,7 @@ L101:
 L102:
 	;
 	v549 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1032])) = uint8(v549)
+	*(*uint8)(unsafe.Add(mBase, _consts[1030])) = uint8(v549)
 	v553 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(732429), int32(2940), v553, v553)
@@ -136570,7 +136570,7 @@ L112:
 	}
 L113:
 	;
-	v656 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1288])))
+	v656 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1286])))
 	if v656 != 0 {
 		goto L112
 	} else {
@@ -136579,7 +136579,7 @@ L113:
 L114:
 	;
 	v658 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1288])) = uint8(v658)
+	*(*uint8)(unsafe.Add(mBase, _consts[1286])) = uint8(v658)
 	v660 = base.I32_wrap_i64(v645)
 	v661 = int64(842088)
 	*(*int64)(unsafe.Add(mBase, uint32(v660))) = v661
@@ -137768,12 +137768,12 @@ L89:
 	v591 = Fn14117(m, v582, v586, v590, v571)
 	mBase = m.M
 	__steps = m.StepsLeft
-	v593 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
+	v593 = *(*int64)(unsafe.Add(mBase, _consts[1282]))
 	v595 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 	v596 = base.I32_wrap_i64(v595)
-	v598 = *(*int32)(unsafe.Add(mBase, _consts[1285]))
+	v598 = *(*int32)(unsafe.Add(mBase, _consts[1283]))
 	v603 = base.I64_extend_i32_u(v598&base.I32_wrap_i64(v591)) << (uint(int64(2)) % 64)
-	v605 = *(*int64)(unsafe.Add(mBase, _consts[1286]))
+	v605 = *(*int64)(unsafe.Add(mBase, _consts[1284]))
 	v606 = v603 + v605
 	v608 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v606))))
 	if v596 == v608 {
@@ -145952,11 +145952,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 							}
 						}
 					} else {
-						v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+						v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 						if v156 != 0 {
 						} else {
 							v158 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+							*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 							v162 = int64(0)
 							m.StepsLeft = __steps - 1
 							Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -145980,11 +145980,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 						v587 = v583
 					}
 				} else {
-					v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+					v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 					if v156 != 0 {
 					} else {
 						v158 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+						*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 						v162 = int64(0)
 						m.StepsLeft = __steps - 1
 						Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -146515,11 +146515,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 									}
 								}
 							} else {
-								v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+								v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 								if v156 != 0 {
 								} else {
 									v158 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+									*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 									v162 = int64(0)
 									m.StepsLeft = __steps - 1
 									Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -146543,11 +146543,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 								v587 = v583
 							}
 						} else {
-							v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+							v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 							if v156 != 0 {
 							} else {
 								v158 = int32(1)
-								*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+								*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 								v162 = int64(0)
 								m.StepsLeft = __steps - 1
 								Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -147068,11 +147068,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 											}
 										}
 									} else {
-										v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+										v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 										if v156 != 0 {
 										} else {
 											v158 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+											*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 											v162 = int64(0)
 											m.StepsLeft = __steps - 1
 											Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -147096,11 +147096,11 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 										v587 = v583
 									}
 								} else {
-									v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
+									v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1287])))
 									if v156 != 0 {
 									} else {
 										v158 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v158)
+										*(*uint8)(unsafe.Add(mBase, _consts[1287])) = uint8(v158)
 										v162 = int64(0)
 										m.StepsLeft = __steps - 1
 										Fn264(m, int64(847892), int32(1812), v162, v162)
@@ -147168,7 +147168,7 @@ func Fn12521(m *base.Module, l0 int64, l1 int32, l2 int32) {
 	v623 = l0 + int64(104)
 	v625 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v623))))
 	if v625 != v623 {
-		v628 = *(*int64)(unsafe.Add(mBase, _consts[1096]))
+		v628 = *(*int64)(unsafe.Add(mBase, _consts[1094]))
 		v630 = l0 + int64(16)
 		v632 = *(*int64)(unsafe.Add(mBase, _consts[80]))
 		v634 = v632 + int64(50)
@@ -147387,7 +147387,7 @@ L5:
 	;
 	v95 = base.I32_wrap_i64(v13)
 	*(*int32)(unsafe.Add(mBase, uint32(v95)+20)) = int32(3)
-	v100 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v100 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v103 = Fn2677(m, v100, int32(3520), int64(96))
 	mBase = m.M
@@ -149678,7 +149678,7 @@ L74:
 	}
 L75:
 	;
-	v302 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1099])))
+	v302 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1097])))
 	if v302 != 0 {
 		goto L74
 	} else {
@@ -149687,7 +149687,7 @@ L75:
 L76:
 	;
 	v304 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1099])) = uint8(v304)
+	*(*uint8)(unsafe.Add(mBase, _consts[1097])) = uint8(v304)
 	v306 = base.I32_wrap_i64(v297)
 	v307 = int64(741058)
 	*(*int64)(unsafe.Add(mBase, uint32(v306))) = v307
@@ -150745,7 +150745,7 @@ func Fn12544(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int64) i
 	*(*int64)(unsafe.Add(mBase, uint32(v15)+16)) = v6
 	*(*int64)(unsafe.Add(mBase, uint32(v15)+8)) = v6
 	*(*int32)(unsafe.Add(mBase, uint32(v15)+24)) = int32(2048)
-	v41 = *(*int64)(unsafe.Add(mBase, _consts[980]))
+	v41 = *(*int64)(unsafe.Add(mBase, _consts[978]))
 	m.StepsLeft = __steps - 1
 	v44 = Fn2677(m, v41, int32(1051840), int64(2048))
 	mBase = m.M
@@ -150775,7 +150775,7 @@ L4:
 	m.G0 = v51
 	v54 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v44)))) = uint8(v54)
-	v57 = *(*int64)(unsafe.Add(mBase, _consts[1290]))
+	v57 = *(*int64)(unsafe.Add(mBase, _consts[1288]))
 	if v57 == int64(1609312) {
 		goto L5
 	} else {
@@ -150867,7 +150867,7 @@ L14:
 	}
 L15:
 	;
-	v110 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1291])))
+	v110 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1289])))
 	if v110 != 0 {
 		goto L5
 	} else {
@@ -150876,7 +150876,7 @@ L15:
 L16:
 	;
 	v112 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1291])) = uint8(v112)
+	*(*uint8)(unsafe.Add(mBase, _consts[1289])) = uint8(v112)
 	v116 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(834993), int32(362), v116, v116)
@@ -151013,7 +151013,7 @@ L36:
 	}
 L37:
 	;
-	v331 = *(*int64)(unsafe.Add(mBase, _consts[1290]))
+	v331 = *(*int64)(unsafe.Add(mBase, _consts[1288]))
 	if v331 != int64(1609312) {
 		goto L76
 	} else {
@@ -151957,7 +151957,7 @@ func Fn12545(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int64) i
 	*(*int64)(unsafe.Add(mBase, uint32(v22)+160)) = v6
 	*(*int64)(unsafe.Add(mBase, uint32(v22)+152)) = v6
 	*(*int32)(unsafe.Add(mBase, uint32(v22)+168)) = int32(74)
-	v48 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v48 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v51 = Fn2677(m, v48, int32(3264), int64(74))
 	mBase = m.M
@@ -152231,7 +152231,7 @@ L34:
 	}
 L35:
 	;
-	v355 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1292])))
+	v355 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1290])))
 	if v355 != 0 {
 		goto L30
 	} else {
@@ -152251,7 +152251,7 @@ L37:
 L38:
 	;
 	v357 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1292])) = uint8(v357)
+	*(*uint8)(unsafe.Add(mBase, _consts[1290])) = uint8(v357)
 	v361 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(861895), int32(331), v361, v361)
@@ -152485,7 +152485,7 @@ L69:
 	goto L70
 L70:
 	;
-	v553 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v553 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v556 = Fn2677(m, v553, int32(3264), int64(56))
 	mBase = m.M
@@ -154874,7 +154874,7 @@ func Fn12580(m *base.Module, l0 int64, l1 int64) int32 {
 				*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v42+v110)))) = v116
 				v125 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+v110))))
 				if v125 == int64(0) {
-					v129 = *(*int64)(unsafe.Add(mBase, _consts[1293]))
+					v129 = *(*int64)(unsafe.Add(mBase, _consts[1291]))
 					v130 = base.I32_wrap_i64(v129)
 					v132 = *(*int64)(unsafe.Add(mBase, uint32(v130)))
 					*(*int64)(unsafe.Add(mBase, uint32(v130))) = v132 + int64(1)
@@ -154886,9 +154886,9 @@ func Fn12580(m *base.Module, l0 int64, l1 int64) int32 {
 						v152 = v144
 					} else {
 						v146 = int32(1596136)
-						v148 = *(*int64)(unsafe.Add(mBase, _consts[1294]))
+						v148 = *(*int64)(unsafe.Add(mBase, _consts[1292]))
 						v150 = v148 - int64(1)
-						*(*int64)(unsafe.Add(mBase, _consts[1294])) = v150
+						*(*int64)(unsafe.Add(mBase, _consts[1292])) = v150
 						v152 = v150
 					}
 					v153 = base.I32_wrap_i64(v129)
@@ -155001,7 +155001,7 @@ func Fn12580(m *base.Module, l0 int64, l1 int64) int32 {
 					v348 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v231)))))
 					if base.Ui32(v348) <= base.Ui32(int32(262)) {
 						v353 = base.I64_extend_i32_u(v348) << (uint(int64(3)) % 64)
-						v355 = *(*int64)(unsafe.Add(mBase, _consts[1295]))
+						v355 = *(*int64)(unsafe.Add(mBase, _consts[1293]))
 						v358 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v353+v355))))
 						if v358 == int64(0) {
 							if v348 == int32(0) {
@@ -155012,7 +155012,7 @@ func Fn12580(m *base.Module, l0 int64, l1 int64) int32 {
 							}
 						} else {
 						}
-						v391 = *(*int64)(unsafe.Add(mBase, _consts[1295]))
+						v391 = *(*int64)(unsafe.Add(mBase, _consts[1293]))
 						v394 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v391+v353))))
 						if v394 != int64(0) {
 							v450 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v394+int64(50))))))
@@ -155294,7 +155294,7 @@ func Fn12582(m *base.Module, l0 int64, l1 int32) int32 {
 	_ = v354
 	v19 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(8)))))
 	v21 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
-	v23 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v23 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v26 = Fn2677(m, v23, int32(3520), int64(48))
 	mBase = m.M
@@ -156607,7 +156607,7 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 					if base.Ui32(v50) <= base.Ui32(v46) {
 						return
 					} else {
-						v53 = *(*int32)(unsafe.Add(mBase, _consts[1296]))
+						v53 = *(*int32)(unsafe.Add(mBase, _consts[1294]))
 						if v53 == int32(0) {
 							return
 						} else {
@@ -156625,14 +156625,14 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 								*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v57)))) = v93
 							} else {
 							}
-							v97 = *(*int32)(unsafe.Add(mBase, _consts[1297]))
+							v97 = *(*int32)(unsafe.Add(mBase, _consts[1295]))
 							if base.Ui32(v46) < base.Ui32(v97) {
 								return
 							} else {
-								v100 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1298])))
+								v100 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1296])))
 								if v100&int32(1) == int32(0) {
 								} else {
-									v106 = *(*int32)(unsafe.Add(mBase, _consts[1299]))
+									v106 = *(*int32)(unsafe.Add(mBase, _consts[1297]))
 									v110 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1568)))))
 									v112 = l0 + int64(1228)
 									v114 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v112))))
@@ -156685,7 +156685,7 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 										}
 									}
 								}
-								v217 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1298])))
+								v217 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1296])))
 								if v217&int32(2) == int32(0) {
 									return
 								} else {
@@ -156776,7 +156776,7 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 				if base.Ui32(v50) <= base.Ui32(v46) {
 					return
 				} else {
-					v53 = *(*int32)(unsafe.Add(mBase, _consts[1296]))
+					v53 = *(*int32)(unsafe.Add(mBase, _consts[1294]))
 					if v53 == int32(0) {
 						return
 					} else {
@@ -156794,14 +156794,14 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 							*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v57)))) = v93
 						} else {
 						}
-						v97 = *(*int32)(unsafe.Add(mBase, _consts[1297]))
+						v97 = *(*int32)(unsafe.Add(mBase, _consts[1295]))
 						if base.Ui32(v46) < base.Ui32(v97) {
 							return
 						} else {
-							v100 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1298])))
+							v100 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1296])))
 							if v100&int32(1) == int32(0) {
 							} else {
-								v106 = *(*int32)(unsafe.Add(mBase, _consts[1299]))
+								v106 = *(*int32)(unsafe.Add(mBase, _consts[1297]))
 								v110 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(1568)))))
 								v112 = l0 + int64(1228)
 								v114 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v112))))
@@ -156854,7 +156854,7 @@ func Fn12599(m *base.Module, l0 int64, l1 int64) {
 									}
 								}
 							}
-							v217 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1298])))
+							v217 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1296])))
 							if v217&int32(2) == int32(0) {
 								return
 							} else {
@@ -157028,16 +157028,16 @@ func Fn12609(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int64 {
 	var v253 int32
 	_ = v253
 	v8 = int32(11383408)
-	v10 = *(*int64)(unsafe.Add(mBase, _consts[1300]))
+	v10 = *(*int64)(unsafe.Add(mBase, _consts[1298]))
 	v11 = int64(1)
 	v12 = v10 + v11
-	*(*int64)(unsafe.Add(mBase, _consts[1300])) = v12
-	v17 = *(*int64)(unsafe.Add(mBase, _consts[1301]))
+	*(*int64)(unsafe.Add(mBase, _consts[1298])) = v12
+	v17 = *(*int64)(unsafe.Add(mBase, _consts[1299]))
 	if base.Ui64(v17<<(uint(v11)%64)) < base.Ui64(v12) {
 		v34 = int64(-23)
 		v35 = int32(11383408)
-		v37 = *(*int64)(unsafe.Add(mBase, _consts[1300]))
-		*(*int64)(unsafe.Add(mBase, _consts[1300])) = v37 - int64(1)
+		v37 = *(*int64)(unsafe.Add(mBase, _consts[1298]))
+		*(*int64)(unsafe.Add(mBase, _consts[1298])) = v37 - int64(1)
 		m.StepsLeft = __steps
 		return v34
 	} else {
@@ -157155,8 +157155,8 @@ func Fn12609(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int64 {
 		} else {
 			v34 = int64(-12)
 			v35 = int32(11383408)
-			v37 = *(*int64)(unsafe.Add(mBase, _consts[1300]))
-			*(*int64)(unsafe.Add(mBase, _consts[1300])) = v37 - int64(1)
+			v37 = *(*int64)(unsafe.Add(mBase, _consts[1298]))
+			*(*int64)(unsafe.Add(mBase, _consts[1298])) = v37 - int64(1)
 			m.StepsLeft = __steps
 			return v34
 		}
@@ -157874,12 +157874,12 @@ func Fn12614(m *base.Module, l0 int64, l1 int32) {
 			__steps = m.StepsLeft
 		}
 	}
-	v604 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1302])))
+	v604 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1300])))
 	if v604 != 0 {
-		v606 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1303])))
+		v606 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1301])))
 		if v606 == int32(0) {
 			v609 = int32(1)
-			v611 = *(*int64)(unsafe.Add(mBase, _consts[724]))
+			v611 = *(*int64)(unsafe.Add(mBase, _consts[722]))
 			v612 = int64(1617456)
 			v617 = m.G0
 			v619 = v617 - int64(16)
@@ -159462,12 +159462,12 @@ L12:
 	v48 = v46 + int64(1504)
 	v49 = base.I32_wrap_i64(v48)
 	v50 = *(*int64)(unsafe.Add(mBase, uint32(v49)))
-	v53 = *(*int64)(unsafe.Add(mBase, _consts[962]))
+	v53 = *(*int64)(unsafe.Add(mBase, _consts[960]))
 	*(*int64)(unsafe.Add(mBase, uint32(v49))) = v53
 	v56 = v46 + int64(1440)
 	v57 = base.I32_wrap_i64(v56)
 	v58 = *(*int64)(unsafe.Add(mBase, uint32(v57)))
-	v61 = *(*int64)(unsafe.Add(mBase, _consts[1304]))
+	v61 = *(*int64)(unsafe.Add(mBase, _consts[1302]))
 	*(*int64)(unsafe.Add(mBase, uint32(v57))) = v61
 	v63 = int32(50331648)
 	m.StepsLeft = __steps - 1
@@ -161393,7 +161393,7 @@ L111:
 	goto L110
 L112:
 	;
-	v393 = int32(*(*uint8)(unsafe.Add(mBase, _consts[521])))
+	v393 = int32(*(*uint8)(unsafe.Add(mBase, _consts[519])))
 	if v393 != 0 {
 		goto L111
 	} else {
@@ -161414,7 +161414,7 @@ L114:
 L115:
 	;
 	v395 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[521])) = uint8(v395)
+	*(*uint8)(unsafe.Add(mBase, _consts[519])) = uint8(v395)
 	v399 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(206115), int32(684), v399, v399)
@@ -162249,7 +162249,7 @@ L35:
 	if __steps < 0 {
 		__steps = base.StepsOut(m, __steps)
 	}
-	v247 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v247 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v250 = Fn2677(m, v247, int32(3264), int64(72))
 	mBase = m.M
@@ -162385,7 +162385,7 @@ L49:
 L50:
 	;
 	v364 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v215+int64(32)))))
-	v366 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1302])))
+	v366 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1300])))
 	if v366 == int32(0) {
 		v510 = v216
 		goto L29
@@ -162414,7 +162414,7 @@ L53:
 	goto L54
 L54:
 	;
-	v380 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1303])))
+	v380 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1301])))
 	if v380 == int32(0) {
 		goto L56
 	} else {
@@ -162426,7 +162426,7 @@ L55:
 L56:
 	;
 	v383 = int32(1)
-	v385 = *(*int64)(unsafe.Add(mBase, _consts[724]))
+	v385 = *(*int64)(unsafe.Add(mBase, _consts[722]))
 	v386 = int64(1617456)
 	v391 = m.G0
 	v393 = v391 - int64(16)
@@ -162500,7 +162500,7 @@ L64:
 	goto L60
 L65:
 	;
-	v442 = *(*int64)(unsafe.Add(mBase, _consts[1305]))
+	v442 = *(*int64)(unsafe.Add(mBase, _consts[1303]))
 	if v442 == int64(0) {
 		v510 = v216
 		goto L29
@@ -164081,12 +164081,12 @@ func Fn12649(m *base.Module, l0 int64, l1 int64) {
 								if v90 == int64(0) {
 									v93 = int64(8)
 									v96 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v93))))
-									v101 = *(*int64)(unsafe.Add(mBase, _consts[1306]))
+									v101 = *(*int64)(unsafe.Add(mBase, _consts[1304]))
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v96+int64(40))))) = v101
 									v103 = int32(1617488)
-									v105 = *(*int64)(unsafe.Add(mBase, _consts[1307]))
+									v105 = *(*int64)(unsafe.Add(mBase, _consts[1305]))
 									v107 = v105 + int64(1)
-									*(*int64)(unsafe.Add(mBase, _consts[1307])) = v107
+									*(*int64)(unsafe.Add(mBase, _consts[1305])) = v107
 									v109 = int64(16)
 									v110 = v96 - v109
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v110)))) = v110
@@ -164103,8 +164103,8 @@ func Fn12649(m *base.Module, l0 int64, l1 int64) {
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v135+v93)))) = v142
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v142)))) = v135
 									v146 = int32(1617504)
-									v147 = *(*int64)(unsafe.Add(mBase, _consts[1308]))
-									*(*int64)(unsafe.Add(mBase, _consts[1308])) = v96
+									v147 = *(*int64)(unsafe.Add(mBase, _consts[1306]))
+									*(*int64)(unsafe.Add(mBase, _consts[1306])) = v96
 									*(*int64)(unsafe.Add(mBase, uint32(v141))) = v147
 									*(*int64)(unsafe.Add(mBase, uint32(v134))) = int64(1617496)
 									*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v147)))) = v96
@@ -164137,7 +164137,7 @@ func Fn12649(m *base.Module, l0 int64, l1 int64) {
 									v219 = v169
 								} else {
 									v210 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, _consts[1302])) = uint8(v210)
+									*(*uint8)(unsafe.Add(mBase, _consts[1300])) = uint8(v210)
 									v219 = v169
 								}
 							}
@@ -164419,19 +164419,19 @@ L2:
 L3:
 	;
 	v32 = base.I32_wrap_i64(v17)
-	v34 = *(*int64)(unsafe.Add(mBase, _consts[1309]))
+	v34 = *(*int64)(unsafe.Add(mBase, _consts[1307]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+56)) = v34
-	v38 = *(*int64)(unsafe.Add(mBase, _consts[1310]))
+	v38 = *(*int64)(unsafe.Add(mBase, _consts[1308]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+48)) = v38
-	v42 = *(*int64)(unsafe.Add(mBase, _consts[1311]))
+	v42 = *(*int64)(unsafe.Add(mBase, _consts[1309]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+40)) = v42
-	v46 = *(*int64)(unsafe.Add(mBase, _consts[1312]))
+	v46 = *(*int64)(unsafe.Add(mBase, _consts[1310]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+32)) = v46
-	v50 = *(*int64)(unsafe.Add(mBase, _consts[1313]))
+	v50 = *(*int64)(unsafe.Add(mBase, _consts[1311]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+24)) = v50
-	v54 = *(*int64)(unsafe.Add(mBase, _consts[1314]))
+	v54 = *(*int64)(unsafe.Add(mBase, _consts[1312]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+16)) = v54
-	v58 = *(*int64)(unsafe.Add(mBase, _consts[1315]))
+	v58 = *(*int64)(unsafe.Add(mBase, _consts[1313]))
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+8)) = v58
 	v63 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(24)))))
 	v67 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v63+int64(48)))))
@@ -164612,7 +164612,7 @@ L27:
 	goto L24
 L28:
 	;
-	v180 = *(*int64)(unsafe.Add(mBase, _consts[1293]))
+	v180 = *(*int64)(unsafe.Add(mBase, _consts[1291]))
 	v181 = base.I32_wrap_i64(v180)
 	v183 = *(*int64)(unsafe.Add(mBase, uint32(v181)))
 	*(*int64)(unsafe.Add(mBase, uint32(v181))) = v183 + int64(1)
@@ -164660,9 +164660,9 @@ L33:
 L34:
 	;
 	v197 = int32(1596136)
-	v199 = *(*int64)(unsafe.Add(mBase, _consts[1294]))
+	v199 = *(*int64)(unsafe.Add(mBase, _consts[1292]))
 	v201 = v199 - int64(1)
-	*(*int64)(unsafe.Add(mBase, _consts[1294])) = v201
+	*(*int64)(unsafe.Add(mBase, _consts[1292])) = v201
 	v203 = v201
 	goto L31
 L35:
@@ -166830,7 +166830,7 @@ L64:
 	goto L63
 L65:
 	;
-	v420 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+	v420 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 	if v420 != 0 {
 		goto L63
 	} else {
@@ -166927,7 +166927,7 @@ L83:
 L84:
 	;
 	v422 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v422)
+	*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v422)
 	v426 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(741058), int32(630), v426, v426)
@@ -166952,7 +166952,7 @@ L87:
 	goto L86
 L88:
 	;
-	v512 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+	v512 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 	if v512 != 0 {
 		goto L86
 	} else {
@@ -167049,7 +167049,7 @@ L106:
 L107:
 	;
 	v514 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v514)
+	*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v514)
 	v518 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(741058), int32(630), v518, v518)
@@ -167785,11 +167785,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 														*(*int64)(unsafe.Add(mBase, uint32(v325))) = v332
 														*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v326+int64(8))))) = v332
 													} else {
-														v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+														v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 														if v316 != 0 {
 														} else {
 															v318 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v318)
+															*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v318)
 															v322 = int64(0)
 															m.StepsLeft = __steps - 1
 															Fn264(m, int64(741058), int32(630), v322, v322)
@@ -167798,11 +167798,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 														}
 													}
 												} else {
-													v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+													v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 													if v316 != 0 {
 													} else {
 														v318 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v318)
+														*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v318)
 														v322 = int64(0)
 														m.StepsLeft = __steps - 1
 														Fn264(m, int64(741058), int32(630), v322, v322)
@@ -167825,11 +167825,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 													*(*int64)(unsafe.Add(mBase, uint32(v325))) = v332
 													*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v326+int64(8))))) = v332
 												} else {
-													v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+													v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 													if v316 != 0 {
 													} else {
 														v318 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v318)
+														*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v318)
 														v322 = int64(0)
 														m.StepsLeft = __steps - 1
 														Fn264(m, int64(741058), int32(630), v322, v322)
@@ -167860,11 +167860,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 												*(*int64)(unsafe.Add(mBase, uint32(v325))) = v332
 												*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v326+int64(8))))) = v332
 											} else {
-												v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+												v316 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 												if v316 != 0 {
 												} else {
 													v318 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v318)
+													*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v318)
 													v322 = int64(0)
 													m.StepsLeft = __steps - 1
 													Fn264(m, int64(741058), int32(630), v322, v322)
@@ -167892,11 +167892,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 													*(*int64)(unsafe.Add(mBase, uint32(v415))) = v422
 													*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v416+int64(8))))) = v422
 												} else {
-													v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+													v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 													if v406 != 0 {
 													} else {
 														v408 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v408)
+														*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v408)
 														v412 = int64(0)
 														m.StepsLeft = __steps - 1
 														Fn264(m, int64(741058), int32(630), v412, v412)
@@ -167905,11 +167905,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 													}
 												}
 											} else {
-												v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+												v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 												if v406 != 0 {
 												} else {
 													v408 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v408)
+													*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v408)
 													v412 = int64(0)
 													m.StepsLeft = __steps - 1
 													Fn264(m, int64(741058), int32(630), v412, v412)
@@ -167932,11 +167932,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 												*(*int64)(unsafe.Add(mBase, uint32(v415))) = v422
 												*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v416+int64(8))))) = v422
 											} else {
-												v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+												v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 												if v406 != 0 {
 												} else {
 													v408 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v408)
+													*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v408)
 													v412 = int64(0)
 													m.StepsLeft = __steps - 1
 													Fn264(m, int64(741058), int32(630), v412, v412)
@@ -167967,11 +167967,11 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 											*(*int64)(unsafe.Add(mBase, uint32(v415))) = v422
 											*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v416+int64(8))))) = v422
 										} else {
-											v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+											v406 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 											if v406 != 0 {
 											} else {
 												v408 = int32(1)
-												*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v408)
+												*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v408)
 												v412 = int64(0)
 												m.StepsLeft = __steps - 1
 												Fn264(m, int64(741058), int32(630), v412, v412)
@@ -168105,7 +168105,7 @@ func Fn12688(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32 {
 						v566 = *(*int64)(unsafe.Add(mBase, _consts[46]))
 						*(*int64)(unsafe.Add(mBase, _consts[46])) = int64(0)
 						v573 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(608)))))
-						v575 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1317])))
+						v575 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1315])))
 						v581 = base.I32_wrap_i64(v573 + v575<<(uint(int64(2))%64) + int64(4))
 						v583 = *(*int32)(unsafe.Add(mBase, uint32(v581)))
 						*(*int32)(unsafe.Add(mBase, uint32(v581))) = v583 + int32(1)
@@ -169295,7 +169295,7 @@ L125:
 	goto L124
 L126:
 	;
-	v621 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+	v621 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 	if v621 != 0 {
 		goto L124
 	} else {
@@ -169392,7 +169392,7 @@ L144:
 L145:
 	;
 	v623 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v623)
+	*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v623)
 	v627 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(741058), int32(630), v627, v627)
@@ -169417,7 +169417,7 @@ L148:
 	goto L147
 L149:
 	;
-	v711 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1316])))
+	v711 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1314])))
 	if v711 != 0 {
 		goto L147
 	} else {
@@ -169514,7 +169514,7 @@ L167:
 L168:
 	;
 	v713 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v713)
+	*(*uint8)(unsafe.Add(mBase, _consts[1314])) = uint8(v713)
 	v717 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(741058), int32(630), v717, v717)
@@ -170643,7 +170643,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 								*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 								if v286 != int32(16) {
 								} else {
-									v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+									v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 									m.StepsLeft = __steps - 1
 									Fn2689(m, v291, int64(16), v239)
 									mBase = m.M
@@ -170671,7 +170671,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 							*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 							if v286 != int32(16) {
 							} else {
-								v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+								v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 								m.StepsLeft = __steps - 1
 								Fn2689(m, v291, int64(16), v239)
 								mBase = m.M
@@ -170691,7 +170691,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 				v301 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v228))+8))
 				if v301 == int32(0) {
 				} else {
-					v305 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+					v305 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 					m.StepsLeft = __steps - 1
 					Fn2689(m, v305, base.I64_extend_i32_u(v301), v228+int64(16))
 					mBase = m.M
@@ -170800,7 +170800,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 									*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 									if v286 != int32(16) {
 									} else {
-										v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+										v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 										m.StepsLeft = __steps - 1
 										Fn2689(m, v291, int64(16), v239)
 										mBase = m.M
@@ -170828,7 +170828,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 								*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 								if v286 != int32(16) {
 								} else {
-									v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+									v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 									m.StepsLeft = __steps - 1
 									Fn2689(m, v291, int64(16), v239)
 									mBase = m.M
@@ -170848,7 +170848,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 					v301 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v228))+8))
 					if v301 == int32(0) {
 					} else {
-						v305 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+						v305 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 						m.StepsLeft = __steps - 1
 						Fn2689(m, v305, base.I64_extend_i32_u(v301), v228+int64(16))
 						mBase = m.M
@@ -170917,10 +170917,10 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 					v334 = *(*int32)(unsafe.Add(mBase, uint32(v332)))
 					*(*int32)(unsafe.Add(mBase, uint32(v332))) = v334 + int32(512)
 					v338 = int32(1631504)
-					v340 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1236])))
+					v340 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1234])))
 					v341 = int32(1)
 					v342 = v340 + v341
-					*(*uint16)(unsafe.Add(mBase, _consts[1236])) = uint16(v342)
+					*(*uint16)(unsafe.Add(mBase, _consts[1234])) = uint16(v342)
 					v347 = v328 + base.I64_extend_i32_u(v83)*int64(272)
 					v349 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88))+4)))
 					if v349&v341 == int32(0) {
@@ -170933,7 +170933,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 					} else {
 						v369 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88+int64(8)))))
 						v371 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, _consts[1318])) = uint8(v371)
+						*(*uint8)(unsafe.Add(mBase, _consts[1316])) = uint8(v371)
 						v376 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v369+int64(32)))))
 						m.StepsLeft = __steps - 1
 						v378 = m.T0[base.I32_wrap_i64(v376)].(func(*base.Module, int64, int64) int32)(m, v143, v88)
@@ -170957,9 +170957,9 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 					} else {
 					}
 					v405 = int32(1631504)
-					v407 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1236])))
+					v407 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1234])))
 					v409 = v407 - int32(1)
-					*(*uint16)(unsafe.Add(mBase, _consts[1236])) = uint16(v409)
+					*(*uint16)(unsafe.Add(mBase, _consts[1234])) = uint16(v409)
 					v413 = m.G1
 					v415 = v413 + int64(8)
 					v417 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v415))))
@@ -171107,7 +171107,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 										*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 										if v286 != int32(16) {
 										} else {
-											v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+											v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 											m.StepsLeft = __steps - 1
 											Fn2689(m, v291, int64(16), v239)
 											mBase = m.M
@@ -171135,7 +171135,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 									*(*int32)(unsafe.Add(mBase, uint32(v276)+8)) = v286
 									if v286 != int32(16) {
 									} else {
-										v291 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+										v291 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 										m.StepsLeft = __steps - 1
 										Fn2689(m, v291, int64(16), v239)
 										mBase = m.M
@@ -171155,7 +171155,7 @@ func Fn12708(m *base.Module, l0 int64, l1 int64) int32 {
 						v301 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v228))+8))
 						if v301 == int32(0) {
 						} else {
-							v305 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+							v305 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 							m.StepsLeft = __steps - 1
 							Fn2689(m, v305, base.I64_extend_i32_u(v301), v228+int64(16))
 							mBase = m.M
@@ -172165,8 +172165,8 @@ func Fn12731(m *base.Module) int32 {
 L1:
 	;
 	v19 = int32(11369776)
-	v21 = *(*int32)(unsafe.Add(mBase, _consts[1319]))
-	*(*int32)(unsafe.Add(mBase, _consts[1319])) = v21 + int32(1)
+	v21 = *(*int32)(unsafe.Add(mBase, _consts[1317]))
+	*(*int32)(unsafe.Add(mBase, _consts[1317])) = v21 + int32(1)
 	if v21 != 0 {
 		goto L9
 	} else {
@@ -172215,9 +172215,9 @@ L8:
 	}
 L9:
 	;
-	v142 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1320])))
-	v144 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1321])))
-	v146 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1322])))
+	v142 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1318])))
+	v144 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1319])))
+	v146 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1320])))
 	if v142|(v144|v146) == int32(0) {
 		goto L27
 	} else {
@@ -172234,7 +172234,7 @@ L10:
 	goto L14
 L11:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1323])) = v133
+	*(*int64)(unsafe.Add(mBase, _consts[1321])) = v133
 	if v133 != int64(0) {
 		goto L9
 	} else {
@@ -172249,7 +172249,7 @@ L12:
 	goto L11
 L13:
 	;
-	v58 = *(*int64)(unsafe.Add(mBase, _consts[980]))
+	v58 = *(*int64)(unsafe.Add(mBase, _consts[978]))
 	m.StepsLeft = __steps - 1
 	v61 = Fn2677(m, v58, int32(2336), int64(1088))
 	mBase = m.M
@@ -172333,12 +172333,12 @@ L23:
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v61+int64(4))))) = int32(1)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v61+int64(8))))) = int64(5736)
 	v118 = int32(1598608)
-	v119 = *(*int64)(unsafe.Add(mBase, _consts[1324]))
+	v119 = *(*int64)(unsafe.Add(mBase, _consts[1322]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v61+int64(32))))) = v119
 	v122 = v61 + int64(24)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v122)))) = int64(1598600)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v119)))) = v122
-	*(*int64)(unsafe.Add(mBase, _consts[1324])) = v122
+	*(*int64)(unsafe.Add(mBase, _consts[1322])) = v122
 	v133 = v61
 	goto L12
 L24:
@@ -172354,14 +172354,14 @@ L26:
 	goto L8
 L27:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1325])) = int64(873216)
+	*(*int64)(unsafe.Add(mBase, _consts[1323])) = int64(873216)
 	goto L26
 L28:
 	;
 	goto L29
 L29:
 	;
-	v155 = int64(*(*uint8)(unsafe.Add(mBase, _consts[1326])))
+	v155 = int64(*(*uint8)(unsafe.Add(mBase, _consts[1324])))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v155<<(uint(int64(3))%64)+int64(11369552))))) = int64(873216)
 	goto L26
 L30:
@@ -172431,7 +172431,7 @@ L39:
 	v215 = Fn2315(m, int64(874736), int32(80), v201, int32(16))
 	mBase = m.M
 	__steps = m.StepsLeft
-	*(*int64)(unsafe.Add(mBase, _consts[1327])) = v215
+	*(*int64)(unsafe.Add(mBase, _consts[1325])) = v215
 	m.G0 = v198 + v197
 	if v215 == int64(0) {
 		goto L41
@@ -172464,7 +172464,7 @@ L44:
 	Fn1128(m, v229)
 	mBase = m.M
 	__steps = m.StepsLeft
-	v232 = *(*int64)(unsafe.Add(mBase, _consts[1069]))
+	v232 = *(*int64)(unsafe.Add(mBase, _consts[1067]))
 	m.StepsLeft = __steps - 1
 	v233 = Fn10186(m, v232, int64(1618080))
 	mBase = m.M
@@ -172524,7 +172524,7 @@ L49:
 	goto L50
 L50:
 	;
-	v830 = *(*int64)(unsafe.Add(mBase, _consts[1327]))
+	v830 = *(*int64)(unsafe.Add(mBase, _consts[1325]))
 	m.StepsLeft = __steps - 1
 	Fn2316(m, v830)
 	mBase = m.M
@@ -172551,7 +172551,7 @@ L52:
 	goto L51
 L53:
 	;
-	v248 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1067])))
+	v248 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1065])))
 	if v248&int32(1) == int32(0) {
 		v292 = v246
 		goto L52
@@ -172668,7 +172668,7 @@ L69:
 	v725 = m.G0
 	v727 = v725 - int64(32)
 	m.G0 = v727
-	v730 = *(*int64)(unsafe.Add(mBase, _consts[1328]))
+	v730 = *(*int64)(unsafe.Add(mBase, _consts[1326]))
 	v731 = base.I32_wrap_i64(v727)
 	*(*int64)(unsafe.Add(mBase, uint32(v731)+8)) = v727
 	*(*int64)(unsafe.Add(mBase, uint32(v731))) = v727
@@ -172694,11 +172694,11 @@ L71:
 L72:
 	;
 	v309 = int32(1595880)
-	v310 = *(*int64)(unsafe.Add(mBase, _consts[1329]))
+	v310 = *(*int64)(unsafe.Add(mBase, _consts[1327]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(1618512))))) = v310
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v298)))) = int64(1595872)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v310)))) = v298
-	*(*int64)(unsafe.Add(mBase, _consts[1329])) = v298
+	*(*int64)(unsafe.Add(mBase, _consts[1327])) = v298
 	goto L74
 L73:
 	;
@@ -172804,11 +172804,11 @@ L89:
 L90:
 	;
 	v402 = int32(1595864)
-	v403 = *(*int64)(unsafe.Add(mBase, _consts[1330]))
+	v403 = *(*int64)(unsafe.Add(mBase, _consts[1328]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(1618184))))) = v403
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v323)))) = int64(1595856)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v403)))) = v323
-	*(*int64)(unsafe.Add(mBase, _consts[1330])) = v323
+	*(*int64)(unsafe.Add(mBase, _consts[1328])) = v323
 	m.StepsLeft = __steps - 1
 	Fn1107(m, int64(11368560))
 	mBase = m.M
@@ -172874,12 +172874,12 @@ L97:
 	goto L95
 L98:
 	;
-	v423 = *(*int64)(unsafe.Add(mBase, _consts[1331]))
+	v423 = *(*int64)(unsafe.Add(mBase, _consts[1329]))
 	v427 = int32(1618512)
-	v428 = *(*int64)(unsafe.Add(mBase, _consts[1332]))
+	v428 = *(*int64)(unsafe.Add(mBase, _consts[1330]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v423+int64(8))))) = v428
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v428)))) = v423
-	*(*int64)(unsafe.Add(mBase, _consts[1332])) = int64(290)
+	*(*int64)(unsafe.Add(mBase, _consts[1330])) = int64(290)
 	v435 = int32(1513448)
 	v437 = *(*int64)(unsafe.Add(mBase, _consts[56]))
 	*(*int64)(unsafe.Add(mBase, _consts[56])) = v437 + int64(2)
@@ -173190,7 +173190,7 @@ L137:
 	}
 L138:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1333])) = int64(6779)
+	*(*int64)(unsafe.Add(mBase, _consts[1331])) = int64(6779)
 	v672 = int64(11362072)
 	v675 = base.I32_wrap_i64(v672)
 	v678 = *(*int64)(unsafe.Add(mBase, uint32(v675)))
@@ -173280,7 +173280,7 @@ L153:
 	goto L152
 L154:
 	;
-	v697 = *(*int64)(unsafe.Add(mBase, _consts[1328]))
+	v697 = *(*int64)(unsafe.Add(mBase, _consts[1326]))
 	if v697 == int64(1592712) {
 		goto L153
 	} else {
@@ -173407,9 +173407,9 @@ L168:
 	goto L159
 L169:
 	;
-	v851 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1320])))
-	v853 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1321])))
-	v855 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1322])))
+	v851 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1318])))
+	v853 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1319])))
+	v855 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1320])))
 	if v851|(v853|v855) == int32(0) {
 		goto L177
 	} else {
@@ -173452,7 +173452,7 @@ L176:
 	goto L180
 L177:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1325])) = int64(0)
+	*(*int64)(unsafe.Add(mBase, _consts[1323])) = int64(0)
 	goto L176
 L178:
 	;
@@ -173464,9 +173464,9 @@ L179:
 L180:
 	;
 	v881 = int32(11369776)
-	v883 = *(*int32)(unsafe.Add(mBase, _consts[1319]))
+	v883 = *(*int32)(unsafe.Add(mBase, _consts[1317]))
 	v885 = v883 - int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[1319])) = v885
+	*(*int32)(unsafe.Add(mBase, _consts[1317])) = v885
 	if v885 != 0 {
 		goto L181
 	} else {
@@ -173486,7 +173486,7 @@ L181:
 	}
 L182:
 	;
-	v888 = *(*int64)(unsafe.Add(mBase, _consts[1323]))
+	v888 = *(*int64)(unsafe.Add(mBase, _consts[1321]))
 	v890 = v888 + int64(4)
 	v891 = base.I32_wrap_i64(v890)
 	v893 = *(*int32)(unsafe.Add(mBase, uint32(v891)))
@@ -174345,7 +174345,7 @@ L7:
 	goto L4
 L8:
 	;
-	v34 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1334])))
+	v34 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1332])))
 	if v34 != 0 {
 		goto L3
 	} else {
@@ -174354,7 +174354,7 @@ L8:
 L9:
 	;
 	v36 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1334])) = uint8(v36)
+	*(*uint8)(unsafe.Add(mBase, _consts[1332])) = uint8(v36)
 	v38 = base.I32_wrap_i64(v14)
 	v39 = int64(874800)
 	*(*int64)(unsafe.Add(mBase, uint32(v38))) = v39
@@ -175382,7 +175382,7 @@ L1:
 L2:
 	;
 	v61 = int64(0)
-	v63 = *(*int64)(unsafe.Add(mBase, _consts[1327]))
+	v63 = *(*int64)(unsafe.Add(mBase, _consts[1325]))
 	v64 = int32(2080)
 	v70 = m.G0
 	v72 = v70 - int64(32)
@@ -176188,7 +176188,7 @@ L122:
 	}
 L123:
 	;
-	v782 = *(*int64)(unsafe.Add(mBase, _consts[1327]))
+	v782 = *(*int64)(unsafe.Add(mBase, _consts[1325]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v782, v250)
 	mBase = m.M
@@ -179177,7 +179177,7 @@ L76:
 L77:
 	;
 	v285 = int32(-14)
-	v287 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1335])))
+	v287 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1333])))
 	if v287 != 0 {
 		v312 = v285
 		goto L73
@@ -179190,7 +179190,7 @@ L78:
 L79:
 	;
 	v289 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1335])) = uint8(v289)
+	*(*uint8)(unsafe.Add(mBase, _consts[1333])) = uint8(v289)
 	v293 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(876750), int32(57), v293, v293)
@@ -182243,7 +182243,7 @@ L7:
 	goto L8
 L8:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, _consts[1054]))
+	v33 = *(*int32)(unsafe.Add(mBase, _consts[1052]))
 	if v33 <= int32(0) {
 		goto L10
 	} else {
@@ -182317,7 +182317,7 @@ L18:
 	goto L17
 L19:
 	;
-	v224 = *(*int64)(unsafe.Add(mBase, _consts[1336]))
+	v224 = *(*int64)(unsafe.Add(mBase, _consts[1334]))
 	v470 = v222
 	v471 = v224
 	goto L13
@@ -182504,7 +182504,7 @@ L48:
 	goto L38
 L49:
 	;
-	v401 = *(*int64)(unsafe.Add(mBase, _consts[1337]))
+	v401 = *(*int64)(unsafe.Add(mBase, _consts[1335]))
 	v404 = m.G1
 	v406 = v404 + int64(8)
 	v408 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v406))))
@@ -182787,7 +182787,7 @@ L92:
 	v477 = m.G0
 	v479 = v477 - int64(16)
 	m.G0 = v479
-	v482 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v482 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v484 = Fn2659(m, v482, int32(10272))
 	mBase = m.M
@@ -182830,7 +182830,7 @@ L96:
 	goto L93
 L97:
 	;
-	v529 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1338])))
+	v529 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1336])))
 	if v529 == int32(0) {
 		goto L100
 	} else {
@@ -182866,7 +182866,7 @@ L99:
 L100:
 	;
 	v533 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1338])) = uint8(v533)
+	*(*uint8)(unsafe.Add(mBase, _consts[1336])) = uint8(v533)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(733488), int32(464), int64(737726), int64(0))
 	mBase = m.M
@@ -183548,7 +183548,7 @@ L5:
 	goto L2
 L6:
 	;
-	v21 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1339])))
+	v21 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1337])))
 	if v21 != 0 {
 		goto L1
 	} else {
@@ -183557,7 +183557,7 @@ L6:
 L7:
 	;
 	v23 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1339])) = uint8(v23)
+	*(*uint8)(unsafe.Add(mBase, _consts[1337])) = uint8(v23)
 	v25 = base.I32_wrap_i64(v9)
 	v26 = int64(877439)
 	*(*int64)(unsafe.Add(mBase, uint32(v25)+32)) = v26
@@ -183636,7 +183636,7 @@ L15:
 	*(*int64)(unsafe.Add(mBase, uint32(v56)+64)) = v63
 	*(*int64)(unsafe.Add(mBase, uint32(v56)+72)) = v49 + int64(240)
 	*(*int64)(unsafe.Add(mBase, uint32(v56)+56)) = v57
-	v80 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v80 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	goto L17
 L16:
 	;
@@ -184145,7 +184145,7 @@ L88:
 	v499 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))))
 	*(*int64)(unsafe.Add(mBase, uint32(v488)+72)) = v499 + int64(240)
 	*(*int64)(unsafe.Add(mBase, uint32(v488)+56)) = v492
-	v514 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v514 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	goto L92
 L89:
 	;
@@ -193228,7 +193228,7 @@ func Fn12949(m *base.Module) int32 {
 	goto L1
 L1:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1340])) = int64(-19)
+	*(*int64)(unsafe.Add(mBase, _consts[1338])) = int64(-19)
 	v37 = int64(903944)
 	v43 = m.G0
 	v45 = v43 - int64(48)
@@ -193259,7 +193259,7 @@ L4:
 	goto L3
 L5:
 	;
-	v86 = *(*int64)(unsafe.Add(mBase, _consts[557]))
+	v86 = *(*int64)(unsafe.Add(mBase, _consts[555]))
 	m.StepsLeft = __steps - 1
 	v89 = Fn2677(m, v86, int32(3520), int64(352))
 	mBase = m.M
@@ -193380,7 +193380,7 @@ L18:
 	;
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v89+int64(344))))) = v37
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v89+int64(56))))) = int64(567024)
-	v164 = *(*int64)(unsafe.Add(mBase, _consts[860]))
+	v164 = *(*int64)(unsafe.Add(mBase, _consts[858]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v89+int64(48))))) = v164
 	m.StepsLeft = __steps - 1
 	v166 = Fn14026(m, v89)
@@ -193630,7 +193630,7 @@ L51:
 	v334 = int64(0)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(11385688))))) = v334
 	v337 = int32(0)
-	v340 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v340 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	v343 = Fn4373(m, int64(903368), v337, v340, int64(882552), v337, int64(11385680))
 	mBase = m.M
@@ -193916,7 +193916,7 @@ L92:
 	v580 = int64(0)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(11385736))))) = v580
 	v583 = int32(0)
-	v586 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v586 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	v589 = Fn4373(m, int64(905298), v583, v586, int64(882552), v583, int64(11385728))
 	mBase = m.M
@@ -194086,8 +194086,8 @@ L115:
 	mBase = m.M
 	__steps = m.StepsLeft
 	v770 = int32(1619536)
-	v771 = *(*int64)(unsafe.Add(mBase, _consts[1342]))
-	*(*int64)(unsafe.Add(mBase, _consts[1342])) = v766
+	v771 = *(*int64)(unsafe.Add(mBase, _consts[1340]))
+	*(*int64)(unsafe.Add(mBase, _consts[1340])) = v766
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(1620176))))) = v771
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v766)))) = int64(1619528)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v771)))) = v766
@@ -194129,7 +194129,7 @@ L120:
 	goto L121
 L121:
 	;
-	v1427 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v1427 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	Fn4375(m, int64(903368), v1427)
 	mBase = m.M
@@ -194238,7 +194238,7 @@ L137:
 	v849 = int64(0)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(11385752))))) = v849
 	v852 = int32(0)
-	v855 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v855 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	v858 = Fn4373(m, int64(909872), v852, v855, int64(882552), v852, int64(11385744))
 	mBase = m.M
@@ -194404,8 +194404,8 @@ L159:
 	mBase = m.M
 	__steps = m.StepsLeft
 	v1034 = int32(1619536)
-	v1035 = *(*int64)(unsafe.Add(mBase, _consts[1342]))
-	*(*int64)(unsafe.Add(mBase, _consts[1342])) = v1030
+	v1035 = *(*int64)(unsafe.Add(mBase, _consts[1340]))
+	*(*int64)(unsafe.Add(mBase, _consts[1340])) = v1030
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(int64(1620736))))) = v1035
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1030)))) = int64(1619528)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1035)))) = v1030
@@ -194420,7 +194420,7 @@ L160:
 	goto L122
 L161:
 	;
-	v1056 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1343])))
+	v1056 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1341])))
 	if base.Ui32(int32(3)) <= base.Ui32(v1056) {
 		goto L164
 	} else {
@@ -194475,7 +194475,7 @@ L166:
 	}
 L167:
 	;
-	v1074 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1343])))
+	v1074 = int32(*(*uint16)(unsafe.Add(mBase, _consts[1341])))
 	v1077 = int64(1619608)
 	goto L176
 L168:
@@ -194522,11 +194522,11 @@ L174:
 L175:
 	;
 	v1091 = int32(1619616)
-	v1092 = *(*int64)(unsafe.Add(mBase, _consts[1344]))
+	v1092 = *(*int64)(unsafe.Add(mBase, _consts[1342]))
 	v1094 = int64(1619560)
-	*(*int64)(unsafe.Add(mBase, _consts[1344])) = v1094
-	*(*int64)(unsafe.Add(mBase, _consts[1345])) = v1092
-	*(*int64)(unsafe.Add(mBase, _consts[1346])) = int64(1619608)
+	*(*int64)(unsafe.Add(mBase, _consts[1342])) = v1094
+	*(*int64)(unsafe.Add(mBase, _consts[1343])) = v1092
+	*(*int64)(unsafe.Add(mBase, _consts[1344])) = int64(1619608)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1092)))) = v1094
 	v1106 = int32(0)
 	goto L174
@@ -194607,7 +194607,7 @@ L189:
 	goto L190
 L190:
 	;
-	v1129 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v1129 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	Fn4375(m, int64(909872), v1129)
 	mBase = m.M
@@ -194751,7 +194751,7 @@ L206:
 	goto L197
 L207:
 	;
-	v1304 = *(*int64)(unsafe.Add(mBase, _consts[1341]))
+	v1304 = *(*int64)(unsafe.Add(mBase, _consts[1339]))
 	m.StepsLeft = __steps - 1
 	Fn4375(m, int64(905298), v1304)
 	mBase = m.M
@@ -195021,7 +195021,7 @@ L243:
 	goto L242
 L244:
 	;
-	v1604 = *(*int64)(unsafe.Add(mBase, _consts[860]))
+	v1604 = *(*int64)(unsafe.Add(mBase, _consts[858]))
 	if v1604 == int64(0) {
 		goto L243
 	} else {
@@ -195029,7 +195029,7 @@ L244:
 	}
 L245:
 	;
-	v1608 = *(*int64)(unsafe.Add(mBase, _consts[860]))
+	v1608 = *(*int64)(unsafe.Add(mBase, _consts[858]))
 	v1610 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1608))))
 	if v1608 == v1610 {
 		goto L247
@@ -195542,7 +195542,7 @@ L38:
 	return v422 | base.B2i32(v451 == int32(0))
 L39:
 	;
-	v360 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v360 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v363 = Fn2677(m, v360, int32(3520), int64(64))
 	mBase = m.M
@@ -196268,7 +196268,7 @@ L46:
 	goto L47
 L47:
 	;
-	v236 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v236 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v239 = Fn2677(m, v236, int32(3520), int64(56))
 	mBase = m.M
@@ -196966,7 +196966,7 @@ func Fn13007(m *base.Module, l0 int64, l1 int64) int32 {
 	v23 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v21))))
 	v25 = v23 & int32(65532)
 	*(*uint16)(unsafe.Add(mBase, uint32(v21))) = uint16(v25)
-	v34 = *(*int32)(unsafe.Add(mBase, _consts[1347]))
+	v34 = *(*int32)(unsafe.Add(mBase, _consts[1345]))
 	if v34 == v7 {
 		goto L2
 	} else {
@@ -197215,7 +197215,7 @@ L33:
 L34:
 	;
 	v198 = int64(0)
-	v210 = *(*int64)(unsafe.Add(mBase, _consts[1348]))
+	v210 = *(*int64)(unsafe.Add(mBase, _consts[1346]))
 	if v210 == v198 {
 		v388 = v198
 		goto L38
@@ -198757,7 +198757,7 @@ L23:
 	goto L17
 L24:
 	;
-	v142 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v142 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v148 = Fn2659(m, v142, v113&int32(64)<<(uint(int32(11))%32)|v75)
 	mBase = m.M
@@ -199075,9 +199075,9 @@ L62:
 	v432 = *(*int64)(unsafe.Add(mBase, _consts[46]))
 	*(*int64)(unsafe.Add(mBase, _consts[46])) = int64(0)
 	v437 = int32(1631496)
-	v438 = *(*int64)(unsafe.Add(mBase, _consts[973]))
+	v438 = *(*int64)(unsafe.Add(mBase, _consts[971]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v329)))) = v438
-	*(*int64)(unsafe.Add(mBase, _consts[973])) = v329
+	*(*int64)(unsafe.Add(mBase, _consts[971])) = v329
 	v444 = int32(1631360)
 	v446 = *(*int32)(unsafe.Add(mBase, _consts[86]))
 	*(*int32)(unsafe.Add(mBase, _consts[86])) = v446 | base.I32_wrap_i64(int64(1)<<(uint(base.I64_extend_i32_u(v429))%64))
@@ -203800,7 +203800,7 @@ L110:
 	goto L104
 L111:
 	;
-	v497 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v497 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v497 != int64(1619528) {
 		goto L118
 	} else {
@@ -206217,7 +206217,7 @@ L84:
 	goto L75
 L85:
 	;
-	v477 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v477 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v477 != int64(1619528) {
 		goto L92
 	} else {
@@ -210820,7 +210820,7 @@ L91:
 	goto L82
 L92:
 	;
-	v494 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v494 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v494 != int64(1619528) {
 		goto L99
 	} else {
@@ -212095,7 +212095,7 @@ L110:
 	goto L109
 L111:
 	;
-	v520 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v520 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v520 != int64(1619528) {
 		goto L118
 	} else {
@@ -213272,7 +213272,7 @@ L74:
 	goto L39
 L75:
 	;
-	v418 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v418 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v418 != int64(1619528) {
 		goto L82
 	} else {
@@ -213593,7 +213593,7 @@ L121:
 	}
 L122:
 	;
-	v611 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v611 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v611 != int64(1619528) {
 		goto L129
 	} else {
@@ -218126,7 +218126,7 @@ L45:
 	goto L39
 L46:
 	;
-	v186 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v186 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v186 != int64(1619528) {
 		goto L53
 	} else {
@@ -218740,7 +218740,7 @@ L138:
 	goto L125
 L139:
 	;
-	v593 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v593 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v593 != int64(1619528) {
 		goto L146
 	} else {
@@ -220580,7 +220580,7 @@ L49:
 	}
 L50:
 	;
-	v263 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v254)+uint32(_consts[1350]))))
+	v263 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v254)+uint32(_consts[1348]))))
 	v322 = v263
 	goto L43
 L51:
@@ -221387,7 +221387,7 @@ L48:
 	}
 L49:
 	;
-	v329 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v329 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v329 != int64(1619528) {
 		goto L56
 	} else {
@@ -222106,7 +222106,7 @@ L48:
 	}
 L49:
 	;
-	v321 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v321 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v321 != int64(1619528) {
 		goto L56
 	} else {
@@ -222958,7 +222958,7 @@ L43:
 	}
 L44:
 	;
-	v220 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v220 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v220 != int64(1619528) {
 		goto L51
 	} else {
@@ -223162,7 +223162,7 @@ L74:
 	}
 L75:
 	;
-	v345 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v345 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v345 != int64(1619528) {
 		goto L82
 	} else {
@@ -223451,7 +223451,7 @@ L118:
 	}
 L119:
 	;
-	v531 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v531 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v531 != int64(1619528) {
 		goto L126
 	} else {
@@ -224787,7 +224787,7 @@ L87:
 	}
 L88:
 	;
-	v643 = *(*int64)(unsafe.Add(mBase, _consts[1349]))
+	v643 = *(*int64)(unsafe.Add(mBase, _consts[1347]))
 	if v643 != int64(1619528) {
 		goto L95
 	} else {
@@ -229938,7 +229938,7 @@ L231:
 L232:
 	;
 	v1176 = int32(6)
-	v1181 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v1181 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v1184 = Fn2677(m, v1181, int32(3520), int64(80))
 	mBase = m.M
@@ -230912,7 +230912,7 @@ L32:
 	goto L33
 L33:
 	;
-	v101 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1351]))))
+	v101 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1349]))))
 	v102 = v101
 	goto L17
 L34:
@@ -233153,7 +233153,7 @@ L122:
 L123:
 	;
 	v859 = int32(13)
-	v864 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v864 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v867 = Fn2677(m, v864, int32(3520), int64(80))
 	mBase = m.M
@@ -237280,7 +237280,7 @@ L129:
 	goto L128
 L130:
 	;
-	v665 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v665 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v668 = Fn2677(m, v665, int32(3520), int64(72))
 	mBase = m.M
@@ -238741,7 +238741,7 @@ L74:
 L75:
 	;
 	v1333 = int32(27)
-	v1338 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v1338 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v1341 = Fn2677(m, v1338, int32(3520), int64(80))
 	mBase = m.M
@@ -240942,7 +240942,7 @@ func Fn13358(m *base.Module, l0 int64, l1 int64, l2 int32) {
 			}
 		} else {
 			if l2 != 0 {
-				v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1351]))))
+				v62 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1349]))))
 				v328 = v62
 				v333 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(48)))))
 				v337 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(184))))))
@@ -243870,7 +243870,7 @@ func Fn13362(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int32) i
 									*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2682))))) = uint8(base.B2i32(v3 == int32(65)))
 									*(*uint8)(unsafe.Add(mBase, uint32(v478))) = uint8(v484)
 									*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2352))))) = v495
-									v513 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+									v513 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 									m.StepsLeft = __steps - 1
 									v516 = Fn2677(m, v513, int32(3520), int64(80))
 									mBase = m.M
@@ -244610,7 +244610,7 @@ func Fn13362(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int32) i
 									*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2682))))) = uint8(base.B2i32(v3 == int32(65)))
 									*(*uint8)(unsafe.Add(mBase, uint32(v478))) = uint8(v484)
 									*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2352))))) = v495
-									v513 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+									v513 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 									m.StepsLeft = __steps - 1
 									v516 = Fn2677(m, v513, int32(3520), int64(80))
 									mBase = m.M
@@ -245354,7 +245354,7 @@ func Fn13362(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int32) i
 											*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2682))))) = uint8(base.B2i32(v3 == int32(65)))
 											*(*uint8)(unsafe.Add(mBase, uint32(v478))) = uint8(v484)
 											*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(2352))))) = v495
-											v513 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+											v513 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 											m.StepsLeft = __steps - 1
 											v516 = Fn2677(m, v513, int32(3520), int64(80))
 											mBase = m.M
@@ -247688,7 +247688,7 @@ L111:
 L112:
 	;
 	v801 = int32(41)
-	v806 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v806 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v809 = Fn2677(m, v806, int32(3520), int64(80))
 	mBase = m.M
@@ -248861,7 +248861,7 @@ L20:
 	goto L21
 L21:
 	;
-	v34 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1351]))))
+	v34 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1349]))))
 	v35 = v34
 	goto L6
 L22:
@@ -252087,7 +252087,7 @@ L136:
 L137:
 	;
 	v890 = int32(42)
-	v894 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v894 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v897 = Fn2677(m, v894, int32(3520), int64(80))
 	mBase = m.M
@@ -254108,7 +254108,7 @@ L104:
 L105:
 	;
 	v636 = int32(45)
-	v640 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v640 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v643 = Fn2677(m, v640, int32(3520), int64(80))
 	mBase = m.M
@@ -255922,7 +255922,7 @@ L113:
 	goto L95
 L114:
 	;
-	v574 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+	v574 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 	m.StepsLeft = __steps - 1
 	v577 = Fn2677(m, v574, int32(3520), int64(64))
 	mBase = m.M
@@ -257262,7 +257262,7 @@ L53:
 L54:
 	;
 	v746 = int32(49)
-	v750 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v750 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v753 = Fn2677(m, v750, int32(3520), int64(80))
 	mBase = m.M
@@ -261393,7 +261393,7 @@ func Fn13403(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32 {
 									v1307 = v870
 								} else {
 									v871 = int32(58)
-									v876 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+									v876 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 									m.StepsLeft = __steps - 1
 									v879 = Fn2677(m, v876, int32(3520), int64(80))
 									mBase = m.M
@@ -264994,7 +264994,7 @@ L297:
 L298:
 	;
 	v1229 = int32(69)
-	v1233 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v1233 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v1236 = Fn2677(m, v1233, int32(3520), int64(80))
 	mBase = m.M
@@ -266155,7 +266155,7 @@ func Fn13425(m *base.Module, l0 int64, l1 int64, l2 int32) {
 		if base.Ui32(l2) < base.Ui32(int32(64)) {
 			v40 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(56)))))
 			if l2 != 0 {
-				v43 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1351]))))
+				v43 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1349]))))
 				v388 = v43
 				v389 = v40
 				v394 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(48)))))
@@ -267938,9 +267938,9 @@ func Fn13429(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32 {
 						v74 = v22
 					} else {
 						v50 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(3840)))))
-						v55 = *(*int64)(unsafe.Add(mBase, _consts[1352]))
+						v55 = *(*int64)(unsafe.Add(mBase, _consts[1350]))
 						*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v14+int64(2))))) = v55
-						v61 = *(*int64)(unsafe.Add(mBase, _consts[1353]))
+						v61 = *(*int64)(unsafe.Add(mBase, _consts[1351]))
 						*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v14+int64(10))))) = v61
 						v63 = int32(1)
 						*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v14+int64(18))))) = base.I32_wrap_i64(int64(base.Ui64(v50)>>(uint(int64(50))%64))) & v63
@@ -267952,9 +267952,9 @@ func Fn13429(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32 {
 			if v78 != int64(0) {
 				v84 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(3840)))))
 				v88 = v14 + base.I64_extend_i32_u(v74)*int64(20)
-				v93 = *(*int64)(unsafe.Add(mBase, _consts[1354]))
+				v93 = *(*int64)(unsafe.Add(mBase, _consts[1352]))
 				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88+int64(2))))) = v93
-				v99 = *(*int64)(unsafe.Add(mBase, _consts[1355]))
+				v99 = *(*int64)(unsafe.Add(mBase, _consts[1353]))
 				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88+int64(10))))) = v99
 				v107 = int32(1)
 				*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v88+int64(18))))) = base.I32_wrap_i64(int64(base.Ui64(v84)>>(uint(int64(48))%64))) & v107
@@ -267968,22 +267968,22 @@ func Fn13429(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32 {
 			} else {
 				v124 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(3840)))))
 				v128 = v14 + base.I64_extend_i32_u(v113)*int64(20)
-				v133 = *(*int64)(unsafe.Add(mBase, _consts[1356]))
+				v133 = *(*int64)(unsafe.Add(mBase, _consts[1354]))
 				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v128+int64(2))))) = v133
-				v139 = *(*int64)(unsafe.Add(mBase, _consts[1357]))
+				v139 = *(*int64)(unsafe.Add(mBase, _consts[1355]))
 				*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v128+int64(10))))) = v139
 				v147 = int32(1)
 				*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v128+int64(18))))) = base.I32_wrap_i64(int64(base.Ui64(v124)>>(uint(int64(49))%64))) & v147
 				v153 = v113 + v147
 			}
 		}
-		v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1358])))
+		v156 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1356])))
 		v158 = v14 + int64(2)
 		v162 = v158 + base.I64_extend_i32_u(v153)*int64(20)
 		v163 = base.I32_wrap_i64(v162)
-		v165 = *(*int64)(unsafe.Add(mBase, _consts[1359]))
+		v165 = *(*int64)(unsafe.Add(mBase, _consts[1357]))
 		*(*int64)(unsafe.Add(mBase, uint32(v163)+8)) = v165
-		v169 = *(*int64)(unsafe.Add(mBase, _consts[1360]))
+		v169 = *(*int64)(unsafe.Add(mBase, _consts[1358]))
 		*(*int64)(unsafe.Add(mBase, uint32(v163))) = v169
 		*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v162+int64(16))))) = v156
 		v176 = v153 + int32(1)
@@ -267993,9 +267993,9 @@ func Fn13429(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32 {
 				v188 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+int64(3840)))))
 				v192 = v158 + base.I64_extend_i32_u(v176)*int64(20)
 				v193 = base.I32_wrap_i64(v192)
-				v195 = *(*int64)(unsafe.Add(mBase, _consts[1361]))
+				v195 = *(*int64)(unsafe.Add(mBase, _consts[1359]))
 				*(*int64)(unsafe.Add(mBase, uint32(v193))) = v195
-				v199 = *(*int64)(unsafe.Add(mBase, _consts[1362]))
+				v199 = *(*int64)(unsafe.Add(mBase, _consts[1360]))
 				*(*int64)(unsafe.Add(mBase, uint32(v193)+8)) = v199
 				*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v192+int64(16))))) = base.I32_wrap_i64(int64(base.Ui64(v188)>>(uint(int64(52))%64))) & int32(1)
 				v214 = v153 + int32(2)
@@ -268857,7 +268857,7 @@ L55:
 	goto L54
 L56:
 	;
-	v253 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v253 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v256 = Fn2677(m, v253, int32(3520), int64(88))
 	mBase = m.M
@@ -271786,7 +271786,7 @@ L207:
 L208:
 	;
 	v1378 = int32(84)
-	v1382 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v1382 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v1385 = Fn2677(m, v1382, int32(3520), int64(80))
 	mBase = m.M
@@ -273541,7 +273541,7 @@ L93:
 	goto L94
 L94:
 	;
-	v422 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1351]))))
+	v422 = int32(*(*uint8)(unsafe.Add(mBase, uint32(l2)+uint32(_consts[1349]))))
 	v423 = v422
 	goto L77
 L95:
@@ -276283,7 +276283,7 @@ L262:
 L263:
 	;
 	v1274 = int32(85)
-	v1278 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v1278 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v1281 = Fn2677(m, v1278, int32(3520), int64(80))
 	mBase = m.M
@@ -278534,7 +278534,7 @@ L123:
 L124:
 	;
 	v729 = int64(0)
-	v731 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v731 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v734 = Fn2677(m, v731, int32(3520), int64(96))
 	mBase = m.M
@@ -280404,7 +280404,7 @@ L96:
 	goto L95
 L97:
 	;
-	v596 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v596 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v599 = Fn2677(m, v596, int32(3520), int64(88))
 	mBase = m.M
@@ -286479,7 +286479,7 @@ L4:
 	goto L5
 L5:
 	;
-	v22 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1363])))
+	v22 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1361])))
 	if v22 != 0 {
 		goto L1
 	} else {
@@ -286491,7 +286491,7 @@ L6:
 L7:
 	;
 	v24 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1363])) = uint8(v24)
+	*(*uint8)(unsafe.Add(mBase, _consts[1361])) = uint8(v24)
 	v28 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(904294), int32(634), v28, v28)
@@ -288266,7 +288266,7 @@ L47:
 	goto L41
 L48:
 	;
-	v468 = *(*int64)(unsafe.Add(mBase, _consts[1043]))
+	v468 = *(*int64)(unsafe.Add(mBase, _consts[1041]))
 	m.StepsLeft = __steps - 1
 	v474 = Fn2659(m, v468, v439&int32(64)<<(uint(int32(11))%32)|v401)
 	mBase = m.M
@@ -289087,7 +289087,7 @@ func Fn13536(m *base.Module, l0 int64) int64 {
 		if v17&int64(131072) != v13 {
 			v75 = v2
 		} else {
-			v23 = *(*int64)(unsafe.Add(mBase, _consts[569]))
+			v23 = *(*int64)(unsafe.Add(mBase, _consts[567]))
 			m.StepsLeft = __steps - 1
 			v26 = Fn2677(m, v23, int32(3520), int64(64))
 			mBase = m.M
@@ -289126,7 +289126,7 @@ func Fn13536(m *base.Module, l0 int64) int64 {
 			m.StepsLeft = __steps
 			return v381
 		} else {
-			v81 = *(*int64)(unsafe.Add(mBase, _consts[557]))
+			v81 = *(*int64)(unsafe.Add(mBase, _consts[555]))
 			m.StepsLeft = __steps - 1
 			v84 = Fn2677(m, v81, int32(3520), int64(376))
 			mBase = m.M
@@ -290077,7 +290077,7 @@ func Fn13547(m *base.Module, l0 int64) {
 							v327 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v36-int64(544)))))
 							if v327&int64(32) != int64(0) {
 							} else {
-								v333 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1364])))
+								v333 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1362])))
 								v335 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(20)))))
 								v340 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v36-int64(658))))))
 								switch v340 - int32(3) {
@@ -290884,7 +290884,7 @@ func Fn13547(m *base.Module, l0 int64) {
 								}
 							}
 						} else {
-							v333 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1364])))
+							v333 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1362])))
 							v335 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(20)))))
 							v340 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v36-int64(658))))))
 							switch v340 - int32(3) {
@@ -291896,7 +291896,7 @@ func Fn13547(m *base.Module, l0 int64) {
 												*(*int64)(unsafe.Add(mBase, uint32(v803))) = v805 | int64(32)
 											} else {
 											}
-											v811 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1364])))
+											v811 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1362])))
 											if v811 != 0 {
 												v829 = int32(0)
 											} else {
@@ -291988,7 +291988,7 @@ func Fn13547(m *base.Module, l0 int64) {
 							v930 = v756 + int64(128)
 							switch base.I32_wrap_i64(base.I64_extend_i32_u(v927) & int64(255)) {
 							case 0:
-								v936 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1364])))
+								v936 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1362])))
 								if v936 != 0 {
 									v1412 = v929
 								} else {
@@ -296771,7 +296771,7 @@ L6:
 	goto L1
 L7:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l1)<<(uint(int64(2))%64)))+uint32(_consts[1365])))
+	v41 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l1)<<(uint(int64(2))%64)))+uint32(_consts[1363])))
 	v42 = v41
 	goto L9
 L8:
@@ -301112,7 +301112,7 @@ L69:
 	}
 L70:
 	;
-	v274 = *(*int64)(unsafe.Add(mBase, _consts[1366]))
+	v274 = *(*int64)(unsafe.Add(mBase, _consts[1364]))
 	if v274 == int64(1620152) {
 		v460 = v272
 		goto L68
@@ -301279,7 +301279,7 @@ L99:
 	if __steps < 0 {
 		__steps = base.StepsOut(m, __steps)
 	}
-	v371 = *(*int64)(unsafe.Add(mBase, _consts[1366]))
+	v371 = *(*int64)(unsafe.Add(mBase, _consts[1364]))
 	if v371 == int64(1620152) {
 		v460 = v366
 		goto L68
@@ -305845,7 +305845,7 @@ L97:
 	m.G0 = v516
 	v521 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v16+int64(312)))))
 	v523 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v16))))
-	v525 = *(*int64)(unsafe.Add(mBase, _consts[557]))
+	v525 = *(*int64)(unsafe.Add(mBase, _consts[555]))
 	m.StepsLeft = __steps - 1
 	v528 = Fn2677(m, v525, int32(2336), int64(488))
 	mBase = m.M
@@ -307907,21 +307907,21 @@ L9:
 	goto L2
 L10:
 	;
-	v440 = *(*int64)(unsafe.Add(mBase, _consts[1367]))
+	v440 = *(*int64)(unsafe.Add(mBase, _consts[1365]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(354))))) = v440
-	v446 = *(*int64)(unsafe.Add(mBase, _consts[1368]))
+	v446 = *(*int64)(unsafe.Add(mBase, _consts[1366]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(346))))) = v446
-	v452 = *(*int64)(unsafe.Add(mBase, _consts[1369]))
+	v452 = *(*int64)(unsafe.Add(mBase, _consts[1367]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(338))))) = v452
-	v458 = *(*int64)(unsafe.Add(mBase, _consts[1370]))
+	v458 = *(*int64)(unsafe.Add(mBase, _consts[1368]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(330))))) = v458
-	v464 = *(*int64)(unsafe.Add(mBase, _consts[1371]))
+	v464 = *(*int64)(unsafe.Add(mBase, _consts[1369]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(322))))) = v464
-	v470 = *(*int64)(unsafe.Add(mBase, _consts[1372]))
+	v470 = *(*int64)(unsafe.Add(mBase, _consts[1370]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(314))))) = v470
-	v476 = *(*int64)(unsafe.Add(mBase, _consts[1373]))
+	v476 = *(*int64)(unsafe.Add(mBase, _consts[1371]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(306))))) = v476
-	v482 = *(*int64)(unsafe.Add(mBase, _consts[1374]))
+	v482 = *(*int64)(unsafe.Add(mBase, _consts[1372]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(298))))) = v482
 	goto L3
 L11:
@@ -311316,7 +311316,7 @@ L136:
 	goto L131
 L137:
 	;
-	v911 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v902)<<(uint(int64(2))%64)))+uint32(_consts[1365])))
+	v911 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v902)<<(uint(int64(2))%64)))+uint32(_consts[1363])))
 	v912 = v911
 	goto L139
 L138:
@@ -322459,7 +322459,7 @@ L63:
 	}
 L64:
 	;
-	v361 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1375])))
+	v361 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1373])))
 	if v361 != 0 {
 		v372 = int64(0)
 		goto L63
@@ -322480,7 +322480,7 @@ L66:
 L67:
 	;
 	v363 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1375])) = uint8(v363)
+	*(*uint8)(unsafe.Add(mBase, _consts[1373])) = uint8(v363)
 	v367 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(910266), int32(57), v367, v367)
@@ -323203,7 +323203,7 @@ L2:
 L3:
 	;
 	v28 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(800))))))
-	v30 = *(*int64)(unsafe.Add(mBase, _consts[1376]))
+	v30 = *(*int64)(unsafe.Add(mBase, _consts[1374]))
 	if v30 == int64(0) {
 		goto L6
 	} else {
@@ -323481,7 +323481,7 @@ L45:
 	}
 L46:
 	;
-	v184 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v175)<<(uint(int64(2))%64)))+uint32(_consts[1365])))
+	v184 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v175)<<(uint(int64(2))%64)))+uint32(_consts[1363])))
 	v185 = v184
 	goto L48
 L47:
@@ -324823,7 +324823,7 @@ L106:
 	goto L102
 L107:
 	;
-	v635 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v635 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v635, v551)
 	mBase = m.M
@@ -324948,7 +324948,7 @@ L125:
 	goto L121
 L126:
 	;
-	v721 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v721 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v721, v34)
 	mBase = m.M
@@ -325171,7 +325171,7 @@ L158:
 	goto L154
 L159:
 	;
-	v911 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v911 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v911, v34)
 	mBase = m.M
@@ -325615,7 +325615,7 @@ L3:
 	v34 = *(*int64)(unsafe.Add(mBase, uint32(v32)+8))
 	*(*int64)(unsafe.Add(mBase, uint32(v32))) = v34
 	*(*int64)(unsafe.Add(mBase, uint32(v32)+24)) = v34
-	v39 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v39 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	v40 = int32(3136)
 	v41 = int64(0)
 	v46 = m.G0
@@ -325928,7 +325928,7 @@ L45:
 	goto L1
 L46:
 	;
-	v689 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v689 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v689, v226)
 	mBase = m.M
@@ -326233,7 +326233,7 @@ L89:
 	v505 = v226 + int64(128)
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v505)))) = v505
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v226+int64(136))))) = v505
-	v516 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v516 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	if base.Ui32(int32(10)) < base.Ui32(v516) {
 		goto L91
 	} else {
@@ -326275,7 +326275,7 @@ L94:
 	goto L91
 L95:
 	;
-	v530 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v530 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	if base.Ui32(v530) <= base.Ui32(int32(10)) {
 		goto L97
 	} else {
@@ -326291,11 +326291,11 @@ L96:
 L97:
 	;
 	v536 = int32(1627432)
-	v537 = *(*int64)(unsafe.Add(mBase, _consts[641]))
+	v537 = *(*int64)(unsafe.Add(mBase, _consts[639]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v526+int64(8))))) = v537
-	*(*int64)(unsafe.Add(mBase, _consts[641])) = v526
+	*(*int64)(unsafe.Add(mBase, _consts[639])) = v526
 	v543 = v530 + int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[640])) = v543
+	*(*int32)(unsafe.Add(mBase, _consts[638])) = v543
 	v550 = v543
 	goto L96
 L98:
@@ -326308,7 +326308,7 @@ L99:
 	Fn2681(m, v546, v526)
 	mBase = m.M
 	__steps = m.StepsLeft
-	v549 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v549 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	v550 = v549
 	goto L96
 L100:
@@ -326645,7 +326645,7 @@ L155:
 	goto L151
 L156:
 	;
-	v841 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v841 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v841, v226)
 	mBase = m.M
@@ -326753,7 +326753,7 @@ L171:
 	goto L167
 L172:
 	;
-	v916 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v916 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v916, v226)
 	mBase = m.M
@@ -327902,7 +327902,7 @@ L3:
 L4:
 	;
 	v19 = int32(-12)
-	v21 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v21 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v24 = Fn2677(m, v21, int32(3520), int64(88))
 	mBase = m.M
@@ -327946,7 +327946,7 @@ L7:
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24)))) = v18
 	v49 = v24 + int64(44)
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v49)))) = v40
-	v56 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v56 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	if base.Ui32(int32(10)) < base.Ui32(v56) {
 		goto L9
 	} else {
@@ -327995,7 +327995,7 @@ L12:
 	goto L9
 L13:
 	;
-	v70 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v70 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	if base.Ui32(v70) <= base.Ui32(int32(10)) {
 		goto L15
 	} else {
@@ -328011,11 +328011,11 @@ L14:
 L15:
 	;
 	v76 = int32(1627432)
-	v77 = *(*int64)(unsafe.Add(mBase, _consts[641]))
+	v77 = *(*int64)(unsafe.Add(mBase, _consts[639]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v66+int64(8))))) = v77
-	*(*int64)(unsafe.Add(mBase, _consts[641])) = v66
+	*(*int64)(unsafe.Add(mBase, _consts[639])) = v66
 	v83 = v70 + int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[640])) = v83
+	*(*int32)(unsafe.Add(mBase, _consts[638])) = v83
 	v90 = v83
 	goto L14
 L16:
@@ -328028,7 +328028,7 @@ L17:
 	Fn2681(m, v86, v66)
 	mBase = m.M
 	__steps = m.StepsLeft
-	v89 = *(*int32)(unsafe.Add(mBase, _consts[640]))
+	v89 = *(*int32)(unsafe.Add(mBase, _consts[638]))
 	v90 = v89
 	goto L14
 L18:
@@ -328155,7 +328155,7 @@ L33:
 	goto L29
 L34:
 	;
-	v227 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v227 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v227, v141)
 	mBase = m.M
@@ -328943,7 +328943,7 @@ L37:
 	goto L33
 L38:
 	;
-	v227 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v227 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v227, v133)
 	mBase = m.M
@@ -329090,7 +329090,7 @@ L57:
 	goto L53
 L58:
 	;
-	v325 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v325 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v325, v133)
 	mBase = m.M
@@ -329162,7 +329162,7 @@ L67:
 L68:
 	;
 	v339 = int32(0)
-	v341 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1377])))
+	v341 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1375])))
 	if v341 != 0 {
 		v355 = v339
 		goto L67
@@ -329184,7 +329184,7 @@ L70:
 L71:
 	;
 	v343 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1377])) = uint8(v343)
+	*(*uint8)(unsafe.Add(mBase, _consts[1375])) = uint8(v343)
 	v347 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(912061), int32(57), v347, v347)
@@ -329282,7 +329282,7 @@ L83:
 	goto L79
 L84:
 	;
-	v426 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v426 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v426, v133)
 	mBase = m.M
@@ -329391,7 +329391,7 @@ L99:
 	goto L95
 L100:
 	;
-	v510 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+	v510 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 	m.StepsLeft = __steps - 1
 	Fn2681(m, v510, v133)
 	mBase = m.M
@@ -329927,7 +329927,7 @@ func Fn13849(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int32, l
 													__steps = m.StepsLeft
 												}
 											}
-											v273 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+											v273 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 											m.StepsLeft = __steps - 1
 											Fn2681(m, v273, v189)
 											mBase = m.M
@@ -330227,7 +330227,7 @@ func Fn13849(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int32, l
 														__steps = m.StepsLeft
 													}
 												}
-												v273 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+												v273 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 												m.StepsLeft = __steps - 1
 												Fn2681(m, v273, v189)
 												mBase = m.M
@@ -330416,7 +330416,7 @@ func Fn13849(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int32, l
 							__steps = m.StepsLeft
 						}
 					}
-					v442 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+					v442 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 					m.StepsLeft = __steps - 1
 					Fn2681(m, v442, v21)
 					mBase = m.M
@@ -330487,7 +330487,7 @@ func Fn13849(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int32, l
 						__steps = m.StepsLeft
 					}
 				}
-				v442 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+				v442 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 				m.StepsLeft = __steps - 1
 				Fn2681(m, v442, v21)
 				mBase = m.M
@@ -332522,7 +332522,7 @@ func Fn13877(m *base.Module, l0 int64) {
 														__steps = m.StepsLeft
 													}
 												}
-												v440 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+												v440 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 												m.StepsLeft = __steps - 1
 												Fn2681(m, v440, v375)
 												mBase = m.M
@@ -334645,7 +334645,7 @@ func Fn13877(m *base.Module, l0 int64) {
 													__steps = m.StepsLeft
 												}
 											}
-											v440 = *(*int64)(unsafe.Add(mBase, _consts[807]))
+											v440 = *(*int64)(unsafe.Add(mBase, _consts[805]))
 											m.StepsLeft = __steps - 1
 											Fn2681(m, v440, v375)
 											mBase = m.M
@@ -335369,7 +335369,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 	v55 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(478))))))
 	switch v55 - int32(1) {
 	case 0, 4:
-		v59 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
+		v59 = *(*int64)(unsafe.Add(mBase, _consts[1376]))
 		if v59 == int64(0) {
 			v80 = int64(11390176)
 			if base.Ui32(v12) < base.Ui32(int32(3)) {
@@ -335378,7 +335378,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 				if v35&int32(1) != 0 {
 					v134 = v80
 				} else {
-					v86 = *(*int64)(unsafe.Add(mBase, _consts[1379]))
+					v86 = *(*int64)(unsafe.Add(mBase, _consts[1377]))
 					if v86 != int64(0) {
 						v89 = int64(11390184)
 						v93 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v86+int64(288)))))
@@ -335398,7 +335398,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 								if v108 == int32(0) {
 									v134 = v100
 								} else {
-									v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+									v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 									if v112 == int64(0) {
 										v134 = v100
 									} else {
@@ -335431,7 +335431,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 						if v108 == int32(0) {
 							v134 = v100
 						} else {
-							v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+							v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 							if v112 == int64(0) {
 								v134 = v100
 							} else {
@@ -335464,7 +335464,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 			if v12 == int32(1) {
 				v138 = v59
 			} else {
-				v65 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+				v65 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 				if v65 == int64(0) {
 					if v12 != int32(2) {
 						v80 = int64(11390176)
@@ -335474,7 +335474,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 							if v35&int32(1) != 0 {
 								v134 = v80
 							} else {
-								v86 = *(*int64)(unsafe.Add(mBase, _consts[1379]))
+								v86 = *(*int64)(unsafe.Add(mBase, _consts[1377]))
 								if v86 != int64(0) {
 									v89 = int64(11390184)
 									v93 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v86+int64(288)))))
@@ -335494,7 +335494,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 											if v108 == int32(0) {
 												v134 = v100
 											} else {
-												v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+												v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 												if v112 == int64(0) {
 													v134 = v100
 												} else {
@@ -335527,7 +335527,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 									if v108 == int32(0) {
 										v134 = v100
 									} else {
-										v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+										v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 										if v112 == int64(0) {
 											v134 = v100
 										} else {
@@ -335571,7 +335571,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 							if v35&int32(1) != 0 {
 								v134 = v80
 							} else {
-								v86 = *(*int64)(unsafe.Add(mBase, _consts[1379]))
+								v86 = *(*int64)(unsafe.Add(mBase, _consts[1377]))
 								if v86 != int64(0) {
 									v89 = int64(11390184)
 									v93 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v86+int64(288)))))
@@ -335591,7 +335591,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 											if v108 == int32(0) {
 												v134 = v100
 											} else {
-												v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+												v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 												if v112 == int64(0) {
 													v134 = v100
 												} else {
@@ -335624,7 +335624,7 @@ func Fn13892(m *base.Module, l0 int64, l1 int64) int32 {
 									if v108 == int32(0) {
 										v134 = v100
 									} else {
-										v112 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+										v112 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 										if v112 == int64(0) {
 											v134 = v100
 										} else {
@@ -338320,7 +338320,7 @@ L5:
 	}
 L6:
 	;
-	v44 = *(*int64)(unsafe.Add(mBase, _consts[1380]))
+	v44 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
 	if v44 == int64(0) {
 		goto L14
 	} else {
@@ -338467,7 +338467,7 @@ L31:
 	goto L13
 L32:
 	;
-	v86 = *(*int64)(unsafe.Add(mBase, _consts[1379]))
+	v86 = *(*int64)(unsafe.Add(mBase, _consts[1377]))
 	if v86 != int64(0) {
 		goto L4
 	} else {
@@ -338490,7 +338490,7 @@ L35:
 	goto L34
 L36:
 	;
-	v93 = *(*int64)(unsafe.Add(mBase, _consts[1378]))
+	v93 = *(*int64)(unsafe.Add(mBase, _consts[1376]))
 	if v93 == int64(0) {
 		v992 = v89
 		goto L1
@@ -343035,7 +343035,7 @@ L46:
 	}
 L47:
 	;
-	v253 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1381])))
+	v253 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1379])))
 	if v253 == int32(0) {
 		goto L48
 	} else {
@@ -343044,7 +343044,7 @@ L47:
 L48:
 	;
 	v257 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1381])) = uint8(v257)
+	*(*uint8)(unsafe.Add(mBase, _consts[1379])) = uint8(v257)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(917392), int32(741), int64(917475), int64(0))
 	mBase = m.M
@@ -345620,7 +345620,7 @@ L15:
 	goto L14
 L16:
 	;
-	v173 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1382])))
+	v173 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1380])))
 	if v173 == int32(0) {
 		goto L23
 	} else {
@@ -345661,7 +345661,7 @@ L22:
 L23:
 	;
 	v177 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1382])) = uint8(v177)
+	*(*uint8)(unsafe.Add(mBase, _consts[1380])) = uint8(v177)
 	v181 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(917392), int32(245), v181, v181)
@@ -345961,7 +345961,7 @@ L62:
 	}
 L63:
 	;
-	v390 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1383])))
+	v390 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1381])))
 	if v390 != 0 {
 		goto L58
 	} else {
@@ -345981,7 +345981,7 @@ L65:
 L66:
 	;
 	v392 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1383])) = uint8(v392)
+	*(*uint8)(unsafe.Add(mBase, _consts[1381])) = uint8(v392)
 	v396 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(738203), int32(57), v396, v396)
@@ -346327,7 +346327,7 @@ L117:
 	goto L116
 L118:
 	;
-	v627 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1384])))
+	v627 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1382])))
 	if v627 != 0 {
 		goto L121
 	} else {
@@ -346358,7 +346358,7 @@ L121:
 L122:
 	;
 	v629 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1384])) = uint8(v629)
+	*(*uint8)(unsafe.Add(mBase, _consts[1382])) = uint8(v629)
 	v633 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(427968), int32(1476), v633, v633)
@@ -348731,7 +348731,7 @@ L49:
 	}
 L50:
 	;
-	v275 = *(*int64)(unsafe.Add(mBase, _consts[524]))
+	v275 = *(*int64)(unsafe.Add(mBase, _consts[522]))
 	m.StepsLeft = __steps - 1
 	v278 = Fn2677(m, v275, int32(3264), int64(96))
 	mBase = m.M
@@ -351753,7 +351753,7 @@ L73:
 	}
 L74:
 	;
-	v463 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v463 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	m.StepsLeft = __steps - 1
 	v464 = Fn2659(m, v463, v432)
 	mBase = m.M
@@ -351805,7 +351805,7 @@ L80:
 	goto L81
 L81:
 	;
-	v570 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v570 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	m.StepsLeft = __steps - 1
 	v572 = Fn2664(m, v570, v432, base.I32_wrap_i64(v486))
 	mBase = m.M
@@ -351825,7 +351825,7 @@ L83:
 	goto L84
 L84:
 	;
-	v502 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v502 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	v503 = base.I32_wrap_i64(v486)
 	v504 = int32(-22)
 	if v488 == int64(0) {
@@ -351989,7 +351989,7 @@ L106:
 	}
 L107:
 	;
-	v643 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v643 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	m.StepsLeft = __steps - 1
 	v644 = Fn2659(m, v643, v612)
 	mBase = m.M
@@ -352041,7 +352041,7 @@ L113:
 	goto L114
 L114:
 	;
-	v750 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v750 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	m.StepsLeft = __steps - 1
 	v752 = Fn2664(m, v750, v612, base.I32_wrap_i64(v666))
 	mBase = m.M
@@ -352061,7 +352061,7 @@ L116:
 	goto L117
 L117:
 	;
-	v682 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v682 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	v683 = base.I32_wrap_i64(v666)
 	v684 = int32(-22)
 	if v668 == int64(0) {
@@ -352181,7 +352181,7 @@ L132:
 	goto L100
 L133:
 	;
-	v841 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v841 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	v848 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v837))))
 	v852 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v841+int64(44)))))
 	if v848 == v852 {
@@ -352572,7 +352572,7 @@ L11:
 	goto L12
 L12:
 	;
-	v90 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v90 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	v94 = int64(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v83+int64(40))))))
 	m.StepsLeft = __steps - 1
 	Fn2689(m, v90, v94, v82)
@@ -352683,7 +352683,7 @@ L24:
 	}
 L25:
 	;
-	v237 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v237 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	v242 = int64(*(*uint32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v213+int64(36))))))
 	if base.Ui64(int64(4)) < base.Ui64(v242) {
 		v256 = int64(0)
@@ -352842,7 +352842,7 @@ L48:
 	goto L41
 L49:
 	;
-	v227 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
+	v227 = *(*int64)(unsafe.Add(mBase, _consts[1383]))
 	m.StepsLeft = __steps - 1
 	Fn2689(m, v227, v218, v205)
 	mBase = m.M
@@ -356678,7 +356678,7 @@ L19:
 	v174 = v172 - int64(32)
 	m.G0 = v174
 	v179 = int64(*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(8))))))
-	v182 = *(*int64)(unsafe.Add(mBase, _consts[1386]))
+	v182 = *(*int64)(unsafe.Add(mBase, _consts[1384]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v174))+24)) = v182
 	m.StepsLeft = __steps - 1
 	v186 = Fn14154(m, v165, l1, v179, v174+int64(24))
@@ -356696,7 +356696,7 @@ L20:
 	m.G0 = v95
 	v100 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(20)))))
 	v104 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(16)))))
-	v107 = *(*int64)(unsafe.Add(mBase, _consts[1387]))
+	v107 = *(*int64)(unsafe.Add(mBase, _consts[1385]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v95))+24)) = v107
 	v110 = v37 & int32(1)
 	v111 = int32(0)
@@ -356745,7 +356745,7 @@ L27:
 	goto L28
 L28:
 	;
-	v128 = *(*int64)(unsafe.Add(mBase, _consts[1386]))
+	v128 = *(*int64)(unsafe.Add(mBase, _consts[1384]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v95))+16)) = v128
 	m.StepsLeft = __steps - 1
 	v135 = Fn14154(m, v121+int64(1), l1, base.I64_extend_i32_s(v104+base.B2i32(v110 == v111)), v95+int64(16))
@@ -356767,7 +356767,7 @@ L30:
 L31:
 	;
 	v143 = int64(*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(12))))))
-	v146 = *(*int64)(unsafe.Add(mBase, _consts[1386]))
+	v146 = *(*int64)(unsafe.Add(mBase, _consts[1384]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v95))+8)) = v146
 	m.StepsLeft = __steps - 1
 	v152 = Fn14154(m, v135+int64(1), l1, v143, v95+int64(8))
@@ -356813,7 +356813,7 @@ L38:
 L39:
 	;
 	v194 = int64(*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2+int64(4))))))
-	v197 = *(*int64)(unsafe.Add(mBase, _consts[1386]))
+	v197 = *(*int64)(unsafe.Add(mBase, _consts[1384]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v174))+16)) = v197
 	m.StepsLeft = __steps - 1
 	v203 = Fn14154(m, v186+int64(1), l1, v194, v174+int64(16))
@@ -356835,7 +356835,7 @@ L41:
 L42:
 	;
 	v209 = int64(*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l2)))))
-	v212 = *(*int64)(unsafe.Add(mBase, _consts[1386]))
+	v212 = *(*int64)(unsafe.Add(mBase, _consts[1384]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v174))+8)) = v212
 	m.StepsLeft = __steps - 1
 	v218 = Fn14154(m, v203+int64(1), l1, v209, v174+int64(8))
@@ -357603,7 +357603,7 @@ L82:
 	goto L83
 L83:
 	;
-	v386 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v359)+uint32(_consts[1388]))))
+	v386 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v359)+uint32(_consts[1386]))))
 	*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v342)))) = uint8(v386)
 	v391 = v342 + int64(1)
 	goto L80
@@ -359003,7 +359003,7 @@ L3:
 L4:
 	;
 	v487 = int64(-86)
-	v489 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1389])))
+	v489 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1387])))
 	if v489 != 0 {
 		v499 = v487
 		goto L1
@@ -359531,7 +359531,7 @@ L77:
 L78:
 	;
 	v491 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[1389])) = uint8(v491)
+	*(*uint8)(unsafe.Add(mBase, _consts[1387])) = uint8(v491)
 	v495 = int64(0)
 	m.StepsLeft = __steps - 1
 	Fn264(m, int64(924029), int32(1781), v495, v495)
@@ -366066,7 +366066,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15))+8)) = int32(0)
-	v95 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(int32(base.Ui32(l3)>>(uint(int32(22))%32))&int32(3)^int32(2))<<(uint(int64(2))%64)))+uint32(_consts[1390])))
+	v95 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(int32(base.Ui32(l3)>>(uint(int32(22))%32))&int32(3)^int32(2))<<(uint(int64(2))%64)))+uint32(_consts[1388])))
 	m.StepsLeft = __steps - 1
 	v98 = Fn15271(m, v66, v67, v65, v95, v15+int64(8))
 	mBase = m.M
@@ -368281,7 +368281,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v17))+8)) = int32(0)
-	v106 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(int32(base.Ui32(l3)>>(uint(int32(22))%32))&int32(3)^int32(2))<<(uint(int64(2))%64)))+uint32(_consts[1390])))
+	v106 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(int32(base.Ui32(l3)>>(uint(int32(22))%32))&int32(3)^int32(2))<<(uint(int64(2))%64)))+uint32(_consts[1388])))
 	m.StepsLeft = __steps - 1
 	v109 = Fn15281(m, v74, v75, v73, v106, v17+int64(8))
 	mBase = m.M
@@ -371449,7 +371449,7 @@ func Fn15302(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int64) i
 		if v37 != int64(0) {
 			v62 = base.I32_wrap_i64(int64(base.Ui64(v35)>>(uint(int64(52))%64))) & int32(2047)
 			if base.Ui32(v62) < base.Ui32(int32(1075)) {
-				v77 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l1^int32(4))&int64(7)<<(uint(int64(2))%64)))+uint32(_consts[1391])))
+				v77 = *(*int32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l1^int32(4))&int64(7)<<(uint(int64(2))%64)))+uint32(_consts[1389])))
 				if v62 != 0 {
 					v81 = int32(1075) - v62
 				} else {
@@ -372945,7 +372945,7 @@ L3:
 	;
 	v31 = l0 + int64(base.Ui64(l1)>>(uint(int64(8))%64))&int64(262128)
 	v33 = v31 + int64(263944)
-	v35 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31))+uint32(_consts[1392])))
+	v35 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v31))+uint32(_consts[1390])))
 	v37 = int64(base.Ui64(l1) >> (uint(int64(12)) % 64))
 	if v35 == v37 {
 		goto L6
@@ -372993,7 +372993,7 @@ L10:
 	v561 = v559 + int64(608528)
 	v563 = v548 & int64(-4096)
 	v565 = v563 | int64(1)
-	v567 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v559))+uint32(_consts[1393])))
+	v567 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v559))+uint32(_consts[1391])))
 	if v565 == v567&int64(-4081) {
 		v621 = v561
 		v622 = v567
@@ -373067,7 +373067,7 @@ L19:
 	goto L15
 L20:
 	;
-	v177 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v50)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v177 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v50)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v177|v98 != int64(-1) {
 		goto L32
 	} else {
@@ -373197,7 +373197,7 @@ L39:
 	v386 = l0 + int64(base.Ui64(v203)>>(uint(int64(5))%64))&int64(65408)
 	v388 = v386 + int64(608528)
 	v392 = v203&int64(-4096) | int64(1)
-	v394 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v386))+uint32(_consts[1393])))
+	v394 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v386))+uint32(_consts[1391])))
 	if v392 == v394&int64(-4081) {
 		v447 = v388
 		goto L60
@@ -373208,7 +373208,7 @@ L40:
 	;
 	v319 = l0 + v208<<(uint(int64(6))%64)&int64(16320)
 	v321 = v319 + int64(592144)
-	v323 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v319))+uint32(_consts[1395])))
+	v323 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v319))+uint32(_consts[1393])))
 	if v323 != int64(-1) {
 		goto L56
 	} else {
@@ -373219,7 +373219,7 @@ L41:
 	v239 = v208 & int64(16383)
 	v242 = l0 + v239<<(uint(int64(4))%64)
 	v244 = v242 + int64(263944)
-	v246 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v242))+uint32(_consts[1392])))
+	v246 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v242))+uint32(_consts[1390])))
 	if v246 == int64(-1) {
 		goto L39
 	} else {
@@ -373230,7 +373230,7 @@ L42:
 	v216 = base.I32_wrap_i64(l0 + v208&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v216)+1808)) = v206
 	*(*int64)(unsafe.Add(mBase, uint32(v216)+1800)) = v208
-	v221 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v221 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v221) {
 		goto L44
 	} else {
@@ -373238,7 +373238,7 @@ L42:
 	}
 L43:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v221 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v221 + int64(1)
 	goto L38
 L44:
 	;
@@ -373253,7 +373253,7 @@ L45:
 L46:
 	;
 	v232 = base.I32_wrap_i64(v208) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v221<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v232)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v221<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v232)
 	goto L43
 L47:
 	;
@@ -373262,7 +373262,7 @@ L48:
 	;
 	v250 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v244))+8))
 	v258 = l0 + (int64(base.Ui64(v250)>>(uint(int64(12))%64))+v246)&int64(16383)<<(uint(int64(1))%64)
-	v260 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v258))+uint32(_consts[1397]))))
+	v260 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v258))+uint32(_consts[1396]))))
 	v265 = base.I64_extend_i32_u(v260-int32(1)) & int64(65535)
 	if v265 == v239 {
 		goto L50
@@ -373271,7 +373271,7 @@ L48:
 	}
 L49:
 	;
-	v313 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v239<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v313 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v239<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v302)))) = uint16(v313)
 	goto L39
 L50:
@@ -373340,11 +373340,11 @@ L59:
 	*(*int64)(unsafe.Add(mBase, uint32(v457)+8)) = v206
 	*(*int64)(unsafe.Add(mBase, uint32(v457))) = v456
 	v466 = base.I32_wrap_i64(l0 + int64(base.Ui64(v203)>>(uint(int64(11))%64))&int64(32766))
-	v467 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v466)+uint32(_consts[1397]))))
+	v467 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v466)+uint32(_consts[1396]))))
 	v471 = base.I32_wrap_i64(v239) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v466)+uint32(_consts[1397]))) = uint16(v471)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v239<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v467)
-	v479 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v466)+uint32(_consts[1396]))) = uint16(v471)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v239<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v467)
+	v479 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v479) {
 		goto L85
 	} else {
@@ -373475,7 +373475,7 @@ L83:
 	goto L59
 L84:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v479 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v479 + int64(1)
 	goto L38
 L85:
 	;
@@ -373490,7 +373490,7 @@ L86:
 L87:
 	;
 	v492 = base.I32_wrap_i64(v208)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v479<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v492)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v479<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v492)
 	goto L84
 L88:
 	;
@@ -373875,7 +373875,7 @@ L150:
 	v1344 = v1342 + int64(608528)
 	v1346 = v1332 & int64(-4096)
 	v1348 = v1346 | int64(1)
-	v1350 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1342))+uint32(_consts[1393])))
+	v1350 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1342))+uint32(_consts[1391])))
 	if v1348 == v1350&int64(-4081) {
 		v1404 = v1344
 		v1405 = v1350
@@ -373949,7 +373949,7 @@ L159:
 	goto L155
 L160:
 	;
-	v961 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v834)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v961 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v834)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v961|v882 != int64(-1) {
 		goto L172
 	} else {
@@ -374079,7 +374079,7 @@ L179:
 	v1170 = l0 + int64(base.Ui64(v987)>>(uint(int64(5))%64))&int64(65408)
 	v1172 = v1170 + int64(608528)
 	v1176 = v987&int64(-4096) | int64(1)
-	v1178 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1170))+uint32(_consts[1393])))
+	v1178 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1170))+uint32(_consts[1391])))
 	if v1176 == v1178&int64(-4081) {
 		v1231 = v1172
 		goto L200
@@ -374090,7 +374090,7 @@ L180:
 	;
 	v1103 = l0 + v992<<(uint(int64(6))%64)&int64(16320)
 	v1105 = v1103 + int64(592144)
-	v1107 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1103))+uint32(_consts[1395])))
+	v1107 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1103))+uint32(_consts[1393])))
 	if v1107 != int64(-1) {
 		goto L196
 	} else {
@@ -374101,7 +374101,7 @@ L181:
 	v1023 = v992 & int64(16383)
 	v1026 = l0 + v1023<<(uint(int64(4))%64)
 	v1028 = v1026 + int64(263944)
-	v1030 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1026))+uint32(_consts[1392])))
+	v1030 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1026))+uint32(_consts[1390])))
 	if v1030 == int64(-1) {
 		goto L179
 	} else {
@@ -374112,7 +374112,7 @@ L182:
 	v1000 = base.I32_wrap_i64(l0 + v992&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v1000)+1808)) = v990
 	*(*int64)(unsafe.Add(mBase, uint32(v1000)+1800)) = v992
-	v1005 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v1005 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1005) {
 		goto L184
 	} else {
@@ -374120,7 +374120,7 @@ L182:
 	}
 L183:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1005 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1005 + int64(1)
 	goto L178
 L184:
 	;
@@ -374135,7 +374135,7 @@ L185:
 L186:
 	;
 	v1016 = base.I32_wrap_i64(v992) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1005<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1016)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1005<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1016)
 	goto L183
 L187:
 	;
@@ -374144,7 +374144,7 @@ L188:
 	;
 	v1034 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1028))+8))
 	v1042 = l0 + (int64(base.Ui64(v1034)>>(uint(int64(12))%64))+v1030)&int64(16383)<<(uint(int64(1))%64)
-	v1044 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1042))+uint32(_consts[1397]))))
+	v1044 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1042))+uint32(_consts[1396]))))
 	v1049 = base.I64_extend_i32_u(v1044-int32(1)) & int64(65535)
 	if v1049 == v1023 {
 		goto L190
@@ -374153,7 +374153,7 @@ L188:
 	}
 L189:
 	;
-	v1097 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1023<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v1097 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1023<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1086)))) = uint16(v1097)
 	goto L179
 L190:
@@ -374222,11 +374222,11 @@ L199:
 	*(*int64)(unsafe.Add(mBase, uint32(v1241)+8)) = v990
 	*(*int64)(unsafe.Add(mBase, uint32(v1241))) = v1240
 	v1250 = base.I32_wrap_i64(l0 + int64(base.Ui64(v987)>>(uint(int64(11))%64))&int64(32766))
-	v1251 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v1250)+uint32(_consts[1397]))))
+	v1251 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v1250)+uint32(_consts[1396]))))
 	v1255 = base.I32_wrap_i64(v1023) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v1250)+uint32(_consts[1397]))) = uint16(v1255)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1023<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v1251)
-	v1263 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v1250)+uint32(_consts[1396]))) = uint16(v1255)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1023<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v1251)
+	v1263 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1263) {
 		goto L225
 	} else {
@@ -374357,7 +374357,7 @@ L223:
 	goto L199
 L224:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1263 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1263 + int64(1)
 	goto L178
 L225:
 	;
@@ -374372,7 +374372,7 @@ L226:
 L227:
 	;
 	v1276 = base.I32_wrap_i64(v992)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1263<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1276)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1263<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1276)
 	goto L224
 L228:
 	;
@@ -374763,7 +374763,7 @@ L290:
 	v2120 = v2118 + int64(608528)
 	v2122 = v2106 & int64(-4096)
 	v2124 = v2122 | int64(1)
-	v2126 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2118))+uint32(_consts[1393])))
+	v2126 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2118))+uint32(_consts[1391])))
 	if v2124 == v2126&int64(-4081) {
 		v2180 = v2120
 		v2181 = v2126
@@ -374837,7 +374837,7 @@ L299:
 	goto L295
 L300:
 	;
-	v1735 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v1608)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v1735 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v1608)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v1735|v1656 != int64(-1) {
 		goto L312
 	} else {
@@ -374967,7 +374967,7 @@ L319:
 	v1944 = l0 + int64(base.Ui64(v1761)>>(uint(int64(5))%64))&int64(65408)
 	v1946 = v1944 + int64(608528)
 	v1950 = v1761&int64(-4096) | int64(1)
-	v1952 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1944))+uint32(_consts[1393])))
+	v1952 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1944))+uint32(_consts[1391])))
 	if v1950 == v1952&int64(-4081) {
 		v2005 = v1946
 		goto L340
@@ -374978,7 +374978,7 @@ L320:
 	;
 	v1877 = l0 + v1766<<(uint(int64(6))%64)&int64(16320)
 	v1879 = v1877 + int64(592144)
-	v1881 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1877))+uint32(_consts[1395])))
+	v1881 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1877))+uint32(_consts[1393])))
 	if v1881 != int64(-1) {
 		goto L336
 	} else {
@@ -374989,7 +374989,7 @@ L321:
 	v1797 = v1766 & int64(16383)
 	v1800 = l0 + v1797<<(uint(int64(4))%64)
 	v1802 = v1800 + int64(263944)
-	v1804 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1800))+uint32(_consts[1392])))
+	v1804 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1800))+uint32(_consts[1390])))
 	if v1804 == int64(-1) {
 		goto L319
 	} else {
@@ -375000,7 +375000,7 @@ L322:
 	v1774 = base.I32_wrap_i64(l0 + v1766&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v1774)+1808)) = v1764
 	*(*int64)(unsafe.Add(mBase, uint32(v1774)+1800)) = v1766
-	v1779 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v1779 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1779) {
 		goto L324
 	} else {
@@ -375008,7 +375008,7 @@ L322:
 	}
 L323:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1779 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1779 + int64(1)
 	goto L318
 L324:
 	;
@@ -375023,7 +375023,7 @@ L325:
 L326:
 	;
 	v1790 = base.I32_wrap_i64(v1766) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1779<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1790)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1779<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1790)
 	goto L323
 L327:
 	;
@@ -375032,7 +375032,7 @@ L328:
 	;
 	v1808 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1802))+8))
 	v1816 = l0 + (int64(base.Ui64(v1808)>>(uint(int64(12))%64))+v1804)&int64(16383)<<(uint(int64(1))%64)
-	v1818 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1816))+uint32(_consts[1397]))))
+	v1818 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1816))+uint32(_consts[1396]))))
 	v1823 = base.I64_extend_i32_u(v1818-int32(1)) & int64(65535)
 	if v1823 == v1797 {
 		goto L330
@@ -375041,7 +375041,7 @@ L328:
 	}
 L329:
 	;
-	v1871 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1797<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v1871 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1797<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1860)))) = uint16(v1871)
 	goto L319
 L330:
@@ -375110,11 +375110,11 @@ L339:
 	*(*int64)(unsafe.Add(mBase, uint32(v2015)+8)) = v1764
 	*(*int64)(unsafe.Add(mBase, uint32(v2015))) = v2014
 	v2024 = base.I32_wrap_i64(l0 + int64(base.Ui64(v1761)>>(uint(int64(11))%64))&int64(32766))
-	v2025 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v2024)+uint32(_consts[1397]))))
+	v2025 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v2024)+uint32(_consts[1396]))))
 	v2029 = base.I32_wrap_i64(v1797) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v2024)+uint32(_consts[1397]))) = uint16(v2029)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1797<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v2025)
-	v2037 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v2024)+uint32(_consts[1396]))) = uint16(v2029)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1797<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v2025)
+	v2037 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v2037) {
 		goto L365
 	} else {
@@ -375245,7 +375245,7 @@ L363:
 	goto L339
 L364:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v2037 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v2037 + int64(1)
 	goto L318
 L365:
 	;
@@ -375260,7 +375260,7 @@ L366:
 L367:
 	;
 	v2050 = base.I32_wrap_i64(v1766)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v2037<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v2050)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v2037<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v2050)
 	goto L364
 L368:
 	;
@@ -375811,7 +375811,7 @@ func Fn15308(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 	v14 = v12 + int64(608528)
 	v16 = l1 & int64(-4096)
 	v18 = v16 | int64(1)
-	v20 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v12))+uint32(_consts[1393])))
+	v20 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v12))+uint32(_consts[1391])))
 	if v18 == v20&int64(-4081) {
 		v74 = v14
 		v75 = v20
@@ -377020,7 +377020,7 @@ L3:
 	;
 	v26 = l0 + int64(base.Ui64(l1)>>(uint(int64(8))%64))&int64(262128)
 	v28 = v26 + int64(263944)
-	v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v26))+uint32(_consts[1392])))
+	v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v26))+uint32(_consts[1390])))
 	v32 = int64(base.Ui64(l1) >> (uint(int64(12)) % 64))
 	if v30 == v32 {
 		goto L6
@@ -377068,7 +377068,7 @@ L10:
 	v556 = v554 + int64(608528)
 	v558 = v543 & int64(-4096)
 	v560 = v558 | int64(1)
-	v562 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v554))+uint32(_consts[1393])))
+	v562 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v554))+uint32(_consts[1391])))
 	if v560 == v562&int64(-4081) {
 		v616 = v556
 		v617 = v562
@@ -377142,7 +377142,7 @@ L19:
 	goto L15
 L20:
 	;
-	v172 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v45)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v172 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v45)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v172|v93 != int64(-1) {
 		goto L32
 	} else {
@@ -377272,7 +377272,7 @@ L39:
 	v381 = l0 + int64(base.Ui64(v198)>>(uint(int64(5))%64))&int64(65408)
 	v383 = v381 + int64(608528)
 	v387 = v198&int64(-4096) | int64(1)
-	v389 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v381))+uint32(_consts[1393])))
+	v389 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v381))+uint32(_consts[1391])))
 	if v387 == v389&int64(-4081) {
 		v442 = v383
 		goto L60
@@ -377283,7 +377283,7 @@ L40:
 	;
 	v314 = l0 + v203<<(uint(int64(6))%64)&int64(16320)
 	v316 = v314 + int64(592144)
-	v318 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v314))+uint32(_consts[1395])))
+	v318 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v314))+uint32(_consts[1393])))
 	if v318 != int64(-1) {
 		goto L56
 	} else {
@@ -377294,7 +377294,7 @@ L41:
 	v234 = v203 & int64(16383)
 	v237 = l0 + v234<<(uint(int64(4))%64)
 	v239 = v237 + int64(263944)
-	v241 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v237))+uint32(_consts[1392])))
+	v241 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v237))+uint32(_consts[1390])))
 	if v241 == int64(-1) {
 		goto L39
 	} else {
@@ -377305,7 +377305,7 @@ L42:
 	v211 = base.I32_wrap_i64(l0 + v203&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v211)+1808)) = v201
 	*(*int64)(unsafe.Add(mBase, uint32(v211)+1800)) = v203
-	v216 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v216 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v216) {
 		goto L44
 	} else {
@@ -377313,7 +377313,7 @@ L42:
 	}
 L43:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v216 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v216 + int64(1)
 	goto L38
 L44:
 	;
@@ -377328,7 +377328,7 @@ L45:
 L46:
 	;
 	v227 = base.I32_wrap_i64(v203) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v216<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v227)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v216<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v227)
 	goto L43
 L47:
 	;
@@ -377337,7 +377337,7 @@ L48:
 	;
 	v245 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v239))+8))
 	v253 = l0 + (int64(base.Ui64(v245)>>(uint(int64(12))%64))+v241)&int64(16383)<<(uint(int64(1))%64)
-	v255 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v253))+uint32(_consts[1397]))))
+	v255 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v253))+uint32(_consts[1396]))))
 	v260 = base.I64_extend_i32_u(v255-int32(1)) & int64(65535)
 	if v260 == v234 {
 		goto L50
@@ -377346,7 +377346,7 @@ L48:
 	}
 L49:
 	;
-	v308 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v234<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v308 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v234<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v297)))) = uint16(v308)
 	goto L39
 L50:
@@ -377415,11 +377415,11 @@ L59:
 	*(*int64)(unsafe.Add(mBase, uint32(v452)+8)) = v201
 	*(*int64)(unsafe.Add(mBase, uint32(v452))) = v451
 	v461 = base.I32_wrap_i64(l0 + int64(base.Ui64(v198)>>(uint(int64(11))%64))&int64(32766))
-	v462 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v461)+uint32(_consts[1397]))))
+	v462 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v461)+uint32(_consts[1396]))))
 	v466 = base.I32_wrap_i64(v234) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v461)+uint32(_consts[1397]))) = uint16(v466)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v234<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v462)
-	v474 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v461)+uint32(_consts[1396]))) = uint16(v466)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v234<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v462)
+	v474 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v474) {
 		goto L85
 	} else {
@@ -377550,7 +377550,7 @@ L83:
 	goto L59
 L84:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v474 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v474 + int64(1)
 	goto L38
 L85:
 	;
@@ -377565,7 +377565,7 @@ L86:
 L87:
 	;
 	v487 = base.I32_wrap_i64(v203)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v474<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v487)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v474<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v487)
 	goto L84
 L88:
 	;
@@ -377950,7 +377950,7 @@ L150:
 	v1339 = v1337 + int64(608528)
 	v1341 = v1327 & int64(-4096)
 	v1343 = v1341 | int64(1)
-	v1345 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1337))+uint32(_consts[1393])))
+	v1345 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1337))+uint32(_consts[1391])))
 	if v1343 == v1345&int64(-4081) {
 		v1399 = v1339
 		v1400 = v1345
@@ -378024,7 +378024,7 @@ L159:
 	goto L155
 L160:
 	;
-	v956 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v829)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v956 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v829)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v956|v877 != int64(-1) {
 		goto L172
 	} else {
@@ -378154,7 +378154,7 @@ L179:
 	v1165 = l0 + int64(base.Ui64(v982)>>(uint(int64(5))%64))&int64(65408)
 	v1167 = v1165 + int64(608528)
 	v1171 = v982&int64(-4096) | int64(1)
-	v1173 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1165))+uint32(_consts[1393])))
+	v1173 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1165))+uint32(_consts[1391])))
 	if v1171 == v1173&int64(-4081) {
 		v1226 = v1167
 		goto L200
@@ -378165,7 +378165,7 @@ L180:
 	;
 	v1098 = l0 + v987<<(uint(int64(6))%64)&int64(16320)
 	v1100 = v1098 + int64(592144)
-	v1102 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1098))+uint32(_consts[1395])))
+	v1102 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1098))+uint32(_consts[1393])))
 	if v1102 != int64(-1) {
 		goto L196
 	} else {
@@ -378176,7 +378176,7 @@ L181:
 	v1018 = v987 & int64(16383)
 	v1021 = l0 + v1018<<(uint(int64(4))%64)
 	v1023 = v1021 + int64(263944)
-	v1025 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1021))+uint32(_consts[1392])))
+	v1025 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1021))+uint32(_consts[1390])))
 	if v1025 == int64(-1) {
 		goto L179
 	} else {
@@ -378187,7 +378187,7 @@ L182:
 	v995 = base.I32_wrap_i64(l0 + v987&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v995)+1808)) = v985
 	*(*int64)(unsafe.Add(mBase, uint32(v995)+1800)) = v987
-	v1000 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v1000 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1000) {
 		goto L184
 	} else {
@@ -378195,7 +378195,7 @@ L182:
 	}
 L183:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1000 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1000 + int64(1)
 	goto L178
 L184:
 	;
@@ -378210,7 +378210,7 @@ L185:
 L186:
 	;
 	v1011 = base.I32_wrap_i64(v987) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1000<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1011)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1000<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1011)
 	goto L183
 L187:
 	;
@@ -378219,7 +378219,7 @@ L188:
 	;
 	v1029 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1023))+8))
 	v1037 = l0 + (int64(base.Ui64(v1029)>>(uint(int64(12))%64))+v1025)&int64(16383)<<(uint(int64(1))%64)
-	v1039 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1037))+uint32(_consts[1397]))))
+	v1039 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1037))+uint32(_consts[1396]))))
 	v1044 = base.I64_extend_i32_u(v1039-int32(1)) & int64(65535)
 	if v1044 == v1018 {
 		goto L190
@@ -378228,7 +378228,7 @@ L188:
 	}
 L189:
 	;
-	v1092 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1018<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v1092 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1018<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1081)))) = uint16(v1092)
 	goto L179
 L190:
@@ -378297,11 +378297,11 @@ L199:
 	*(*int64)(unsafe.Add(mBase, uint32(v1236)+8)) = v985
 	*(*int64)(unsafe.Add(mBase, uint32(v1236))) = v1235
 	v1245 = base.I32_wrap_i64(l0 + int64(base.Ui64(v982)>>(uint(int64(11))%64))&int64(32766))
-	v1246 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v1245)+uint32(_consts[1397]))))
+	v1246 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v1245)+uint32(_consts[1396]))))
 	v1250 = base.I32_wrap_i64(v1018) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v1245)+uint32(_consts[1397]))) = uint16(v1250)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1018<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v1246)
-	v1258 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v1245)+uint32(_consts[1396]))) = uint16(v1250)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1018<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v1246)
+	v1258 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1258) {
 		goto L225
 	} else {
@@ -378432,7 +378432,7 @@ L223:
 	goto L199
 L224:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1258 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1258 + int64(1)
 	goto L178
 L225:
 	;
@@ -378447,7 +378447,7 @@ L226:
 L227:
 	;
 	v1271 = base.I32_wrap_i64(v987)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1258<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1271)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1258<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1271)
 	goto L224
 L228:
 	;
@@ -378833,7 +378833,7 @@ L290:
 	v2115 = v2113 + int64(608528)
 	v2117 = v2101 & int64(-4096)
 	v2119 = v2117 | int64(1)
-	v2121 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2113))+uint32(_consts[1393])))
+	v2121 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v2113))+uint32(_consts[1391])))
 	if v2119 == v2121&int64(-4081) {
 		v2175 = v2115
 		v2176 = v2121
@@ -378907,7 +378907,7 @@ L299:
 	goto L295
 L300:
 	;
-	v1730 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v1603)<<(uint(int64(3))%64)))+uint32(_consts[1394])))
+	v1730 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v1603)<<(uint(int64(3))%64)))+uint32(_consts[1392])))
 	if v1730|v1651 != int64(-1) {
 		goto L312
 	} else {
@@ -379037,7 +379037,7 @@ L319:
 	v1939 = l0 + int64(base.Ui64(v1756)>>(uint(int64(5))%64))&int64(65408)
 	v1941 = v1939 + int64(608528)
 	v1945 = v1756&int64(-4096) | int64(1)
-	v1947 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1939))+uint32(_consts[1393])))
+	v1947 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1939))+uint32(_consts[1391])))
 	if v1945 == v1947&int64(-4081) {
 		v2000 = v1941
 		goto L340
@@ -379048,7 +379048,7 @@ L320:
 	;
 	v1872 = l0 + v1761<<(uint(int64(6))%64)&int64(16320)
 	v1874 = v1872 + int64(592144)
-	v1876 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1872))+uint32(_consts[1395])))
+	v1876 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1872))+uint32(_consts[1393])))
 	if v1876 != int64(-1) {
 		goto L336
 	} else {
@@ -379059,7 +379059,7 @@ L321:
 	v1792 = v1761 & int64(16383)
 	v1795 = l0 + v1792<<(uint(int64(4))%64)
 	v1797 = v1795 + int64(263944)
-	v1799 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1795))+uint32(_consts[1392])))
+	v1799 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1795))+uint32(_consts[1390])))
 	if v1799 == int64(-1) {
 		goto L319
 	} else {
@@ -379070,7 +379070,7 @@ L322:
 	v1769 = base.I32_wrap_i64(l0 + v1761&int64(16383)<<(uint(int64(4))%64))
 	*(*int64)(unsafe.Add(mBase, uint32(v1769)+1808)) = v1759
 	*(*int64)(unsafe.Add(mBase, uint32(v1769)+1800)) = v1761
-	v1774 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	v1774 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v1774) {
 		goto L324
 	} else {
@@ -379078,7 +379078,7 @@ L322:
 	}
 L323:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v1774 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v1774 + int64(1)
 	goto L318
 L324:
 	;
@@ -379093,7 +379093,7 @@ L325:
 L326:
 	;
 	v1785 = base.I32_wrap_i64(v1761) & int32(16383)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1774<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v1785)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1774<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v1785)
 	goto L323
 L327:
 	;
@@ -379102,7 +379102,7 @@ L328:
 	;
 	v1803 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1797))+8))
 	v1811 = l0 + (int64(base.Ui64(v1803)>>(uint(int64(12))%64))+v1799)&int64(16383)<<(uint(int64(1))%64)
-	v1813 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1811))+uint32(_consts[1397]))))
+	v1813 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1811))+uint32(_consts[1396]))))
 	v1818 = base.I64_extend_i32_u(v1813-int32(1)) & int64(65535)
 	if v1818 == v1792 {
 		goto L330
@@ -379111,7 +379111,7 @@ L328:
 	}
 L329:
 	;
-	v1866 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1792<<(uint(int64(1))%64)))+uint32(_consts[1398]))))
+	v1866 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1792<<(uint(int64(1))%64)))+uint32(_consts[1397]))))
 	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1855)))) = uint16(v1866)
 	goto L319
 L330:
@@ -379180,11 +379180,11 @@ L339:
 	*(*int64)(unsafe.Add(mBase, uint32(v2010)+8)) = v1759
 	*(*int64)(unsafe.Add(mBase, uint32(v2010))) = v2009
 	v2019 = base.I32_wrap_i64(l0 + int64(base.Ui64(v1756)>>(uint(int64(11))%64))&int64(32766))
-	v2020 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v2019)+uint32(_consts[1397]))))
+	v2020 = int32(*(*uint16)(unsafe.Add(mBase, uint32(v2019)+uint32(_consts[1396]))))
 	v2024 = base.I32_wrap_i64(v1792) + int32(1)
-	*(*uint16)(unsafe.Add(mBase, uint32(v2019)+uint32(_consts[1397]))) = uint16(v2024)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1792<<(uint(int64(1))%64)))+uint32(_consts[1398]))) = uint16(v2020)
-	v2032 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485])))
+	*(*uint16)(unsafe.Add(mBase, uint32(v2019)+uint32(_consts[1396]))) = uint16(v2024)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v1792<<(uint(int64(1))%64)))+uint32(_consts[1397]))) = uint16(v2020)
+	v2032 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394])))
 	if base.Ui64(int64(256)) <= base.Ui64(v2032) {
 		goto L365
 	} else {
@@ -379315,7 +379315,7 @@ L363:
 	goto L339
 L364:
 	;
-	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[485]))) = v2032 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+uint32(_consts[1394]))) = v2032 + int64(1)
 	goto L318
 L365:
 	;
@@ -379330,7 +379330,7 @@ L366:
 L367:
 	;
 	v2045 = base.I32_wrap_i64(v1761)&int32(16383) | int32(32768)
-	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v2032<<(uint(int64(1))%64)))+uint32(_consts[1396]))) = uint16(v2045)
+	*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+v2032<<(uint(int64(1))%64)))+uint32(_consts[1395]))) = uint16(v2045)
 	goto L364
 L368:
 	;
@@ -379732,414 +379732,6 @@ L434:
 	*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v1582))+3)) = uint8(v2362)
 	goto L2
 }
-func Fn15318(m *base.Module) {
-	__steps := m.StepsLeft
-	_ = __steps
-	mBase := m.M
-	_ = mBase
-	var v7 int64
-	_ = v7
-	var v13 int64
-	_ = v13
-	var v14 int64
-	_ = v14
-	var v19 int32
-	_ = v19
-	var v22 int64
-	_ = v22
-	var v28 int64
-	_ = v28
-	var v30 int64
-	_ = v30
-	var v34 int64
-	_ = v34
-	var v45 int32
-	_ = v45
-	var v62 int64
-	_ = v62
-	var v67 int64
-	_ = v67
-	var v72 int64
-	_ = v72
-	var v76 int64
-	_ = v76
-	var v114 int64
-	_ = v114
-	var v119 int64
-	_ = v119
-	var v124 int64
-	_ = v124
-	var v128 int64
-	_ = v128
-	var v166 int64
-	_ = v166
-	var v171 int64
-	_ = v171
-	var v176 int64
-	_ = v176
-	var v180 int32
-	_ = v180
-	var v218 int64
-	_ = v218
-	var v231 int64
-	_ = v231
-	var v236 int64
-	_ = v236
-	var v240 int64
-	_ = v240
-	var v245 int64
-	_ = v245
-	var v278 int64
-	_ = v278
-	v7 = *(*int64)(unsafe.Add(mBase, _consts[483]))
-	if base.Ui64(v7) < base.Ui64(int64(257)) {
-		if v7 == int64(0) {
-		} else {
-			v13 = int64(2247824)
-			v14 = v7
-			for {
-				__steps--
-				if __steps < 0 {
-					__steps = base.StepsOut(m, __steps)
-				}
-				v19 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v13)))))
-				v22 = base.I64_extend_i32_u(v19 & int32(32767))
-				if v19 < int32(0) {
-					v28 = v22<<(uint(int64(4))%64) + int64(1985672)
-					v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28))))
-					if v30 == int64(-1) {
-					} else {
-						v34 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28))+8))
-						v45 = int32(0)
-						*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64((int64(base.Ui64(v34)>>(uint(int64(12))%64))+v30)&int64(16383)<<(uint(int64(1))%64)+int64(2248336))))) = uint16(v45)
-					}
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28)))) = int64(-1)
-				} else {
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v22<<(uint(int64(4))%64)+int64(1723528))))) = int64(-1)
-				}
-				v62 = v14 - int64(1)
-				if v62 != int64(0) {
-					v13 = v13 + int64(2)
-					v14 = v62
-					continue
-				} else {
-					break
-				}
-				break
-			}
-		}
-	} else {
-		v67 = int64(-262144)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v72 = v67 + int64(1721728)
-			v76 = int64(-1)
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263944))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263960))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263976))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263992))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264008))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264024))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264040))))) = v76
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264056))))) = v76
-			v114 = v67 + int64(128)
-			if v114 != int64(0) {
-				v67 = v114
-				continue
-			} else {
-				break
-			}
-			break
-		}
-		v119 = int64(-262144)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v124 = v119 + int64(1721728)
-			v128 = int64(-1)
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526088))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526104))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526120))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526136))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526152))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526168))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526184))))) = v128
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526200))))) = v128
-			v166 = v119 + int64(128)
-			if v166 != int64(0) {
-				v119 = v166
-				continue
-			} else {
-				break
-			}
-			break
-		}
-		v171 = int64(-32768)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v176 = v171 + int64(1721728)
-			v180 = int32(0)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559376))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559378))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559380))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559382))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559384))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559386))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559388))))) = uint16(v180)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559390))))) = uint16(v180)
-			v218 = v171 + int64(16)
-			if v218 != int64(0) {
-				v171 = v218
-				continue
-			} else {
-				break
-			}
-			break
-		}
-	}
-	*(*int64)(unsafe.Add(mBase, _consts[483])) = int64(0)
-	v231 = int64(-16384)
-	for {
-		__steps--
-		if __steps < 0 {
-			__steps = base.StepsOut(m, __steps)
-		}
-		v236 = v231 + int64(1721728)
-		v240 = int64(-1)
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608528))))) = v240
-		v245 = int64(0)
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608544))))) = v245
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608560))))) = v240
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608576))))) = v245
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608592))))) = v240
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608608))))) = v245
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608624))))) = v240
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608640))))) = v245
-		v278 = v231 + int64(128)
-		if v278 != v245 {
-			v231 = v278
-			continue
-		} else {
-			break
-		}
-		break
-	}
-	m.StepsLeft = __steps
-	return
-}
-func Fn15319(m *base.Module, l0 int64) {
-	__steps := m.StepsLeft
-	_ = __steps
-	mBase := m.M
-	_ = mBase
-	var v9 int64
-	_ = v9
-	var v15 int64
-	_ = v15
-	var v16 int64
-	_ = v16
-	var v21 int32
-	_ = v21
-	var v24 int64
-	_ = v24
-	var v30 int64
-	_ = v30
-	var v32 int64
-	_ = v32
-	var v36 int64
-	_ = v36
-	var v47 int32
-	_ = v47
-	var v64 int64
-	_ = v64
-	var v69 int64
-	_ = v69
-	var v74 int64
-	_ = v74
-	var v78 int64
-	_ = v78
-	var v116 int64
-	_ = v116
-	var v121 int64
-	_ = v121
-	var v126 int64
-	_ = v126
-	var v130 int64
-	_ = v130
-	var v168 int64
-	_ = v168
-	var v173 int64
-	_ = v173
-	var v178 int64
-	_ = v178
-	var v182 int32
-	_ = v182
-	var v220 int64
-	_ = v220
-	var v233 int64
-	_ = v233
-	var v238 int64
-	_ = v238
-	var v242 int64
-	_ = v242
-	var v247 int64
-	_ = v247
-	var v280 int64
-	_ = v280
-	*(*int64)(unsafe.Add(mBase, _consts[1399])) = l0
-	v9 = *(*int64)(unsafe.Add(mBase, _consts[483]))
-	if base.Ui64(v9) < base.Ui64(int64(257)) {
-		if v9 == int64(0) {
-		} else {
-			v15 = int64(2247824)
-			v16 = v9
-			for {
-				__steps--
-				if __steps < 0 {
-					__steps = base.StepsOut(m, __steps)
-				}
-				v21 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15)))))
-				v24 = base.I64_extend_i32_u(v21 & int32(32767))
-				if v21 < int32(0) {
-					v30 = v24<<(uint(int64(4))%64) + int64(1985672)
-					v32 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30))))
-					if v32 == int64(-1) {
-					} else {
-						v36 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30))+8))
-						v47 = int32(0)
-						*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64((int64(base.Ui64(v36)>>(uint(int64(12))%64))+v32)&int64(16383)<<(uint(int64(1))%64)+int64(2248336))))) = uint16(v47)
-					}
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30)))) = int64(-1)
-				} else {
-					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24<<(uint(int64(4))%64)+int64(1723528))))) = int64(-1)
-				}
-				v64 = v16 - int64(1)
-				if v64 != int64(0) {
-					v15 = v15 + int64(2)
-					v16 = v64
-					continue
-				} else {
-					break
-				}
-				break
-			}
-		}
-	} else {
-		v69 = int64(-262144)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v74 = v69 + int64(1721728)
-			v78 = int64(-1)
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263944))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263960))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263976))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263992))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264008))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264024))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264040))))) = v78
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264056))))) = v78
-			v116 = v69 + int64(128)
-			if v116 != int64(0) {
-				v69 = v116
-				continue
-			} else {
-				break
-			}
-			break
-		}
-		v121 = int64(-262144)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v126 = v121 + int64(1721728)
-			v130 = int64(-1)
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526088))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526104))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526120))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526136))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526152))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526168))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526184))))) = v130
-			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526200))))) = v130
-			v168 = v121 + int64(128)
-			if v168 != int64(0) {
-				v121 = v168
-				continue
-			} else {
-				break
-			}
-			break
-		}
-		v173 = int64(-32768)
-		for {
-			__steps--
-			if __steps < 0 {
-				__steps = base.StepsOut(m, __steps)
-			}
-			v178 = v173 + int64(1721728)
-			v182 = int32(0)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559376))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559378))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559380))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559382))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559384))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559386))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559388))))) = uint16(v182)
-			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559390))))) = uint16(v182)
-			v220 = v173 + int64(16)
-			if v220 != int64(0) {
-				v173 = v220
-				continue
-			} else {
-				break
-			}
-			break
-		}
-	}
-	*(*int64)(unsafe.Add(mBase, _consts[483])) = int64(0)
-	v233 = int64(-16384)
-	for {
-		__steps--
-		if __steps < 0 {
-			__steps = base.StepsOut(m, __steps)
-		}
-		v238 = v233 + int64(1721728)
-		v242 = int64(-1)
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608528))))) = v242
-		v247 = int64(0)
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608544))))) = v247
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608560))))) = v242
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608576))))) = v247
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608592))))) = v242
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608608))))) = v247
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608624))))) = v242
-		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608640))))) = v247
-		v280 = v233 + int64(128)
-		if v280 != v247 {
-			v233 = v280
-			continue
-		} else {
-			break
-		}
-		break
-	}
-	*(*int64)(unsafe.Add(mBase, _consts[1400])) = int64(-1)
-	m.StepsLeft = __steps
-	return
-}
 func Fn15324(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 	__steps := m.StepsLeft
 	_ = __steps
@@ -380272,7 +379864,7 @@ func Fn15324(m *base.Module, l0 int64, l1 int64, l2 int64) int32 {
 	v15 = l0 + int64(base.Ui64(l1)>>(uint(int64(5))%64))&int64(65408)
 	v17 = v15 + int64(608528)
 	v19 = l1 | int64(1)
-	v21 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15))+uint32(_consts[1393])))
+	v21 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15))+uint32(_consts[1391])))
 	if v19 == v21&int64(-4081) {
 		v207 = v17
 		v210 = base.I32_wrap_i64(v207)
@@ -380656,7 +380248,7 @@ func Fn15339(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) {
 	v23 = (int64(base.Ui64(l3)>>(uint(int64(14))%64)) ^ l3) & int64(32766)
 	v26 = l1 + v23*int64(56)
 	v28 = v26 + int64(674064)
-	v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v26))+uint32(_consts[1401])))
+	v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v26))+uint32(_consts[1398])))
 	if v30 != l3 {
 		goto L4
 	} else {
@@ -380897,7 +380489,7 @@ L36:
 	v177 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v158)+4)))
 	v178 = int32(1)
 	v180 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v158))))
-	v181 = int64(*(*uint8)(unsafe.Add(mBase, uint32(v180)+uint32(_consts[1402]))))
+	v181 = int64(*(*uint8)(unsafe.Add(mBase, uint32(v180)+uint32(_consts[1399]))))
 	switch base.I32_wrap_i64(v181&int64(7)) - int32(2) {
 	case 0:
 		goto L41
@@ -380922,7 +380514,7 @@ L38:
 	goto L37
 L39:
 	;
-	v231 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1404])))
+	v231 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1401])))
 	if v231 != 0 {
 		v271 = v178
 		goto L38
@@ -380986,7 +380578,7 @@ L49:
 	goto L38
 L50:
 	;
-	v215 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v204)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[1403])))
+	v215 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(v204)&int64(255)<<(uint(int64(3))%64)))+uint32(_consts[1400])))
 	v216 = v215
 	goto L52
 L51:
@@ -382377,11 +381969,11 @@ func Fn15353(m *base.Module, l0 int64, l1 int64, l2 int64) {
 	*(*int64)(unsafe.Add(mBase, uint32(v23)+56)) = v4
 	*(*int64)(unsafe.Add(mBase, uint32(v23)+48)) = l2
 	*(*int64)(unsafe.Add(mBase, uint32(v23)+40)) = l1
-	v35 = *(*int64)(unsafe.Add(mBase, _consts[1405]))
+	v35 = *(*int64)(unsafe.Add(mBase, _consts[1402]))
 	*(*int64)(unsafe.Add(mBase, uint32(v23)+104)) = v35
-	v41 = *(*int64)(unsafe.Add(mBase, _consts[1406]))
+	v41 = *(*int64)(unsafe.Add(mBase, _consts[1403]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(112))))) = v41
-	v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1407])))
+	v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[1404])))
 	if l2 == v4 {
 		goto L2
 	} else {
@@ -382395,11 +381987,11 @@ L1:
 	*(*uint8)(unsafe.Add(mBase, uint32(v248)+100)) = uint8(v245)
 	*(*int64)(unsafe.Add(mBase, uint32(v248)+88)) = v237
 	*(*int64)(unsafe.Add(mBase, uint32(v248)+80)) = v235
-	v261 = *(*int64)(unsafe.Add(mBase, _consts[1408]))
+	v261 = *(*int64)(unsafe.Add(mBase, _consts[1405]))
 	*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(72))))) = v261
-	v265 = *(*int64)(unsafe.Add(mBase, _consts[1409]))
+	v265 = *(*int64)(unsafe.Add(mBase, _consts[1406]))
 	*(*int64)(unsafe.Add(mBase, uint32(v248)+64)) = v265
-	v269 = *(*int32)(unsafe.Add(mBase, _consts[1410]))
+	v269 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	*(*int32)(unsafe.Add(mBase, uint32(v248)+96)) = v269
 	*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0+int64(103))))) = uint8(v249)
 	m.G0 = v21 + int64(16)
@@ -382430,7 +382022,7 @@ L5:
 		__steps = base.StepsOut(m, __steps)
 	}
 	v74 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v58)))))
-	v75 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v74)+uint32(_consts[1402]))))
+	v75 = int32(*(*uint8)(unsafe.Add(mBase, uint32(v74)+uint32(_consts[1399]))))
 	v76 = int32(29)
 	if v75<<(uint(v76)%32)>>(uint(v76)%32) < int32(0) {
 		v130 = v62
@@ -382634,7 +382226,7 @@ L29:
 	}
 	v182 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v164)))))
 	v183 = base.I64_extend_i32_u(v182)
-	v185 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v183))+uint32(_consts[1402]))))
+	v185 = int32(*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v183))+uint32(_consts[1399]))))
 	v186 = int32(29)
 	if v185<<(uint(v186)%32)>>(uint(v186)%32) < int32(0) {
 		v235 = v147
@@ -392904,7 +392496,7 @@ L6:
 	*(*int64)(unsafe.Add(mBase, uint32(v53)+8)) = v63
 	v66 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1))))
 	v73 = int64(*(*uint32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+l2<<(uint(int64(2))%64)+int64(24))))))
-	v78 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v66+v73*int64(56)))+uint32(_consts[1401])))
+	v78 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v66+v73*int64(56)))+uint32(_consts[1398])))
 	if base.Ui64(int64(32766)) < base.Ui64(v61) {
 		v93 = v63
 		v94 = v78
@@ -392936,7 +392528,7 @@ L9:
 	*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v37)
 	v40 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1))))
 	v47 = int64(*(*uint32)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l1+l2<<(uint(int64(2))%64)+int64(24))))))
-	v52 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v40+v47*int64(56)))+uint32(_consts[1401])))
+	v52 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v40+v47*int64(56)))+uint32(_consts[1398])))
 	v93 = v34
 	v94 = v52
 	goto L5
@@ -402399,7 +401991,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 			v84 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v84)
 			v101 = v81
-			v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+			v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 			v143 = v101
 			v145 = v109
 			v147 = int32(0)
@@ -402421,7 +402013,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 				v84 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v84)
 				v101 = v81
-				v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+				v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 				v143 = v101
 				v145 = v109
 				v147 = int32(0)
@@ -402451,7 +402043,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 						v118 = int64(1)
 						v119 = v117 + v118
 						*(*int64)(unsafe.Add(mBase, uint32(v110)+8)) = v119
-						v127 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(v118)%64)))+uint32(_consts[1411]))))
+						v127 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(v118)%64)))+uint32(_consts[1408]))))
 						if base.Ui64(int64(32766)) < base.Ui64(v117) {
 							v143 = v119
 							v145 = v127
@@ -402472,7 +402064,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 						}
 					} else {
 						v101 = v96
-						v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+						v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 						v143 = v101
 						v145 = v109
 						v147 = int32(0)
@@ -402485,7 +402077,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 					v84 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v84)
 					v101 = v81
-					v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+					v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 					v143 = v101
 					v145 = v109
 					v147 = int32(0)
@@ -402503,7 +402095,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 			v84 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v84)
 			v101 = v81
-			v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+			v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 			v143 = v101
 			v145 = v109
 			v147 = int32(0)
@@ -402533,7 +402125,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 					v118 = int64(1)
 					v119 = v117 + v118
 					*(*int64)(unsafe.Add(mBase, uint32(v110)+8)) = v119
-					v127 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(v118)%64)))+uint32(_consts[1411]))))
+					v127 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(v118)%64)))+uint32(_consts[1408]))))
 					if base.Ui64(int64(32766)) < base.Ui64(v117) {
 						v143 = v119
 						v145 = v127
@@ -402554,7 +402146,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 					}
 				} else {
 					v101 = v96
-					v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+					v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 					v143 = v101
 					v145 = v109
 					v147 = int32(0)
@@ -402567,7 +402159,7 @@ func Fn15430(m *base.Module, l0 int64, l1 int32, l2 int32) {
 				v84 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(l0))+136)) = uint8(v84)
 				v101 = v81
-				v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1411]))))
+				v109 = int32(*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(base.I64_extend_i32_u(l2)&int64(3)<<(uint(int64(1))%64)))+uint32(_consts[1408]))))
 				v143 = v101
 				v145 = v109
 				v147 = int32(0)
@@ -410390,4 +409982,412 @@ func Fn15474(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32) {
 			return
 		}
 	}
+}
+func Fn15479(m *base.Module, l0 int64) {
+	__steps := m.StepsLeft
+	_ = __steps
+	mBase := m.M
+	_ = mBase
+	var v9 int64
+	_ = v9
+	var v15 int64
+	_ = v15
+	var v16 int64
+	_ = v16
+	var v21 int32
+	_ = v21
+	var v24 int64
+	_ = v24
+	var v30 int64
+	_ = v30
+	var v32 int64
+	_ = v32
+	var v36 int64
+	_ = v36
+	var v47 int32
+	_ = v47
+	var v64 int64
+	_ = v64
+	var v69 int64
+	_ = v69
+	var v74 int64
+	_ = v74
+	var v78 int64
+	_ = v78
+	var v116 int64
+	_ = v116
+	var v121 int64
+	_ = v121
+	var v126 int64
+	_ = v126
+	var v130 int64
+	_ = v130
+	var v168 int64
+	_ = v168
+	var v173 int64
+	_ = v173
+	var v178 int64
+	_ = v178
+	var v182 int32
+	_ = v182
+	var v220 int64
+	_ = v220
+	var v233 int64
+	_ = v233
+	var v238 int64
+	_ = v238
+	var v242 int64
+	_ = v242
+	var v247 int64
+	_ = v247
+	var v280 int64
+	_ = v280
+	*(*int64)(unsafe.Add(mBase, _consts[1409])) = l0
+	v9 = *(*int64)(unsafe.Add(mBase, _consts[1410]))
+	if base.Ui64(v9) < base.Ui64(int64(257)) {
+		if v9 == int64(0) {
+		} else {
+			v15 = int64(2247824)
+			v16 = v9
+			for {
+				__steps--
+				if __steps < 0 {
+					__steps = base.StepsOut(m, __steps)
+				}
+				v21 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v15)))))
+				v24 = base.I64_extend_i32_u(v21 & int32(32767))
+				if v21 < int32(0) {
+					v30 = v24<<(uint(int64(4))%64) + int64(1985672)
+					v32 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30))))
+					if v32 == int64(-1) {
+					} else {
+						v36 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30))+8))
+						v47 = int32(0)
+						*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64((int64(base.Ui64(v36)>>(uint(int64(12))%64))+v32)&int64(16383)<<(uint(int64(1))%64)+int64(2248336))))) = uint16(v47)
+					}
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v30)))) = int64(-1)
+				} else {
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v24<<(uint(int64(4))%64)+int64(1723528))))) = int64(-1)
+				}
+				v64 = v16 - int64(1)
+				if v64 != int64(0) {
+					v15 = v15 + int64(2)
+					v16 = v64
+					continue
+				} else {
+					break
+				}
+				break
+			}
+		}
+	} else {
+		v69 = int64(-262144)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v74 = v69 + int64(1721728)
+			v78 = int64(-1)
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263944))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263960))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263976))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(263992))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264008))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264024))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264040))))) = v78
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v74+int64(264056))))) = v78
+			v116 = v69 + int64(128)
+			if v116 != int64(0) {
+				v69 = v116
+				continue
+			} else {
+				break
+			}
+			break
+		}
+		v121 = int64(-262144)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v126 = v121 + int64(1721728)
+			v130 = int64(-1)
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526088))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526104))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526120))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526136))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526152))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526168))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526184))))) = v130
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v126+int64(526200))))) = v130
+			v168 = v121 + int64(128)
+			if v168 != int64(0) {
+				v121 = v168
+				continue
+			} else {
+				break
+			}
+			break
+		}
+		v173 = int64(-32768)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v178 = v173 + int64(1721728)
+			v182 = int32(0)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559376))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559378))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559380))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559382))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559384))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559386))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559388))))) = uint16(v182)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v178+int64(559390))))) = uint16(v182)
+			v220 = v173 + int64(16)
+			if v220 != int64(0) {
+				v173 = v220
+				continue
+			} else {
+				break
+			}
+			break
+		}
+	}
+	*(*int64)(unsafe.Add(mBase, _consts[1410])) = int64(0)
+	v233 = int64(-16384)
+	for {
+		__steps--
+		if __steps < 0 {
+			__steps = base.StepsOut(m, __steps)
+		}
+		v238 = v233 + int64(1721728)
+		v242 = int64(-1)
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608528))))) = v242
+		v247 = int64(0)
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608544))))) = v247
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608560))))) = v242
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608576))))) = v247
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608592))))) = v242
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608608))))) = v247
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608624))))) = v242
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v238+int64(608640))))) = v247
+		v280 = v233 + int64(128)
+		if v280 != v247 {
+			v233 = v280
+			continue
+		} else {
+			break
+		}
+		break
+	}
+	*(*int64)(unsafe.Add(mBase, _consts[1411])) = int64(-1)
+	m.StepsLeft = __steps
+	return
+}
+func Fn15480(m *base.Module) {
+	__steps := m.StepsLeft
+	_ = __steps
+	mBase := m.M
+	_ = mBase
+	var v7 int64
+	_ = v7
+	var v13 int64
+	_ = v13
+	var v14 int64
+	_ = v14
+	var v19 int32
+	_ = v19
+	var v22 int64
+	_ = v22
+	var v28 int64
+	_ = v28
+	var v30 int64
+	_ = v30
+	var v34 int64
+	_ = v34
+	var v45 int32
+	_ = v45
+	var v62 int64
+	_ = v62
+	var v67 int64
+	_ = v67
+	var v72 int64
+	_ = v72
+	var v76 int64
+	_ = v76
+	var v114 int64
+	_ = v114
+	var v119 int64
+	_ = v119
+	var v124 int64
+	_ = v124
+	var v128 int64
+	_ = v128
+	var v166 int64
+	_ = v166
+	var v171 int64
+	_ = v171
+	var v176 int64
+	_ = v176
+	var v180 int32
+	_ = v180
+	var v218 int64
+	_ = v218
+	var v231 int64
+	_ = v231
+	var v236 int64
+	_ = v236
+	var v240 int64
+	_ = v240
+	var v245 int64
+	_ = v245
+	var v278 int64
+	_ = v278
+	v7 = *(*int64)(unsafe.Add(mBase, _consts[1410]))
+	if base.Ui64(v7) < base.Ui64(int64(257)) {
+		if v7 == int64(0) {
+		} else {
+			v13 = int64(2247824)
+			v14 = v7
+			for {
+				__steps--
+				if __steps < 0 {
+					__steps = base.StepsOut(m, __steps)
+				}
+				v19 = int32(*(*int16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v13)))))
+				v22 = base.I64_extend_i32_u(v19 & int32(32767))
+				if v19 < int32(0) {
+					v28 = v22<<(uint(int64(4))%64) + int64(1985672)
+					v30 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28))))
+					if v30 == int64(-1) {
+					} else {
+						v34 = *(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28))+8))
+						v45 = int32(0)
+						*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64((int64(base.Ui64(v34)>>(uint(int64(12))%64))+v30)&int64(16383)<<(uint(int64(1))%64)+int64(2248336))))) = uint16(v45)
+					}
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v28)))) = int64(-1)
+				} else {
+					*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v22<<(uint(int64(4))%64)+int64(1723528))))) = int64(-1)
+				}
+				v62 = v14 - int64(1)
+				if v62 != int64(0) {
+					v13 = v13 + int64(2)
+					v14 = v62
+					continue
+				} else {
+					break
+				}
+				break
+			}
+		}
+	} else {
+		v67 = int64(-262144)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v72 = v67 + int64(1721728)
+			v76 = int64(-1)
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263944))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263960))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263976))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(263992))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264008))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264024))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264040))))) = v76
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v72+int64(264056))))) = v76
+			v114 = v67 + int64(128)
+			if v114 != int64(0) {
+				v67 = v114
+				continue
+			} else {
+				break
+			}
+			break
+		}
+		v119 = int64(-262144)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v124 = v119 + int64(1721728)
+			v128 = int64(-1)
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526088))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526104))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526120))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526136))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526152))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526168))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526184))))) = v128
+			*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v124+int64(526200))))) = v128
+			v166 = v119 + int64(128)
+			if v166 != int64(0) {
+				v119 = v166
+				continue
+			} else {
+				break
+			}
+			break
+		}
+		v171 = int64(-32768)
+		for {
+			__steps--
+			if __steps < 0 {
+				__steps = base.StepsOut(m, __steps)
+			}
+			v176 = v171 + int64(1721728)
+			v180 = int32(0)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559376))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559378))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559380))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559382))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559384))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559386))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559388))))) = uint16(v180)
+			*(*uint16)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v176+int64(559390))))) = uint16(v180)
+			v218 = v171 + int64(16)
+			if v218 != int64(0) {
+				v171 = v218
+				continue
+			} else {
+				break
+			}
+			break
+		}
+	}
+	*(*int64)(unsafe.Add(mBase, _consts[1410])) = int64(0)
+	v231 = int64(-16384)
+	for {
+		__steps--
+		if __steps < 0 {
+			__steps = base.StepsOut(m, __steps)
+		}
+		v236 = v231 + int64(1721728)
+		v240 = int64(-1)
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608528))))) = v240
+		v245 = int64(0)
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608544))))) = v245
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608560))))) = v240
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608576))))) = v245
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608592))))) = v240
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608608))))) = v245
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608624))))) = v240
+		*(*int64)(unsafe.Add(mBase, uint32(base.I32_wrap_i64(v236+int64(608640))))) = v245
+		v278 = v231 + int64(128)
+		if v278 != v245 {
+			v231 = v278
+			continue
+		} else {
+			break
+		}
+		break
+	}
+	m.StepsLeft = __steps
+	return
 }

@@ -601372,7 +601372,7 @@ pc1732:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -601866,7 +601866,7 @@ pc3264:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -602407,7 +602407,7 @@ pc4976:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -602901,7 +602901,7 @@ pc6508:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -603442,7 +603442,7 @@ pc8220:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -603936,7 +603936,7 @@ pc9752:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -634857,7 +634857,7 @@ pc512:
 	MOVD R1, 16(RSP)
 	MOVD R2, 24(RSP)
 	MOVD R3, 32(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p3·Fn15317(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15317(SB)
 	MOVD	m+0(FP), R4
 	MOVD	240(R4), R5
 	MOVD	R4, R0
@@ -800850,7 +800850,7 @@ pc2388:
 	MOVD	R1, 240(R3)
 	MOVD	R3, R0
 	MOVD R0, 8(RSP)
-	CALL github·com∕goccy∕linuxwasm2go∕p4·Fn15318(SB)
+	CALL github·com∕goccy∕linuxwasm2go∕p6·Fn15318(SB)
 	MOVD	m+0(FP), R0
 	MOVD	32(R0), R6
 	MOVD	240(R0), R4
