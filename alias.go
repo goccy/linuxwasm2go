@@ -74,8 +74,6 @@ func InitElemSeg_6_22(m *base.Module)
 func InitElemSeg_6_23(m *base.Module)
 //go:linkname InitElemSeg_6_24 github.com/goccy/linuxwasm2go/p6.InitElemSeg_6_24
 func InitElemSeg_6_24(m *base.Module)
-//go:linkname InitElemSeg_6_25 github.com/goccy/linuxwasm2go/p6.InitElemSeg_6_25
-func InitElemSeg_6_25(m *base.Module)
 //go:linkname InitElemSeg_6_3 github.com/goccy/linuxwasm2go/p6.InitElemSeg_6_3
 func InitElemSeg_6_3(m *base.Module)
 //go:linkname InitElemSeg_6_4 github.com/goccy/linuxwasm2go/p6.InitElemSeg_6_4
