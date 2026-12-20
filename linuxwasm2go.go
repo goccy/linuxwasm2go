@@ -18,23 +18,33 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 		}
 	}(base.SetPanicOnFault(true))
 	__memcap := reserveBytes
-	if __memcap < 11403264 {
-		__memcap = 11403264
+	if __memcap < 11468800 {
+		__memcap = 11468800
 	}
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
-	m.Memory = base.InitLinearMemory(m, uint64(11403264), uint64(__memcap))
-	m.MemSize.Store(11403264)
+	__memlimit := uint64(reserveBytes)
+	if reserveBytes <= 0 || __memlimit > 68719476736 {
+		__memlimit = 68719476736
+	}
+	if __memlimit < 11468800 {
+		__memlimit = 11468800
+	}
+	if uint64(__memcap) > __memlimit {
+		__memcap = int(__memlimit)
+	}
+	m.MaxMem = __memlimit
+	m.Memory = base.InitLinearMemory(m, uint64(11468800), uint64(__memcap))
+	m.MemSize.Store(11468800)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = 4294967296
-	m.T0 = make([]any, 8626)
+	m.T0 = make([]any, 8833)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(924048)
-	m.G3 = int64(1634048)
-	m.G4 = int64(982400)
-	m.G5 = int64(11394612)
+	m.G2 = int64(938192)
+	m.G3 = int64(1685248)
+	m.G4 = int64(1031552)
+	m.G5 = int64(11454964)
 	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
@@ -73,8 +83,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_6_22(m)
 	InitElemSeg_6_23(m)
 	InitElemSeg_6_24(m)
-	InitElemSeg_6_25(m)
-	m.DataEnd = 1634188
+	m.DataEnd = 1685388
 	initData_0(m)
 	Fn83(m)
 	return m
@@ -85,7 +94,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 // the reservation (e.g. to cover an interpreter's whole boot and
 // avoid reallocating/copying linear memory on the first grow).
 func NewWithWASI(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports) *base.Module {
-	return NewWithWASIReserve(wasi_snapshot_preview1, env, unkernel, 14254080)
+	return NewWithWASIReserve(wasi_snapshot_preview1, env, unkernel, 0)
 }
 // New constructs a *Module using NewWASI(WASIConfig{}) for the
 // wasi_snapshot_preview1 import, which gives the guest nothing it
@@ -95,7 +104,7 @@ func New(env base.EnvImports, unkernel base.UnkernelImports) *base.Module {
 	return NewWithWASI(base.NewWASI(base.WASIConfig{}), env, unkernel)
 }
 
-const InitialMemoryBytes = 11403264
+const InitialMemoryBytes = 11468800
 
 func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64) *base.Module {
 	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, Unkernel: unkernel, StepsShared: &base.StepBudget{}}
@@ -108,9 +117,10 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
+	m.MaxMem = min(uint64(len(memory)), 68719476736)
 	m.Memory = memory
-	if memSize > 4294836224 {
-		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
+	if memSize > 281474976710656 {
+		panic("wasm2go: memory size exceeds the implementation limit (281474976710656 bytes)")
 	}
 	if memSize > uint64(len(memory)) {
 		panic("wasm2go: memory size exceeds the memory handed in")
@@ -118,14 +128,13 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = uint64(len(memory))
-	m.T0 = make([]any, 8626)
+	m.T0 = make([]any, 8833)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(924048)
-	m.G3 = int64(1634048)
-	m.G4 = int64(982400)
-	m.G5 = int64(11394612)
+	m.G2 = int64(938192)
+	m.G3 = int64(1685248)
+	m.G4 = int64(1031552)
+	m.G5 = int64(11454964)
 	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
@@ -164,12 +173,11 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_6_22(m)
 	InitElemSeg_6_23(m)
 	InitElemSeg_6_24(m)
-	InitElemSeg_6_25(m)
-	m.DataEnd = 1634188
+	m.DataEnd = 1685388
 	Fn83(m)
 	return m
 }
-func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
+func newFromSnapshotLimit(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64, globals []uint64, limit uint64) *base.Module {
 	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, Unkernel: unkernel, StepsShared: &base.StepBudget{}}
 	defer func(old bool) {
 		base.SetPanicOnFault(old)
@@ -180,9 +188,10 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
+	m.MaxMem = min(limit, 68719476736)
 	m.Memory = memory
-	if memSize > 4294836224 {
-		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
+	if memSize > 281474976710656 {
+		panic("wasm2go: memory size exceeds the implementation limit (281474976710656 bytes)")
 	}
 	if memSize > uint64(len(memory)) {
 		panic("wasm2go: memory size exceeds the memory handed in")
@@ -190,14 +199,13 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = uint64(len(memory))
-	m.T0 = make([]any, 8626)
+	m.T0 = make([]any, 8833)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(924048)
-	m.G3 = int64(1634048)
-	m.G4 = int64(982400)
-	m.G5 = int64(11394612)
+	m.G2 = int64(938192)
+	m.G3 = int64(1685248)
+	m.G4 = int64(1031552)
+	m.G5 = int64(11454964)
 	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
@@ -236,15 +244,17 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_6_22(m)
 	InitElemSeg_6_23(m)
 	InitElemSeg_6_24(m)
-	InitElemSeg_6_25(m)
-	m.DataEnd = 1634188
+	m.DataEnd = 1685388
 	base.RestoreGlobals(m, globals)
 	return m
 }
+func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
+	return newFromSnapshotLimit(wasi_snapshot_preview1, env, unkernel, memory, memSize, globals, uint64(len(memory)))
+}
 func initData_0(m *base.Module) {
-	copy(m.Memory[65536:], wasm2goData_data_bin[0:22472])
-	copy(m.Memory[90112:], wasm2goData_data_bin[22472:877072])
-	copy(m.Memory[966656:], wasm2goData_data_bin[877072:1544604])
+	copy(m.Memory[65536:], wasm2goData_data_bin[0:23080])
+	copy(m.Memory[90112:], wasm2goData_data_bin[23080:924920])
+	copy(m.Memory[1015808:], wasm2goData_data_bin[924920:1594500])
 }
 // InstallDataSegments copies the module's active data segments into
 // memory, as New does into the memory it allocates. NewWithMemory takes
@@ -298,8 +308,8 @@ func Memory(m *base.Module) []byte {
 // the embedder's side of memory.grow: a module that imports its memory is
 // given its size this way before it runs. It must not be called while
 // guest code runs on another goroutine, unless the memory is shared.
-func GrowMemory(m *base.Module, pages int32) int32 {
-	return base.MemoryGrow(m, pages)
+func GrowMemory(m *base.Module, pages int64) int64 {
+	return base.MemoryGrow64(m, pages)
 }
 // ReleaseMemory gives back now the address space the runtime reserved for
 // the module's linear memory (on 64-bit linux and darwin), instead of when

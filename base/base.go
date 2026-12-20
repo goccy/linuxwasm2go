@@ -141,7 +141,7 @@ type Module struct {
 	DataEnd                uint32
 	MemShared              bool
 	Threads                *ThreadPool
-	ThreadStart            func(*Module, int32, int32)
+	ThreadStart64          func(*Module, int32, int64)
 	ForkChild              func(*Module) int32
 	ForkModule             func(m *Module, wasi *WasiStubs, memory []byte, memSize uint64) *Module
 	MemReserve             []byte
@@ -291,26 +291,6 @@ func I64_rotl(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), int(
 
 func I64_rotr(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), -int(y&63))) }
 
-// memorySize returns the current size of m.memory in wasm pages (each
-// page is 64 KiB).
-func MemorySize(m *Module) int32 {
-	return int32(m.MemSize.Load() >> 16)
-}
-
-// wasmMemHardCap is the implementation limit on linear-memory size:
-// 65534 pages, two short of wasm32's architectural 65536. Growth past
-// it fails with -1 like any resource limit (the JS API allows an
-// engine to refuse any grow). Keeping memSize strictly below 2^32
-// minus a 128 KiB margin is what makes the coalesced SIMD bounds check
-// (simd_v128_load_rng) exact: a group whose unwrapped address range
-// reaches past memSize can then never be a group whose members all
-// individually landed in bounds via u32 wraparound.
-//
-// A function rather than a const because the helper extractor carries
-// only function declarations into the output (it must stay in sync
-// with codegen's wasmMemHardCapBytes).
-func WasmMemHardCap() uint64 { return (1 << 32) - (1 << 17) }
-
 // initLinearMemory returns m's linear memory, minBytes long (see
 // adoptLinearMemory). It panics when the host refuses the reservation:
 // running without one would leave guest accesses unconfined.
@@ -322,6 +302,18 @@ func InitLinearMemory(m *Module, minBytes, capBytes uint64) []byte {
 	return mem
 }
 
+// reservationLimit is how far m's memory may grow in the reservation the
+// runtime makes for it: linearMemoryLimit, or where each instance has a
+// limit of its own (linearMemoryInstanceLimit), m's limit, maxMem, which
+// the generated code compares m's memory64 accesses with. The constructor
+// sets maxMem before it allocates the memory.
+func ReservationLimit(m *Module) uint64 {
+	if linearMemoryInstanceLimit {
+		return min(m.MaxMem, linearMemoryLimit)
+	}
+	return linearMemoryLimit
+}
+
 // adoptLinearMemory allocates a linear memory for m: in a guarded reservation
 // where the host supports one (see newLinearMemory), recorded in m.memReserve,
 // and otherwise on the heap with capBytes capacity. The reservation is not Go
@@ -330,7 +322,7 @@ func InitLinearMemory(m *Module, minBytes, capBytes uint64) []byte {
 // whose cleanup could be held back by its neighbours), so it is released once
 // none of them is reachable — and a slice of it is valid only while one is.
 func AdoptLinearMemory(m *Module, minBytes, capBytes uint64) ([]byte, error) {
-	mem, reserve, err := newLinearMemory(minBytes, capBytes)
+	mem, reserve, err := newLinearMemory(minBytes, capBytes, ReservationLimit(m))
 	if err != nil {
 		return nil, err
 	}
@@ -385,6 +377,10 @@ func AdoptCallerMemory(m *Module, memory []byte, memSize uint64, shared bool) []
 		return memory
 	}
 	if reserve, ok := linearMappingReservation(memory); ok {
+		if linearMemoryInstanceLimit {
+
+			m.MaxMem = min(m.MaxMem, uint64(len(reserve))-linearMemoryGuard)
+		}
 		if shared {
 			return memory
 		}
@@ -418,7 +414,7 @@ func MemoryAccessTrap(m *Module, r any) any {
 	if !ok {
 		return r
 	}
-	if guardedLinearMemory && uint64(f.Addr()-uintptr(m.M)) < linearMemoryReserve {
+	if guardedLinearMemory && uint64(f.Addr()-uintptr(m.M)) < ReservationLimit(m)+linearMemoryGuard {
 		return memoryOutOfBounds{}
 	}
 	panic(r)
@@ -428,87 +424,6 @@ func MemoryAccessTrap(m *Module, r any) any {
 // which call it without importing runtime/debug next to parameters named
 // after the module's imports.
 func SetPanicOnFault(enabled bool) bool { return debug.SetPanicOnFault(enabled) }
-
-// memoryGrow grows m.memory by n wasm pages (64 KiB each). Returns the
-// previous page count, or -1 if the new size would exceed maxMem or
-// wasmMemHardCap. n may be 0, which simply returns the current size.
-//
-// len(m.memory) must always equal the exact wasm memory size (memory.size
-// and every bounds check depend on it), but the backing array is grown
-// GEOMETRICALLY: a sequence of small memory.grow calls — which a C++ heap
-// does constantly during start-up — would otherwise reallocate and recopy
-// the whole linear memory on every page, i.e. O(n^2) total copying. Spare
-// capacity makes the common grow a zero-copy reslice and amortizes the
-// reallocations to O(n).
-func MemoryGrow(m *Module, n int32) int32 {
-
-	m.MemMu.Lock()
-	defer m.MemMu.Unlock()
-	cur := m.MemSize.Load()
-	prev := int32(cur >> 16)
-	if n == 0 {
-		return prev
-	}
-	if n < 0 {
-		return -1
-	}
-	want := cur + uint64(n)*65536
-	if m.MaxMem != 0 && want > m.MaxMem {
-		return -1
-	}
-	if want > WasmMemHardCap() {
-		return -1
-	}
-	if m.MemShared {
-
-		if want > uint64(len(m.Memory)) {
-			return -1
-		}
-		m.MemSize.Store(want)
-		return prev
-	}
-	if m.MemReserve != nil && want <= uint64(len(m.MemReserve)) {
-
-		if err := commitLinearMemory(m.MemReserve, cur, want); err != nil {
-
-			println("wasm2go: memory.grow:", err.Error())
-			return -1
-		}
-		m.Memory = m.MemReserve[:want:want]
-		m.MemSize.Store(want)
-		return prev
-	}
-	if want <= uint64(cap(m.Memory)) {
-
-		m.Memory = m.Memory[:want]
-		m.MemSize.Store(want)
-		return prev
-	}
-
-	newCap := uint64(cap(m.Memory)) * 2
-	if newCap < want {
-		newCap = want
-	}
-	if m.MaxMem != 0 && newCap > m.MaxMem {
-		newCap = m.MaxMem
-	}
-	if newCap > WasmMemHardCap() {
-		newCap = WasmMemHardCap()
-	}
-
-	grown, err := AdoptLinearMemory(m, want, newCap)
-	if err != nil {
-
-		println("wasm2go: memory.grow:", err.Error())
-		return -1
-	}
-	copy(grown, m.Memory)
-	m.Memory = grown
-	m.MemSize.Store(want)
-
-	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	return prev
-}
 
 // accessMemory runs f with the module's current linear memory while
 // holding the same lock memoryGrow takes to mutate the memory slice
@@ -614,39 +529,25 @@ func I64_extend8_s(x int64) int64  { return int64(int8(x)) }
 func I64_extend16_s(x int64) int64 { return int64(int16(x)) }
 func I64_extend32_s(x int64) int64 { return int64(int32(x)) }
 
-func MemoryFill(m *Module, dst int32, val int32, n int32) {
-	if n == 0 {
-		return
-	}
-	end := uint64(uint32(dst)) + uint64(uint32(n))
-	if end > m.MemSize.Load() {
-		Wasm_trap_memfill_oob()
-	}
-	b := m.Memory[uint32(dst):uint32(end)]
-	v := byte(val)
+// freshPagesMin is the least zero fill that fillZero hands back to the OS
+// instead of writing: below it, the system call and the page faults that
+// bring the pages back cost more than the writes they save. A function, as
+// the helpers a module uses are taken with the functions they call.
+func FreshPagesMin() int { return 1 << 20 }
 
-	if v == 0 {
-		for k := range b {
-			b[k] = 0
-		}
+// fillZero writes zeros over b, a part of m's memory. Writing a zero still
+// gives the page memory of its own, so a large fill over a reservation the
+// runtime made for m (private, anonymous memory) replaces its whole pages
+// with fresh ones instead (zeroLinearPages): they read as zero and hold no
+// memory until the guest touches them again. A start function that zeroes
+// a large bss, for instance, then costs nothing. A shared memory is always
+// written: the other agents use its pages while they would be replaced.
+func FillZero(m *Module, b []byte) {
+	if len(b) >= FreshPagesMin() && !m.MemShared && m.Threads != nil &&
+		m.Threads.memCleanup != (runtime.Cleanup{}) && zeroLinearPages(b) {
 		return
 	}
-	b[0] = v
-	for filled := 1; filled < len(b); filled *= 2 {
-		copy(b[filled:], b[:filled])
-	}
-}
-
-func MemoryCopy(m *Module, dst int32, src int32, n int32) {
-	if n == 0 {
-		return
-	}
-	srcEnd := uint64(uint32(src)) + uint64(uint32(n))
-	dstEnd := uint64(uint32(dst)) + uint64(uint32(n))
-	if size := m.MemSize.Load(); srcEnd > size || dstEnd > size {
-		Wasm_trap_memcopy_oob()
-	}
-	copy(m.Memory[uint32(dst):uint32(dstEnd)], m.Memory[uint32(src):uint32(srcEnd)])
+	clear(b)
 }
 
 // stopAgents ends the waits of m's agents on its memory with end, the end of
@@ -661,6 +562,122 @@ func OnAgentEnd(m *Module, ended func(agent *Module)) {
 	m.Threads.parkMu.Lock()
 	defer m.Threads.parkMu.Unlock()
 	m.Threads.ended = ended
+}
+
+// mem64HardCap bounds a memory64's linear memory. Far above any real
+// host, it exists so effective-address arithmetic in the checked
+// helpers keeps a comfortable non-overflow margin below 2^64.
+func Mem64HardCap() uint64 { return 1 << 48 }
+
+// memorySize64 returns the current size in wasm pages as i64.
+func MemorySize64(m *Module) int64 {
+	return int64(m.MemSize.Load() >> 16)
+}
+
+// memoryGrow64 is memoryGrow for a memory64: i64 page delta, i64
+// previous-page-count result, -1 on failure. Growth uses the same
+// geometric-capacity scheme; the wasm32 hard cap does not apply.
+func MemoryGrow64(m *Module, n int64) int64 {
+	m.MemMu.Lock()
+	defer m.MemMu.Unlock()
+	cur := m.MemSize.Load()
+	prev := int64(cur >> 16)
+	if n == 0 {
+		return prev
+	}
+	if n < 0 {
+		return -1
+	}
+	if uint64(n) > Mem64HardCap()>>16 {
+		return -1
+	}
+	want := cur + uint64(n)*65536
+	if want < cur || want > Mem64HardCap() || want > linearMemoryLimit {
+
+		return -1
+	}
+
+	if (m.MaxMem != 0 || linearMemoryInstanceLimit) && want > m.MaxMem {
+		return -1
+	}
+	if m.MemShared {
+
+		if want > uint64(len(m.Memory)) {
+			return -1
+		}
+		m.MemSize.Store(want)
+		return prev
+	}
+	if m.MemReserve != nil && want <= uint64(len(m.MemReserve)) {
+
+		if err := commitLinearMemory(m.MemReserve, cur, want); err != nil {
+			println("wasm2go: memory.grow:", err.Error())
+			return -1
+		}
+		m.Memory = m.MemReserve[:want:want]
+		m.MemSize.Store(want)
+		return prev
+	}
+	if want <= uint64(cap(m.Memory)) {
+		m.Memory = m.Memory[:want]
+		m.MemSize.Store(want)
+		return prev
+	}
+	newCap := uint64(cap(m.Memory)) * 2
+	if newCap < want {
+		newCap = want
+	}
+	if m.MaxMem != 0 && newCap > m.MaxMem {
+		newCap = m.MaxMem
+	}
+	newCap = min(newCap, Mem64HardCap(), linearMemoryLimit)
+
+	grown, err := AdoptLinearMemory(m, want, newCap)
+	if err != nil {
+		println("wasm2go: memory.grow:", err.Error())
+		return -1
+	}
+	copy(grown, m.Memory)
+	m.Memory = grown
+	m.MemSize.Store(want)
+
+	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
+	return prev
+}
+
+//go:noinline
+func MemoryFill64(m *Module, dst int64, val int32, n int64) {
+	if n == 0 {
+		return
+	}
+	end := uint64(dst) + uint64(n)
+	if n < 0 || end < uint64(dst) || end > m.MemSize.Load() {
+		Wasm_trap_memfill_oob()
+	}
+	b := m.Memory[uint64(dst):end]
+	v := byte(val)
+	if v == 0 {
+		FillZero(m, b)
+		return
+	}
+	b[0] = v
+	for filled := 1; filled < len(b); filled *= 2 {
+		copy(b[filled:], b[:filled])
+	}
+}
+
+//go:noinline
+func MemoryCopy64(m *Module, dst int64, src int64, n int64) {
+	if n == 0 {
+		return
+	}
+	srcEnd := uint64(src) + uint64(n)
+	dstEnd := uint64(dst) + uint64(n)
+	size := m.MemSize.Load()
+	if n < 0 || srcEnd < uint64(src) || dstEnd < uint64(dst) || srcEnd > size || dstEnd > size {
+		Wasm_trap_memcopy_oob()
+	}
+	copy(m.Memory[uint64(dst):dstEnd], m.Memory[uint64(src):srcEnd])
 }
 
 var spinAgents int32
@@ -7953,19 +7970,20 @@ func (w *WasiStubs) memBytes(m *Module, off, n uint64) []byte {
 	return mem[off : off+n]
 }
 
-// memSlice is memBytes for the i32 address and size of a binding that
-// only a wasm32 guest has.
+// memSlice is memBytes for the i32 address and size of a binding of the
+// wasm32 ABI only.
 func (w *WasiStubs) memSlice(m *Module, off, n int32) []byte {
 	return w.memBytes(m, zext(off), zext(n))
 }
 
-// zext widens a wasm32 guest's i32 that stands for an address or a size,
-// both unsigned there, to the full width the bindings shared with a
-// memory64 guest take.
+// zext widens an i32 of the wasm32 ABI that stands for an address or a
+// size, both unsigned there, to the full width the bindings shared with
+// the widened ABI take.
 func zext(v int32) uint64 { return uint64(uint32(v)) }
 
 // wasiABI is the width in bytes of a pointer and of __wasi_size_t in the
-// guest's C library: 4 for a wasm32 module, 8 for a memory64 one (LP64).
+// guest's C library: 4 for a wasm32 module, 8 for a memory64 one (LP64),
+// 4 again for a memory64 module whose imports keep the wasm32 ABI.
 // The records whose layout depends on it — iovecs, the argv and environ
 // tables, prestat, the size a call writes back — are read and written
 // through it. A binding knows it by which of its two methods was called:
@@ -7974,9 +7992,11 @@ func zext(v int32) uint64 { return uint64(uint32(v)) }
 // A memory64 guest passes every argument of the standard imports as a
 // pointer-width i64. Codegen binds such a module's imports to the methods
 // named <Name>64 (importMethodName); a wasm32 module binds the ones without
-// the suffix. The two methods of an import are thin wrappers over one body,
-// which takes the guest's addresses as uint64 — a wasm32 guest's
-// zero-extended (zext), a memory64 guest's as they are, never truncated.
+// the suffix, and so does a memory64 module whose imports keep the wasm32
+// signatures (wasiWideABI). The two methods of an import are
+// thin wrappers over one body, which takes the guest's addresses as
+// uint64 — zero-extended (zext) from the wasm32 ABI's i32, as they are
+// from the widened ABI's i64, never truncated.
 type wasiABI uint64
 
 const (
