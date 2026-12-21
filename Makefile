@@ -1,5 +1,5 @@
 LINUX_WASM_REPO     ?= goccy/linux-wasm
-LINUX_WASM_VERSION  ?= v0.3.0
+LINUX_WASM_VERSION  ?= v0.3.1
 # linux-wasm attests its release assets from release.yml (the v* tag
 # workflow), never from build.yml.
 LINUX_WASM_WORKFLOW ?= goccy/linux-wasm/.github/workflows/release.yml
@@ -12,7 +12,7 @@ ATTESTATION_API  = https://api.github.com/repos/$(LINUX_WASM_REPO)/attestations
 # The files of this repository that are not the bundle's.
 OWN_FILES := .gitignore .github/workflows/ci.yml LICENSE Makefile README.md SECURITY.md $(SHA256SUMS)
 
-.PHONY: bundle download verify verify-release verify-complete verify-attestation build tags
+.PHONY: bundle download verify verify-release verify-complete verify-attestation build
 
 ## bundle: download the release's bundle, verify it, and leave the
 ## extracted module tree in place. Run it whenever LINUX_WASM_VERSION bumps.
@@ -86,39 +86,8 @@ verify-attestation:
 	done; \
 	echo "==> every file is a subject of the $(LINUX_WASM_VERSION) attestation"
 
-# The directories of the bundle's modules: each package below the root is a
-# module of its own (linux-wasm's cmd/bundlemodules), as the go command
-# takes no module larger than 500 MiB.
-MODULE_DIRS = $(sort $(patsubst %/go.mod,%,$(shell find . -name go.mod -not -path './.git/*')))
-
-## build: sanity-build every package of every module. The bundle is
-## generated code, so a successful `go build` confirms the tarball extracted
-## into working modules. The modules build on one another as they are here,
-## in a workspace of them all made for the build, not at their tagged
-## versions.
+## build: sanity-build every package. The bundle is generated code, so a
+## successful `go build` confirms the tarball extracted into a working
+## module.
 build:
-	@set -eu; \
-	tmp=$$(mktemp -d); \
-	trap 'rm -rf "$$tmp"' EXIT; \
-	export GOWORK=$$tmp/go.work; \
-	go work init $(addprefix $(CURDIR)/,$(MODULE_DIRS)); \
-	go build $(addsuffix /...,$(MODULE_DIRS))
-
-## tags: tag the commit checked out as the release LINUX_WASM_VERSION, in
-## every module at once: the root module with the version, each other one
-## with its directory and the version (p0/v0.3.0). The modules require one
-## another at their release's version, which must be LINUX_WASM_VERSION.
-## Pushing the tags is left to you: git push origin --tags.
-tags:
-	@set -eu; \
-	versions=$$(go mod edit -json | jq -r '[.Require[]?.Version] | unique | join(" ")'); \
-	if [ -n "$$versions" ] && [ "$$versions" != "$(LINUX_WASM_VERSION)" ]; then \
-	  echo "the modules require one another at $$versions, not $(LINUX_WASM_VERSION)" >&2; \
-	  exit 1; \
-	fi; \
-	for dir in $(MODULE_DIRS); do \
-	  tag=$(LINUX_WASM_VERSION); \
-	  if [ "$$dir" != . ]; then tag=$${dir#./}/$(LINUX_WASM_VERSION); fi; \
-	  git tag "$$tag"; \
-	  echo "$$tag"; \
-	done
+	go build ./...
