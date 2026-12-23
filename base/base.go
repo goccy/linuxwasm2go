@@ -52,8 +52,12 @@ type EnvImports interface {
 }
 type UnkernelImports interface {
 	Wasm_switch_to(m *Module, l0 int64, l1 int64, l2 int32, l3 int32) int64
+	Wasm_cpu_start(m *Module, l0 int32, l1 int64) int32
 	Wasm_snapshot_point(m *Module, l0 int32, l1 int64, l2 int64, l3 int64) int32
+	Wasm_stack_drop(m *Module, l0 int64)
 	Wasm_dump_stacktrace(m *Module, l0 int64, l1 int64)
+	Wasm_init_flag(m *Module) int64
+	Wasm_cpu_count(m *Module) int32
 	Wasm_driver_fb_init(m *Module) int64
 	Wasm_driver_fb_mode(m *Module) int32
 	Wasm_driver_fb_attach(m *Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32) int32
@@ -64,8 +68,8 @@ type UnkernelImports interface {
 	Wasm_driver_virtio_status(m *Module, l0 int32, l1 int32)
 	Wasm_driver_virtio_queue_max(m *Module, l0 int32, l1 int32) int32
 	Wasm_driver_virtio_queue_set(m *Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int64, l5 int64) int32
-	Wasm_driver_virtio_interrupt(m *Module, l0 int32) int32
 	Wasm_driver_virtio_notify(m *Module, l0 int32, l1 int32)
+	Wasm_driver_virtio_interrupt(m *Module, l0 int32) int32
 	Wasm_driver_console_size(m *Module) int32
 	Wasm_driver_serial_init(m *Module) int32
 	Wasm_driver_serial_set_signals(m *Module, l0 int32, l1 int32)
@@ -81,8 +85,8 @@ type UnkernelImports interface {
 	Wasm_driver_shm_init(m *Module, l0 int32) int32
 	Wasm_driver_shm_request(m *Module, l0 int64, l1 int32) int32
 	Wasm_driver_shm_reply(m *Module, l0 int32, l1 int32)
-	Wasm_driver_shm_detach(m *Module, l0 int32)
 	Wasm_driver_shm_attach(m *Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int64, l5 int32)
+	Wasm_driver_shm_detach(m *Module, l0 int32)
 	Wasm_driver_net_init(m *Module, l0 int64) int64
 	Wasm_driver_net_rx_len(m *Module) int64
 	Wasm_driver_net_recv(m *Module, l0 int64, l1 int64) int64
@@ -129,15 +133,19 @@ type Module struct {
 	T0                     []any
 	G0                     int64
 	G1                     int64
-	G2                     int64
+	G2                     int32
 	G3                     int64
 	G4                     int64
 	G5                     int64
+	G6                     int64
+	G7                     int64
+	G8                     int64
 	Wasi_snapshot_preview1 Wasi_snapshot_preview1Imports
 	Env                    EnvImports
 	Unkernel               UnkernelImports
 	MemMu                  *sync.Mutex
 	MemSize                *atomic.Uint64
+	DataSegs               [][]byte
 	DataEnd                uint32
 	MemShared              bool
 	Threads                *ThreadPool
@@ -156,10 +164,12 @@ func I64(x int64) int64 { return x }
 
 // ui32 / ui64 reinterpret a signed integer as its unsigned bit
 // equivalent at runtime. Used for the operands of wasm unsigned
-// comparisons (i32.lt_u etc.) — emitting `uint32(int32(-N))` directly
-// fails Go's compile-time constant rule because the negative typed
-// constant isn't representable in uint32; routing through these
-// function-call boundaries forces runtime conversion.
+// comparisons and shifts (i32.lt_u, i32.shr_u etc.) that may be
+// constant expressions — emitting `uint32(int32(-N))` directly fails
+// Go's compile-time constant rule because the negative typed constant
+// isn't representable in uint32; routing through these function-call
+// boundaries forces runtime conversion. An operand that is never
+// constant is converted with plain uint32 / uint64 instead.
 func Ui32(x int32) uint32 { return uint32(x) }
 
 func Ui64(x int64) uint64 { return uint64(x) }
@@ -206,6 +216,9 @@ func Wasm_trap_memfill_oob() { panic(memoryOutOfBounds{}) }
 
 //go:noinline
 func Wasm_trap_memcopy_oob() { panic(memoryOutOfBounds{}) }
+
+//go:noinline
+func Wasm_trap_meminit_oob() { panic(memoryOutOfBounds{}) }
 
 // wasm_trap_memory_oob panics with memoryOutOfBounds: the target of the
 // memory64 access checks, in generated code and in asm (directly, or
@@ -328,7 +341,8 @@ func AdoptLinearMemory(m *Module, minBytes, capBytes uint64) ([]byte, error) {
 	}
 	if reserve != nil {
 		m.MemReserve = reserve
-		m.Threads.memCleanup = runtime.AddCleanup(m.Threads, releaseLinearMemory, reserve)
+		c := runtime.AddCleanup(m.Threads, releaseLinearMemory, reserve)
+		m.Threads.memCleanup = &c
 	}
 	return mem, nil
 }
@@ -344,11 +358,12 @@ func AdoptLinearMemory(m *Module, minBytes, capBytes uint64) ([]byte, error) {
 // again, so the reservation is m.memReserve.
 func ReleaseMemory(m *Module) {
 	c := m.Threads.memCleanup
-	if c == (runtime.Cleanup{}) {
+
+	if c == nil || m.MemReserve == nil {
 		return
 	}
 	c.Stop()
-	m.Threads.memCleanup = runtime.Cleanup{}
+	m.Threads.memCleanup = nil
 	reserve := m.MemReserve
 	m.Memory, m.MemReserve, m.M = nil, nil, nil
 	m.MemSize.Store(0)
@@ -529,6 +544,17 @@ func I64_extend8_s(x int64) int64  { return int64(int8(x)) }
 func I64_extend16_s(x int64) int64 { return int64(int16(x)) }
 func I64_extend32_s(x int64) int64 { return int64(int32(x)) }
 
+// dataDrop implements data.drop: discard passive segment seg. A later
+// memory.init naming it traps (nil view); double-drop is a no-op per spec.
+// dataDrop stays out of line: inlined into a gcasm-transformed function, the
+// pointer write (a nil store into dataSegs) would drag runtime.gcWriteBarrier
+// into the asm body, which the transformer rejects.
+//
+//go:noinline
+func DataDrop(m *Module, seg int) {
+	m.DataSegs[seg] = nil
+}
+
 // freshPagesMin is the least zero fill that fillZero hands back to the OS
 // instead of writing: below it, the system call and the page faults that
 // bring the pages back cost more than the writes they save. A function, as
@@ -544,10 +570,430 @@ func FreshPagesMin() int { return 1 << 20 }
 // written: the other agents use its pages while they would be replaced.
 func FillZero(m *Module, b []byte) {
 	if len(b) >= FreshPagesMin() && !m.MemShared && m.Threads != nil &&
-		m.Threads.memCleanup != (runtime.Cleanup{}) && zeroLinearPages(b) {
+		m.Threads.memCleanup != nil && zeroLinearPages(b) {
 		return
 	}
 	clear(b)
+}
+
+//go:noinline
+func Wasm_trap_atomic_oob() { panic(memoryOutOfBounds{}) }
+
+//go:noinline
+func Wasm_trap_atomic_unaligned() { panic("wasm: unaligned atomic access") }
+
+//go:noinline
+func Wasm_trap_atomic_wait_forever() {
+	panic("wasm: blocking atomic wait with no other agents (wasi-threads not enabled)")
+}
+
+// atomicEA64 is atomicEA for a memory64 memory: i64 address and offset with
+// overflow-safe u64 effective-address arithmetic (mirroring simdEA64 — a
+// negative addr or offset becomes a huge u64 that either wraps the addition,
+// caught by the wrap checks, or fails the bounds check), then the same
+// natural-alignment check the proposal requires.
+//
+//go:noinline
+func AtomicEA64(m *Module, addr int64, offset int64, size uint64) uint64 {
+	ea := uint64(addr) + uint64(offset)
+	end := ea + size
+	if ea < uint64(addr) || end < ea || end > m.MemSize.Load() {
+		Wasm_trap_atomic_oob()
+	}
+	if ea&(size-1) != 0 {
+		Wasm_trap_atomic_unaligned()
+	}
+	return ea
+}
+
+// atomicPtr32At / atomicPtr64At turn a CHECKED effective address into a
+// pointer into linear memory. The caller went through atomicEA/atomicEA64,
+// which already bounds-checked ea against memSize, so index off the raw
+// base pointer to skip Go's redundant slice bounds check — the same deal
+// the plain load/store path gets. m.M tracks m.memory's data pointer (New
+// sets it; a shared memory never relocates, and the non-shared reallocate
+// path refreshes it).
+//
+//go:noinline
+func AtomicPtr32At(m *Module, ea uint64) *uint32 {
+	return (*uint32)(unsafe.Add(m.M, uintptr(ea)))
+}
+
+// atomicsContended reports whether more than the main agent can touch the
+// memory: a wasi thread has been spawned, or the host has joined an instance
+// of its own to m's (JoinAgent, which takes a thread ID for it). Until that
+// happens the engine's own atomic ops (interrupt-flag reads, GC bookkeeping)
+// have no peer to race, so store/RMW helpers take an ordinary
+// read-modify-write instead of a LOCKed one. The 0->1 transition happens on
+// the sole agent (inside threadSpawn, or in the JoinAgent the host makes
+// before the joined instance runs), and the `go` statement that starts the
+// other agent publishes every prior non-atomic write to it, so the fast path
+// is race-free.
+func AtomicsContended(m *Module) bool {
+	return m.Threads != nil && m.Threads.nextTID.Load() != 0
+}
+
+// atomicSubword32 runs op on the byte lanes [shift, shift+bits) of the
+// aligned 32-bit word containing ea, via a CAS loop; returns the OLD lane
+// value zero-extended. Little-endian lane math.
+//
+//go:noinline
+func AtomicSubword32(m *Module, ea uint64, bits uint, op func(old uint32) uint32) uint32 {
+	word := (*uint32)(unsafe.Add(m.M, uintptr(ea&^3)))
+	shift := uint(ea&3) * 8
+	mask := uint32(1)<<bits - 1
+	if !AtomicsContended(m) {
+		cur := *word
+		lane := (cur >> shift) & mask
+		*word = (cur &^ (mask << shift)) | ((op(lane) & mask) << shift)
+		return lane
+	}
+	for {
+		cur := atomic.LoadUint32(word)
+		lane := (cur >> shift) & mask
+		next := (cur &^ (mask << shift)) | ((op(lane) & mask) << shift)
+		if atomic.CompareAndSwapUint32(word, cur, next) {
+			return lane
+		}
+	}
+}
+
+//go:noinline
+func AtomicStore32At(m *Module, ea uint64, v int32) int32 {
+	p := AtomicPtr32At(m, ea)
+	if AtomicsContended(m) {
+		atomic.StoreUint32(p, uint32(v))
+	} else {
+		*p = uint32(v)
+	}
+	return 0
+}
+
+func AtomicRmwAddU32(p *uint32, v uint32) uint32 { return atomic.AddUint32(p, v) - v }
+
+func AtomicRmwSubU32(p *uint32, v uint32) uint32 { return atomic.AddUint32(p, -v) + v }
+
+func AtomicRmwAndU32(p *uint32, v uint32) uint32 { return atomic.AndUint32(p, v) }
+
+func AtomicRmwOrU32(p *uint32, v uint32) uint32 { return atomic.OrUint32(p, v) }
+
+func AtomicRmwXchgU32(p *uint32, v uint32) uint32 { return atomic.SwapUint32(p, v) }
+
+func AtomicRmwXorU32(p *uint32, v uint32) uint32 {
+	for {
+		cur := atomic.LoadUint32(p)
+		if atomic.CompareAndSwapUint32(p, cur, cur^v) {
+			return cur
+		}
+	}
+}
+
+// atomicRmwCmpxchgU32 stores replacement if *p is expected and returns what
+// *p held: a value it read that differs from expected, or expected once its
+// swap took place.
+func AtomicRmwCmpxchgU32(p *uint32, expected, replacement uint32) uint32 {
+	for {
+		cur := atomic.LoadUint32(p)
+		if cur != expected || atomic.CompareAndSwapUint32(p, cur, replacement) {
+			return cur
+		}
+	}
+}
+
+func AtomicRmwAddU64(p *uint64, v uint64) uint64 { return atomic.AddUint64(p, v) - v }
+
+func AtomicRmwSubU64(p *uint64, v uint64) uint64 { return atomic.AddUint64(p, -v) + v }
+
+func AtomicRmwAndU64(p *uint64, v uint64) uint64 { return atomic.AndUint64(p, v) }
+
+func AtomicRmwOrU64(p *uint64, v uint64) uint64 { return atomic.OrUint64(p, v) }
+
+func AtomicRmwXchgU64(p *uint64, v uint64) uint64 { return atomic.SwapUint64(p, v) }
+
+func AtomicRmwXorU64(p *uint64, v uint64) uint64 {
+	for {
+		cur := atomic.LoadUint64(p)
+		if atomic.CompareAndSwapUint64(p, cur, cur^v) {
+			return cur
+		}
+	}
+}
+
+// atomicRmwCmpxchgU64 is atomicRmwCmpxchgU32 on 64 bits.
+func AtomicRmwCmpxchgU64(p *uint64, expected, replacement uint64) uint64 {
+	for {
+		cur := atomic.LoadUint64(p)
+		if cur != expected || atomic.CompareAndSwapUint64(p, cur, replacement) {
+			return cur
+		}
+	}
+}
+
+// atomicLane returns the word holding the lane of the given mask at p and
+// the lane's shift in it. The word is the aligned one holding p, except for
+// a 16-bit lane at 3 mod 4, which the aligned word does not hold whole: that
+// lane gets the misaligned word ending with it (2 bytes before p). A
+// misaligned lane is not trapped, as a misaligned full-width inline atomic
+// is not; the word holding it is accessed as one where the hardware allows
+// it (amd64, arm64 with LSE2) and faults where it does not. Either word ends
+// within the lane or is aligned, so no access reaches past the lane's last
+// byte into a word that memory.size does not cover. The linear memory starts
+// at an address aligned to at least 8 bytes, so p's low bits are the
+// effective address's.
+func AtomicLane(p unsafe.Pointer, mask uint32) (*uint32, uint32) {
+	a := uintptr(p) & 3
+	off := a - (a+uintptr(mask>>15))>>2
+	return (*uint32)(unsafe.Add(p, -off)), uint32(off) * 8
+}
+
+func AtomicRmwAndLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	return (atomic.AndUint32(word, ^((^v&mask)<<shift)) >> shift) & mask
+}
+
+func AtomicRmwOrLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	return (atomic.OrUint32(word, (v&mask)<<shift) >> shift) & mask
+}
+
+func AtomicRmwAddLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	for {
+		cur := atomic.LoadUint32(word)
+		lane := (cur >> shift) & mask
+		if atomic.CompareAndSwapUint32(word, cur, cur^((lane^(lane+v))&mask)<<shift) {
+			return lane
+		}
+	}
+}
+
+func AtomicRmwXorLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	for {
+		cur := atomic.LoadUint32(word)
+		if atomic.CompareAndSwapUint32(word, cur, cur^(v&mask)<<shift) {
+			return (cur >> shift) & mask
+		}
+	}
+}
+
+func AtomicRmwXchgLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	for {
+		cur := atomic.LoadUint32(word)
+		lane := (cur >> shift) & mask
+		if atomic.CompareAndSwapUint32(word, cur, cur^((lane^v)&mask)<<shift) {
+			return lane
+		}
+	}
+}
+
+// atomicRmwCmpxchgLane is the compare-exchange of the lane at p: expected
+// and replacement are wrapped to the lane's width, as the wasm instruction
+// wraps them.
+func AtomicRmwCmpxchgLane(p unsafe.Pointer, mask, expected, replacement uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	for {
+		cur := atomic.LoadUint32(word)
+		lane := (cur >> shift) & mask
+		if lane != expected&mask || atomic.CompareAndSwapUint32(word, cur, cur^((lane^replacement)&mask)<<shift) {
+			return lane
+		}
+	}
+}
+
+// spinRelax is the cold half of the preemption guard the emitters
+// plant in bare atomic spin loops (a loop that waits on an inline
+// atomic load and makes no other call — see spinguard.go). Such a loop
+// is fine as Go, but once the gcasm bundler captures the compiled
+// function into a .s TEXT the runtime can no longer async-preempt it,
+// and a goroutine spinning there blocks every stop-the-world — a
+// livelock when the store it waits for comes from a goroutine the GC
+// already parked.
+//
+// The generated hot path is a counter increment and a not-taken
+// branch; every 2^k-th iteration reaches this call, with k derived at
+// emission from the loop body's size so the interval is a roughly
+// constant TIME budget (see spinGuardMask). The call itself
+// is the fix — it must survive to machine code (hence //go:noinline),
+// and its prologue's stack check is the preemption point, so a
+// stop-the-world waits at most tens-to-low-hundreds of microseconds
+// of spinning. The Gosched additionally donates the core when a
+// wait is genuinely long. Calling on every iteration instead measured
+// ~40% decode overhead at n_threads=8: eight workers reaching
+// runtime.Gosched at spin rate serialize on sched.lock, and the call
+// round-trip alone showed ~15%.
+//
+// The Gosched is rate-limited across every spinning worker (the
+// spinRelaxColdCalls counter lives in the runtime template — helper
+// extraction carries function decls only): the preemption point is the
+// spinRelax call itself (its prologue's stack check), but yielding on
+// every cold call still measured double-digit scheduler churn
+// (pthread_cond_signal — wakep — at 30% of the profile) on
+// barrier-heavy workloads, where waiting IS most of a worker's time.
+// One yield per 64 cold calls kept donation proportional to aggregate
+// spin time, but on an uncontended box every yield still wakes an
+// idle scheduler thread (wakep -> pthread_cond_signal) that spins in
+// findRunnable and parks again: at n_threads = 4 on a 10-core host that
+// churn was 60% of the CPU samples of a decode step, and on a 4-core
+// host it takes cores from the workers themselves. With every agent on
+// its own processor there is nobody to donate the core to, so the
+// uncontended rate is now one yield per 1024 cold calls (tens of
+// milliseconds of spinning, sysmon's own preemption granularity, kept
+// for host goroutines); oversubscription yields on every cold call.
+//
+// When the instance runs more agents than the scheduler has processors
+// (spinAgents, maintained by threadLaunch, against GOMAXPROCS), a spinner
+// holds a processor that a runnable agent needs: every cold call yields
+// then. A barrier the guest spins on is only released once every agent
+// has arrived, and the arriving agents are exactly the ones waiting for
+// a processor, so the 1/64 rate turns each barrier into milliseconds of
+// scheduling latency (measured: n_threads twice the core count, decode
+// fell to 1/100 of the single-thread rate). Native ggml with an OpenMP
+// barrier degrades gracefully in the same setting; this is its
+// equivalent. The check is one atomic load: spinOversubscribed is
+// recomputed by threadLaunch (and agent exit) from the gauge and
+// GOMAXPROCS, because runtime.GOMAXPROCS takes sched.lock and eight
+// spinners asking it at cold-call rate measured a 3% decode loss on an
+// uncontended box.
+//
+//go:noinline
+func SpinRelax() {
+	n := atomic.AddUint32(&spinRelaxColdCalls, 1)
+	if atomic.LoadUint32(&spinOversubscribed) != 0 || n&1023 == 0 {
+		runtime.Gosched()
+	}
+}
+
+// atomicWait32/64 implement memory.atomic.wait: compare-and-park. The compare
+// happens under the parking-lot lock a notifier must also take, so a notify
+// that lands between the compare and the park cannot be missed.
+//
+// Returns 0 = woken, 1 = not-equal, 2 = timed-out. A negative timeout means
+// wait forever; with no other agent able to notify, that is a guaranteed
+// deadlock, so it traps rather than hanging the process.
+//
+//go:noinline
+func AtomicWait32At(m *Module, ea uint64, expected int32, timeout int64) int32 {
+	p := AtomicPtr32At(m, ea)
+	return AtomicWait(m, ea, timeout, func() bool {
+		return int32(atomic.LoadUint32(p)) == expected
+	})
+}
+
+//go:noinline
+func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int32 {
+	if !m.MemShared {
+
+		return 1
+	}
+	m.Threads.parkMu.Lock()
+	if end := m.Threads.end; end != nil {
+		m.Threads.parkMu.Unlock()
+		panic(end)
+	}
+	if !stillEqual() {
+		m.Threads.parkMu.Unlock()
+		return 1
+	}
+	ch := make(chan struct{})
+	if m.Threads.parked == nil {
+		m.Threads.parked = make(map[uint64][]chan struct{})
+	}
+	m.Threads.parked[ea] = append(m.Threads.parked[ea], ch)
+	m.Threads.parkMu.Unlock()
+	if hook := m.Threads.parkedHook; hook != nil {
+		hook <- ea
+	}
+
+	unpark := func() {
+		m.Threads.parkMu.Lock()
+		defer m.Threads.parkMu.Unlock()
+		waiters := m.Threads.parked[ea]
+		for i, c := range waiters {
+			if c == ch {
+				m.Threads.parked[ea] = append(waiters[:i], waiters[i+1:]...)
+				break
+			}
+		}
+		if len(m.Threads.parked[ea]) == 0 {
+			delete(m.Threads.parked, ea)
+		}
+	}
+
+	if timeout < 0 {
+		if m.Threads.nextTID.Load() == 0 {
+
+			unpark()
+			Wasm_trap_atomic_wait_forever()
+		}
+		<-ch
+		m.Threads.endIfStopped()
+		return 0
+	}
+
+	timer := time.NewTimer(time.Duration(timeout) + time.Millisecond)
+	defer timer.Stop()
+	select {
+	case <-ch:
+		m.Threads.endIfStopped()
+		return 0
+	case <-timer.C:
+		unpark()
+		return 2
+	}
+}
+
+//go:noinline
+func AtomicLoad32_8u_m64(m *Module, addr int64, offset int64) int32 {
+	return int32(AtomicSubword32(m, AtomicEA64(m, addr, offset, 1), 8, func(old uint32) uint32 { return old }))
+}
+
+//go:noinline
+func AtomicLoad32_16u_m64(m *Module, addr int64, offset int64) int32 {
+	return int32(AtomicSubword32(m, AtomicEA64(m, addr, offset, 2), 16, func(old uint32) uint32 { return old }))
+}
+
+//go:noinline
+func AtomicLoad64_8u_m64(m *Module, addr int64, offset int64) int64 {
+	return int64(AtomicSubword32(m, AtomicEA64(m, addr, offset, 1), 8, func(old uint32) uint32 { return old }))
+}
+
+//go:noinline
+func AtomicLoad64_16u_m64(m *Module, addr int64, offset int64) int64 {
+	return int64(AtomicSubword32(m, AtomicEA64(m, addr, offset, 2), 16, func(old uint32) uint32 { return old }))
+}
+
+//go:noinline
+func AtomicLoad64_32u_m64(m *Module, addr int64, offset int64) int64 {
+	return int64(atomic.LoadUint32(AtomicPtr32At(m, AtomicEA64(m, addr, offset, 4))))
+}
+
+//go:noinline
+func AtomicStore64_8_m64(m *Module, addr int64, offset int64, v int64) int32 {
+	AtomicSubword32(m, AtomicEA64(m, addr, offset, 1), 8, func(uint32) uint32 { return uint32(v) })
+	return 0
+}
+
+//go:noinline
+func AtomicStore64_16_m64(m *Module, addr int64, offset int64, v int64) int32 {
+	AtomicSubword32(m, AtomicEA64(m, addr, offset, 2), 16, func(uint32) uint32 { return uint32(v) })
+	return 0
+}
+
+//go:noinline
+func AtomicStore64_32_m64(m *Module, addr int64, offset int64, v int64) int32 {
+	return AtomicStore32At(m, AtomicEA64(m, addr, offset, 4), int32(v))
+}
+
+//go:noinline
+func AtomicNotify_m64(m *Module, addr int64, offset int64, count int32) int32 {
+	return m.Threads.wake(AtomicEA64(m, addr, offset, 4), count)
+}
+
+//go:noinline
+func AtomicWait32_m64(m *Module, addr int64, offset int64, expected int32, timeout int64) int32 {
+	return AtomicWait32At(m, AtomicEA64(m, addr, offset, 4), expected, timeout)
 }
 
 // stopAgents ends the waits of m's agents on its memory with end, the end of
@@ -563,6 +1009,105 @@ func OnAgentEnd(m *Module, ended func(agent *Module)) {
 	defer m.Threads.parkMu.Unlock()
 	m.Threads.ended = ended
 }
+
+// JoinAgent makes agent, an instance of m's module that the host made on m's
+// shared memory (NewWithMemory, given m's memory and its size), one more agent
+// of m's instance: they share the memory's size, its lock and its wait queue,
+// so that the memory.atomic.notify of either ends the other's
+// memory.atomic.wait, and the atomic operations of both take their locked
+// forms from then on. agent keeps its own globals, tables and step budget; it
+// takes a thread ID, which nothing names. Call it before agent runs, from the
+// goroutine of an agent of m's instance or while none runs. NewWithMemory has
+// run agent's start function by then, on agent alone: a start function that
+// waits for another agent (one that initializes the memory while another
+// instance does) must find the memory initialized. agent must have the imports
+// m has (the same WASI host): what an agent tells its WASI host goes to the
+// instance's. The host runs agent, and waits for it, itself: ThreadsWait does
+// not count it, and its ReleaseMemory leaves m's memory alone.
+func JoinAgent(m, agent *Module) {
+	shared, memory, memMu, memSize, threads := AgentState(m)
+	agentShared, agentMemory, _, _, _ := AgentState(agent)
+	if !shared || !agentShared || memory != agentMemory {
+		panic("wasm2go: JoinAgent needs two instances on one shared memory")
+	}
+	JoinAgentState(agent, memMu, memSize, threads)
+	threads.nextTID.Add(1)
+}
+
+// EndAgents ends the waits on m's memory, as the end of the instance does
+// (its WASI host's proc_exit): every memory.atomic.wait of an agent of m's
+// instance, parked or to come, panics with end, which the host recovers where
+// it runs the agent, and every WaitNotify of the host's is notified. The first
+// end is the one.
+func EndAgents(m *Module, end any) { m.Threads.stop(end) }
+
+// agentState returns what the agents of m's instance share: whether its
+// memory is shared, the memory, its lock, its size and the wait queue.
+// (Generated output renames the Module's fields; a helper reaches them
+// through its parameter m.)
+func AgentState(m *Module) (shared bool, memory *byte, memMu *sync.Mutex, memSize *atomic.Uint64, threads *ThreadPool) {
+	return m.MemShared, unsafe.SliceData(m.Memory), m.MemMu, m.MemSize, m.Threads
+}
+
+// joinAgentState gives m the memory lock, the memory size and the wait
+// queue of the instance it joins (JoinAgent).
+func JoinAgentState(m *Module, memMu *sync.Mutex, memSize *atomic.Uint64, threads *ThreadPool) {
+	m.MemMu, m.MemSize, m.Threads = memMu, memSize, threads
+}
+
+// WaitNotify parks a wait of the host's on the address ea of m's memory, as
+// memory.atomic.wait parks an agent's wait there: a memory.atomic.notify of ea
+// by an agent of m's instance, or a Notify of ea, that wakes it closes
+// notified, as does the end of the instance (EndAgents). withdraw takes the
+// wait back unless it was woken, and reports whether it was (called again, it
+// reports the same). A host that waits
+// for an agent's notify together with events of its own parks first, then
+// reads what the agents notify about, and then waits on notified with its
+// events, so that no notify between its reading and its wait is lost. ea must
+// be an address of the memory, which the host's wait does not read.
+func WaitNotify(m *Module, ea uint64) (notified <-chan struct{}, withdraw func() bool) {
+	ch := make(chan struct{})
+	p := m.Threads
+	p.parkMu.Lock()
+	if p.end != nil {
+		p.parkMu.Unlock()
+		close(ch)
+		return ch, func() bool { return true }
+	}
+	if p.parked == nil {
+		p.parked = make(map[uint64][]chan struct{})
+	}
+	p.parked[ea] = append(p.parked[ea], ch)
+	p.parkMu.Unlock()
+	withdrawn := false
+	return ch, func() bool {
+		p.parkMu.Lock()
+		defer p.parkMu.Unlock()
+		if withdrawn {
+			return false
+		}
+		waiters := p.parked[ea]
+		for i, c := range waiters {
+			if c == ch {
+				p.parked[ea] = append(waiters[:i], waiters[i+1:]...)
+				if len(p.parked[ea]) == 0 {
+					delete(p.parked, ea)
+				}
+				withdrawn = true
+				return false
+			}
+		}
+		return true
+	}
+}
+
+// Notify wakes up to count waits on the address ea of m's memory, the agents'
+// memory.atomic.wait and the host's WaitNotify, as memory.atomic.notify does
+// (a negative count wakes every one), and reports how many it woke. (An
+// instance with no other agent, no wasi thread and none joined, traps a
+// memory.atomic.wait without a timeout as a deadlock before it parks: a notify
+// of the host's alone does not keep it waiting.)
+func Notify(m *Module, ea uint64, count int32) int32 { return m.Threads.wake(ea, count) }
 
 // mem64HardCap bounds a memory64's linear memory. Far above any real
 // host, it exists so effective-address arithmetic in the checked
@@ -680,6 +1225,36 @@ func MemoryCopy64(m *Module, dst int64, src int64, n int64) {
 	copy(m.Memory[uint64(dst):dstEnd], m.Memory[uint64(src):srcEnd])
 }
 
+//go:noinline
+func MemoryInit64(m *Module, seg int, dst int64, src int32, n int32) {
+	data := m.DataSegs[seg]
+	if n == 0 {
+		return
+	}
+	dstEnd := uint64(dst) + uint64(uint32(n))
+	if data == nil || n < 0 ||
+		uint64(uint32(src))+uint64(uint32(n)) > uint64(len(data)) ||
+		dstEnd < uint64(dst) || dstEnd > m.MemSize.Load() {
+		Wasm_trap_meminit_oob()
+	}
+	if dstEnd > uint64(m.DataEnd) {
+
+		if dstEnd >= uint64(^uint32(0)) {
+			m.DataEnd = ^uint32(0)
+		} else {
+			m.DataEnd = uint32(dstEnd)
+		}
+	}
+	d := m.Memory[uint64(dst):dstEnd]
+	s := data[uint32(src) : uint32(src)+uint32(n)]
+
+	if bytes.Equal(d, s) {
+		return
+	}
+	copy(d, s)
+}
+
+var spinRelaxColdCalls uint32
 var spinAgents int32
 var spinOversubscribed uint32
 
@@ -702,8 +1277,9 @@ type ThreadPool struct {
 	// instance's memory once neither the Module nor an agent copy of it is
 	// reachable (adoptLinearMemory); releaseMemory stops it when it gives
 	// the reservation back first, so that it cannot unmap a later mapping
-	// at the same address. Zero when the runtime made no reservation.
-	memCleanup runtime.Cleanup
+	// at the same address. Nil when the runtime made no reservation, or
+	// once it has been given back.
+	memCleanup *runtime.Cleanup
 }
 
 // stop ends the waits of the agents on the memory once the instance has
@@ -773,6 +1349,7 @@ func (p *ThreadPool) wake(ea uint64, count int32) int32 {
 // is unexported, so only code inside the generated package can name it;
 // there all its values are equal and compare with == or errors.Is.
 type memoryOutOfBounds struct{}
+type MemoryOutOfBounds = memoryOutOfBounds
 
 func (memoryOutOfBounds) Error() string { return "wasm: memory access out of bounds" }
 
@@ -780,9 +1357,11 @@ func (memoryOutOfBounds) Error() string { return "wasm: memory access out of bou
 // to RestoreGlobals. It is how a snapshot of an instance captures the state that does not
 // live in linear memory.
 func SaveGlobals(m *Module) []uint64 {
-	g := make([]uint64, 2)
+	g := make([]uint64, 4)
 	g[0] = uint64(m.G0)
 	g[1] = uint64(m.G1)
+	g[2] = uint64(uint32(m.G2))
+	g[3] = uint64(m.G3)
 	return g
 }
 
@@ -791,11 +1370,13 @@ func SaveGlobals(m *Module) []uint64 {
 // index out of bounds, take what fits and leave the rest at their declared
 // initializers.
 func RestoreGlobals(m *Module, g []uint64) {
-	if len(g) != 2 {
+	if len(g) != 4 {
 		return
 	}
 	m.G0 = int64(g[0])
 	m.G1 = int64(g[1])
+	m.G2 = int32(uint32(g[2]))
+	m.G3 = int64(g[3])
 }
 
 // WasiExitError is the panic value of a guest that called Proc_exit(). A

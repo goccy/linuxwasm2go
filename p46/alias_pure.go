@@ -1,4 +1,4 @@
-//go:build !arm64 && (!amd64 || !amd64.v2)
+//go:build !(linux || darwin) || !arm64 && !amd64
 
 package p46
 
@@ -6,723 +6,729 @@ import (
 	base "github.com/goccy/linuxwasm2go/base"
 	_ "unsafe"
 )
-//go:linkname Fn150 github.com/goccy/linuxwasm2go/p92.Fn150
-func Fn150(m *base.Module)
-//go:linkname Fn207 github.com/goccy/linuxwasm2go/p62.Fn207
-func Fn207(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn208 github.com/goccy/linuxwasm2go/p101.Fn208
-func Fn208(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn209 github.com/goccy/linuxwasm2go/p101.Fn209
-func Fn209(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn263 github.com/goccy/linuxwasm2go/p50.Fn263
-func Fn263(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn266 github.com/goccy/linuxwasm2go/p103.Fn266
-func Fn266(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64)
-//go:linkname Fn303 github.com/goccy/linuxwasm2go/p96.Fn303
-func Fn303(m *base.Module)
-//go:linkname Fn304 github.com/goccy/linuxwasm2go/p70.Fn304
-func Fn304(m *base.Module, l0 int32)
-//go:linkname Fn305 github.com/goccy/linuxwasm2go/p103.Fn305
-func Fn305(m *base.Module, l0 int32)
-//go:linkname Fn356 github.com/goccy/linuxwasm2go/p99.Fn356
-func Fn356(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn359 github.com/goccy/linuxwasm2go/p99.Fn359
-func Fn359(m *base.Module, l0 int32) int32
-//go:linkname Fn360 github.com/goccy/linuxwasm2go/p103.Fn360
-func Fn360(m *base.Module, l0 int64, l1 int64, l2 int32) int32
-//go:linkname Fn496 github.com/goccy/linuxwasm2go/p98.Fn496
-func Fn496(m *base.Module, l0 int32, l1 int64, l2 int64) int32
-//go:linkname Fn497 github.com/goccy/linuxwasm2go/p101.Fn497
-func Fn497(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn498 github.com/goccy/linuxwasm2go/p103.Fn498
-func Fn498(m *base.Module, l0 int64, l1 int32, l2 int64)
-//go:linkname Fn499 github.com/goccy/linuxwasm2go/p44.Fn499
-func Fn499(m *base.Module, l0 int32, l1 int64, l2 int64)
-//go:linkname Fn503 github.com/goccy/linuxwasm2go/p98.Fn503
-func Fn503(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn504 github.com/goccy/linuxwasm2go/p82.Fn504
-func Fn504(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int64)
-//go:linkname Fn506 github.com/goccy/linuxwasm2go/p76.Fn506
-func Fn506(m *base.Module, l0 int64, l1 int32, l2 int64) int32
-//go:linkname Fn520 github.com/goccy/linuxwasm2go/p105.Fn520
-func Fn520(m *base.Module, l0 int64) int32
-//go:linkname Fn521 github.com/goccy/linuxwasm2go/p61.Fn521
-func Fn521(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn524 github.com/goccy/linuxwasm2go/p92.Fn524
-func Fn524(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn526 github.com/goccy/linuxwasm2go/p93.Fn526
-func Fn526(m *base.Module, l0 int64)
-//go:linkname Fn527 github.com/goccy/linuxwasm2go/p105.Fn527
-func Fn527(m *base.Module, l0 int64) int32
-//go:linkname Fn560 github.com/goccy/linuxwasm2go/p70.Fn560
-func Fn560(m *base.Module, l0 int64) int64
-//go:linkname Fn570 github.com/goccy/linuxwasm2go/p65.Fn570
-func Fn570(m *base.Module, l0 int64)
-//go:linkname Fn596 github.com/goccy/linuxwasm2go/p101.Fn596
-func Fn596(m *base.Module, l0 int64)
-//go:linkname Fn626 github.com/goccy/linuxwasm2go/p86.Fn626
-func Fn626(m *base.Module, l0 int64, l1 int64, l2 int32) int32
-//go:linkname Fn707 github.com/goccy/linuxwasm2go/p104.Fn707
-func Fn707(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn709 github.com/goccy/linuxwasm2go/p97.Fn709
-func Fn709(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) int32
-//go:linkname Fn716 github.com/goccy/linuxwasm2go/p102.Fn716
-func Fn716(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn721 github.com/goccy/linuxwasm2go/p100.Fn721
-func Fn721(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn729 github.com/goccy/linuxwasm2go/p91.Fn729
-func Fn729(m *base.Module, l0 int64)
-//go:linkname Fn768 github.com/goccy/linuxwasm2go/p94.Fn768
-func Fn768(m *base.Module, l0 int64, l1 int32, l2 int32) int64
-//go:linkname Fn769 github.com/goccy/linuxwasm2go/p98.Fn769
-func Fn769(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn781 github.com/goccy/linuxwasm2go/p99.Fn781
-func Fn781(m *base.Module, l0 int32) int32
-//go:linkname Fn788 github.com/goccy/linuxwasm2go/p100.Fn788
-func Fn788(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn789 github.com/goccy/linuxwasm2go/p100.Fn789
-func Fn789(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn790 github.com/goccy/linuxwasm2go/p100.Fn790
-func Fn790(m *base.Module, l0 int64)
-//go:linkname Fn791 github.com/goccy/linuxwasm2go/p41.Fn791
-func Fn791(m *base.Module, l0 int64, l1 int32, l2 int32) int32
-//go:linkname Fn811 github.com/goccy/linuxwasm2go/p76.Fn811
-func Fn811(m *base.Module)
-//go:linkname Fn822 github.com/goccy/linuxwasm2go/p29.Fn822
-func Fn822(m *base.Module, l0 int32)
-//go:linkname Fn1024 github.com/goccy/linuxwasm2go/p105.Fn1024
-func Fn1024(m *base.Module, l0 int64)
-//go:linkname Fn1030 github.com/goccy/linuxwasm2go/p5.Fn1030
-func Fn1030(m *base.Module, l0 int64)
-//go:linkname Fn1034 github.com/goccy/linuxwasm2go/p98.Fn1034
-func Fn1034(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64) int32
-//go:linkname Fn1039 github.com/goccy/linuxwasm2go/p95.Fn1039
-func Fn1039(m *base.Module, l0 int64)
-//go:linkname Fn1044 github.com/goccy/linuxwasm2go/p102.Fn1044
-func Fn1044(m *base.Module, l0 int64)
-//go:linkname Fn1049 github.com/goccy/linuxwasm2go/p104.Fn1049
-func Fn1049(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn1050 github.com/goccy/linuxwasm2go/p87.Fn1050
-func Fn1050(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn1070 github.com/goccy/linuxwasm2go/p105.Fn1070
-func Fn1070(m *base.Module, l0 int64)
-//go:linkname Fn1109 github.com/goccy/linuxwasm2go/p105.Fn1109
-func Fn1109(m *base.Module, l0 int64) int32
-//go:linkname Fn1111 github.com/goccy/linuxwasm2go/p104.Fn1111
-func Fn1111(m *base.Module, l0 int64)
-//go:linkname Fn1112 github.com/goccy/linuxwasm2go/p105.Fn1112
-func Fn1112(m *base.Module, l0 int64)
-//go:linkname Fn1113 github.com/goccy/linuxwasm2go/p41.Fn1113
-func Fn1113(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn1114 github.com/goccy/linuxwasm2go/p104.Fn1114
-func Fn1114(m *base.Module, l0 int64)
-//go:linkname Fn1115 github.com/goccy/linuxwasm2go/p82.Fn1115
-func Fn1115(m *base.Module, l0 int64)
-//go:linkname Fn1130 github.com/goccy/linuxwasm2go/p96.Fn1130
-func Fn1130(m *base.Module, l0 int64)
-//go:linkname Fn1131 github.com/goccy/linuxwasm2go/p60.Fn1131
-func Fn1131(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn1135 github.com/goccy/linuxwasm2go/p104.Fn1135
-func Fn1135(m *base.Module, l0 int64)
-//go:linkname Fn1136 github.com/goccy/linuxwasm2go/p56.Fn1136
-func Fn1136(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn1139 github.com/goccy/linuxwasm2go/p104.Fn1139
-func Fn1139(m *base.Module, l0 int64)
-//go:linkname Fn1140 github.com/goccy/linuxwasm2go/p102.Fn1140
-func Fn1140(m *base.Module, l0 int64)
-//go:linkname Fn1141 github.com/goccy/linuxwasm2go/p104.Fn1141
-func Fn1141(m *base.Module, l0 int64)
-//go:linkname Fn1165 github.com/goccy/linuxwasm2go/p104.Fn1165
-func Fn1165(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn1187 github.com/goccy/linuxwasm2go/p105.Fn1187
-func Fn1187(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn1207 github.com/goccy/linuxwasm2go/p104.Fn1207
-func Fn1207(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn1300 github.com/goccy/linuxwasm2go/p84.Fn1300
-func Fn1300(m *base.Module)
-//go:linkname Fn1301 github.com/goccy/linuxwasm2go/p98.Fn1301
-func Fn1301(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn1303 github.com/goccy/linuxwasm2go/p105.Fn1303
-func Fn1303(m *base.Module)
-//go:linkname Fn1342 github.com/goccy/linuxwasm2go/p104.Fn1342
-func Fn1342(m *base.Module, l0 int32) int64
-//go:linkname Fn1349 github.com/goccy/linuxwasm2go/p102.Fn1349
-func Fn1349(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn1356 github.com/goccy/linuxwasm2go/p102.Fn1356
-func Fn1356(m *base.Module, l0 int64, l1 int64, l2 int32)
-//go:linkname Fn1358 github.com/goccy/linuxwasm2go/p51.Fn1358
-func Fn1358(m *base.Module, l0 int64, l1 int64, l2 int32) int32
-//go:linkname Fn1365 github.com/goccy/linuxwasm2go/p88.Fn1365
-func Fn1365(m *base.Module, l0 int64) int32
-//go:linkname Fn1387 github.com/goccy/linuxwasm2go/p74.Fn1387
-func Fn1387(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32
-//go:linkname Fn1388 github.com/goccy/linuxwasm2go/p82.Fn1388
-func Fn1388(m *base.Module, l0 int64) int32
-//go:linkname Fn1412 github.com/goccy/linuxwasm2go/p97.Fn1412
-func Fn1412(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32
-//go:linkname Fn1419 github.com/goccy/linuxwasm2go/p88.Fn1419
-func Fn1419(m *base.Module, l0 int64)
-//go:linkname Fn1420 github.com/goccy/linuxwasm2go/p93.Fn1420
-func Fn1420(m *base.Module) int64
-//go:linkname Fn1424 github.com/goccy/linuxwasm2go/p86.Fn1424
-func Fn1424(m *base.Module, l0 int64)
-//go:linkname Fn1439 github.com/goccy/linuxwasm2go/p96.Fn1439
-func Fn1439(m *base.Module, l0 int64)
-//go:linkname Fn1496 github.com/goccy/linuxwasm2go/p78.Fn1496
-func Fn1496(m *base.Module, l0 int64, l1 int32, l2 int64)
-//go:linkname Fn1627 github.com/goccy/linuxwasm2go/p99.Fn1627
-func Fn1627(m *base.Module, l0 int32, l1 int64, l2 int64) int64
-//go:linkname Fn1637 github.com/goccy/linuxwasm2go/p83.Fn1637
-func Fn1637(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn1639 github.com/goccy/linuxwasm2go/p76.Fn1639
-func Fn1639(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn1640 github.com/goccy/linuxwasm2go/p103.Fn1640
-func Fn1640(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64) int64
-//go:linkname Fn1641 github.com/goccy/linuxwasm2go/p26.Fn1641
-func Fn1641(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) int32
-//go:linkname Fn1859 github.com/goccy/linuxwasm2go/p85.Fn1859
-func Fn1859(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn1861 github.com/goccy/linuxwasm2go/p82.Fn1861
-func Fn1861(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn1862 github.com/goccy/linuxwasm2go/p78.Fn1862
-func Fn1862(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn1864 github.com/goccy/linuxwasm2go/p81.Fn1864
-func Fn1864(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn1930 github.com/goccy/linuxwasm2go/p102.Fn1930
-func Fn1930(m *base.Module, l0 int64)
-//go:linkname Fn1981 github.com/goccy/linuxwasm2go/p83.Fn1981
-func Fn1981(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn1988 github.com/goccy/linuxwasm2go/p86.Fn1988
-func Fn1988(m *base.Module, l0 int64)
-//go:linkname Fn1995 github.com/goccy/linuxwasm2go/p59.Fn1995
-func Fn1995(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int64
-//go:linkname Fn2016 github.com/goccy/linuxwasm2go/p69.Fn2016
-func Fn2016(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int64
-//go:linkname Fn2048 github.com/goccy/linuxwasm2go/p39.Fn2048
-func Fn2048(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn2049 github.com/goccy/linuxwasm2go/p56.Fn2049
-func Fn2049(m *base.Module, l0 int64)
-//go:linkname Fn2063 github.com/goccy/linuxwasm2go/p78.Fn2063
-func Fn2063(m *base.Module, l0 int64) int32
-//go:linkname Fn2073 github.com/goccy/linuxwasm2go/p101.Fn2073
-func Fn2073(m *base.Module, l0 int64) int32
-//go:linkname Fn2098 github.com/goccy/linuxwasm2go/p101.Fn2098
-func Fn2098(m *base.Module, l0 int64)
-//go:linkname Fn2099 github.com/goccy/linuxwasm2go/p78.Fn2099
-func Fn2099(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn2112 github.com/goccy/linuxwasm2go/p105.Fn2112
-func Fn2112(m *base.Module)
-//go:linkname Fn2237 github.com/goccy/linuxwasm2go/p104.Fn2237
-func Fn2237(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn2331 github.com/goccy/linuxwasm2go/p55.Fn2331
-func Fn2331(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) int64
-//go:linkname Fn2332 github.com/goccy/linuxwasm2go/p47.Fn2332
-func Fn2332(m *base.Module, l0 int64)
-//go:linkname Fn2398 github.com/goccy/linuxwasm2go/p35.Fn2398
-func Fn2398(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int64, l5 int64) int64
-//go:linkname Fn2477 github.com/goccy/linuxwasm2go/p102.Fn2477
-func Fn2477(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn2540 github.com/goccy/linuxwasm2go/p87.Fn2540
-func Fn2540(m *base.Module, l0 int64) int32
-//go:linkname Fn2564 github.com/goccy/linuxwasm2go/p67.Fn2564
-func Fn2564(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64, l5 int32) int32
-//go:linkname Fn2577 github.com/goccy/linuxwasm2go/p60.Fn2577
-func Fn2577(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) int32
-//go:linkname Fn2607 github.com/goccy/linuxwasm2go/p59.Fn2607
-func Fn2607(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn2679 github.com/goccy/linuxwasm2go/p79.Fn2679
-func Fn2679(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn2680 github.com/goccy/linuxwasm2go/p52.Fn2680
-func Fn2680(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int64
-//go:linkname Fn2681 github.com/goccy/linuxwasm2go/p36.Fn2681
-func Fn2681(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64) int64
-//go:linkname Fn2686 github.com/goccy/linuxwasm2go/p74.Fn2686
-func Fn2686(m *base.Module, l0 int64)
-//go:linkname Fn2695 github.com/goccy/linuxwasm2go/p69.Fn2695
-func Fn2695(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn2696 github.com/goccy/linuxwasm2go/p69.Fn2696
-func Fn2696(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn2697 github.com/goccy/linuxwasm2go/p79.Fn2697
-func Fn2697(m *base.Module, l0 int64, l1 int32, l2 int64) int64
-//go:linkname Fn2701 github.com/goccy/linuxwasm2go/p62.Fn2701
-func Fn2701(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn2707 github.com/goccy/linuxwasm2go/p68.Fn2707
-func Fn2707(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn2708 github.com/goccy/linuxwasm2go/p63.Fn2708
-func Fn2708(m *base.Module, l0 int64, l1 int32, l2 int32) int64
-//go:linkname Fn2829 github.com/goccy/linuxwasm2go/p69.Fn2829
-func Fn2829(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn2830 github.com/goccy/linuxwasm2go/p84.Fn2830
-func Fn2830(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn2905 github.com/goccy/linuxwasm2go/p52.Fn2905
-func Fn2905(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn2960 github.com/goccy/linuxwasm2go/p94.Fn2960
-func Fn2960(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn3021 github.com/goccy/linuxwasm2go/p75.Fn3021
-func Fn3021(m *base.Module, l0 int32, l1 int64) int64
-//go:linkname Fn3024 github.com/goccy/linuxwasm2go/p94.Fn3024
-func Fn3024(m *base.Module, l0 int64)
-//go:linkname Fn3025 github.com/goccy/linuxwasm2go/p93.Fn3025
-func Fn3025(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int64) int64
-//go:linkname Fn3031 github.com/goccy/linuxwasm2go/p99.Fn3031
-func Fn3031(m *base.Module, l0 int64)
-//go:linkname Fn3043 github.com/goccy/linuxwasm2go/p102.Fn3043
-func Fn3043(m *base.Module, l0 int64) int32
-//go:linkname Fn3096 github.com/goccy/linuxwasm2go/p105.Fn3096
-func Fn3096(m *base.Module, l0 int64)
-//go:linkname Fn3195 github.com/goccy/linuxwasm2go/p41.Fn3195
-func Fn3195(m *base.Module, l0 int64, l1 int32, l2 int64) int64
-//go:linkname Fn3273 github.com/goccy/linuxwasm2go/p96.Fn3273
-func Fn3273(m *base.Module, l0 int64, l1 int32, l2 int32)
-//go:linkname Fn3299 github.com/goccy/linuxwasm2go/p105.Fn3299
-func Fn3299(m *base.Module, l0 int64)
-//go:linkname Fn3300 github.com/goccy/linuxwasm2go/p92.Fn3300
-func Fn3300(m *base.Module, l0 int64) int32
-//go:linkname Fn3301 github.com/goccy/linuxwasm2go/p97.Fn3301
-func Fn3301(m *base.Module, l0 int64)
-//go:linkname Fn3371 github.com/goccy/linuxwasm2go/p105.Fn3371
-func Fn3371(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn3383 github.com/goccy/linuxwasm2go/p67.Fn3383
-func Fn3383(m *base.Module, l0 int64)
-//go:linkname Fn3394 github.com/goccy/linuxwasm2go/p104.Fn3394
-func Fn3394(m *base.Module, l0 int64)
-//go:linkname Fn3446 github.com/goccy/linuxwasm2go/p98.Fn3446
-func Fn3446(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn3451 github.com/goccy/linuxwasm2go/p72.Fn3451
-func Fn3451(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-//go:linkname Fn3454 github.com/goccy/linuxwasm2go/p99.Fn3454
-func Fn3454(m *base.Module, l0 int32)
-//go:linkname Fn3456 github.com/goccy/linuxwasm2go/p104.Fn3456
-func Fn3456(m *base.Module, l0 int32, l1 int64)
-//go:linkname Fn3461 github.com/goccy/linuxwasm2go/p94.Fn3461
-func Fn3461(m *base.Module, l0 int64, l1 int32, l2 int32) int64
-//go:linkname Fn3499 github.com/goccy/linuxwasm2go/p103.Fn3499
-func Fn3499(m *base.Module, l0 int64)
-//go:linkname Fn3503 github.com/goccy/linuxwasm2go/p59.Fn3503
-func Fn3503(m *base.Module, l0 int64) int64
-//go:linkname Fn3506 github.com/goccy/linuxwasm2go/p76.Fn3506
-func Fn3506(m *base.Module, l0 int64)
-//go:linkname Fn3507 github.com/goccy/linuxwasm2go/p104.Fn3507
-func Fn3507(m *base.Module, l0 int64) int64
-//go:linkname Fn3517 github.com/goccy/linuxwasm2go/p24.Fn3517
-func Fn3517(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn3519 github.com/goccy/linuxwasm2go/p66.Fn3519
-func Fn3519(m *base.Module)
-//go:linkname Fn3545 github.com/goccy/linuxwasm2go/p75.Fn3545
-func Fn3545(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn3549 github.com/goccy/linuxwasm2go/p47.Fn3549
-func Fn3549(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn3649 github.com/goccy/linuxwasm2go/p68.Fn3649
-func Fn3649(m *base.Module, l0 int64, l1 int32, l2 int32) int32
-//go:linkname Fn3724 github.com/goccy/linuxwasm2go/p89.Fn3724
-func Fn3724(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn3725 github.com/goccy/linuxwasm2go/p98.Fn3725
-func Fn3725(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn3737 github.com/goccy/linuxwasm2go/p88.Fn3737
-func Fn3737(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn3739 github.com/goccy/linuxwasm2go/p54.Fn3739
-func Fn3739(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn3740 github.com/goccy/linuxwasm2go/p80.Fn3740
-func Fn3740(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn3823 github.com/goccy/linuxwasm2go/p72.Fn3823
-func Fn3823(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64)
-//go:linkname Fn3835 github.com/goccy/linuxwasm2go/p98.Fn3835
-func Fn3835(m *base.Module, l0 int64)
-//go:linkname Fn3903 github.com/goccy/linuxwasm2go/p67.Fn3903
-func Fn3903(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64, l5 int32, l6 int32)
-//go:linkname Fn3941 github.com/goccy/linuxwasm2go/p97.Fn3941
-func Fn3941(m *base.Module, l0 int64)
-//go:linkname Fn3946 github.com/goccy/linuxwasm2go/p104.Fn3946
-func Fn3946(m *base.Module, l0 int64)
-//go:linkname Fn3947 github.com/goccy/linuxwasm2go/p95.Fn3947
-func Fn3947(m *base.Module, l0 int64)
-//go:linkname Fn3950 github.com/goccy/linuxwasm2go/p75.Fn3950
-func Fn3950(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int64
-//go:linkname Fn4192 github.com/goccy/linuxwasm2go/p38.Fn4192
-func Fn4192(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn4595 github.com/goccy/linuxwasm2go/p41.Fn4595
-func Fn4595(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int64
-//go:linkname Fn4601 github.com/goccy/linuxwasm2go/p67.Fn4601
-func Fn4601(m *base.Module, l0 int64)
-//go:linkname Fn4675 github.com/goccy/linuxwasm2go/p104.Fn4675
-func Fn4675(m *base.Module, l0 int64)
-//go:linkname Fn4678 github.com/goccy/linuxwasm2go/p84.Fn4678
-func Fn4678(m *base.Module, l0 int64)
-//go:linkname Fn4687 github.com/goccy/linuxwasm2go/p101.Fn4687
-func Fn4687(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn4692 github.com/goccy/linuxwasm2go/p103.Fn4692
-func Fn4692(m *base.Module, l0 int64)
-//go:linkname Fn4702 github.com/goccy/linuxwasm2go/p97.Fn4702
-func Fn4702(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn4703 github.com/goccy/linuxwasm2go/p61.Fn4703
-func Fn4703(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn4719 github.com/goccy/linuxwasm2go/p95.Fn4719
-func Fn4719(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l5 int64, l6 int64, l7 int64) int64
-//go:linkname Fn4751 github.com/goccy/linuxwasm2go/p102.Fn4751
-func Fn4751(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn4761 github.com/goccy/linuxwasm2go/p47.Fn4761
-func Fn4761(m *base.Module, l0 int64, l1 int32, l2 int64) int32
-//go:linkname Fn4872 github.com/goccy/linuxwasm2go/p92.Fn4872
-func Fn4872(m *base.Module, l0 int64) int32
-//go:linkname Fn4873 github.com/goccy/linuxwasm2go/p88.Fn4873
-func Fn4873(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int64
-//go:linkname Fn4874 github.com/goccy/linuxwasm2go/p94.Fn4874
-func Fn4874(m *base.Module, l0 int64) int32
-//go:linkname Fn4875 github.com/goccy/linuxwasm2go/p91.Fn4875
-func Fn4875(m *base.Module, l0 int64, l1 int32, l2 int64) int32
-//go:linkname Fn4897 github.com/goccy/linuxwasm2go/p101.Fn4897
-func Fn4897(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn4966 github.com/goccy/linuxwasm2go/p104.Fn4966
-func Fn4966(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn4990 github.com/goccy/linuxwasm2go/p2.Fn4990
-func Fn4990(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32
-//go:linkname Fn4997 github.com/goccy/linuxwasm2go/p2.Fn4997
-func Fn4997(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int32
-//go:linkname Fn5020 github.com/goccy/linuxwasm2go/p56.Fn5020
-func Fn5020(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) int32
-//go:linkname Fn5043 github.com/goccy/linuxwasm2go/p100.Fn5043
-func Fn5043(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn5209 github.com/goccy/linuxwasm2go/p69.Fn5209
-func Fn5209(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int64, l5 int64, l6 int32)
-//go:linkname Fn5215 github.com/goccy/linuxwasm2go/p80.Fn5215
-func Fn5215(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32)
-//go:linkname Fn5216 github.com/goccy/linuxwasm2go/p98.Fn5216
-func Fn5216(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64)
-//go:linkname Fn5331 github.com/goccy/linuxwasm2go/p50.Fn5331
-func Fn5331(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn5332 github.com/goccy/linuxwasm2go/p60.Fn5332
-func Fn5332(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn5351 github.com/goccy/linuxwasm2go/p84.Fn5351
-func Fn5351(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int64
-//go:linkname Fn5354 github.com/goccy/linuxwasm2go/p73.Fn5354
-func Fn5354(m *base.Module, l0 int64) int32
-//go:linkname Fn5369 github.com/goccy/linuxwasm2go/p105.Fn5369
-func Fn5369(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn5386 github.com/goccy/linuxwasm2go/p105.Fn5386
-func Fn5386(m *base.Module, l0 int64) int32
-//go:linkname Fn5662 github.com/goccy/linuxwasm2go/p41.Fn5662
-func Fn5662(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64) int32
-//go:linkname Fn5676 github.com/goccy/linuxwasm2go/p52.Fn5676
-func Fn5676(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int32)
-//go:linkname Fn5682 github.com/goccy/linuxwasm2go/p70.Fn5682
-func Fn5682(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32) int32
-//go:linkname Fn5709 github.com/goccy/linuxwasm2go/p58.Fn5709
-func Fn5709(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn5712 github.com/goccy/linuxwasm2go/p56.Fn5712
-func Fn5712(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int32) int32
-//go:linkname Fn5717 github.com/goccy/linuxwasm2go/p63.Fn5717
-func Fn5717(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64) int32
-//go:linkname Fn5718 github.com/goccy/linuxwasm2go/p94.Fn5718
-func Fn5718(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64)
-//go:linkname Fn5725 github.com/goccy/linuxwasm2go/p96.Fn5725
-func Fn5725(m *base.Module, l0 int64, l1 int32, l2 int32) int32
-//go:linkname Fn5974 github.com/goccy/linuxwasm2go/p67.Fn5974
-func Fn5974(m *base.Module, l0 int64)
-//go:linkname Fn6514 github.com/goccy/linuxwasm2go/p86.Fn6514
-func Fn6514(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn6518 github.com/goccy/linuxwasm2go/p103.Fn6518
-func Fn6518(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn6519 github.com/goccy/linuxwasm2go/p92.Fn6519
-func Fn6519(m *base.Module, l0 int64, l1 int64, l2 int32) int32
-//go:linkname Fn6535 github.com/goccy/linuxwasm2go/p103.Fn6535
-func Fn6535(m *base.Module, l0 int64)
-//go:linkname Fn6663 github.com/goccy/linuxwasm2go/p102.Fn6663
-func Fn6663(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) int32
-//go:linkname Fn6697 github.com/goccy/linuxwasm2go/p103.Fn6697
-func Fn6697(m *base.Module, l0 int64) int32
-//go:linkname Fn6716 github.com/goccy/linuxwasm2go/p102.Fn6716
-func Fn6716(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn6739 github.com/goccy/linuxwasm2go/p103.Fn6739
-func Fn6739(m *base.Module, l0 int32) int32
-//go:linkname Fn6887 github.com/goccy/linuxwasm2go/p12.Fn6887
-func Fn6887(m *base.Module, l0 int64) int64
-//go:linkname Fn7013 github.com/goccy/linuxwasm2go/p83.Fn7013
-func Fn7013(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn7019 github.com/goccy/linuxwasm2go/p100.Fn7019
-func Fn7019(m *base.Module, l0 int64)
-//go:linkname Fn7020 github.com/goccy/linuxwasm2go/p104.Fn7020
-func Fn7020(m *base.Module, l0 int64)
-//go:linkname Fn7127 github.com/goccy/linuxwasm2go/p59.Fn7127
-func Fn7127(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32) int32
-//go:linkname Fn7348 github.com/goccy/linuxwasm2go/p104.Fn7348
-func Fn7348(m *base.Module, l0 int64) int32
-//go:linkname Fn7407 github.com/goccy/linuxwasm2go/p102.Fn7407
-func Fn7407(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) int64
-//go:linkname Fn7428 github.com/goccy/linuxwasm2go/p97.Fn7428
-func Fn7428(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn7442 github.com/goccy/linuxwasm2go/p103.Fn7442
-func Fn7442(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn7443 github.com/goccy/linuxwasm2go/p100.Fn7443
-func Fn7443(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn7447 github.com/goccy/linuxwasm2go/p91.Fn7447
-func Fn7447(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn7476 github.com/goccy/linuxwasm2go/p47.Fn7476
-func Fn7476(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l5 int64, l6 int64, l7 int32)
-//go:linkname Fn7544 github.com/goccy/linuxwasm2go/p64.Fn7544
-func Fn7544(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) int64
-//go:linkname Fn7547 github.com/goccy/linuxwasm2go/p70.Fn7547
-func Fn7547(m *base.Module, l0 int64)
-//go:linkname Fn7554 github.com/goccy/linuxwasm2go/p6.Fn7554
-func Fn7554(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64, l5 int32) int64
-//go:linkname Fn7574 github.com/goccy/linuxwasm2go/p27.Fn7574
-func Fn7574(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64, l4 int32, l5 int64, l6 int64, l7 int32) int32
-//go:linkname Fn7576 github.com/goccy/linuxwasm2go/p105.Fn7576
-func Fn7576(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int64, l5 int32, l6 int64) int32
-//go:linkname Fn7578 github.com/goccy/linuxwasm2go/p96.Fn7578
-func Fn7578(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn7584 github.com/goccy/linuxwasm2go/p98.Fn7584
-func Fn7584(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64) int32
-//go:linkname Fn7759 github.com/goccy/linuxwasm2go/p63.Fn7759
-func Fn7759(m *base.Module, l0 int64) int64
-//go:linkname Fn7769 github.com/goccy/linuxwasm2go/p74.Fn7769
-func Fn7769(m *base.Module, l0 int64, l1 int32, l2 int32)
-//go:linkname Fn7770 github.com/goccy/linuxwasm2go/p83.Fn7770
-func Fn7770(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int32)
-//go:linkname Fn7771 github.com/goccy/linuxwasm2go/p19.Fn7771
-func Fn7771(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int32)
-//go:linkname Fn7779 github.com/goccy/linuxwasm2go/p101.Fn7779
-func Fn7779(m *base.Module, l0 int64) int32
-//go:linkname Fn7810 github.com/goccy/linuxwasm2go/p104.Fn7810
-func Fn7810(m *base.Module, l0 int64)
-//go:linkname Fn7920 github.com/goccy/linuxwasm2go/p86.Fn7920
-func Fn7920(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn7921 github.com/goccy/linuxwasm2go/p74.Fn7921
-func Fn7921(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn7933 github.com/goccy/linuxwasm2go/p65.Fn7933
-func Fn7933(m *base.Module, l0 int64, l1 int64, l2 int32) int32
-//go:linkname Fn8016 github.com/goccy/linuxwasm2go/p83.Fn8016
-func Fn8016(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn8151 github.com/goccy/linuxwasm2go/p88.Fn8151
-func Fn8151(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn8155 github.com/goccy/linuxwasm2go/p10.Fn8155
-func Fn8155(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn8159 github.com/goccy/linuxwasm2go/p82.Fn8159
-func Fn8159(m *base.Module, l0 int64, l1 int32, l2 int64) int32
-//go:linkname Fn8349 github.com/goccy/linuxwasm2go/p102.Fn8349
-func Fn8349(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64)
-//go:linkname Fn8663 github.com/goccy/linuxwasm2go/p105.Fn8663
-func Fn8663(m *base.Module, l0 int64) int64
-//go:linkname Fn8682 github.com/goccy/linuxwasm2go/p103.Fn8682
-func Fn8682(m *base.Module, l0 int64) int64
-//go:linkname Fn8704 github.com/goccy/linuxwasm2go/p95.Fn8704
-func Fn8704(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn8705 github.com/goccy/linuxwasm2go/p87.Fn8705
-func Fn8705(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int64)
-//go:linkname Fn8848 github.com/goccy/linuxwasm2go/p89.Fn8848
-func Fn8848(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn9050 github.com/goccy/linuxwasm2go/p87.Fn9050
-func Fn9050(m *base.Module, l0 int64)
-//go:linkname Fn9059 github.com/goccy/linuxwasm2go/p103.Fn9059
-func Fn9059(m *base.Module, l0 int64) int64
-//go:linkname Fn9060 github.com/goccy/linuxwasm2go/p103.Fn9060
-func Fn9060(m *base.Module, l0 int64) int64
-//go:linkname Fn9063 github.com/goccy/linuxwasm2go/p83.Fn9063
-func Fn9063(m *base.Module, l0 int64) int32
-//go:linkname Fn9065 github.com/goccy/linuxwasm2go/p101.Fn9065
-func Fn9065(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn9076 github.com/goccy/linuxwasm2go/p103.Fn9076
-func Fn9076(m *base.Module, l0 int64) int64
-//go:linkname Fn9077 github.com/goccy/linuxwasm2go/p103.Fn9077
-func Fn9077(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn9078 github.com/goccy/linuxwasm2go/p73.Fn9078
-func Fn9078(m *base.Module, l0 int64) int64
-//go:linkname Fn9093 github.com/goccy/linuxwasm2go/p44.Fn9093
-func Fn9093(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn9299 github.com/goccy/linuxwasm2go/p74.Fn9299
-func Fn9299(m *base.Module, l0 int64)
-//go:linkname Fn9511 github.com/goccy/linuxwasm2go/p90.Fn9511
-func Fn9511(m *base.Module, l0 int64)
-//go:linkname Fn10425 github.com/goccy/linuxwasm2go/p81.Fn10425
-func Fn10425(m *base.Module, l0 int64)
-//go:linkname Fn10428 github.com/goccy/linuxwasm2go/p98.Fn10428
-func Fn10428(m *base.Module, l0 int64)
-//go:linkname Fn10477 github.com/goccy/linuxwasm2go/p99.Fn10477
-func Fn10477(m *base.Module, l0 int64)
-//go:linkname Fn10510 github.com/goccy/linuxwasm2go/p103.Fn10510
-func Fn10510(m *base.Module, l0 int64)
-//go:linkname Fn10512 github.com/goccy/linuxwasm2go/p97.Fn10512
-func Fn10512(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn10515 github.com/goccy/linuxwasm2go/p88.Fn10515
-func Fn10515(m *base.Module, l0 int64)
-//go:linkname Fn10542 github.com/goccy/linuxwasm2go/p102.Fn10542
-func Fn10542(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn10561 github.com/goccy/linuxwasm2go/p101.Fn10561
-func Fn10561(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn10562 github.com/goccy/linuxwasm2go/p101.Fn10562
-func Fn10562(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn10634 github.com/goccy/linuxwasm2go/p76.Fn10634
-func Fn10634(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn10685 github.com/goccy/linuxwasm2go/p98.Fn10685
-func Fn10685(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn10694 github.com/goccy/linuxwasm2go/p29.Fn10694
-func Fn10694(m *base.Module, l0 int64) int32
-//go:linkname Fn10707 github.com/goccy/linuxwasm2go/p68.Fn10707
-func Fn10707(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn10743 github.com/goccy/linuxwasm2go/p66.Fn10743
-func Fn10743(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn10747 github.com/goccy/linuxwasm2go/p52.Fn10747
-func Fn10747(m *base.Module, l0 int64)
-//go:linkname Fn10785 github.com/goccy/linuxwasm2go/p43.Fn10785
-func Fn10785(m *base.Module)
-//go:linkname Fn10797 github.com/goccy/linuxwasm2go/p63.Fn10797
-func Fn10797(m *base.Module, l0 int64)
-//go:linkname Fn10815 github.com/goccy/linuxwasm2go/p97.Fn10815
-func Fn10815(m *base.Module, l0 int64, l1 int32) int32
-//go:linkname Fn10895 github.com/goccy/linuxwasm2go/p67.Fn10895
-func Fn10895(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32) int32
-//go:linkname Fn10930 github.com/goccy/linuxwasm2go/p15.Fn10930
-func Fn10930(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int64, l11 int32, l12 int32) int32
-//go:linkname Fn11002 github.com/goccy/linuxwasm2go/p91.Fn11002
-func Fn11002(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn11211 github.com/goccy/linuxwasm2go/p104.Fn11211
-func Fn11211(m *base.Module, l0 int64, l1 int32, l2 int64) int32
-//go:linkname Fn11215 github.com/goccy/linuxwasm2go/p92.Fn11215
-func Fn11215(m *base.Module, l0 int64)
-//go:linkname Fn11219 github.com/goccy/linuxwasm2go/p74.Fn11219
-func Fn11219(m *base.Module, l0 int64, l1 int32, l2 int64) int64
-//go:linkname Fn11222 github.com/goccy/linuxwasm2go/p82.Fn11222
-func Fn11222(m *base.Module, l0 int64, l1 int32, l2 int32)
-//go:linkname Fn11278 github.com/goccy/linuxwasm2go/p73.Fn11278
-func Fn11278(m *base.Module, l0 int64, l1 int32, l2 int32) int32
-//go:linkname Fn11513 github.com/goccy/linuxwasm2go/p101.Fn11513
-func Fn11513(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int64
-//go:linkname Fn11631 github.com/goccy/linuxwasm2go/p99.Fn11631
-func Fn11631(m *base.Module, l0 int64)
-//go:linkname Fn11632 github.com/goccy/linuxwasm2go/p92.Fn11632
-func Fn11632(m *base.Module, l0 int64)
-//go:linkname Fn11634 github.com/goccy/linuxwasm2go/p79.Fn11634
-func Fn11634(m *base.Module, l0 int64) int32
-//go:linkname Fn11673 github.com/goccy/linuxwasm2go/p101.Fn11673
-func Fn11673(m *base.Module, l0 int64)
-//go:linkname Fn11713 github.com/goccy/linuxwasm2go/p96.Fn11713
-func Fn11713(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn11859 github.com/goccy/linuxwasm2go/p78.Fn11859
-func Fn11859(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn12887 github.com/goccy/linuxwasm2go/p75.Fn12887
-func Fn12887(m *base.Module, l0 int64)
-//go:linkname Fn12888 github.com/goccy/linuxwasm2go/p56.Fn12888
-func Fn12888(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int64, l6 int32)
-//go:linkname Fn12901 github.com/goccy/linuxwasm2go/p59.Fn12901
-func Fn12901(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn13177 github.com/goccy/linuxwasm2go/p101.Fn13177
-func Fn13177(m *base.Module, l0 int64, l1 int32, l2 int32)
-//go:linkname Fn13198 github.com/goccy/linuxwasm2go/p84.Fn13198
-func Fn13198(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn13201 github.com/goccy/linuxwasm2go/p68.Fn13201
-func Fn13201(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn13202 github.com/goccy/linuxwasm2go/p93.Fn13202
-func Fn13202(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn13203 github.com/goccy/linuxwasm2go/p58.Fn13203
-func Fn13203(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int64
-//go:linkname Fn13204 github.com/goccy/linuxwasm2go/p94.Fn13204
-func Fn13204(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn13205 github.com/goccy/linuxwasm2go/p100.Fn13205
-func Fn13205(m *base.Module, l0 int64, l1 int64, l2 int32)
-//go:linkname Fn13211 github.com/goccy/linuxwasm2go/p97.Fn13211
-func Fn13211(m *base.Module, l0 int64, l1 int64, l2 int32)
-//go:linkname Fn13222 github.com/goccy/linuxwasm2go/p82.Fn13222
-func Fn13222(m *base.Module, l0 int64) int32
-//go:linkname Fn13225 github.com/goccy/linuxwasm2go/p56.Fn13225
-func Fn13225(m *base.Module, l0 int64)
-//go:linkname Fn13229 github.com/goccy/linuxwasm2go/p95.Fn13229
-func Fn13229(m *base.Module, l0 int64)
-//go:linkname Fn13239 github.com/goccy/linuxwasm2go/p85.Fn13239
-func Fn13239(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn13241 github.com/goccy/linuxwasm2go/p94.Fn13241
-func Fn13241(m *base.Module, l0 int64)
-//go:linkname Fn13247 github.com/goccy/linuxwasm2go/p59.Fn13247
-func Fn13247(m *base.Module, l0 int64)
-//go:linkname Fn13248 github.com/goccy/linuxwasm2go/p102.Fn13248
-func Fn13248(m *base.Module, l0 int64)
-//go:linkname Fn13249 github.com/goccy/linuxwasm2go/p88.Fn13249
-func Fn13249(m *base.Module, l0 int64)
-//go:linkname Fn13261 github.com/goccy/linuxwasm2go/p89.Fn13261
-func Fn13261(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn13262 github.com/goccy/linuxwasm2go/p95.Fn13262
-func Fn13262(m *base.Module, l0 int64) int32
-//go:linkname Fn13274 github.com/goccy/linuxwasm2go/p92.Fn13274
-func Fn13274(m *base.Module, l0 int32, l1 int64, l2 int64)
-//go:linkname Fn13277 github.com/goccy/linuxwasm2go/p105.Fn13277
-func Fn13277(m *base.Module, l0 int32, l1 int64)
-//go:linkname Fn13445 github.com/goccy/linuxwasm2go/p97.Fn13445
-func Fn13445(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn13485 github.com/goccy/linuxwasm2go/p41.Fn13485
-func Fn13485(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32) int64
-//go:linkname Fn13527 github.com/goccy/linuxwasm2go/p101.Fn13527
-func Fn13527(m *base.Module, l0 int64)
-//go:linkname Fn13958 github.com/goccy/linuxwasm2go/p96.Fn13958
-func Fn13958(m *base.Module, l0 int64)
-//go:linkname Fn13959 github.com/goccy/linuxwasm2go/p64.Fn13959
-func Fn13959(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn13961 github.com/goccy/linuxwasm2go/p89.Fn13961
-func Fn13961(m *base.Module, l0 int64, l1 int32)
-//go:linkname Fn13976 github.com/goccy/linuxwasm2go/p61.Fn13976
-func Fn13976(m *base.Module, l0 int64)
-//go:linkname Fn14084 github.com/goccy/linuxwasm2go/p103.Fn14084
-func Fn14084(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn14119 github.com/goccy/linuxwasm2go/p94.Fn14119
-func Fn14119(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64) int64
-//go:linkname Fn14134 github.com/goccy/linuxwasm2go/p96.Fn14134
-func Fn14134(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn14243 github.com/goccy/linuxwasm2go/p54.Fn14243
-func Fn14243(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn14434 github.com/goccy/linuxwasm2go/p104.Fn14434
-func Fn14434(m *base.Module, l0 int64)
-//go:linkname Fn14436 github.com/goccy/linuxwasm2go/p91.Fn14436
-func Fn14436(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn14437 github.com/goccy/linuxwasm2go/p44.Fn14437
-func Fn14437(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int32) int32
-//go:linkname Fn14440 github.com/goccy/linuxwasm2go/p56.Fn14440
-func Fn14440(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn14441 github.com/goccy/linuxwasm2go/p97.Fn14441
-func Fn14441(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn14446 github.com/goccy/linuxwasm2go/p56.Fn14446
-func Fn14446(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32) int32
-//go:linkname Fn14459 github.com/goccy/linuxwasm2go/p104.Fn14459
-func Fn14459(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn14463 github.com/goccy/linuxwasm2go/p99.Fn14463
-func Fn14463(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn14467 github.com/goccy/linuxwasm2go/p82.Fn14467
-func Fn14467(m *base.Module, l0 int64)
-//go:linkname Fn14468 github.com/goccy/linuxwasm2go/p99.Fn14468
-func Fn14468(m *base.Module, l0 int64) int64
-//go:linkname Fn14518 github.com/goccy/linuxwasm2go/p81.Fn14518
-func Fn14518(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn14519 github.com/goccy/linuxwasm2go/p40.Fn14519
-func Fn14519(m *base.Module, l0 int64, l1 int64, l2 int32) int64
-//go:linkname Fn14522 github.com/goccy/linuxwasm2go/p75.Fn14522
-func Fn14522(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn14534 github.com/goccy/linuxwasm2go/p85.Fn14534
-func Fn14534(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn14535 github.com/goccy/linuxwasm2go/p95.Fn14535
-func Fn14535(m *base.Module, l0 int64, l1 int64)
-//go:linkname Fn14546 github.com/goccy/linuxwasm2go/p77.Fn14546
-func Fn14546(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn14547 github.com/goccy/linuxwasm2go/p56.Fn14547
-func Fn14547(m *base.Module, l0 int64, l1 int64, l2 int64)
-//go:linkname Fn14559 github.com/goccy/linuxwasm2go/p64.Fn14559
-func Fn14559(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn14563 github.com/goccy/linuxwasm2go/p59.Fn14563
-func Fn14563(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) int64
-//go:linkname Fn14568 github.com/goccy/linuxwasm2go/p86.Fn14568
-func Fn14568(m *base.Module, l0 int64, l1 int64, l2 int64) int64
-//go:linkname Fn14571 github.com/goccy/linuxwasm2go/p104.Fn14571
-func Fn14571(m *base.Module, l0 int64) int64
-//go:linkname Fn14572 github.com/goccy/linuxwasm2go/p103.Fn14572
-func Fn14572(m *base.Module, l0 int64, l1 int64) int32
-//go:linkname Fn14574 github.com/goccy/linuxwasm2go/p104.Fn14574
-func Fn14574(m *base.Module, l0 int64, l1 int32) int64
-//go:linkname Fn14581 github.com/goccy/linuxwasm2go/p103.Fn14581
-func Fn14581(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn14584 github.com/goccy/linuxwasm2go/p63.Fn14584
-func Fn14584(m *base.Module, l0 int64, l1 int32, l2 int64) int64
-//go:linkname Fn14601 github.com/goccy/linuxwasm2go/p2.Fn14601
-func Fn14601(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn14608 github.com/goccy/linuxwasm2go/p104.Fn14608
-func Fn14608(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) int32
-//go:linkname Fn14610 github.com/goccy/linuxwasm2go/p104.Fn14610
-func Fn14610(m *base.Module, l0 int64, l1 int64, l2 int64) int32
-//go:linkname Fn14624 github.com/goccy/linuxwasm2go/p13.Fn14624
-func Fn14624(m *base.Module, l0 int64, l1 int64) int64
-//go:linkname Fn14631 github.com/goccy/linuxwasm2go/p76.Fn14631
-func Fn14631(m *base.Module, l0 int64, l1 int64) int64
+//go:linkname Fn161 github.com/goccy/linuxwasm2go/p100.Fn161
+func Fn161(*base.Module)
+//go:linkname Fn163 github.com/goccy/linuxwasm2go/p109.Fn163
+func Fn163(*base.Module)
+//go:linkname Fn164 github.com/goccy/linuxwasm2go/p113.Fn164
+func Fn164(*base.Module)
+//go:linkname Fn213 github.com/goccy/linuxwasm2go/p109.Fn213
+func Fn213(*base.Module, int32)
+//go:linkname Fn217 github.com/goccy/linuxwasm2go/p94.Fn217
+func Fn217(*base.Module, int64, int32)
+//go:linkname Fn218 github.com/goccy/linuxwasm2go/p106.Fn218
+func Fn218(*base.Module, int64)
+//go:linkname Fn219 github.com/goccy/linuxwasm2go/p90.Fn219
+func Fn219(*base.Module, int64)
+//go:linkname Fn253 github.com/goccy/linuxwasm2go/p76.Fn253
+func Fn253(*base.Module, int64, int64, int32) int64
+//go:linkname Fn317 github.com/goccy/linuxwasm2go/p114.Fn317
+func Fn317(*base.Module) int32
+//go:linkname Fn319 github.com/goccy/linuxwasm2go/p48.Fn319
+func Fn319(*base.Module, int64, int64)
+//go:linkname Fn322 github.com/goccy/linuxwasm2go/p103.Fn322
+func Fn322(*base.Module, int64, int32, int64, int64)
+//go:linkname Fn323 github.com/goccy/linuxwasm2go/p110.Fn323
+func Fn323(*base.Module, int32, int32)
+//go:linkname Fn350 github.com/goccy/linuxwasm2go/p114.Fn350
+func Fn350(*base.Module, int64)
+//go:linkname Fn368 github.com/goccy/linuxwasm2go/p107.Fn368
+func Fn368(*base.Module)
+//go:linkname Fn371 github.com/goccy/linuxwasm2go/p110.Fn371
+func Fn371(*base.Module, int32)
+//go:linkname Fn452 github.com/goccy/linuxwasm2go/p78.Fn452
+func Fn452(*base.Module, int32, int64, int64, int32) int32
+//go:linkname Fn563 github.com/goccy/linuxwasm2go/p92.Fn563
+func Fn563(*base.Module, int64, int64) int32
+//go:linkname Fn568 github.com/goccy/linuxwasm2go/p82.Fn568
+func Fn568(*base.Module, int64, int32) int32
+//go:linkname Fn571 github.com/goccy/linuxwasm2go/p107.Fn571
+func Fn571(*base.Module, int32, int64, int64, int64)
+//go:linkname Fn584 github.com/goccy/linuxwasm2go/p51.Fn584
+func Fn584(*base.Module, int64)
+//go:linkname Fn588 github.com/goccy/linuxwasm2go/p115.Fn588
+func Fn588(*base.Module, int64) int32
+//go:linkname Fn596 github.com/goccy/linuxwasm2go/p115.Fn596
+func Fn596(*base.Module, int64) int32
+//go:linkname Fn597 github.com/goccy/linuxwasm2go/p110.Fn597
+func Fn597(*base.Module, int64)
+//go:linkname Fn696 github.com/goccy/linuxwasm2go/p110.Fn696
+func Fn696(*base.Module, int64) int32
+//go:linkname Fn707 github.com/goccy/linuxwasm2go/p95.Fn707
+func Fn707(*base.Module, int64, int64, int32) int32
+//go:linkname Fn756 github.com/goccy/linuxwasm2go/p113.Fn756
+func Fn756(*base.Module, int64) int64
+//go:linkname Fn803 github.com/goccy/linuxwasm2go/p111.Fn803
+func Fn803(*base.Module, int64, int64, int64) int32
+//go:linkname Fn821 github.com/goccy/linuxwasm2go/p97.Fn821
+func Fn821(*base.Module, int64)
+//go:linkname Fn894 github.com/goccy/linuxwasm2go/p45.Fn894
+func Fn894(*base.Module, int64, int32, int32) int32
+//go:linkname Fn895 github.com/goccy/linuxwasm2go/p114.Fn895
+func Fn895(*base.Module, int64)
+//go:linkname Fn916 github.com/goccy/linuxwasm2go/p79.Fn916
+func Fn916(*base.Module, int64, int32) int64
+//go:linkname Fn917 github.com/goccy/linuxwasm2go/p76.Fn917
+func Fn917(*base.Module, int64)
+//go:linkname Fn918 github.com/goccy/linuxwasm2go/p83.Fn918
+func Fn918(*base.Module, int64, int64, int64, int32) int64
+//go:linkname Fn923 github.com/goccy/linuxwasm2go/p112.Fn923
+func Fn923(*base.Module, int64)
+//go:linkname Fn942 github.com/goccy/linuxwasm2go/p28.Fn942
+func Fn942(*base.Module, int32)
+//go:linkname Fn945 github.com/goccy/linuxwasm2go/p112.Fn945
+func Fn945(*base.Module) int32
+//go:linkname Fn1205 github.com/goccy/linuxwasm2go/p84.Fn1205
+func Fn1205(*base.Module, int64, int64, int32) int64
+//go:linkname Fn1222 github.com/goccy/linuxwasm2go/p110.Fn1222
+func Fn1222(*base.Module, int64, int64)
+//go:linkname Fn1224 github.com/goccy/linuxwasm2go/p110.Fn1224
+func Fn1224(*base.Module, int64, int64, int32)
+//go:linkname Fn1231 github.com/goccy/linuxwasm2go/p104.Fn1231
+func Fn1231(*base.Module, int64)
+//go:linkname Fn1238 github.com/goccy/linuxwasm2go/p111.Fn1238
+func Fn1238(*base.Module, int64, int64)
+//go:linkname Fn1318 github.com/goccy/linuxwasm2go/p114.Fn1318
+func Fn1318(*base.Module, int64) int32
+//go:linkname Fn1320 github.com/goccy/linuxwasm2go/p114.Fn1320
+func Fn1320(*base.Module, int64)
+//go:linkname Fn1321 github.com/goccy/linuxwasm2go/p115.Fn1321
+func Fn1321(*base.Module, int64)
+//go:linkname Fn1322 github.com/goccy/linuxwasm2go/p45.Fn1322
+func Fn1322(*base.Module, int64, int32) int32
+//go:linkname Fn1323 github.com/goccy/linuxwasm2go/p114.Fn1323
+func Fn1323(*base.Module, int64)
+//go:linkname Fn1324 github.com/goccy/linuxwasm2go/p87.Fn1324
+func Fn1324(*base.Module, int64)
+//go:linkname Fn1346 github.com/goccy/linuxwasm2go/p57.Fn1346
+func Fn1346(*base.Module, int64, int32) int64
+//go:linkname Fn1350 github.com/goccy/linuxwasm2go/p8.Fn1350
+func Fn1350(*base.Module, int64)
+//go:linkname Fn1357 github.com/goccy/linuxwasm2go/p105.Fn1357
+func Fn1357(*base.Module, int64) int32
+//go:linkname Fn1358 github.com/goccy/linuxwasm2go/p96.Fn1358
+func Fn1358(*base.Module, int64, int32, int32)
+//go:linkname Fn1364 github.com/goccy/linuxwasm2go/p110.Fn1364
+func Fn1364(*base.Module, int64)
+//go:linkname Fn1365 github.com/goccy/linuxwasm2go/p110.Fn1365
+func Fn1365(*base.Module, int64) int64
+//go:linkname Fn1366 github.com/goccy/linuxwasm2go/p110.Fn1366
+func Fn1366(*base.Module, int64)
+//go:linkname Fn1367 github.com/goccy/linuxwasm2go/p109.Fn1367
+func Fn1367(*base.Module, int64)
+//go:linkname Fn1368 github.com/goccy/linuxwasm2go/p113.Fn1368
+func Fn1368(*base.Module, int64, int64)
+//go:linkname Fn1369 github.com/goccy/linuxwasm2go/p114.Fn1369
+func Fn1369(*base.Module, int64)
+//go:linkname Fn1370 github.com/goccy/linuxwasm2go/p114.Fn1370
+func Fn1370(*base.Module, int64)
+//go:linkname Fn1371 github.com/goccy/linuxwasm2go/p114.Fn1371
+func Fn1371(*base.Module, int64) int64
+//go:linkname Fn1374 github.com/goccy/linuxwasm2go/p114.Fn1374
+func Fn1374(*base.Module, int64, int64)
+//go:linkname Fn1393 github.com/goccy/linuxwasm2go/p98.Fn1393
+func Fn1393(*base.Module, int64)
+//go:linkname Fn1394 github.com/goccy/linuxwasm2go/p100.Fn1394
+func Fn1394(*base.Module, int64)
+//go:linkname Fn1400 github.com/goccy/linuxwasm2go/p114.Fn1400
+func Fn1400(*base.Module, int64, int64)
+//go:linkname Fn1424 github.com/goccy/linuxwasm2go/p114.Fn1424
+func Fn1424(*base.Module, int64, int64)
+//go:linkname Fn1448 github.com/goccy/linuxwasm2go/p107.Fn1448
+func Fn1448(*base.Module) int32
+//go:linkname Fn1570 github.com/goccy/linuxwasm2go/p111.Fn1570
+func Fn1570(*base.Module, int64) int32
+//go:linkname Fn1571 github.com/goccy/linuxwasm2go/p111.Fn1571
+func Fn1571(*base.Module, int64, int32)
+//go:linkname Fn1591 github.com/goccy/linuxwasm2go/p70.Fn1591
+func Fn1591(*base.Module, int64, int64)
+//go:linkname Fn1594 github.com/goccy/linuxwasm2go/p92.Fn1594
+func Fn1594(*base.Module)
+//go:linkname Fn1595 github.com/goccy/linuxwasm2go/p54.Fn1595
+func Fn1595(*base.Module)
+//go:linkname Fn1607 github.com/goccy/linuxwasm2go/p60.Fn1607
+func Fn1607(*base.Module)
+//go:linkname Fn1629 github.com/goccy/linuxwasm2go/p105.Fn1629
+func Fn1629(*base.Module)
+//go:linkname Fn1721 github.com/goccy/linuxwasm2go/p115.Fn1721
+func Fn1721(*base.Module, int64, int64) int32
+//go:linkname Fn1725 github.com/goccy/linuxwasm2go/p96.Fn1725
+func Fn1725(*base.Module, int64) int32
+//go:linkname Fn1752 github.com/goccy/linuxwasm2go/p114.Fn1752
+func Fn1752(*base.Module, int64)
+//go:linkname Fn1770 github.com/goccy/linuxwasm2go/p101.Fn1770
+func Fn1770(*base.Module, int64) int64
+//go:linkname Fn1781 github.com/goccy/linuxwasm2go/p101.Fn1781
+func Fn1781(*base.Module, int64, int64)
+//go:linkname Fn1785 github.com/goccy/linuxwasm2go/p101.Fn1785
+func Fn1785(*base.Module) int64
+//go:linkname Fn1786 github.com/goccy/linuxwasm2go/p99.Fn1786
+func Fn1786(*base.Module, int32) int64
+//go:linkname Fn2357 github.com/goccy/linuxwasm2go/p111.Fn2357
+func Fn2357(*base.Module, int64)
+//go:linkname Fn2368 github.com/goccy/linuxwasm2go/p106.Fn2368
+func Fn2368(*base.Module, int32, int64) int32
+//go:linkname Fn2401 github.com/goccy/linuxwasm2go/p99.Fn2401
+func Fn2401(*base.Module, int64, int32)
+//go:linkname Fn2461 github.com/goccy/linuxwasm2go/p94.Fn2461
+func Fn2461(*base.Module, int64)
+//go:linkname Fn2478 github.com/goccy/linuxwasm2go/p114.Fn2478
+func Fn2478(*base.Module, int64, int32)
+//go:linkname Fn2479 github.com/goccy/linuxwasm2go/p68.Fn2479
+func Fn2479(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn2487 github.com/goccy/linuxwasm2go/p63.Fn2487
+func Fn2487(*base.Module, int64, int64, int32, int32) int64
+//go:linkname Fn2489 github.com/goccy/linuxwasm2go/p74.Fn2489
+func Fn2489(*base.Module, int64, int64, int64, int64, int64) int32
+//go:linkname Fn2518 github.com/goccy/linuxwasm2go/p101.Fn2518
+func Fn2518(*base.Module, int64)
+//go:linkname Fn2522 github.com/goccy/linuxwasm2go/p92.Fn2522
+func Fn2522(*base.Module, int64, int32, int64, int64, int64) int32
+//go:linkname Fn2550 github.com/goccy/linuxwasm2go/p60.Fn2550
+func Fn2550(*base.Module, int64, int64, int64) int64
+//go:linkname Fn2566 github.com/goccy/linuxwasm2go/p89.Fn2566
+func Fn2566(*base.Module, int64, int64)
+//go:linkname Fn2595 github.com/goccy/linuxwasm2go/p109.Fn2595
+func Fn2595(*base.Module, int64)
+//go:linkname Fn2596 github.com/goccy/linuxwasm2go/p85.Fn2596
+func Fn2596(*base.Module, int64, int64, int64)
+//go:linkname Fn2599 github.com/goccy/linuxwasm2go/p88.Fn2599
+func Fn2599(*base.Module, int64, int64)
+//go:linkname Fn2601 github.com/goccy/linuxwasm2go/p72.Fn2601
+func Fn2601(*base.Module, int64)
+//go:linkname Fn2605 github.com/goccy/linuxwasm2go/p105.Fn2605
+func Fn2605(*base.Module, int32)
+//go:linkname Fn2609 github.com/goccy/linuxwasm2go/p100.Fn2609
+func Fn2609(*base.Module, int64, int64)
+//go:linkname Fn2617 github.com/goccy/linuxwasm2go/p104.Fn2617
+func Fn2617(*base.Module, int64)
+//go:linkname Fn2618 github.com/goccy/linuxwasm2go/p78.Fn2618
+func Fn2618(*base.Module, int64, int64, int64) int32
+//go:linkname Fn2621 github.com/goccy/linuxwasm2go/p79.Fn2621
+func Fn2621(*base.Module, int64, int64, int64)
+//go:linkname Fn2664 github.com/goccy/linuxwasm2go/p70.Fn2664
+func Fn2664(*base.Module, int64) int32
+//go:linkname Fn2669 github.com/goccy/linuxwasm2go/p71.Fn2669
+func Fn2669(*base.Module, int64, int64, int64, int64, int32) int32
+//go:linkname Fn2675 github.com/goccy/linuxwasm2go/p41.Fn2675
+func Fn2675(*base.Module, int64, int64, int64, int32, int32, int64, int64) int32
+//go:linkname Fn2756 github.com/goccy/linuxwasm2go/p112.Fn2756
+func Fn2756(*base.Module, int64) int64
+//go:linkname Fn2782 github.com/goccy/linuxwasm2go/p104.Fn2782
+func Fn2782(*base.Module, int64, int32, int64)
+//go:linkname Fn2816 github.com/goccy/linuxwasm2go/p112.Fn2816
+func Fn2816(*base.Module, int64) int64
+//go:linkname Fn2865 github.com/goccy/linuxwasm2go/p59.Fn2865
+func Fn2865(*base.Module, int64, int32, int64, int32) int64
+//go:linkname Fn2866 github.com/goccy/linuxwasm2go/p39.Fn2866
+func Fn2866(*base.Module, int64)
+//go:linkname Fn2876 github.com/goccy/linuxwasm2go/p53.Fn2876
+func Fn2876(*base.Module, int64, int64)
+//go:linkname Fn2939 github.com/goccy/linuxwasm2go/p51.Fn2939
+func Fn2939(*base.Module, int64, int64)
+//go:linkname Fn2950 github.com/goccy/linuxwasm2go/p105.Fn2950
+func Fn2950(*base.Module, int64, int64) int64
+//go:linkname Fn2989 github.com/goccy/linuxwasm2go/p110.Fn2989
+func Fn2989(*base.Module, int64, int64, int64, int32)
+//go:linkname Fn3007 github.com/goccy/linuxwasm2go/p113.Fn3007
+func Fn3007(*base.Module)
+//go:linkname Fn3165 github.com/goccy/linuxwasm2go/p115.Fn3165
+func Fn3165(*base.Module, int64, int32)
+//go:linkname Fn3176 github.com/goccy/linuxwasm2go/p21.Fn3176
+func Fn3176(*base.Module, int32, int32, int64, int32) int64
+//go:linkname Fn3244 github.com/goccy/linuxwasm2go/p72.Fn3244
+func Fn3244(*base.Module, int64)
+//go:linkname Fn3251 github.com/goccy/linuxwasm2go/p76.Fn3251
+func Fn3251(*base.Module, int64, int32) int64
+//go:linkname Fn3267 github.com/goccy/linuxwasm2go/p67.Fn3267
+func Fn3267(*base.Module, int64, int32) int64
+//go:linkname Fn3269 github.com/goccy/linuxwasm2go/p77.Fn3269
+func Fn3269(*base.Module, int64, int32, int64) int64
+//go:linkname Fn3270 github.com/goccy/linuxwasm2go/p77.Fn3270
+func Fn3270(*base.Module, int64, int32, int32, int64) int64
+//go:linkname Fn3274 github.com/goccy/linuxwasm2go/p61.Fn3274
+func Fn3274(*base.Module, int64, int64)
+//go:linkname Fn3277 github.com/goccy/linuxwasm2go/p62.Fn3277
+func Fn3277(*base.Module, int64, int32, int32) int64
+//go:linkname Fn3486 github.com/goccy/linuxwasm2go/p108.Fn3486
+func Fn3486(*base.Module, int64, int32, int32)
+//go:linkname Fn3539 github.com/goccy/linuxwasm2go/p106.Fn3539
+func Fn3539(*base.Module, int64, int64, int32) int32
+//go:linkname Fn3541 github.com/goccy/linuxwasm2go/p111.Fn3541
+func Fn3541(*base.Module, int64)
+//go:linkname Fn3614 github.com/goccy/linuxwasm2go/p55.Fn3614
+func Fn3614(*base.Module, int64) int32
+//go:linkname Fn3671 github.com/goccy/linuxwasm2go/p102.Fn3671
+func Fn3671(*base.Module, int64, int64) int32
+//go:linkname Fn3672 github.com/goccy/linuxwasm2go/p109.Fn3672
+func Fn3672(*base.Module, int64, int32, int64) int64
+//go:linkname Fn3732 github.com/goccy/linuxwasm2go/p81.Fn3732
+func Fn3732(*base.Module, int32, int64) int64
+//go:linkname Fn3733 github.com/goccy/linuxwasm2go/p94.Fn3733
+func Fn3733(*base.Module, int32, int64) int64
+//go:linkname Fn3735 github.com/goccy/linuxwasm2go/p103.Fn3735
+func Fn3735(*base.Module, int64)
+//go:linkname Fn3742 github.com/goccy/linuxwasm2go/p110.Fn3742
+func Fn3742(*base.Module, int64)
+//go:linkname Fn3806 github.com/goccy/linuxwasm2go/p114.Fn3806
+func Fn3806(*base.Module, int64)
+//go:linkname Fn3823 github.com/goccy/linuxwasm2go/p109.Fn3823
+func Fn3823(*base.Module, int64, int64)
+//go:linkname Fn3887 github.com/goccy/linuxwasm2go/p91.Fn3887
+func Fn3887(*base.Module, int64, int64, int32) int32
+//go:linkname Fn3912 github.com/goccy/linuxwasm2go/p81.Fn3912
+func Fn3912(*base.Module, int64, int64) int64
+//go:linkname Fn4014 github.com/goccy/linuxwasm2go/p114.Fn4014
+func Fn4014(*base.Module, int64)
+//go:linkname Fn4015 github.com/goccy/linuxwasm2go/p96.Fn4015
+func Fn4015(*base.Module, int64) int32
+//go:linkname Fn4016 github.com/goccy/linuxwasm2go/p103.Fn4016
+func Fn4016(*base.Module, int64)
+//go:linkname Fn4025 github.com/goccy/linuxwasm2go/p104.Fn4025
+func Fn4025(*base.Module, int64) int64
+//go:linkname Fn4037 github.com/goccy/linuxwasm2go/p73.Fn4037
+func Fn4037(*base.Module, int64, int64, int64)
+//go:linkname Fn4064 github.com/goccy/linuxwasm2go/p91.Fn4064
+func Fn4064(*base.Module, int64, int64) int64
+//go:linkname Fn4084 github.com/goccy/linuxwasm2go/p62.Fn4084
+func Fn4084(*base.Module, int64) int64
+//go:linkname Fn4095 github.com/goccy/linuxwasm2go/p103.Fn4095
+func Fn4095(*base.Module, int64, int32)
+//go:linkname Fn4105 github.com/goccy/linuxwasm2go/p73.Fn4105
+func Fn4105(*base.Module, int64)
+//go:linkname Fn4108 github.com/goccy/linuxwasm2go/p78.Fn4108
+func Fn4108(*base.Module, int64, int64, int64, int64, int64) int64
+//go:linkname Fn4111 github.com/goccy/linuxwasm2go/p101.Fn4111
+func Fn4111(*base.Module, int64, int64, int64, int64, int64) int64
+//go:linkname Fn4112 github.com/goccy/linuxwasm2go/p102.Fn4112
+func Fn4112(*base.Module, int64, int64, int64, int64) int64
+//go:linkname Fn4136 github.com/goccy/linuxwasm2go/p110.Fn4136
+func Fn4136(*base.Module, int64, int64) int32
+//go:linkname Fn4140 github.com/goccy/linuxwasm2go/p110.Fn4140
+func Fn4140(*base.Module, int64, int32, int32)
+//go:linkname Fn4151 github.com/goccy/linuxwasm2go/p52.Fn4151
+func Fn4151(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn4153 github.com/goccy/linuxwasm2go/p110.Fn4153
+func Fn4153(*base.Module, int64)
+//go:linkname Fn4168 github.com/goccy/linuxwasm2go/p108.Fn4168
+func Fn4168(*base.Module, int64, int64) int32
+//go:linkname Fn4230 github.com/goccy/linuxwasm2go/p111.Fn4230
+func Fn4230(*base.Module, int64) int64
+//go:linkname Fn4337 github.com/goccy/linuxwasm2go/p43.Fn4337
+func Fn4337(*base.Module, int64, int64, int64, int64, int64, int32) int32
+//go:linkname Fn4339 github.com/goccy/linuxwasm2go/p94.Fn4339
+func Fn4339(*base.Module, int64, int64, int64, int64, int64) int64
+//go:linkname Fn4342 github.com/goccy/linuxwasm2go/p72.Fn4342
+func Fn4342(*base.Module, int64, int64, int64) int32
+//go:linkname Fn4482 github.com/goccy/linuxwasm2go/p70.Fn4482
+func Fn4482(*base.Module, int64, int64, int64) int64
+//go:linkname Fn4505 github.com/goccy/linuxwasm2go/p111.Fn4505
+func Fn4505(*base.Module, int64, int32) int32
+//go:linkname Fn4597 github.com/goccy/linuxwasm2go/p109.Fn4597
+func Fn4597(*base.Module, int64)
+//go:linkname Fn4624 github.com/goccy/linuxwasm2go/p112.Fn4624
+func Fn4624(*base.Module, int64, int64) int32
+//go:linkname Fn4625 github.com/goccy/linuxwasm2go/p70.Fn4625
+func Fn4625(*base.Module, int64, int64, int64) int32
+//go:linkname Fn4628 github.com/goccy/linuxwasm2go/p75.Fn4628
+func Fn4628(*base.Module, int64, int64, int32, int64, int64, int32, int32)
+//go:linkname Fn4730 github.com/goccy/linuxwasm2go/p74.Fn4730
+func Fn4730(*base.Module, int64, int32, int64, int32)
+//go:linkname Fn4731 github.com/goccy/linuxwasm2go/p34.Fn4731
+func Fn4731(*base.Module, int32, int64, int32, int64, int64, int64, int32)
+//go:linkname Fn4746 github.com/goccy/linuxwasm2go/p78.Fn4746
+func Fn4746(*base.Module, int64)
+//go:linkname Fn4748 github.com/goccy/linuxwasm2go/p63.Fn4748
+func Fn4748(*base.Module, int64)
+//go:linkname Fn4750 github.com/goccy/linuxwasm2go/p73.Fn4750
+func Fn4750(*base.Module, int64, int64)
+//go:linkname Fn4903 github.com/goccy/linuxwasm2go/p83.Fn4903
+func Fn4903(*base.Module, int64) int64
+//go:linkname Fn5040 github.com/goccy/linuxwasm2go/p102.Fn5040
+func Fn5040(*base.Module, int64, int64, int64)
+//go:linkname Fn5246 github.com/goccy/linuxwasm2go/p76.Fn5246
+func Fn5246(*base.Module, int64, int64) int64
+//go:linkname Fn5248 github.com/goccy/linuxwasm2go/p75.Fn5248
+func Fn5248(*base.Module, int64, int64, int32, int32) int64
+//go:linkname Fn5258 github.com/goccy/linuxwasm2go/p80.Fn5258
+func Fn5258(*base.Module, int64, int64)
+//go:linkname Fn5413 github.com/goccy/linuxwasm2go/p56.Fn5413
+func Fn5413(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn5419 github.com/goccy/linuxwasm2go/p91.Fn5419
+func Fn5419(*base.Module, int64)
+//go:linkname Fn5423 github.com/goccy/linuxwasm2go/p78.Fn5423
+func Fn5423(*base.Module, int64, int64, int64, int32, int32, int32, int32) int64
+//go:linkname Fn5424 github.com/goccy/linuxwasm2go/p82.Fn5424
+func Fn5424(*base.Module, int64) int32
+//go:linkname Fn5433 github.com/goccy/linuxwasm2go/p112.Fn5433
+func Fn5433(*base.Module, int64)
+//go:linkname Fn5501 github.com/goccy/linuxwasm2go/p51.Fn5501
+func Fn5501(*base.Module, int64, int32, int64) int32
+//go:linkname Fn5502 github.com/goccy/linuxwasm2go/p103.Fn5502
+func Fn5502(*base.Module, int64, int64)
+//go:linkname Fn5584 github.com/goccy/linuxwasm2go/p98.Fn5584
+func Fn5584(*base.Module, int64, int32) int32
+//go:linkname Fn5594 github.com/goccy/linuxwasm2go/p94.Fn5594
+func Fn5594(*base.Module, int64, int64, int32) int32
+//go:linkname Fn5617 github.com/goccy/linuxwasm2go/p103.Fn5617
+func Fn5617(*base.Module, int64) int32
+//go:linkname Fn5742 github.com/goccy/linuxwasm2go/p3.Fn5742
+func Fn5742(*base.Module, int64, int64, int64, int32) int32
+//go:linkname Fn5779 github.com/goccy/linuxwasm2go/p14.Fn5779
+func Fn5779(*base.Module, int64, int64, int32, int64, int32) int64
+//go:linkname Fn5850 github.com/goccy/linuxwasm2go/p82.Fn5850
+func Fn5850(*base.Module, int64, int64, int32, int32, int64)
+//go:linkname Fn5954 github.com/goccy/linuxwasm2go/p101.Fn5954
+func Fn5954(*base.Module, int64, int64, int32, int32, int32, int64, int64)
+//go:linkname Fn5955 github.com/goccy/linuxwasm2go/p74.Fn5955
+func Fn5955(*base.Module, int64, int32, int32, int32, int64, int64, int32)
+//go:linkname Fn5957 github.com/goccy/linuxwasm2go/p103.Fn5957
+func Fn5957(*base.Module, int64, int64, int64, int64)
+//go:linkname Fn5961 github.com/goccy/linuxwasm2go/p87.Fn5961
+func Fn5961(*base.Module, int64, int64, int32, int32)
+//go:linkname Fn6097 github.com/goccy/linuxwasm2go/p92.Fn6097
+func Fn6097(*base.Module, int64, int32, int32, int32, int32, int32) int64
+//go:linkname Fn6100 github.com/goccy/linuxwasm2go/p78.Fn6100
+func Fn6100(*base.Module, int64) int32
+//go:linkname Fn6133 github.com/goccy/linuxwasm2go/p106.Fn6133
+func Fn6133(*base.Module, int64) int32
+//go:linkname Fn6135 github.com/goccy/linuxwasm2go/p99.Fn6135
+func Fn6135(*base.Module, int64) int32
+//go:linkname Fn6600 github.com/goccy/linuxwasm2go/p68.Fn6600
+func Fn6600(*base.Module, int64, int64, int32)
+//go:linkname Fn6841 github.com/goccy/linuxwasm2go/p42.Fn6841
+func Fn6841(*base.Module, int64, int64, int64) int64
+//go:linkname Fn6870 github.com/goccy/linuxwasm2go/p106.Fn6870
+func Fn6870(*base.Module, int64, int64, int64, int32) int64
+//go:linkname Fn6874 github.com/goccy/linuxwasm2go/p86.Fn6874
+func Fn6874(*base.Module, int64, int64, int32) int64
+//go:linkname Fn6878 github.com/goccy/linuxwasm2go/p73.Fn6878
+func Fn6878(*base.Module, int64, int64, int64, int32) int64
+//go:linkname Fn6911 github.com/goccy/linuxwasm2go/p114.Fn6911
+func Fn6911(*base.Module, int64) int64
+//go:linkname Fn6912 github.com/goccy/linuxwasm2go/p113.Fn6912
+func Fn6912(*base.Module, int64) int64
+//go:linkname Fn6913 github.com/goccy/linuxwasm2go/p111.Fn6913
+func Fn6913(*base.Module, int64) int64
+//go:linkname Fn6928 github.com/goccy/linuxwasm2go/p86.Fn6928
+func Fn6928(*base.Module, int64)
+//go:linkname Fn7037 github.com/goccy/linuxwasm2go/p66.Fn7037
+func Fn7037(*base.Module, int64, int64, int64) int32
+//go:linkname Fn7194 github.com/goccy/linuxwasm2go/p87.Fn7194
+func Fn7194(*base.Module, int64, int64, int32) int64
+//go:linkname Fn7279 github.com/goccy/linuxwasm2go/p101.Fn7279
+func Fn7279(*base.Module, int64, int64, int32) int32
+//go:linkname Fn7294 github.com/goccy/linuxwasm2go/p83.Fn7294
+func Fn7294(*base.Module, int64, int64) int64
+//go:linkname Fn7521 github.com/goccy/linuxwasm2go/p111.Fn7521
+func Fn7521(*base.Module, int64, int64, int32, int32) int32
+//go:linkname Fn7548 github.com/goccy/linuxwasm2go/p112.Fn7548
+func Fn7548(*base.Module, int64, int32) int32
+//go:linkname Fn7552 github.com/goccy/linuxwasm2go/p112.Fn7552
+func Fn7552(*base.Module, int64, int32, int64) int32
+//go:linkname Fn7571 github.com/goccy/linuxwasm2go/p112.Fn7571
+func Fn7571(*base.Module, int64)
+//go:linkname Fn7575 github.com/goccy/linuxwasm2go/p111.Fn7575
+func Fn7575(*base.Module, int64, int64, int64, int64, int32) int32
+//go:linkname Fn7594 github.com/goccy/linuxwasm2go/p112.Fn7594
+func Fn7594(*base.Module, int64, int64)
+//go:linkname Fn7732 github.com/goccy/linuxwasm2go/p10.Fn7732
+func Fn7732(*base.Module, int64, int64, int64)
+//go:linkname Fn7872 github.com/goccy/linuxwasm2go/p90.Fn7872
+func Fn7872(*base.Module, int64, int32)
+//go:linkname Fn8210 github.com/goccy/linuxwasm2go/p113.Fn8210
+func Fn8210(*base.Module, int64)
+//go:linkname Fn8211 github.com/goccy/linuxwasm2go/p112.Fn8211
+func Fn8211(*base.Module, int64) int32
+//go:linkname Fn8245 github.com/goccy/linuxwasm2go/p42.Fn8245
+func Fn8245(*base.Module, int64, int64, int64) int64
+//go:linkname Fn8247 github.com/goccy/linuxwasm2go/p42.Fn8247
+func Fn8247(*base.Module, int64, int64, int64) int64
+//go:linkname Fn8251 github.com/goccy/linuxwasm2go/p40.Fn8251
+func Fn8251(*base.Module, int64, int64, int64, int64) int64
+//go:linkname Fn8256 github.com/goccy/linuxwasm2go/p82.Fn8256
+func Fn8256(*base.Module, int64, int64)
+//go:linkname Fn8270 github.com/goccy/linuxwasm2go/p70.Fn8270
+func Fn8270(*base.Module, int64, int64, int64, int64, int64) int64
+//go:linkname Fn8272 github.com/goccy/linuxwasm2go/p100.Fn8272
+func Fn8272(*base.Module, int64, int64, int64) int64
+//go:linkname Fn8292 github.com/goccy/linuxwasm2go/p105.Fn8292
+func Fn8292(*base.Module, int64, int32) int64
+//go:linkname Fn8307 github.com/goccy/linuxwasm2go/p113.Fn8307
+func Fn8307(*base.Module, int64, int64) int32
+//go:linkname Fn8308 github.com/goccy/linuxwasm2go/p109.Fn8308
+func Fn8308(*base.Module, int64, int64, int64)
+//go:linkname Fn8312 github.com/goccy/linuxwasm2go/p100.Fn8312
+func Fn8312(*base.Module, int64, int32)
+//go:linkname Fn8317 github.com/goccy/linuxwasm2go/p109.Fn8317
+func Fn8317(*base.Module, int64, int32) int32
+//go:linkname Fn8348 github.com/goccy/linuxwasm2go/p111.Fn8348
+func Fn8348(*base.Module, int64, int32, int64) int32
+//go:linkname Fn8380 github.com/goccy/linuxwasm2go/p111.Fn8380
+func Fn8380(*base.Module, int64) int64
+//go:linkname Fn8448 github.com/goccy/linuxwasm2go/p99.Fn8448
+func Fn8448(*base.Module, int64, int64, int32)
+//go:linkname Fn8458 github.com/goccy/linuxwasm2go/p29.Fn8458
+func Fn8458(*base.Module, int64, int32, int32, int64, int32, int64, int64, int32) int32
+//go:linkname Fn8468 github.com/goccy/linuxwasm2go/p108.Fn8468
+func Fn8468(*base.Module, int64, int32, int32, int64) int32
+//go:linkname Fn8917 github.com/goccy/linuxwasm2go/p91.Fn8917
+func Fn8917(*base.Module, int64, int64)
+//go:linkname Fn8919 github.com/goccy/linuxwasm2go/p82.Fn8919
+func Fn8919(*base.Module) int32
+//go:linkname Fn8921 github.com/goccy/linuxwasm2go/p82.Fn8921
+func Fn8921(*base.Module) int32
+//go:linkname Fn8993 github.com/goccy/linuxwasm2go/p105.Fn8993
+func Fn8993(*base.Module, int64)
+//go:linkname Fn8997 github.com/goccy/linuxwasm2go/p91.Fn8997
+func Fn8997(*base.Module, int64, int64, int64) int32
+//go:linkname Fn9188 github.com/goccy/linuxwasm2go/p101.Fn9188
+func Fn9188(*base.Module, int64) int32
+//go:linkname Fn9197 github.com/goccy/linuxwasm2go/p113.Fn9197
+func Fn9197(*base.Module, int64, int64)
+//go:linkname Fn9201 github.com/goccy/linuxwasm2go/p77.Fn9201
+func Fn9201(*base.Module, int64, int64, int32) int32
+//go:linkname Fn9251 github.com/goccy/linuxwasm2go/p98.Fn9251
+func Fn9251(*base.Module, int64, int64, int64, int64, int64)
+//go:linkname Fn9568 github.com/goccy/linuxwasm2go/p114.Fn9568
+func Fn9568(*base.Module, int64) int64
+//go:linkname Fn10109 github.com/goccy/linuxwasm2go/p92.Fn10109
+func Fn10109(*base.Module, int64, int64) int32
+//go:linkname Fn10990 github.com/goccy/linuxwasm2go/p65.Fn10990
+func Fn10990(*base.Module, int64)
+//go:linkname Fn10991 github.com/goccy/linuxwasm2go/p56.Fn10991
+func Fn10991(*base.Module, int64, int32, int32)
+//go:linkname Fn10992 github.com/goccy/linuxwasm2go/p42.Fn10992
+func Fn10992(*base.Module, int64, int32, int32, int32, int64, int64) int32
+//go:linkname Fn11448 github.com/goccy/linuxwasm2go/p114.Fn11448
+func Fn11448(*base.Module, int64)
+//go:linkname Fn11449 github.com/goccy/linuxwasm2go/p70.Fn11449
+func Fn11449(*base.Module, int64, int64) int32
+//go:linkname Fn11452 github.com/goccy/linuxwasm2go/p113.Fn11452
+func Fn11452(*base.Module, int64, int64) int32
+//go:linkname Fn11453 github.com/goccy/linuxwasm2go/p86.Fn11453
+func Fn11453(*base.Module, int64)
+//go:linkname Fn11454 github.com/goccy/linuxwasm2go/p110.Fn11454
+func Fn11454(*base.Module, int64) int64
+//go:linkname Fn11456 github.com/goccy/linuxwasm2go/p108.Fn11456
+func Fn11456(*base.Module, int64)
+//go:linkname Fn11465 github.com/goccy/linuxwasm2go/p102.Fn11465
+func Fn11465(*base.Module, int64, int64)
+//go:linkname Fn11470 github.com/goccy/linuxwasm2go/p113.Fn11470
+func Fn11470(*base.Module, int64)
+//go:linkname Fn11475 github.com/goccy/linuxwasm2go/p81.Fn11475
+func Fn11475(*base.Module, int64, int64)
+//go:linkname Fn11506 github.com/goccy/linuxwasm2go/p109.Fn11506
+func Fn11506(*base.Module, int64)
+//go:linkname Fn11532 github.com/goccy/linuxwasm2go/p68.Fn11532
+func Fn11532(*base.Module, int32, int32, int32) int64
+//go:linkname Fn11537 github.com/goccy/linuxwasm2go/p78.Fn11537
+func Fn11537(*base.Module, int64, int32, int64, int32) int32
+//go:linkname Fn11538 github.com/goccy/linuxwasm2go/p112.Fn11538
+func Fn11538(*base.Module, int64)
+//go:linkname Fn11539 github.com/goccy/linuxwasm2go/p101.Fn11539
+func Fn11539(*base.Module, int64, int32, int64)
+//go:linkname Fn11540 github.com/goccy/linuxwasm2go/p106.Fn11540
+func Fn11540(*base.Module, int64, int32) int64
+//go:linkname Fn11545 github.com/goccy/linuxwasm2go/p107.Fn11545
+func Fn11545(*base.Module, int64)
+//go:linkname Fn11555 github.com/goccy/linuxwasm2go/p88.Fn11555
+func Fn11555(*base.Module, int64, int64) int64
+//go:linkname Fn11559 github.com/goccy/linuxwasm2go/p54.Fn11559
+func Fn11559(*base.Module, int64, int32) int32
+//go:linkname Fn11562 github.com/goccy/linuxwasm2go/p48.Fn11562
+func Fn11562(*base.Module, int64, int32) int64
+//go:linkname Fn11563 github.com/goccy/linuxwasm2go/p43.Fn11563
+func Fn11563(*base.Module, int64, int32) int32
+//go:linkname Fn11568 github.com/goccy/linuxwasm2go/p112.Fn11568
+func Fn11568(*base.Module, int64, int32) int64
+//go:linkname Fn11574 github.com/goccy/linuxwasm2go/p72.Fn11574
+func Fn11574(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn11587 github.com/goccy/linuxwasm2go/p96.Fn11587
+func Fn11587(*base.Module, int64)
+//go:linkname Fn11681 github.com/goccy/linuxwasm2go/p11.Fn11681
+func Fn11681(*base.Module, int64, int64, int64, int64, int64, int32, int32, int32, int32) int32
+//go:linkname Fn11682 github.com/goccy/linuxwasm2go/p93.Fn11682
+func Fn11682(*base.Module, int64) int32
+//go:linkname Fn11707 github.com/goccy/linuxwasm2go/p111.Fn11707
+func Fn11707(*base.Module, int64, int64) int64
+//go:linkname Fn11723 github.com/goccy/linuxwasm2go/p83.Fn11723
+func Fn11723(*base.Module, int64, int64, int64)
+//go:linkname Fn11751 github.com/goccy/linuxwasm2go/p69.Fn11751
+func Fn11751(*base.Module, int64, int32) int32
+//go:linkname Fn11800 github.com/goccy/linuxwasm2go/p72.Fn11800
+func Fn11800(*base.Module, int64)
+//go:linkname Fn11838 github.com/goccy/linuxwasm2go/p29.Fn11838
+func Fn11838(*base.Module, int64, int32, int64)
+//go:linkname Fn11873 github.com/goccy/linuxwasm2go/p109.Fn11873
+func Fn11873(*base.Module, int64, int32) int32
+//go:linkname Fn11898 github.com/goccy/linuxwasm2go/p94.Fn11898
+func Fn11898(*base.Module, int64)
+//go:linkname Fn12039 github.com/goccy/linuxwasm2go/p79.Fn12039
+func Fn12039(*base.Module, int64)
+//go:linkname Fn12042 github.com/goccy/linuxwasm2go/p66.Fn12042
+func Fn12042(*base.Module, int64, int64, int32) int32
+//go:linkname Fn12258 github.com/goccy/linuxwasm2go/p99.Fn12258
+func Fn12258(*base.Module, int64, int32) int32
+//go:linkname Fn12259 github.com/goccy/linuxwasm2go/p70.Fn12259
+func Fn12259(*base.Module, int64, int64, int64, int32) int32
+//go:linkname Fn12260 github.com/goccy/linuxwasm2go/p76.Fn12260
+func Fn12260(*base.Module, int64) int64
+//go:linkname Fn12271 github.com/goccy/linuxwasm2go/p100.Fn12271
+func Fn12271(*base.Module, int64)
+//go:linkname Fn12278 github.com/goccy/linuxwasm2go/p91.Fn12278
+func Fn12278(*base.Module, int64, int32, int32)
+//go:linkname Fn12279 github.com/goccy/linuxwasm2go/p106.Fn12279
+func Fn12279(*base.Module, int64)
+//go:linkname Fn12335 github.com/goccy/linuxwasm2go/p75.Fn12335
+func Fn12335(*base.Module, int64, int32, int32) int32
+//go:linkname Fn12489 github.com/goccy/linuxwasm2go/p48.Fn12489
+func Fn12489(*base.Module, int64, int64, int64, int64, int64, int64, int64) int32
+//go:linkname Fn12491 github.com/goccy/linuxwasm2go/p106.Fn12491
+func Fn12491(*base.Module, int32, int64, int64, int64, int32)
+//go:linkname Fn12530 github.com/goccy/linuxwasm2go/p112.Fn12530
+func Fn12530(*base.Module, int64)
+//go:linkname Fn12531 github.com/goccy/linuxwasm2go/p113.Fn12531
+func Fn12531(*base.Module, int64)
+//go:linkname Fn12719 github.com/goccy/linuxwasm2go/p109.Fn12719
+func Fn12719(*base.Module, int64)
+//go:linkname Fn12720 github.com/goccy/linuxwasm2go/p102.Fn12720
+func Fn12720(*base.Module, int64)
+//go:linkname Fn12723 github.com/goccy/linuxwasm2go/p105.Fn12723
+func Fn12723(*base.Module, int64, int64) int32
+//go:linkname Fn12726 github.com/goccy/linuxwasm2go/p64.Fn12726
+func Fn12726(*base.Module, int64, int64, int32) int64
+//go:linkname Fn12769 github.com/goccy/linuxwasm2go/p111.Fn12769
+func Fn12769(*base.Module, int64)
+//go:linkname Fn12771 github.com/goccy/linuxwasm2go/p41.Fn12771
+func Fn12771(*base.Module, int64) int32
+//go:linkname Fn12812 github.com/goccy/linuxwasm2go/p66.Fn12812
+func Fn12812(*base.Module, int64, int64, int32, int32, int64, int32) int32
+//go:linkname Fn13414 github.com/goccy/linuxwasm2go/p44.Fn13414
+func Fn13414(*base.Module, int64, int64, int64) int64
+//go:linkname Fn13474 github.com/goccy/linuxwasm2go/p17.Fn13474
+func Fn13474(*base.Module, int64, int64, int32) int32
+//go:linkname Fn13508 github.com/goccy/linuxwasm2go/p85.Fn13508
+func Fn13508(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn13509 github.com/goccy/linuxwasm2go/p28.Fn13509
+func Fn13509(*base.Module, int64, int64, int64, int64, int64, int64, int64, int32, int32, int32) int32
+//go:linkname Fn13511 github.com/goccy/linuxwasm2go/p103.Fn13511
+func Fn13511(*base.Module, int64, int64) int32
+//go:linkname Fn13516 github.com/goccy/linuxwasm2go/p78.Fn13516
+func Fn13516(*base.Module, int64, int64, int64) int32
+//go:linkname Fn13519 github.com/goccy/linuxwasm2go/p70.Fn13519
+func Fn13519(*base.Module, int64, int64, int32, int32, int32, int64)
+//go:linkname Fn13539 github.com/goccy/linuxwasm2go/p111.Fn13539
+func Fn13539(*base.Module, int64)
+//go:linkname Fn13558 github.com/goccy/linuxwasm2go/p113.Fn13558
+func Fn13558(*base.Module, int64, int64, int32) int32
+//go:linkname Fn13569 github.com/goccy/linuxwasm2go/p109.Fn13569
+func Fn13569(*base.Module, int64)
+//go:linkname Fn13571 github.com/goccy/linuxwasm2go/p80.Fn13571
+func Fn13571(*base.Module, int64, int64, int32) int32
+//go:linkname Fn13610 github.com/goccy/linuxwasm2go/p65.Fn13610
+func Fn13610(*base.Module, int64)
+//go:linkname Fn13621 github.com/goccy/linuxwasm2go/p97.Fn13621
+func Fn13621(*base.Module, int64)
+//go:linkname Fn13730 github.com/goccy/linuxwasm2go/p31.Fn13730
+func Fn13730(*base.Module, int64)
+//go:linkname Fn13744 github.com/goccy/linuxwasm2go/p96.Fn13744
+func Fn13744(*base.Module, int64)
+//go:linkname Fn14289 github.com/goccy/linuxwasm2go/p74.Fn14289
+func Fn14289(*base.Module, int64, int64, int32, int32) int64
+//go:linkname Fn14294 github.com/goccy/linuxwasm2go/p58.Fn14294
+func Fn14294(*base.Module, int64, int32)
+//go:linkname Fn14296 github.com/goccy/linuxwasm2go/p63.Fn14296
+func Fn14296(*base.Module, int64) int32
+//go:linkname Fn14298 github.com/goccy/linuxwasm2go/p62.Fn14298
+func Fn14298(*base.Module, int64, int64, int32, int32, int32) int64
+//go:linkname Fn14383 github.com/goccy/linuxwasm2go/p107.Fn14383
+func Fn14383(*base.Module, int64, int64) int32
+//go:linkname Fn14437 github.com/goccy/linuxwasm2go/p98.Fn14437
+func Fn14437(*base.Module, int64, int64, int64)
+//go:linkname Fn14438 github.com/goccy/linuxwasm2go/p70.Fn14438
+func Fn14438(*base.Module, int64, int64)
+//go:linkname Fn14455 github.com/goccy/linuxwasm2go/p106.Fn14455
+func Fn14455(*base.Module, int64, int64)
+//go:linkname Fn14483 github.com/goccy/linuxwasm2go/p93.Fn14483
+func Fn14483(*base.Module, int64, int32)
+//go:linkname Fn14486 github.com/goccy/linuxwasm2go/p102.Fn14486
+func Fn14486(*base.Module, int64)
+//go:linkname Fn14491 github.com/goccy/linuxwasm2go/p64.Fn14491
+func Fn14491(*base.Module, int64)
+//go:linkname Fn14492 github.com/goccy/linuxwasm2go/p112.Fn14492
+func Fn14492(*base.Module, int64)
+//go:linkname Fn14493 github.com/goccy/linuxwasm2go/p95.Fn14493
+func Fn14493(*base.Module, int64)
+//go:linkname Fn14494 github.com/goccy/linuxwasm2go/p107.Fn14494
+func Fn14494(*base.Module, int64)
+//go:linkname Fn14522 github.com/goccy/linuxwasm2go/p115.Fn14522
+func Fn14522(*base.Module, int32, int64)
+//go:linkname Fn14538 github.com/goccy/linuxwasm2go/p113.Fn14538
+func Fn14538(*base.Module, int64)
+//go:linkname Fn14987 github.com/goccy/linuxwasm2go/p108.Fn14987
+func Fn14987(*base.Module, int64, int32)
+//go:linkname Fn15205 github.com/goccy/linuxwasm2go/p94.Fn15205
+func Fn15205(*base.Module, int32, int64, int32, int64)
+//go:linkname Fn15208 github.com/goccy/linuxwasm2go/p78.Fn15208
+func Fn15208(*base.Module, int64, int32) int64
+//go:linkname Fn15215 github.com/goccy/linuxwasm2go/p77.Fn15215
+func Fn15215(*base.Module, int64) int64
+//go:linkname Fn15368 github.com/goccy/linuxwasm2go/p109.Fn15368
+func Fn15368(*base.Module, int32, int64, int64, int32, int32, int64) int32
+//go:linkname Fn15373 github.com/goccy/linuxwasm2go/p103.Fn15373
+func Fn15373(*base.Module, int32, int64, int32, int64, int64)
+//go:linkname Fn15467 github.com/goccy/linuxwasm2go/p7.Fn15467
+func Fn15467(*base.Module, int64) int32
+//go:linkname Fn15711 github.com/goccy/linuxwasm2go/p101.Fn15711
+func Fn15711(*base.Module, int64, int64) int32
+//go:linkname Fn15716 github.com/goccy/linuxwasm2go/p106.Fn15716
+func Fn15716(*base.Module, int64)
+//go:linkname Fn15717 github.com/goccy/linuxwasm2go/p114.Fn15717
+func Fn15717(*base.Module, int64)
+//go:linkname Fn15725 github.com/goccy/linuxwasm2go/p106.Fn15725
+func Fn15725(*base.Module, int64, int64) int64
+//go:linkname Fn15730 github.com/goccy/linuxwasm2go/p61.Fn15730
+func Fn15730(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn15744 github.com/goccy/linuxwasm2go/p113.Fn15744
+func Fn15744(*base.Module, int64, int64, int64)
+//go:linkname Fn15746 github.com/goccy/linuxwasm2go/p107.Fn15746
+func Fn15746(*base.Module, int64, int64, int64) int32
+//go:linkname Fn15748 github.com/goccy/linuxwasm2go/p108.Fn15748
+func Fn15748(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn15752 github.com/goccy/linuxwasm2go/p87.Fn15752
+func Fn15752(*base.Module, int64)
+//go:linkname Fn15825 github.com/goccy/linuxwasm2go/p71.Fn15825
+func Fn15825(*base.Module, int64, int64)
+//go:linkname Fn15832 github.com/goccy/linuxwasm2go/p78.Fn15832
+func Fn15832(*base.Module, int64, int64) int32
+//go:linkname Fn15849 github.com/goccy/linuxwasm2go/p68.Fn15849
+func Fn15849(*base.Module, int64, int64, int64, int64) int64
+//go:linkname Fn15855 github.com/goccy/linuxwasm2go/p94.Fn15855
+func Fn15855(*base.Module, int64, int64, int64) int64
+//go:linkname Fn15858 github.com/goccy/linuxwasm2go/p114.Fn15858
+func Fn15858(*base.Module, int64) int64
+//go:linkname Fn15859 github.com/goccy/linuxwasm2go/p113.Fn15859
+func Fn15859(*base.Module, int64, int64) int32
+//go:linkname Fn15860 github.com/goccy/linuxwasm2go/p111.Fn15860
+func Fn15860(*base.Module, int64, int64, int64) int32
+//go:linkname Fn15861 github.com/goccy/linuxwasm2go/p72.Fn15861
+func Fn15861(*base.Module, int64, int32) int64
+//go:linkname Fn15868 github.com/goccy/linuxwasm2go/p112.Fn15868
+func Fn15868(*base.Module, int64, int64, int64) int32
+//go:linkname Fn15888 github.com/goccy/linuxwasm2go/p1.Fn15888
+func Fn15888(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn15895 github.com/goccy/linuxwasm2go/p113.Fn15895
+func Fn15895(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn15909 github.com/goccy/linuxwasm2go/p65.Fn15909
+func Fn15909(*base.Module, int64) int64
+//go:linkname Fn15911 github.com/goccy/linuxwasm2go/p34.Fn15911
+func Fn15911(*base.Module, int64, int64) int64
+//go:linkname Fn15918 github.com/goccy/linuxwasm2go/p82.Fn15918
+func Fn15918(*base.Module, int64, int64) int64
+//go:linkname Fn15921 github.com/goccy/linuxwasm2go/p96.Fn15921
+func Fn15921(*base.Module, int64, int64) int64
+//go:linkname Fn15923 github.com/goccy/linuxwasm2go/p106.Fn15923
+func Fn15923(*base.Module, int64, int64) int64
+//go:linkname Fn15928 github.com/goccy/linuxwasm2go/p113.Fn15928
+func Fn15928(*base.Module, int64, int64, int64, int32) int32

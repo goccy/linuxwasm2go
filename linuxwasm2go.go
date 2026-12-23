@@ -5,7 +5,7 @@ import (
 	"sync"
 	"sync/atomic"
 	"unsafe"
-	_ "github.com/goccy/linuxwasm2go/p105"
+	_ "github.com/goccy/linuxwasm2go/p115"
 	_ "embed"
 )
 
@@ -18,8 +18,11 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 		}
 	}(base.SetPanicOnFault(true))
 	__memcap := reserveBytes
-	if __memcap < 11468800 {
-		__memcap = 11468800
+	if __memcap < 12124160 {
+		__memcap = 12124160
+	}
+	if uint64(__memcap) < 68719476736 {
+		__memcap = int(min(68719476736, uint64(^uint(0)>>1)))
 	}
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
@@ -28,26 +31,32 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	if reserveBytes <= 0 || __memlimit > 68719476736 {
 		__memlimit = 68719476736
 	}
-	if __memlimit < 11468800 {
-		__memlimit = 11468800
+	if __memlimit < 12124160 {
+		__memlimit = 12124160
 	}
 	if uint64(__memcap) > __memlimit {
 		__memcap = int(__memlimit)
 	}
 	m.MaxMem = __memlimit
-	m.Memory = base.InitLinearMemory(m, uint64(11468800), uint64(__memcap))
-	m.MemSize.Store(11468800)
+	m.Memory = base.InitLinearMemory(m, uint64(__memcap), uint64(__memcap))
+	m.MemSize.Store(12124160)
+	m.MemShared = true
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 8833)
+	m.T0 = make([]any, 9381)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(938192)
-	m.G3 = int64(1685248)
-	m.G4 = int64(1031552)
-	m.G5 = int64(11454964)
+	m.G2 = int32(0)
+	m.G3 = int64(0)
+	m.G4 = int64(1015632)
+	m.G5 = int64(2276096)
+	m.G6 = int64(1136384)
+	m.G7 = int64(12075786)
+	m.G8 = int64(12075788)
 	InitElemSeg_1_0(m)
+	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
+	InitElemSeg_6_0(m)
 	InitElemSeg_7_0(m)
 	InitElemSeg_8_0(m)
 	InitElemSeg_9_0(m)
@@ -141,34 +150,42 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_97_0(m)
 	InitElemSeg_98_0(m)
 	InitElemSeg_99_0(m)
-	InitElemSeg_99_1(m)
 	InitElemSeg_100_0(m)
-	InitElemSeg_100_1(m)
 	InitElemSeg_101_0(m)
-	InitElemSeg_101_1(m)
 	InitElemSeg_102_0(m)
-	InitElemSeg_102_1(m)
 	InitElemSeg_103_0(m)
-	InitElemSeg_103_1(m)
-	InitElemSeg_103_2(m)
 	InitElemSeg_104_0(m)
-	InitElemSeg_104_1(m)
-	InitElemSeg_104_2(m)
-	InitElemSeg_104_3(m)
-	InitElemSeg_104_4(m)
 	InitElemSeg_105_0(m)
-	InitElemSeg_105_1(m)
-	InitElemSeg_105_2(m)
-	InitElemSeg_105_3(m)
-	InitElemSeg_105_4(m)
-	InitElemSeg_105_5(m)
-	InitElemSeg_105_6(m)
-	InitElemSeg_105_7(m)
-	InitElemSeg_105_8(m)
-	InitElemSeg_105_9(m)
-	m.DataEnd = 1685388
-	initData_0(m)
-	Fn83(m)
+	InitElemSeg_106_0(m)
+	InitElemSeg_107_0(m)
+	InitElemSeg_108_0(m)
+	InitElemSeg_109_0(m)
+	InitElemSeg_109_1(m)
+	InitElemSeg_110_0(m)
+	InitElemSeg_110_1(m)
+	InitElemSeg_111_0(m)
+	InitElemSeg_111_1(m)
+	InitElemSeg_112_0(m)
+	InitElemSeg_112_1(m)
+	InitElemSeg_113_0(m)
+	InitElemSeg_113_1(m)
+	InitElemSeg_113_2(m)
+	InitElemSeg_113_3(m)
+	InitElemSeg_114_0(m)
+	InitElemSeg_114_1(m)
+	InitElemSeg_114_2(m)
+	InitElemSeg_114_3(m)
+	InitElemSeg_114_4(m)
+	InitElemSeg_114_5(m)
+	InitElemSeg_114_6(m)
+	InitElemSeg_114_7(m)
+	InitElemSeg_114_8(m)
+	InitElemSeg_114_9(m)
+	InitElemSeg_115_0(m)
+	InitElemSeg_115_1(m)
+	InitElemSeg_115_2(m)
+	m.DataSegs = [][]byte{wasm2goData_data_bin[0:13076], wasm2goData_data_bin[13076:18016], wasm2goData_data_bin[18016:18240], wasm2goData_data_bin[18240:21120], wasm2goData_data_bin[21120:21280], wasm2goData_data_bin[21280:21336], wasm2goData_data_bin[21336:21504], wasm2goData_data_bin[21504:21568], wasm2goData_data_bin[21568:21600], wasm2goData_data_bin[21600:22024], wasm2goData_data_bin[22024:22360], wasm2goData_data_bin[22360:22368], wasm2goData_data_bin[22368:23488], wasm2goData_data_bin[23488:23768], wasm2goData_data_bin[23768:23784], wasm2goData_data_bin[23784:23800], wasm2goData_data_bin[23800:24312], wasm2goData_data_bin[24312:24320], wasm2goData_data_bin[24320:49760], wasm2goData_data_bin[49760:58488], wasm2goData_data_bin[58488:958840], wasm2goData_data_bin[958840:959072], wasm2goData_data_bin[959072:959304], wasm2goData_data_bin[959304:959536], wasm2goData_data_bin[959536:959768], wasm2goData_data_bin[959768:960000], wasm2goData_data_bin[960000:996717], wasm2goData_data_bin[996717:1003197], wasm2goData_data_bin[1003197:1003629], wasm2goData_data_bin[1003629:1003677], wasm2goData_data_bin[1003677:1034593], wasm2goData_data_bin[1034593:2175521], wasm2goData_data_bin[2175521:2179681], wasm2goData_data_bin[2179681:2181782], wasm2goData_data_bin[2181782:2181801], wasm2goData_data_bin[2181801:2181857], wasm2goData_data_bin[2181857:2181997], wasm2goData_data_bin[2181997:2181997]}
+	Fn88(m)
 	return m
 }
 // NewWithWASI constructs a *Module with a custom
@@ -187,7 +204,7 @@ func New(env base.EnvImports, unkernel base.UnkernelImports) *base.Module {
 	return NewWithWASI(base.NewWASI(base.WASIConfig{}), env, unkernel)
 }
 
-const InitialMemoryBytes = 11468800
+const InitialMemoryBytes = 12124160
 
 func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64) *base.Module {
 	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, Unkernel: unkernel, StepsShared: &base.StepBudget{}}
@@ -208,19 +225,25 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	if memSize > uint64(len(memory)) {
 		panic("wasm2go: memory size exceeds the memory handed in")
 	}
-	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
+	m.Memory = base.AdoptCallerMemory(m, memory, memSize, true)
 	m.MemSize.Store(memSize)
+	m.MemShared = true
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 8833)
+	m.T0 = make([]any, 9381)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(938192)
-	m.G3 = int64(1685248)
-	m.G4 = int64(1031552)
-	m.G5 = int64(11454964)
+	m.G2 = int32(0)
+	m.G3 = int64(0)
+	m.G4 = int64(1015632)
+	m.G5 = int64(2276096)
+	m.G6 = int64(1136384)
+	m.G7 = int64(12075786)
+	m.G8 = int64(12075788)
 	InitElemSeg_1_0(m)
+	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
+	InitElemSeg_6_0(m)
 	InitElemSeg_7_0(m)
 	InitElemSeg_8_0(m)
 	InitElemSeg_9_0(m)
@@ -314,33 +337,42 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_97_0(m)
 	InitElemSeg_98_0(m)
 	InitElemSeg_99_0(m)
-	InitElemSeg_99_1(m)
 	InitElemSeg_100_0(m)
-	InitElemSeg_100_1(m)
 	InitElemSeg_101_0(m)
-	InitElemSeg_101_1(m)
 	InitElemSeg_102_0(m)
-	InitElemSeg_102_1(m)
 	InitElemSeg_103_0(m)
-	InitElemSeg_103_1(m)
-	InitElemSeg_103_2(m)
 	InitElemSeg_104_0(m)
-	InitElemSeg_104_1(m)
-	InitElemSeg_104_2(m)
-	InitElemSeg_104_3(m)
-	InitElemSeg_104_4(m)
 	InitElemSeg_105_0(m)
-	InitElemSeg_105_1(m)
-	InitElemSeg_105_2(m)
-	InitElemSeg_105_3(m)
-	InitElemSeg_105_4(m)
-	InitElemSeg_105_5(m)
-	InitElemSeg_105_6(m)
-	InitElemSeg_105_7(m)
-	InitElemSeg_105_8(m)
-	InitElemSeg_105_9(m)
-	m.DataEnd = 1685388
-	Fn83(m)
+	InitElemSeg_106_0(m)
+	InitElemSeg_107_0(m)
+	InitElemSeg_108_0(m)
+	InitElemSeg_109_0(m)
+	InitElemSeg_109_1(m)
+	InitElemSeg_110_0(m)
+	InitElemSeg_110_1(m)
+	InitElemSeg_111_0(m)
+	InitElemSeg_111_1(m)
+	InitElemSeg_112_0(m)
+	InitElemSeg_112_1(m)
+	InitElemSeg_113_0(m)
+	InitElemSeg_113_1(m)
+	InitElemSeg_113_2(m)
+	InitElemSeg_113_3(m)
+	InitElemSeg_114_0(m)
+	InitElemSeg_114_1(m)
+	InitElemSeg_114_2(m)
+	InitElemSeg_114_3(m)
+	InitElemSeg_114_4(m)
+	InitElemSeg_114_5(m)
+	InitElemSeg_114_6(m)
+	InitElemSeg_114_7(m)
+	InitElemSeg_114_8(m)
+	InitElemSeg_114_9(m)
+	InitElemSeg_115_0(m)
+	InitElemSeg_115_1(m)
+	InitElemSeg_115_2(m)
+	m.DataSegs = [][]byte{wasm2goData_data_bin[0:13076], wasm2goData_data_bin[13076:18016], wasm2goData_data_bin[18016:18240], wasm2goData_data_bin[18240:21120], wasm2goData_data_bin[21120:21280], wasm2goData_data_bin[21280:21336], wasm2goData_data_bin[21336:21504], wasm2goData_data_bin[21504:21568], wasm2goData_data_bin[21568:21600], wasm2goData_data_bin[21600:22024], wasm2goData_data_bin[22024:22360], wasm2goData_data_bin[22360:22368], wasm2goData_data_bin[22368:23488], wasm2goData_data_bin[23488:23768], wasm2goData_data_bin[23768:23784], wasm2goData_data_bin[23784:23800], wasm2goData_data_bin[23800:24312], wasm2goData_data_bin[24312:24320], wasm2goData_data_bin[24320:49760], wasm2goData_data_bin[49760:58488], wasm2goData_data_bin[58488:958840], wasm2goData_data_bin[958840:959072], wasm2goData_data_bin[959072:959304], wasm2goData_data_bin[959304:959536], wasm2goData_data_bin[959536:959768], wasm2goData_data_bin[959768:960000], wasm2goData_data_bin[960000:996717], wasm2goData_data_bin[996717:1003197], wasm2goData_data_bin[1003197:1003629], wasm2goData_data_bin[1003629:1003677], wasm2goData_data_bin[1003677:1034593], wasm2goData_data_bin[1034593:2175521], wasm2goData_data_bin[2175521:2179681], wasm2goData_data_bin[2179681:2181782], wasm2goData_data_bin[2181782:2181801], wasm2goData_data_bin[2181801:2181857], wasm2goData_data_bin[2181857:2181997], wasm2goData_data_bin[2181997:2181997]}
+	Fn88(m)
 	return m
 }
 func newFromSnapshotLimit(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64, globals []uint64, limit uint64) *base.Module {
@@ -362,19 +394,25 @@ func newFromSnapshotLimit(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Impo
 	if memSize > uint64(len(memory)) {
 		panic("wasm2go: memory size exceeds the memory handed in")
 	}
-	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
+	m.Memory = base.AdoptCallerMemory(m, memory, memSize, true)
 	m.MemSize.Store(memSize)
+	m.MemShared = true
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 8833)
+	m.T0 = make([]any, 9381)
 	m.G0 = int64(0)
 	m.G1 = int64(0)
-	m.G2 = int64(938192)
-	m.G3 = int64(1685248)
-	m.G4 = int64(1031552)
-	m.G5 = int64(11454964)
+	m.G2 = int32(0)
+	m.G3 = int64(0)
+	m.G4 = int64(1015632)
+	m.G5 = int64(2276096)
+	m.G6 = int64(1136384)
+	m.G7 = int64(12075786)
+	m.G8 = int64(12075788)
 	InitElemSeg_1_0(m)
+	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
+	InitElemSeg_6_0(m)
 	InitElemSeg_7_0(m)
 	InitElemSeg_8_0(m)
 	InitElemSeg_9_0(m)
@@ -468,42 +506,46 @@ func newFromSnapshotLimit(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Impo
 	InitElemSeg_97_0(m)
 	InitElemSeg_98_0(m)
 	InitElemSeg_99_0(m)
-	InitElemSeg_99_1(m)
 	InitElemSeg_100_0(m)
-	InitElemSeg_100_1(m)
 	InitElemSeg_101_0(m)
-	InitElemSeg_101_1(m)
 	InitElemSeg_102_0(m)
-	InitElemSeg_102_1(m)
 	InitElemSeg_103_0(m)
-	InitElemSeg_103_1(m)
-	InitElemSeg_103_2(m)
 	InitElemSeg_104_0(m)
-	InitElemSeg_104_1(m)
-	InitElemSeg_104_2(m)
-	InitElemSeg_104_3(m)
-	InitElemSeg_104_4(m)
 	InitElemSeg_105_0(m)
-	InitElemSeg_105_1(m)
-	InitElemSeg_105_2(m)
-	InitElemSeg_105_3(m)
-	InitElemSeg_105_4(m)
-	InitElemSeg_105_5(m)
-	InitElemSeg_105_6(m)
-	InitElemSeg_105_7(m)
-	InitElemSeg_105_8(m)
-	InitElemSeg_105_9(m)
-	m.DataEnd = 1685388
+	InitElemSeg_106_0(m)
+	InitElemSeg_107_0(m)
+	InitElemSeg_108_0(m)
+	InitElemSeg_109_0(m)
+	InitElemSeg_109_1(m)
+	InitElemSeg_110_0(m)
+	InitElemSeg_110_1(m)
+	InitElemSeg_111_0(m)
+	InitElemSeg_111_1(m)
+	InitElemSeg_112_0(m)
+	InitElemSeg_112_1(m)
+	InitElemSeg_113_0(m)
+	InitElemSeg_113_1(m)
+	InitElemSeg_113_2(m)
+	InitElemSeg_113_3(m)
+	InitElemSeg_114_0(m)
+	InitElemSeg_114_1(m)
+	InitElemSeg_114_2(m)
+	InitElemSeg_114_3(m)
+	InitElemSeg_114_4(m)
+	InitElemSeg_114_5(m)
+	InitElemSeg_114_6(m)
+	InitElemSeg_114_7(m)
+	InitElemSeg_114_8(m)
+	InitElemSeg_114_9(m)
+	InitElemSeg_115_0(m)
+	InitElemSeg_115_1(m)
+	InitElemSeg_115_2(m)
+	m.DataSegs = [][]byte{wasm2goData_data_bin[0:13076], wasm2goData_data_bin[13076:18016], wasm2goData_data_bin[18016:18240], wasm2goData_data_bin[18240:21120], wasm2goData_data_bin[21120:21280], wasm2goData_data_bin[21280:21336], wasm2goData_data_bin[21336:21504], wasm2goData_data_bin[21504:21568], wasm2goData_data_bin[21568:21600], wasm2goData_data_bin[21600:22024], wasm2goData_data_bin[22024:22360], wasm2goData_data_bin[22360:22368], wasm2goData_data_bin[22368:23488], wasm2goData_data_bin[23488:23768], wasm2goData_data_bin[23768:23784], wasm2goData_data_bin[23784:23800], wasm2goData_data_bin[23800:24312], wasm2goData_data_bin[24312:24320], wasm2goData_data_bin[24320:49760], wasm2goData_data_bin[49760:58488], wasm2goData_data_bin[58488:958840], wasm2goData_data_bin[958840:959072], wasm2goData_data_bin[959072:959304], wasm2goData_data_bin[959304:959536], wasm2goData_data_bin[959536:959768], wasm2goData_data_bin[959768:960000], wasm2goData_data_bin[960000:996717], wasm2goData_data_bin[996717:1003197], wasm2goData_data_bin[1003197:1003629], wasm2goData_data_bin[1003629:1003677], wasm2goData_data_bin[1003677:1034593], wasm2goData_data_bin[1034593:2175521], wasm2goData_data_bin[2175521:2179681], wasm2goData_data_bin[2179681:2181782], wasm2goData_data_bin[2181782:2181801], wasm2goData_data_bin[2181801:2181857], wasm2goData_data_bin[2181857:2181997], wasm2goData_data_bin[2181997:2181997]}
 	base.RestoreGlobals(m, globals)
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, unkernel base.UnkernelImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
 	return newFromSnapshotLimit(wasi_snapshot_preview1, env, unkernel, memory, memSize, globals, uint64(len(memory)))
-}
-func initData_0(m *base.Module) {
-	copy(m.Memory[65536:], wasm2goData_data_bin[0:23080])
-	copy(m.Memory[90112:], wasm2goData_data_bin[23080:924920])
-	copy(m.Memory[1015808:], wasm2goData_data_bin[924920:1594500])
 }
 // InstallDataSegments copies the module's active data segments into
 // memory, as New does into the memory it allocates. NewWithMemory takes
@@ -512,7 +554,7 @@ func initData_0(m *base.Module) {
 func InstallDataSegments(memory []byte) {
 	m := &base.Module{}
 	m.Memory = memory
-	initData_0(m)
+	_ = m
 }
 func KwResume(m *base.Module) {
 	defer func(old bool) {
@@ -521,7 +563,28 @@ func KwResume(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn146(m)
+	Fn151(m)
+}
+func WasmHostIrqs(m *base.Module) int64 {
+	return m.G5
+}
+func KwSecondaryEntry(m *base.Module, l0 int64) {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	Fn152(m, l0)
+}
+func KwSecondaryResume(m *base.Module, l0 int64) {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	Fn153(m, l0)
 }
 func RetFromFork(m *base.Module, l0 int64, l1 int64) {
 	defer func(old bool) {
@@ -530,7 +593,7 @@ func RetFromFork(m *base.Module, l0 int64, l1 int64) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn147(m, l0, l1)
+	Fn154(m, l0, l1)
 }
 func Start(m *base.Module) {
 	defer func(old bool) {
@@ -539,10 +602,10 @@ func Start(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn148(m)
+	Fn155(m)
 }
-func WasmHostIrqs(m *base.Module) int64 {
-	return m.G3
+func WasmInitMemoryFlag(m *base.Module) int64 {
+	return m.G8
 }
 // Memory returns the linear memory. A memory in a guarded reservation
 // (on 64-bit linux and darwin) lives outside the Go heap, so
