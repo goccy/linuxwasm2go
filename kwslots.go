@@ -9,9 +9,9 @@ package linuxwasm2go
 // of the guest CPU itself, and call what it held to do kwemu's.
 const (
 	// KWSlotsStart is the first slot: the size of the table before them.
-	KWSlotsStart        = 8829
-	KWRunSlot           = 8829 // kw_run
-	KWSetPgdSlot        = 8830 // kw_set_pgd
-	KWFlushTLBAllSlot   = 8831 // kw_flush_tlb_all
-	KWFlushTLBRangeSlot = 8832 // kw_flush_tlb_range
+	KWSlotsStart        = 9377
+	KWRunSlot           = 9377 // kw_run
+	KWSetPgdSlot        = 9378 // kw_set_pgd
+	KWFlushTLBAllSlot   = 9379 // kw_flush_tlb_all
+	KWFlushTLBRangeSlot = 9380 // kw_flush_tlb_range
 )
