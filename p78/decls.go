@@ -14,117 +14,66 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn10300(m *base.Module, l0 int64)
-func Fn11482(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int64, l5 int32) (r0 int64)
-func Fn11537(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) (r0 int32)
-func Fn11581(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) (r0 int32)
-func Fn117(m *base.Module, l0 int64, l1 int32)
-func Fn11729(m *base.Module, l0 int64)
-func Fn11746(m *base.Module, l0 int64, l1 int64)
-func Fn11762(m *base.Module, l0 int64) (r0 int32)
-func Fn12170(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int64)
-func Fn12174(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int64)
-func Fn1225(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) (r0 int32)
-func Fn12313(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn12350(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int64)
-func Fn12534(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn12634(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64) (r0 int32)
-func Fn12747(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn12825(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn12827(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn12990(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn13005(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int32) (r0 int32)
-func Fn13047(m *base.Module, l0 int64)
-func Fn13087(m *base.Module, l0 int64, l1 int64, l2 int64)
-func Fn13122(m *base.Module, l0 int64, l1 int64, l2 int64)
-func Fn13516(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn13637(m *base.Module, l0 int64)
-func Fn13861(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn13865(m *base.Module, l0 int64)
-func Fn14017(m *base.Module, l0 int64) (r0 int32)
-func Fn14032(m *base.Module, l0 int64, l1 int32)
-func Fn14215(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn14744(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64, l4 int64)
-func Fn14806(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int32)
-func Fn15152(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn15208(m *base.Module, l0 int64, l1 int32) (r0 int64)
-func Fn15306(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn15551(m *base.Module, l0 int64)
-func Fn15783(m *base.Module, l0 int64) (r0 int64)
-func Fn15784(m *base.Module, l0 int64) (r0 int32)
-func Fn15832(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn15872(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int64) (r0 int32)
-func Fn15902(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int64)
-func Fn1596(m *base.Module)
-func Fn1633(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn16965(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
-func Fn17003(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64) (r0 int64)
-func Fn17004(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int64) (r0 int32)
-func Fn17009(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int64) (r0 int64)
-func Fn17076(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64)
-func Fn17128(m *base.Module, l0 int64, l1 int64)
-func Fn1749(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn1855(m *base.Module, l0 int64, l1 int64, l2 int64)
-func Fn1931(m *base.Module, l0 int64, l1 int64, l2 int64)
-func Fn1979(m *base.Module, l0 int64, l1 int64)
-func Fn2116(m *base.Module, l0 int64)
-func Fn2563(m *base.Module, l0 int64) (r0 int32)
-func Fn2573(m *base.Module, l0 int64, l1 int32)
-func Fn2594(m *base.Module, l0 int64, l1 int64, l2 int64)
-func Fn2618(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn2850(m *base.Module, l0 int64, l1 int32, l2 int32)
-func Fn2880(m *base.Module, l0 int64)
-func Fn2966(m *base.Module, l0 int64, l1 int64)
-func Fn3060(m *base.Module, l0 int64) (r0 int64)
-func Fn3064(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int32)
-func Fn3097(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32)
-func Fn3390(m *base.Module, l0 int64, l1 int32) (r0 int64)
-func Fn3640(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
-func Fn3759(m *base.Module, l0 int64, l1 int64) (r0 int64)
-func Fn3812(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64)
-func Fn3839(m *base.Module, l0 int64)
-func Fn3926(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn3956(m *base.Module, l0 int32, l1 int64) (r0 int32)
-func Fn3969(m *base.Module, l0 int64) (r0 int64)
-func Fn3970(m *base.Module, l0 int64) (r0 int64)
-func Fn3979(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn4108(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int64)
-func Fn4453(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn4458(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn4459(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn452(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn4548(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64)
-func Fn4661(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64)
-func Fn4746(m *base.Module, l0 int64)
-func Fn5077(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int32)
-func Fn513(m *base.Module, l0 int64) (r0 int64)
-func Fn5423(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int64)
-func Fn5549(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn6067(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32)
-func Fn6100(m *base.Module, l0 int64) (r0 int32)
-func Fn6121(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
-func Fn6225(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l5 int64) (r0 int32)
-func Fn6416(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn6520(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn6675(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) (r0 int32)
-func Fn7029(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int64, l4 int64, l5 int32) (r0 int32)
-func Fn7115(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
-func Fn7198(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn7283(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
-func Fn7604(m *base.Module, l0 int64, l1 int64)
-func Fn8018(m *base.Module, l0 int64, l1 int64)
-func Fn8025(m *base.Module, l0 int64)
-func Fn8234(m *base.Module, l0 int64, l1 int32, l2 int32) (r0 int32)
-func Fn8263(m *base.Module, l0 int64, l1 int32) (r0 int32)
-func Fn8415(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64, l5 int64) (r0 int64)
-func Fn8571(m *base.Module, l0 int64) (r0 int32)
-func Fn8650(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn9204(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn952(m *base.Module, l0 int32) (r0 int32)
-func Fn9544(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn9641(m *base.Module, l0 int64, l1 int64) (r0 int32)
-func Fn9934(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int64)
-func Fn9976(m *base.Module, l0 int64)
+func Fn10707(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
+func Fn10751(m *base.Module, l0 int64)
+func Fn11529(m *base.Module, l0 int64, l1 int64)
+func Fn11719(m *base.Module, l0 int64, l1 int64) (r0 int32)
+func Fn12158(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int64) (r0 int32)
+func Fn12337(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int32)
+func Fn12378(m *base.Module)
+func Fn1263(m *base.Module, l0 int64)
+func Fn12831(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int64) (r0 int32)
+func Fn13136(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
+func Fn13152(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32)
+func Fn13319(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
+func Fn13547(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
+func Fn1359(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64, l4 int64) (r0 int32)
+func Fn14075(m *base.Module, l0 int64)
+func Fn14161(m *base.Module, l0 int64)
+func Fn14452(m *base.Module, l0 int64, l1 int64) (r0 int32)
+func Fn14561(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int64, l5 int32) (r0 int32)
+func Fn14569(m *base.Module, l0 int64)
+func Fn14611(m *base.Module, l0 int64) (r0 int32)
+func Fn15505(m *base.Module, l0 int64, l1 int64, l2 int64)
+func Fn15652(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32) (r0 int32)
+func Fn1589(m *base.Module, l0 int32, l1 int64, l2 int64) (r0 int32)
+func Fn16014(m *base.Module, l0 int64, l1 int32) (r0 int32)
+func Fn16023(m *base.Module, l0 int64, l1 int64) (r0 int32)
+func Fn16056(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
+func Fn16080(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64, l4 int32) (r0 int32)
+func Fn16315(m *base.Module, l0 int64) (r0 int32)
+func Fn16600(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32, l5 int64, l6 int32)
+func Fn1675(m *base.Module, l0 int32, l1 int64)
+func Fn17946(m *base.Module, l0 int64, l1 int32)
+func Fn18068(m *base.Module, l0 int64, l1 int32, l2 int64)
+func Fn2240(m *base.Module) (r0 int32)
+func Fn2634(m *base.Module, l0 int64, l1 int64) (r0 int64)
+func Fn2835(m *base.Module, l0 int64, l1 int64)
+func Fn2884(m *base.Module, l0 int64)
+func Fn3018(m *base.Module, l0 int32) (r0 int32)
+func Fn3097(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) (r0 int64)
+func Fn3322(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
+func Fn3339(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
+func Fn3405(m *base.Module, l0 int64, l1 int32, l2 int32)
+func Fn381(m *base.Module, l0 int64)
+func Fn4482(m *base.Module, l0 int64, l1 int64) (r0 int64)
+func Fn5974(m *base.Module, l0 int64) (r0 int32)
+func Fn6047(m *base.Module, l0 int64, l1 int64) (r0 int64)
+func Fn6228(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64) (r0 int32)
+func Fn6541(m *base.Module) (r0 int32)
+func Fn6708(m *base.Module, l0 int64, l1 int64) (r0 int32)
+func Fn6714(m *base.Module, l0 int64, l1 int64) (r0 int32)
+func Fn6776(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int64)
+func Fn7474(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64, l5 int32) (r0 int32)
+func Fn7749(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64) (r0 int64)
+func Fn8412(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int32, l4 int32) (r0 int32)
+func Fn8483(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32) (r0 int64)
+func Fn8522(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int64)
+func Fn8923(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int32)
+func Fn906(m *base.Module) (r0 int32)
+func Fn9414(m *base.Module, l0 int64)
+func Fn9566(m *base.Module, l0 int64, l1 int32, l2 int64)
+func Fn9885(m *base.Module, l0 int64)
 
 // gcasmABI0Keep is an assembly-only anchor (see the .s file).
 func gcasmABI0Keep()
@@ -137,76 +86,93 @@ func gcasmH0(a0 *base.Module, a1 int64) int64 {
 	return gcasmLNgcasmH0(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH1 github.com/goccy/linuxwasm2go/base.MemoryCopy64
-func gcasmLNgcasmH1(a0 *base.Module, a1 int64, a2 int64, a3 int64)
+//go:linkname gcasmLNgcasmH1 github.com/goccy/linuxwasm2go/base.Wasm_trap_unreachable
+func gcasmLNgcasmH1()
 
-func gcasmH1(a0 *base.Module, a1 int64, a2 int64, a3 int64) {
-	gcasmLNgcasmH1(a0, a1, a2, a3)
+func gcasmH1() {
+	gcasmLNgcasmH1()
 }
 
-//go:linkname gcasmLNgcasmH2 github.com/goccy/linuxwasm2go/base.Wasm_trap_unreachable
-func gcasmLNgcasmH2()
+//go:linkname gcasmLNgcasmH10 github.com/goccy/linuxwasm2go/base.I32_div_s
+func gcasmLNgcasmH10(a0 int32, a1 int32) int32
 
-func gcasmH2() {
-	gcasmLNgcasmH2()
+func gcasmH10(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH10(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH3 github.com/goccy/linuxwasm2go/base.MemoryFill64
-func gcasmLNgcasmH3(a0 *base.Module, a1 int64, a2 int32, a3 int64)
+//go:linkname gcasmLNgcasmH2 github.com/goccy/linuxwasm2go/base.MemoryFill64
+func gcasmLNgcasmH2(a0 *base.Module, a1 int64, a2 int32, a3 int64)
 
-func gcasmH3(a0 *base.Module, a1 int64, a2 int32, a3 int64) {
+func gcasmH2(a0 *base.Module, a1 int64, a2 int32, a3 int64) {
+	gcasmLNgcasmH2(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmH3 github.com/goccy/linuxwasm2go/base.MemoryCopy64
+func gcasmLNgcasmH3(a0 *base.Module, a1 int64, a2 int64, a3 int64)
+
+func gcasmH3(a0 *base.Module, a1 int64, a2 int64, a3 int64) {
 	gcasmLNgcasmH3(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH4 github.com/goccy/linuxwasm2go/base.SpinRelax
-func gcasmLNgcasmH4()
+//go:linkname gcasmLNgcasmH4 github.com/goccy/linuxwasm2go/base.AtomicRmwAddLane
+func gcasmLNgcasmH4(a0 *base.Module, a1 uint32, a2 uint32) uint32
 
-func gcasmH4() {
-	gcasmLNgcasmH4()
+func gcasmH4(a0 *base.Module, a1 uint32, a2 uint32) uint32 {
+	return gcasmLNgcasmH4(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmH5 github.com/goccy/linuxwasm2go/base.Wasm_trap_div_zero
-func gcasmLNgcasmH5()
+//go:linkname gcasmLNgcasmH5 github.com/goccy/linuxwasm2go/base.I64_div_s
+func gcasmLNgcasmH5(a0 int64, a1 int64) int64
 
-func gcasmH5() {
-	gcasmLNgcasmH5()
+func gcasmH5(a0 int64, a1 int64) int64 {
+	return gcasmLNgcasmH5(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH6 github.com/goccy/linuxwasm2go/base.AtomicRmwAddLane
-func gcasmLNgcasmH6(a0 *base.Module, a1 uint32, a2 uint32) uint32
+//go:linkname gcasmLNgcasmH6 github.com/goccy/linuxwasm2go/base.I32_div_u_s
+func gcasmLNgcasmH6(a0 int32, a1 int32) int32
 
-func gcasmH6(a0 *base.Module, a1 uint32, a2 uint32) uint32 {
-	return gcasmLNgcasmH6(a0, a1, a2)
+func gcasmH6(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH6(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH7 github.com/goccy/linuxwasm2go/base.I32_div_s
-func gcasmLNgcasmH7(a0 int32, a1 int32) int32
+//go:linkname gcasmLNgcasmH7 github.com/goccy/linuxwasm2go/base.I64_div_u_s
+func gcasmLNgcasmH7(a0 int64, a1 int64) int64
 
-func gcasmH7(a0 int32, a1 int32) int32 {
+func gcasmH7(a0 int64, a1 int64) int64 {
 	return gcasmLNgcasmH7(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmH8 github.com/goccy/linuxwasm2go/base.SpinRelax
+func gcasmLNgcasmH8()
+
+func gcasmH8() {
+	gcasmLNgcasmH8()
+}
+
+//go:linkname gcasmLNgcasmH9 github.com/goccy/linuxwasm2go/base.I64_rem_u_s
+func gcasmLNgcasmH9(a0 int64, a1 int64) int64
+
+func gcasmH9(a0 int64, a1 int64) int64 {
+	return gcasmLNgcasmH9(a0, a1)
 }
 
 func gcasmTypePtr(v any) uintptr {
 	return *(*uintptr)(unsafe.Pointer(&v))
 }
 
-var gcasmType0 = gcasmTypePtr((func(*base.Module, int64) int32)(nil))
+var gcasmType0 = gcasmTypePtr((func(*base.Module, int64, int64))(nil))
 var gcasmType1 = gcasmTypePtr((interface {})(nil))
-var gcasmType2 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64) int32)(nil))
-var gcasmType3 = gcasmTypePtr((func(*base.Module, int64, int64) int32)(nil))
-var gcasmType4 = gcasmTypePtr((func(*base.Module, int64, int32) int32)(nil))
-var gcasmType5 = gcasmTypePtr((func(*base.Module, int64))(nil))
-var gcasmType6 = gcasmTypePtr((func(*base.Module, int64, int64, int32) int32)(nil))
-var gcasmType7 = gcasmTypePtr((func(*base.Module, int64, int64, int32, int64) int32)(nil))
-var gcasmType8 = gcasmTypePtr((func(*base.Module, int64, int32, int64) int32)(nil))
-var gcasmType9 = gcasmTypePtr((func(*base.Module, int64, int64))(nil))
-var gcasmType10 = gcasmTypePtr((func(*base.Module) int64)(nil))
-var gcasmType11 = gcasmTypePtr((func(*base.Module, int64, int64, int64))(nil))
-var gcasmType12 = gcasmTypePtr((func(*base.Module, int64, int64, int64) int32)(nil))
-var gcasmType13 = gcasmTypePtr((func(*base.Module, int64, int64) int64)(nil))
-var gcasmType14 = gcasmTypePtr((func(*base.Module, int64) int64)(nil))
-var gcasmType15 = gcasmTypePtr((func(*base.Module, int64, int32))(nil))
-var gcasmType16 = gcasmTypePtr((func(*base.Module, int32, int32) int64)(nil))
+var gcasmType2 = gcasmTypePtr((func(*base.Module, int64) int32)(nil))
+var gcasmType3 = gcasmTypePtr((func(*base.Module, int64, int32))(nil))
+var gcasmType4 = gcasmTypePtr((func(*base.Module, int64, int64, int64) int32)(nil))
+var gcasmType5 = gcasmTypePtr((func(*base.Module, int64, int64) int32)(nil))
+var gcasmType6 = gcasmTypePtr((func(*base.Module, int64, int32, int64, int32) int32)(nil))
+var gcasmType7 = gcasmTypePtr((func(*base.Module, int64, int64, int32))(nil))
+var gcasmType8 = gcasmTypePtr((func(*base.Module, int64))(nil))
+var gcasmType9 = gcasmTypePtr((func(*base.Module, int64, int64, int32) int32)(nil))
+var gcasmType10 = gcasmTypePtr((func(*base.Module, int64, int64, int32, int32) int32)(nil))
+var gcasmType11 = gcasmTypePtr((func(*base.Module, int64, int32, int32, int64) int32)(nil))
+var gcasmType12 = gcasmTypePtr((func(*base.Module, int64, int32) int32)(nil))
 //go:noinline
 func gcasmTrapMemoryOOB() { base.Wasm_trap_memory_oob() }
 
@@ -222,202 +188,861 @@ func gcasmTrapIndirectSig() { panic("wasm: indirect call type mismatch") }
 
 var _ = gcasmTrapIndirectSig
 
-//go:noinline
-func gcasmTrapDivZero() { panic("wasm: integer divide by zero") }
+func Fn12059(m *base.Module, l0 int64, l1 int32) (r0 int64)
 
-var _ = gcasmTrapDivZero
+func Fn13422(m *base.Module, l0 int64, l1 int64, l2 int32) (r0 int32)
 
-func Fn15888(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64) (r0 int32)
+func Fn427(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64)
 
-func Fn3269(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int64)
-
-func Fn9194(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int64 {
-	e := m.StepsLeft
-	if e < 0 {
-		e = base.StepsOut(m, e)
+func Fn13521(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int64, l8 int64, l9 int64, l10 int64, l11 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
 	}
-	b := m.M
-	var l, Q, c, R, a, g, s, h, t, S, u, f, i int64
-	var v, w, x, j, T, d, U, n, y, z, o, A, V, p, W, X int32
-	var Y, B, q, C, D, Z, aa, E, ab, ac, F, ad, ae, G, H, af int32
-	var I, r, ag, ah, J, K, ai, aj, ak, al, am, k, L, N, O, P int32
-	_ = am
-	l = 0
-	v = 0
-	Q = m.G0
-	c = Q - 16
-	m.G0 = c
-	if l0 == v {
-		i = l
-	} else {
-		if l1 == 0 {
-			i = l
-		} else {
-			if !guarded && m.MemSize.Load() < uint64(_consts[218]) {
-				panic(oob{})
-			}
-			R = *(*int64)(unsafe.Add(b, _consts[219]))
-			m.StepsLeft = e - 1
-			a = Fn3269(m, R, 3520, 120)
-			b = m.M
-			e = m.StepsLeft
-			if a == 0 {
-				i = l
-			} else {
-				w = l2 << (uint(l3) % 32)
-				x = base.I32_div_s(l0+4, int32(8))
-				j = x << 3
-				T = base.I32_div_s(l1, int32(2))
-				if l3 != 0 {
-					d = T
-				} else {
-					d = l1
-				}
-				if l4 != 0 {
-					U = base.I32_div_u_s(d*18+500, int32(1000))
-					n = U
-				} else {
-					n = 0
-				}
-				y = 1
-				if l3 != 0 {
-					z = 3
-				} else {
-					z = 2
-				}
-				o = 1000
-				A = 500
-				V = base.I32_div_u_s(w*-550+1000000, A)
-				p = base.I32_div_u_s(w*(d<<(uint(y)%32)+z+n<<2)*o, V)
-				W = base.I32_div_u_s(p*550, o)
-				X = base.I32_div_u_s(W+A, o)
-				if l4 != 0 {
-					Y = base.I32_div_u_s(x*144+500, int32(1000))
-					B = Y << 1
-				} else {
-					B = v
-				}
-				g = a + 20
-				q = 1
-				C = d + n<<(uint(y)%32) + X + q
-				if guarded && uint64(g) >= m.MaxMem || !guarded && uint64(g)|(m.MemSize.Load()-uint64(g+2)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*uint16)(unsafe.Add(b, uint64(g))) = uint16(C)
-				D = 4
-				Z = d + D
-				if guarded && uint64(a+18) >= m.MaxMem || !guarded && uint64(a+18)|(m.MemSize.Load()-uint64(a+18+2)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*uint16)(unsafe.Add(b, uint64(a+18))) = uint16(Z)
-				aa = d + q
-				if guarded && uint64(a+16) >= m.MaxMem || !guarded && uint64(a+16)|(m.MemSize.Load()-uint64(a+16+2)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*uint16)(unsafe.Add(b, uint64(a+16))) = uint16(aa)
-				if guarded && uint64(a+14) >= m.MaxMem || !guarded && uint64(a+14)|(m.MemSize.Load()-uint64(a+14+2)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*uint16)(unsafe.Add(b, uint64(a+14))) = uint16(d)
-				if guarded && uint64(a+4) >= m.MaxMem || !guarded && uint64(a+4)|(m.MemSize.Load()-uint64(a+4+2)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*uint16)(unsafe.Add(b, uint64(a+4))) = uint16(j)
-				E = 256
-				ab = base.I32_div_s((l6-l8)*l7, E)
-				ac = base.I32_div_s(ab+l8, int32(2))
-				F = 1000
-				ad = base.I32_div_s(l5*l7, E)
-				ae = base.I32_div_u_s(ad*1000000, p)
-				G = ac*F - ae
-				H = j + B
-				af = base.I32_div_u_s(G*H, 100000-G)
-				I = (af + 8) & -16
-				r = I + H
-				*(*uint16)(unsafe.Add(b, uint64(a+10))) = uint16(r)
-				ag = base.I32_div_u_s(p*r, F)
-				if guarded && uint64(a) >= m.MaxMem || !guarded && uint64(a)|(m.MemSize.Load()-uint64(a+4)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*int32)(unsafe.Add(b, uint64(a))) = ag
-				ah = base.I32_div_u_s(r<<3, int32(100))
-				J = (ah + D) & 134217720
-				K = int32(uint32(I)>>(uint(q)%32)) - J + j
-				*(*uint16)(unsafe.Add(b, uint64(a+6))) = uint16(K)
-				ai = K&65528 + J
-				*(*uint16)(unsafe.Add(b, uint64(a+8))) = uint16(ai)
-				if l3 == 0 {
-					if !guarded && uint64(a+24)|(m.MemSize.Load()-uint64(a+24+1)) >= 1<<48 {
-						panic(oob{})
-					}
-					aj = int32(*(*uint8)(unsafe.Add(b, uint64(a+24))))
-					if aj&16 != 0 {
-						s = 611704
-					} else {
-						s = 611706
-					}
-					t = s
-				} else {
-					ak = C << 1
-					*(*uint16)(unsafe.Add(b, uint64(g))) = uint16(ak)
-					h = a + 24
-					if !guarded && uint64(h)|(m.MemSize.Load()-uint64(h+4)) >= 1<<48 {
-						panic(oob{})
-					}
-					al = *(*int32)(unsafe.Add(b, uint64(h)))
-					*(*int32)(unsafe.Add(b, uint64(h))) = al | 16
-					t = 611704
-				}
-				if guarded && uint64(c) >= m.MaxMem || !guarded && uint64(c)|(m.MemSize.Load()-uint64(c+16)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*int64)(unsafe.Add(b, uint64(c)+8)) = t
-				*(*int32)(unsafe.Add(b, uint64(c)+4)) = d & 65535
-				*(*int32)(unsafe.Add(b, uint64(c))) = j & 65528
-				S = m.G0
-				u = 16
-				f = S - u
-				m.G0 = f
-				if guarded && uint64(f) >= m.MaxMem || !guarded && uint64(f)|(m.MemSize.Load()-uint64(f+16)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*int64)(unsafe.Add(b, uint64(f)+8)) = c
-				m.StepsLeft = e - 1
-				am = Fn15888(m, a+80, 32, 611696, c)
-				b = m.M
-				e = m.StepsLeft
-				m.G0 = f + u
-				k = 9
-				if l8 == 40 {
-					L = 6
-				} else {
-					L = k
-				}
-				if l7 != 128 {
-					N = k
-				} else {
-					N = L
-				}
-				if l6 != 80 {
-					O = k
-				} else {
-					O = N
-				}
-				if l5 != 600 {
-					P = k
-				} else {
-					P = O
-				}
-				if !guarded && uint64(a+24)|(m.MemSize.Load()-uint64(a+24+4)) >= 1<<48 {
-					panic(oob{})
-				}
-				*(*int32)(unsafe.Add(b, uint64(a+24))) = P
-				i = a
-			}
+	a := m.M
+	var bp, bq, U, E, br, bs, bt, bu, V, W, bv, bw, bx, by, H, X int32
+	var bz, bA, bB, Y, I, Z, aa, bC, bD, J, ab, bE, bF, bG, ac, K int32
+	var ad, ae, bH, af, L, ag, ah, bI, ai, bJ, aj, ak, al, bK, am, N int32
+	var an, ao, bL, ap, bM, aq, ar, as, bN, at, bO, bP, bQ, bR, bS, au int32
+	var bT, bU, bV, av, aw, bW, ax, bX, ay, bY, bZ, b0, az, aA, b1, aB int32
+	var b2, b3, O, aC, b4, b5, b6, aD, P, aE, aF, Q, b7, b8, v int32
+	var b9, f, c, aG, w, x, aH, g, aI, aJ, y, z, aK, h, aL, aM int64
+	var s, R, aN, aO, ca, aP, p, i, aQ, aR, aS, aT, aU, aV, aW, aX int64
+	var S, cb, aY, q, j, aZ, a0, cc, d, a1, a2, A, e, cd, ce, cf int64
+	var a3, a4, o, B, a5, cg, C, ch, a6, ci, cj, k, a7, a8, t, T int64
+	var a9, ck, ba, bb, bc, r, cl, cm, l, bd, be, u, cn, co, cp, F int64
+	var cq, bf, bg, cr, bh, cs, ct, bi, D, n, bj, bk, cu, cv, cw, G int64
+	var bl, bm, cx, bn, bo, cy, cz int64
+	bp = l5
+	bq = l6
+	b9 = m.G0
+	f = b9 - 16
+	m.G0 = f
+	if guarded && uint64(l1+2264) >= m.MaxMem || !guarded && uint64(l1+2264)|(m.MemSize.Load()-uint64(l1+2264+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	U = *(*int32)(unsafe.Add(a, uint64(l1+2264)))
+	E = -1
+	if guarded && uint64(l0+116) >= m.MaxMem || !guarded && uint64(l0+116)|(m.MemSize.Load()-uint64(l0+116+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	br = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if br != 0 {
+		v = E
+		goto b
+	}
+	if !guarded && uint64(l0+184)|(m.MemSize.Load()-uint64(l0+184+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	bs = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	bt = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	if bs-bt < 20 {
+		v = E
+		goto b
+	}
+	bu = l4&255 | 2560
+	V = 20
+	m.StepsLeft = b - 1
+	c = Fn12059(m, l0, V)
+	a = m.M
+	b = m.StepsLeft
+	if guarded && uint64(c) >= m.MaxMem || !guarded && uint64(c)|(m.MemSize.Load()-uint64(c+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int32)(unsafe.Add(a, uint64(c))) = V
+	if !guarded && uint64(c+12)|(m.MemSize.Load()-uint64(c+12+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int32)(unsafe.Add(a, uint64(c+12))) = l2
+	*(*uint16)(unsafe.Add(a, uint64(c+6))) = uint16(bp)
+	*(*uint16)(unsafe.Add(a, uint64(c+4))) = uint16(bu)
+	*(*int32)(unsafe.Add(a, uint64(c+8))) = l3
+	aG = base.I64_extend_i32_u(int32(0))
+	if aG != 0 {
+		goto h
+	}
+i:
+	if c == 0 {
+		v = E
+		goto b
+	}
+	W = 8
+	bv = U<<(uint(W)%32) | int32(uint32(U&65280)>>(uint(W)%32))
+	if !guarded && uint64(c+18)|(m.MemSize.Load()-uint64(c+18+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(c+18))) = uint16(bv)
+	bw = 0
+	*(*uint8)(unsafe.Add(a, uint64(c+17))) = uint8(bw)
+	*(*uint8)(unsafe.Add(a, uint64(c+16))) = uint8(bq)
+	bx = 1
+	if guarded && uint64(l7+432) >= m.MaxMem || !guarded && uint64(l7+432)|(m.MemSize.Load()-uint64(l7+432+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	w = *(*int64)(unsafe.Add(a, uint64(l7+432)))
+	if guarded {
+		if uint64(w) >= m.MaxMem {
+			panic(oob{})
 		}
 	}
-	m.G0 = c + 16
-	m.StepsLeft = e
-	return i
+	x = 0
+j:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	aH = x + 1
+	if !guarded && uint64(w+x)|(m.MemSize.Load()-uint64(w+x+1)) >= 1<<48 {
+		panic(oob{})
+	}
+	by = int32(*(*uint8)(unsafe.Add(a, uint64(w+x))))
+	if by != 0 {
+		x = aH
+		goto j
+	}
+	H = base.I32_wrap_i64(aH - 1)
+	X = H + 1
+	bz = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if bz != 0 {
+		goto k
+	}
+	bA = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	bB = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	Y = bA - bB
+l:
+	I = (H + 8) & -4
+	if Y < I {
+		goto m
+	}
+	m.StepsLeft = b - 1
+	g = Fn12059(m, l0, I)
+	a = m.M
+	b = m.StepsLeft
+	Z = H + 5
+	if guarded && uint64(g) >= m.MaxMem || !guarded && uint64(g)|(m.MemSize.Load()-uint64(g+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(g))) = uint16(Z)
+	if !guarded && uint64(g+2)|(m.MemSize.Load()-uint64(g+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(g+2))) = uint16(bx)
+	aI = base.I64_extend_i32_s(I - X - 4)
+	if aI != 0 {
+		goto n
+	}
+o:
+	aJ = base.I64_extend_i32_s(X)
+	if aJ != 0 {
+		goto p
+	}
+q:
+	aa = 0
+r:
+	if aa != 0 {
+		goto a
+	}
+	bC = 2
+	if guarded && uint64(l8+88) >= m.MaxMem || !guarded && uint64(l8+88)|(m.MemSize.Load()-uint64(l8+88+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	y = *(*int64)(unsafe.Add(a, uint64(l8+88)))
+	if guarded {
+		if uint64(y) >= m.MaxMem {
+			panic(oob{})
+		}
+	}
+	z = 0
+s:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	aK = z + 1
+	if !guarded && uint64(y+z)|(m.MemSize.Load()-uint64(y+z+1)) >= 1<<48 {
+		panic(oob{})
+	}
+	bD = int32(*(*uint8)(unsafe.Add(a, uint64(y+z))))
+	if bD != 0 {
+		z = aK
+		goto s
+	}
+	J = base.I32_wrap_i64(aK - 1)
+	ab = J + 1
+	bE = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if bE != 0 {
+		goto t
+	}
+	bF = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	bG = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	ac = bF - bG
+u:
+	K = (J + 8) & -4
+	if ac < K {
+		goto v
+	}
+	m.StepsLeft = b - 1
+	h = Fn12059(m, l0, K)
+	a = m.M
+	b = m.StepsLeft
+	ad = J + 5
+	if guarded && uint64(h) >= m.MaxMem || !guarded && uint64(h)|(m.MemSize.Load()-uint64(h+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(h))) = uint16(ad)
+	if !guarded && uint64(h+2)|(m.MemSize.Load()-uint64(h+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(h+2))) = uint16(bC)
+	aL = base.I64_extend_i32_s(K - ab - 4)
+	if aL != 0 {
+		goto w
+	}
+x:
+	aM = base.I64_extend_i32_s(ab)
+	if aM != 0 {
+		goto y
+	}
+z:
+	ae = 0
+A:
+	if ae != 0 {
+		goto a
+	}
+	if guarded && uint64(l9+16) >= m.MaxMem || !guarded && uint64(l9+16)|(m.MemSize.Load()-uint64(l9+16+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	s = *(*int64)(unsafe.Add(a, uint64(l9+16)))
+	R = 8
+	aN = 4278190080
+	aO = 24
+	if guarded && uint64(f) >= m.MaxMem || !guarded && uint64(f)|(m.MemSize.Load()-uint64(f+16)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int64)(unsafe.Add(a, uint64(f)+8)) = int64(uint64(s)>>(uint(R)%64))&aN | int64(uint64(s)>>(uint(aO)%64))&196608 | (s<<56 | s&65280<<40 | (s&16711680<<(uint(aO)%64) | s&aN<<(uint(R)%64)))
+	bH = 3
+	af = 8
+	if !guarded && uint64(l0+192)|(m.MemSize.Load()-uint64(l0+192+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	ca = *(*int64)(unsafe.Add(a, uint64(l0+192)))
+	L = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	aP = (ca + base.I64_extend_i32_u(L)) & 7
+	if aP != 0 {
+		goto B
+	}
+	ag = 16
+C:
+	ah = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if ah != 0 {
+		goto D
+	}
+	bI = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	ai = bI - L
+E:
+	if uint32(ai) < uint32(ag) {
+		goto F
+	}
+	if aP != 0 {
+		goto c
+	}
+	if ah != 0 {
+		goto c
+	}
+	bJ = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	if bJ-L < 4 {
+		goto c
+	}
+	aj = 4
+	m.StepsLeft = b - 1
+	p = Fn12059(m, l0, aj)
+	a = m.M
+	b = m.StepsLeft
+	if guarded && uint64(p) >= m.MaxMem || !guarded && uint64(p)|(m.MemSize.Load()-uint64(p+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(p))) = uint16(aj)
+	if !guarded && uint64(p+2)|(m.MemSize.Load()-uint64(p+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(p+2))) = uint16(af)
+c:
+	ak = 12
+	m.StepsLeft = b - 1
+	i = Fn12059(m, l0, ak)
+	a = m.M
+	b = m.StepsLeft
+	if guarded && uint64(i) >= m.MaxMem || !guarded && uint64(i)|(m.MemSize.Load()-uint64(i+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(i))) = uint16(ak)
+	if !guarded && uint64(i+2)|(m.MemSize.Load()-uint64(i+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(i+2))) = uint16(bH)
+	aQ = base.I64_extend_i32_s(int32(0))
+	if aQ != 0 {
+		goto G
+	}
+H:
+	aR = base.I64_extend_i32_s(af)
+	if aR != 0 {
+		goto I
+	}
+J:
+	al = 0
+K:
+	if al != 0 {
+		goto a
+	}
+	if l4 == 8 {
+		goto f
+	}
+	if l10 == 0 {
+		goto f
+	}
+	aS = 56
+	aT = 65280
+	aU = 40
+	aV = 16711680
+	aW = 24
+	aX = 4278190080
+	S = 8
+	*(*int64)(unsafe.Add(a, uint64(f)+8)) = l10<<(uint(aS)%64) | l10&aT<<(uint(aU)%64) | (l10&aV<<(uint(aW)%64) | l10&aX<<(uint(S)%64)) | (int64(uint64(l10)>>(uint(S)%64))&aX | int64(uint64(l10)>>(uint(aW)%64))&aV | (int64(uint64(l10)>>(uint(aU)%64))&aT | int64(uint64(l10)>>(uint(aS)%64))))
+	bK = 6
+	am = 8
+	cb = *(*int64)(unsafe.Add(a, uint64(l0+192)))
+	N = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	aY = (cb + base.I64_extend_i32_u(N)) & 7
+	if aY != 0 {
+		goto L
+	}
+	an = 16
+M:
+	ao = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if ao != 0 {
+		goto N
+	}
+	bL = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	ap = bL - N
+O:
+	if uint32(ap) < uint32(an) {
+		goto P
+	}
+	if aY != 0 {
+		goto d
+	}
+	if ao != 0 {
+		goto d
+	}
+	bM = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	if bM-N < 4 {
+		goto d
+	}
+	aq = 4
+	m.StepsLeft = b - 1
+	q = Fn12059(m, l0, aq)
+	a = m.M
+	b = m.StepsLeft
+	if guarded && uint64(q) >= m.MaxMem || !guarded && uint64(q)|(m.MemSize.Load()-uint64(q+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(q))) = uint16(aq)
+	if !guarded && uint64(q+2)|(m.MemSize.Load()-uint64(q+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(q+2))) = uint16(am)
+d:
+	ar = 12
+	m.StepsLeft = b - 1
+	j = Fn12059(m, l0, ar)
+	a = m.M
+	b = m.StepsLeft
+	if guarded && uint64(j) >= m.MaxMem || !guarded && uint64(j)|(m.MemSize.Load()-uint64(j+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(j))) = uint16(ar)
+	if !guarded && uint64(j+2)|(m.MemSize.Load()-uint64(j+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(j+2))) = uint16(bK)
+	aZ = base.I64_extend_i32_s(int32(0))
+	if aZ != 0 {
+		goto Q
+	}
+R:
+	a0 = base.I64_extend_i32_s(am)
+	if a0 != 0 {
+		goto S
+	}
+T:
+	as = 0
+U:
+	if as != 0 {
+		goto a
+	}
+f:
+	if guarded && uint64(l8+84) >= m.MaxMem || !guarded && uint64(l8+84)|(m.MemSize.Load()-uint64(l8+84+1)) >= 1<<48 {
+		panic(oob{})
+	}
+	bN = int32(*(*uint8)(unsafe.Add(a, uint64(l8+84))))
+	if bN&2 != 0 {
+		goto V
+	}
+W:
+	ci = int64(*(*uint32)(unsafe.Add(a, uint64(l0+180))))
+	cj = *(*int64)(unsafe.Add(a, uint64(l0+192)))
+	bS = 4
+	au = 0
+	bT = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if bT != 0 {
+		goto X
+	}
+	bU = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	bV = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	av = bU - bV
+Y:
+	aw = 4
+	if av < aw {
+		goto Z
+	}
+	m.StepsLeft = b - 1
+	k = Fn12059(m, l0, aw)
+	a = m.M
+	b = m.StepsLeft
+	bW = 4
+	if guarded && uint64(k) >= m.MaxMem || !guarded && uint64(k)|(m.MemSize.Load()-uint64(k+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(k))) = uint16(bW)
+	if !guarded && uint64(k+2)|(m.MemSize.Load()-uint64(k+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(k+2))) = uint16(bS)
+	a7 = base.I64_extend_i32_s(int32(0))
+	if a7 != 0 {
+		goto aa
+	}
+ab:
+	a8 = base.I64_extend_i32_s(au)
+	if a8 != 0 {
+		goto ac
+	}
+ad:
+	ax = 0
+ae:
+	if ax < 0 {
+		goto a
+	}
+	t = ci + cj
+	if t == 0 {
+		goto a
+	}
+	T = l9 + 24
+	a9 = l9 + 16
+	ck = *(*int64)(unsafe.Add(a, uint64(a9)))
+	ba = int64(uint64(ck)>>44) & 4095
+	if ba != 0 {
+		goto af
+	}
+ag:
+	bg = l0 + 192
+	cr = *(*int64)(unsafe.Add(a, uint64(bg)))
+	bh = l0 + 180
+	cs = int64(*(*uint32)(unsafe.Add(a, uint64(bh))))
+	ct = cr + cs - t
+	if guarded && uint64(t) >= m.MaxMem || !guarded && uint64(t)|(m.MemSize.Load()-uint64(t+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(t))) = uint16(ct)
+	bi = *(*int64)(unsafe.Add(a, uint64(a9)))
+	if bi&72057594037927936 != 0 {
+		goto ah
+	}
+ai:
+	cu = *(*int64)(unsafe.Add(a, uint64(bg)))
+	cv = int64(*(*uint32)(unsafe.Add(a, uint64(bh))))
+	cw = cu + cv - c
+	*(*uint32)(unsafe.Add(a, uint64(c))) = uint32(cw)
+	v = 0
+b:
+	m.G0 = f + 16
+	m.StepsLeft = b
+	return v
+h:
+	base.MemoryFill64(m, c+base.I64_extend_i32_s(int32(4))+16, int32(0), aG)
+	goto i
+a:
+	G = l0 + 200
+	if !guarded && uint64(G)|(m.MemSize.Load()-uint64(G+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	bl = *(*int64)(unsafe.Add(a, uint64(G)))
+	if uint64(c) < uint64(bl) {
+		goto aj
+	}
+	bn = bl
+ak:
+	Q = base.I32_wrap_i64(c - bn)
+	if guarded && uint64(l0+112) >= m.MaxMem || !guarded && uint64(l0+112)|(m.MemSize.Load()-uint64(l0+112+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	b7 = *(*int32)(unsafe.Add(a, uint64(l0+112)))
+	if uint32(Q) < uint32(b7) {
+		goto al
+	}
+g:
+	v = E
+	goto b
+k:
+	Y = 0
+	goto l
+m:
+	aa = -90
+	goto r
+n:
+	base.MemoryFill64(m, g+base.I64_extend_i32_u(Z&65535), int32(0), aI)
+	goto o
+p:
+	base.MemoryCopy64(m, g+4, w, aJ)
+	goto q
+t:
+	ac = 0
+	goto u
+v:
+	ae = -90
+	goto A
+w:
+	base.MemoryFill64(m, h+base.I64_extend_i32_u(ad&65535), int32(0), aL)
+	goto x
+y:
+	base.MemoryCopy64(m, h+4, y, aM)
+	goto z
+B:
+	ag = 12
+	goto C
+D:
+	ai = 0
+	goto E
+F:
+	al = -90
+	goto K
+G:
+	base.MemoryFill64(m, i+base.I64_extend_i32_u(int32(12)), int32(0), aQ)
+	goto H
+I:
+	base.MemoryCopy64(m, i+4, f+R, aR)
+	goto J
+L:
+	an = 12
+	goto M
+N:
+	ap = 0
+	goto O
+P:
+	as = -90
+	goto U
+Q:
+	base.MemoryFill64(m, j+base.I64_extend_i32_u(int32(12)), int32(0), aZ)
+	goto R
+S:
+	base.MemoryCopy64(m, j+4, f+S, a0)
+	goto T
+V:
+	cc = m.G0
+	d = cc - 224
+	m.G0 = d
+	at = 0
+	base.MemoryFill64(m, d+96, at, int64(128))
+	bO = int32(*(*uint8)(unsafe.Add(a, uint64(l8+84))))
+	if bO&1 == at {
+		goto e
+	}
+	a1 = 96
+	base.MemoryFill64(m, d, int32(0), a1)
+	if guarded && uint64(d) >= m.MaxMem || !guarded && uint64(d)|(m.MemSize.Load()-uint64(d+40)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int64)(unsafe.Add(a, uint64(d)+32)) = l9
+	*(*int32)(unsafe.Add(a, uint64(d)+24)) = 2
+	bP = 3
+	*(*uint16)(unsafe.Add(a, uint64(d)+4)) = uint16(bP)
+	if guarded && uint64(l8-48) >= m.MaxMem || !guarded && uint64(l8-48)|(m.MemSize.Load()-uint64(l8-48+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	bQ = *(*int32)(unsafe.Add(a, uint64(l8-48)))
+	*(*int32)(unsafe.Add(a, uint64(d)+8)) = bQ
+	*(*int64)(unsafe.Add(a, uint64(d)+16)) = d + a1
+	a2 = l8 + 128
+	A = a2
+am:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if guarded && uint64(A) >= m.MaxMem || !guarded && uint64(A)|(m.MemSize.Load()-uint64(A+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	e = *(*int64)(unsafe.Add(a, uint64(A)))
+	if a2 != e {
+		goto an
+	}
+	cf = *(*int64)(unsafe.Add(a, uint64(l9+16)))
+	a3 = int64(uint64(cf)>>44) & 4095
+	if a3 == 0 {
+		goto e
+	}
+	a4 = l9 + 24
+	o = a4
+ao:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if guarded && uint64(o) >= m.MaxMem || !guarded && uint64(o)|(m.MemSize.Load()-uint64(o+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	B = *(*int64)(unsafe.Add(a, uint64(o)))
+	if guarded && uint64(B+104) >= m.MaxMem || !guarded && uint64(B+104)|(m.MemSize.Load()-uint64(B+104+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	a5 = *(*int64)(unsafe.Add(a, uint64(B+104)))
+	if a5 != 0 {
+		goto ap
+	}
+	C = B
+aq:
+	if guarded && uint64(C+16) >= m.MaxMem || !guarded && uint64(C+16)|(m.MemSize.Load()-uint64(C+16+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	ch = int64(*(*uint32)(unsafe.Add(a, uint64(C+16))))
+	a6 = o + ch
+	if a6 != a4+a3 {
+		o = a6
+		goto ao
+	}
+e:
+	m.G0 = d + 224
+	goto W
+an:
+	if guarded && uint64(e+32) >= m.MaxMem || !guarded && uint64(e+32)|(m.MemSize.Load()-uint64(e+32+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	cd = *(*int64)(unsafe.Add(a, uint64(e+32)))
+	if guarded && uint64(e+16) >= m.MaxMem || !guarded && uint64(e+16)|(m.MemSize.Load()-uint64(e+16+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	ce = *(*int64)(unsafe.Add(a, uint64(e+16)))
+	m.StepsLeft = b - 1
+	bR = m.T0[ce].(func(*base.Module, int32, int64, int64) int32)(m, 3, d, cd)
+	a = m.M
+	b = m.StepsLeft
+	if 0 <= bR {
+		A = e
+		goto am
+	}
+	goto e
+ap:
+	m.StepsLeft = b - 1
+	m.T0[a5].(func(*base.Module, int64, int64))(m, o, d+48)
+	a = m.M
+	b = m.StepsLeft
+	cg = *(*int64)(unsafe.Add(a, uint64(o)))
+	C = cg
+	goto aq
+X:
+	av = au
+	goto Y
+Z:
+	ax = -90
+	goto ae
+aa:
+	base.MemoryFill64(m, k+base.I64_extend_i32_u(int32(4)), int32(0), a7)
+	goto ab
+ac:
+	base.MemoryCopy64(m, k+4, int64(0), a8)
+	goto ad
+af:
+	bb = l0 + 180
+	bc = l0 + 192
+	r = T
+ar:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	cl = int64(*(*uint32)(unsafe.Add(a, uint64(bb))))
+	cm = *(*int64)(unsafe.Add(a, uint64(bc)))
+	bX = 1
+	ay = 0
+	bY = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if bY != 0 {
+		goto as
+	}
+	bZ = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	b0 = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	az = bZ - b0
+at:
+	aA = 4
+	if az < aA {
+		goto au
+	}
+	m.StepsLeft = b - 1
+	l = Fn12059(m, l0, aA)
+	a = m.M
+	b = m.StepsLeft
+	b1 = 4
+	if guarded && uint64(l) >= m.MaxMem || !guarded && uint64(l)|(m.MemSize.Load()-uint64(l+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(l))) = uint16(b1)
+	if !guarded && uint64(l+2)|(m.MemSize.Load()-uint64(l+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(l+2))) = uint16(bX)
+	bd = base.I64_extend_i32_s(int32(0))
+	if bd != 0 {
+		goto av
+	}
+aw:
+	be = base.I64_extend_i32_s(ay)
+	if be != 0 {
+		goto ax
+	}
+ay:
+	aB = 0
+az:
+	if aB < 0 {
+		goto a
+	}
+	u = cl + cm
+	if u == 0 {
+		goto a
+	}
+	m.StepsLeft = b - 1
+	b2 = Fn13422(m, l0, r, l11)
+	a = m.M
+	b = m.StepsLeft
+	if b2 < 0 {
+		goto a
+	}
+	cn = *(*int64)(unsafe.Add(a, uint64(bc)))
+	co = int64(*(*uint32)(unsafe.Add(a, uint64(bb))))
+	cp = cn + co - u
+	if guarded && uint64(u) >= m.MaxMem || !guarded && uint64(u)|(m.MemSize.Load()-uint64(u+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(u))) = uint16(cp)
+	if guarded && uint64(r) >= m.MaxMem || !guarded && uint64(r)|(m.MemSize.Load()-uint64(r+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	F = *(*int64)(unsafe.Add(a, uint64(r)))
+	if guarded && uint64(F+16) >= m.MaxMem || !guarded && uint64(F+16)|(m.MemSize.Load()-uint64(F+16+4)) >= 1<<48 {
+		panic(oob{})
+	}
+	cq = int64(*(*uint32)(unsafe.Add(a, uint64(F+16))))
+	bf = r + cq
+	if bf != ba+T {
+		r = bf
+		goto ar
+	}
+	goto ag
+as:
+	az = ay
+	goto at
+au:
+	aB = -90
+	goto az
+av:
+	base.MemoryFill64(m, l+base.I64_extend_i32_u(int32(4)), int32(0), bd)
+	goto aw
+ax:
+	base.MemoryCopy64(m, l+4, int64(0), be)
+	goto ay
+ah:
+	b3 = 7
+	D = T + int64(uint64(bi)>>44)&4095
+	if guarded && uint64(D) >= m.MaxMem || !guarded && uint64(D)|(m.MemSize.Load()-uint64(D+1)) >= 1<<48 {
+		panic(oob{})
+	}
+	O = int32(*(*uint8)(unsafe.Add(a, uint64(D))))
+	aC = O + 1
+	b4 = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if b4 != 0 {
+		goto aA
+	}
+	b5 = *(*int32)(unsafe.Add(a, uint64(l0+184)))
+	b6 = *(*int32)(unsafe.Add(a, uint64(l0+180)))
+	aD = b5 - b6
+aB:
+	P = (O + 8) & -4
+	if aD < P {
+		goto aC
+	}
+	m.StepsLeft = b - 1
+	n = Fn12059(m, l0, P)
+	a = m.M
+	b = m.StepsLeft
+	aE = O + 5
+	if guarded && uint64(n) >= m.MaxMem || !guarded && uint64(n)|(m.MemSize.Load()-uint64(n+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(n))) = uint16(aE)
+	if !guarded && uint64(n+2)|(m.MemSize.Load()-uint64(n+2+2)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*uint16)(unsafe.Add(a, uint64(n+2))) = uint16(b3)
+	bj = base.I64_extend_i32_s(P - aC - 4)
+	if bj != 0 {
+		goto aD
+	}
+aE:
+	bk = base.I64_extend_i32_s(aC)
+	if bk != 0 {
+		goto aF
+	}
+aG:
+	aF = 0
+aH:
+	if aF < 0 {
+		goto a
+	}
+	goto ai
+aA:
+	aD = 0
+	goto aB
+aC:
+	aF = -90
+	goto aH
+aD:
+	base.MemoryFill64(m, n+base.I64_extend_i32_u(aE&65535), int32(0), bj)
+	goto aE
+aF:
+	base.MemoryCopy64(m, n+4, D+1, bk)
+	goto aG
+aj:
+	bm = 0
+	m.StepsLeft = b - 1
+	Fn427(m, 920294, 1107, bm, bm)
+	a = m.M
+	b = m.StepsLeft
+	cx = *(*int64)(unsafe.Add(a, uint64(G)))
+	bn = cx
+	goto ak
+al:
+	b8 = *(*int32)(unsafe.Add(a, uint64(l0+116)))
+	if b8 == 0 {
+		*(*int32)(unsafe.Add(a, uint64(l0+112))) = Q
+		cy = *(*int64)(unsafe.Add(a, uint64(l0+200)))
+		cz = *(*int64)(unsafe.Add(a, uint64(l0+192)))
+		*(*int32)(unsafe.Add(a, uint64(l0+180))) = Q + base.I32_wrap_i64(cy-cz)
+		goto g
+	}
+	bo = 0
+	m.StepsLeft = b - 1
+	Fn427(m, 839696, 3339, bo, bo)
+	a = m.M
+	b = m.StepsLeft
+	goto g
 }
 

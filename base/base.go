@@ -58,6 +58,8 @@ type UnkernelImports interface {
 	Wasm_dump_stacktrace(m *Module, l0 int64, l1 int64)
 	Wasm_init_flag(m *Module) int64
 	Wasm_cpu_count(m *Module) int32
+	Wasm_sync_begin(m *Module)
+	Wasm_sync_end(m *Module)
 	Wasm_driver_fb_init(m *Module) int64
 	Wasm_driver_fb_mode(m *Module) int32
 	Wasm_driver_fb_attach(m *Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32) int32
@@ -304,6 +306,20 @@ func I64_rotl(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), int(
 
 func I64_rotr(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), -int(y&63))) }
 
+func F64_neg(x float64) float64 {
+	return math.Float64frombits(math.Float64bits(x) ^ (1 << 63))
+}
+
+func I64_trunc_sat_f64_u(x float64) int64 {
+	if x != x || x <= 0 {
+		return 0
+	}
+	if x >= 18446744073709551616.0 {
+		return -1
+	}
+	return int64(uint64(x))
+}
+
 // initLinearMemory returns m's linear memory, minBytes long (see
 // adoptLinearMemory). It panics when the host refuses the reservation:
 // running without one would leave guest accesses unconfined.
@@ -487,6 +503,18 @@ func I64_popcnt(x int64) int64 { return int64(bits.OnesCount64(uint64(x))) }
 func F32_sqrt(x float32) float32 { return float32(math.Sqrt(float64(x))) }
 func F64_sqrt(x float64) float64 { return math.Sqrt(x) }
 
+func F32_eq(x, y float32) int32 {
+	if x == y {
+		return 1
+	}
+	return 0
+}
+func F32_ne(x, y float32) int32 {
+	if x != y {
+		return 1
+	}
+	return 0
+}
 func F32_lt(x, y float32) int32 {
 	if x < y {
 		return 1
@@ -500,13 +528,25 @@ func F32_gt(x, y float32) int32 {
 	return 0
 }
 
+func F32_ge(x, y float32) int32 {
+	if x >= y {
+		return 1
+	}
+	return 0
+}
+
 func F64_eq(x, y float64) int32 {
 	if x == y {
 		return 1
 	}
 	return 0
 }
-
+func F64_ne(x, y float64) int32 {
+	if x != y {
+		return 1
+	}
+	return 0
+}
 func F64_lt(x, y float64) int32 {
 	if x < y {
 		return 1
@@ -515,6 +555,13 @@ func F64_lt(x, y float64) int32 {
 }
 func F64_gt(x, y float64) int32 {
 	if x > y {
+		return 1
+	}
+	return 0
+}
+
+func F64_ge(x, y float64) int32 {
+	if x >= y {
 		return 1
 	}
 	return 0
@@ -532,6 +579,8 @@ func F64_promote_f32(x float32) float64 {
 	}
 	return float64(x)
 }
+
+func F64_convert_i64_u(x int64) float64 { return float64(uint64(x)) }
 
 func I32_reinterpret_f32(x float32) int32 { return int32(math.Float32bits(x)) }
 func I64_reinterpret_f64(x float64) int64 { return int64(math.Float64bits(x)) }
@@ -762,6 +811,17 @@ func AtomicRmwAddLane(p unsafe.Pointer, mask, v uint32) uint32 {
 		cur := atomic.LoadUint32(word)
 		lane := (cur >> shift) & mask
 		if atomic.CompareAndSwapUint32(word, cur, cur^((lane^(lane+v))&mask)<<shift) {
+			return lane
+		}
+	}
+}
+
+func AtomicRmwSubLane(p unsafe.Pointer, mask, v uint32) uint32 {
+	word, shift := AtomicLane(p, mask)
+	for {
+		cur := atomic.LoadUint32(word)
+		lane := (cur >> shift) & mask
+		if atomic.CompareAndSwapUint32(word, cur, cur^((lane^(lane-v))&mask)<<shift) {
 			return lane
 		}
 	}
