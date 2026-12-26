@@ -5,7 +5,6 @@
 package p85
 
 import (
-	"math/bits"
 	"unsafe"
 
 	base "github.com/goccy/linuxwasm2go/base"
@@ -15,4 +14,85 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func gcasmBitsOnesCount32(x uint32) int { return bits.OnesCount32(x) }
+
+// Jump-table dispatch tables, filled at init by signature scan.
+
+func Fn10368_jtpc() unsafe.Pointer
+
+var Fn10368_jt315 [48]uint64
+func Fn11574_jtpc() unsafe.Pointer
+
+var Fn11574_jt202 [15]uint64
+func Fn13032_jtpc() unsafe.Pointer
+
+var Fn13032_jt522 [19]uint64
+
+func init() {
+	gcasmJTInit(Fn10368_jtpc(), []gcasmJTSpec{
+		{tab: Fn10368_jt315[:], entries: []uint16{0x0, 0x1, 0x2, 0x1, 0x1, 0x1, 0x3, 0x1, 0x4, 0x1, 0x1, 0x5, 0x1, 0x1, 0x1, 0x6, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x1, 0x0, 0x1, 0x2, 0x1, 0x1, 0x1, 0x3, 0x1, 0x4, 0x1, 0x1, 0x5, 0x1, 0x1, 0x1, 0x6}, sigs: []uint64{0xa6565149, 0xc96179c5, 0xa6597351, 0xa65960a0, 0xa65c860e, 0xa65ec2b1, 0xa661ae59}},
+	})
+	gcasmJTInit(Fn11574_jtpc(), []gcasmJTSpec{
+		{tab: Fn11574_jt202[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x6, 0x7, 0x8, 0x9, 0x6, 0xa, 0xb, 0xc}, sigs: []uint64{0xd5c50d32, 0xd5bcc2df, 0xd5b9b53b, 0xd5b14c52, 0xd5d9aaf8, 0xd5dcba4f, 0xe40fbc2a, 0xd99abdf3, 0xded6aea3, 0xdec23ebe, 0xe41e2f5d, 0xe41b04d6, 0xe415b210}},
+	})
+	gcasmJTInit(Fn13032_jtpc(), []gcasmJTSpec{
+		{tab: Fn13032_jt522[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12}, sigs: []uint64{0xd06a7a0d, 0xd08746f6, 0xd5bd1745, 0x7c6ade25, 0x50974734, 0x4b3b532f, 0x6a42463a, 0x6a485084, 0x6f7b0e16, 0x613389a5, 0x64fac733, 0x56feb92d, 0xd45db2a9, 0xcf2a3a2d, 0xdea41bc2, 0xa078a044, 0xdaa84bd4, 0xdfc75e9d, 0x24d906e3}},
+	})
+}
+
+type gcasmJTSpec struct {
+	tab     []uint64
+	entries []uint16
+	sigs    []uint64
+}
+
+func gcasmJTInit(pc unsafe.Pointer, specs []gcasmJTSpec) {
+	need := 0
+	for _, s := range specs {
+		need += len(s.sigs)
+	}
+	expected := make(map[uint64]bool, need)
+	for _, s := range specs {
+		for _, sig := range s.sigs {
+			expected[sig] = true
+		}
+	}
+	found := make(map[uint64]unsafe.Pointer, need)
+	const maxScan = 1 << 26
+	for off, n := 0, 0; n < need; off++ {
+		if off >= maxScan {
+			panic("gcasm: jump-table signature scan overflow")
+		}
+		p := (*[14]byte)(unsafe.Add(pc, off))
+		if p[0] != 0x0F || p[1] != 0x1F || p[2] != 0x80 || p[7] != 0x0F || p[8] != 0x1F || p[9] != 0x80 {
+			continue
+		}
+		sig := uint32(p[3]) | uint32(p[4])<<8 | uint32(p[5])<<16 | uint32(p[6])<<24
+		inv := uint32(p[10]) | uint32(p[11])<<8 | uint32(p[12])<<16 | uint32(p[13])<<24
+		if inv != ^sig || !expected[uint64(sig)] {
+			continue
+		}
+		if _, dup := found[uint64(sig)]; !dup {
+			// The stub is entered past its signature, and past the jump
+			// that follows: the table then leads straight to the target.
+			at := off + 14
+			switch *(*byte)(unsafe.Add(pc, at)) {
+			case 0xEB:
+				at += 2 + int(*(*int8)(unsafe.Add(pc, at+1)))
+			case 0xE9:
+				d := (*[4]byte)(unsafe.Add(pc, at+1))
+				at += 5 + int(int32(uint32(d[0])|uint32(d[1])<<8|uint32(d[2])<<16|uint32(d[3])<<24))
+			}
+			found[uint64(sig)] = unsafe.Add(pc, at)
+			n++
+		}
+	}
+	for _, s := range specs {
+		for k, ti := range s.entries {
+			target, ok := found[s.sigs[ti]]
+			if !ok {
+				panic("gcasm: jump-table signature missing")
+			}
+			s.tab[k] = uint64(uintptr(target))
+		}
+	}
+}

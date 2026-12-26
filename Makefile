@@ -1,5 +1,5 @@
 LINUX_WASM_REPO     ?= goccy/linux-wasm
-LINUX_WASM_VERSION  ?= v0.4.0
+LINUX_WASM_VERSION  ?= v0.5.1
 # linux-wasm attests its release assets from release.yml (the v* tag
 # workflow), never from build.yml.
 LINUX_WASM_WORKFLOW ?= goccy/linux-wasm/.github/workflows/release.yml
@@ -31,12 +31,12 @@ download:
 	rm -f $(TARBALL)
 
 ## verify: every file of the bundle matches the manifest, the repository
-## has no file the manifest does not list besides its own, and every file
+## has no file the manifest does not list besides its own, and the manifest
 ## is a subject of the release's attestation. Any check failing aborts.
 verify: verify-release verify-complete verify-attestation
 
 ## verify-release: every file the manifest lists matches its digest.
-## A sanity check; not a trust anchor on its own.
+## verify-attestation is what makes the manifest one to trust.
 verify-release:
 	@echo "==> verifying in-tree files against $(SHA256SUMS)"
 	@shasum -a 256 -c $(SHA256SUMS)
@@ -56,11 +56,11 @@ verify-complete:
 	fi; \
 	echo "==> the tracked files are the manifest's and the repository's own"
 
-## verify-attestation: every file of the bundle is a signed subject of the
-## SLSA build-provenance attestation linux-wasm's release.yml made for
-## LINUX_WASM_VERSION, on a GitHub-hosted runner. The release has one
-## attestation whose subjects are all the files, so its bundle is fetched
-## once, anonymously, from the public attestation API, and each file is
+## verify-attestation: the manifest is a signed subject of the SLSA
+## build-provenance attestation linux-wasm's release.yml made for
+## LINUX_WASM_VERSION, on a GitHub-hosted runner, which vouches through it
+## for the files verify-release compares with it. The attestation is
+## fetched anonymously from the public attestation API, and the manifest
 ## verified against it offline with `gh attestation verify --bundle`. No
 ## GitHub token is needed.
 verify-attestation:
@@ -68,23 +68,18 @@ verify-attestation:
 	tmpdir=$$(mktemp -d); \
 	bundle=$$tmpdir/bundle.jsonl; \
 	trap 'rm -rf "$$tmpdir"' EXIT; \
-	probe=$$(awk 'NR==1 {print $$2}' $(SHA256SUMS) | sed 's|^\./||'); \
-	digest=$$(shasum -a 256 "$$probe" | awk '{print $$1}'); \
-	echo "==> fetching the attestation bundle via $$probe (sha256:$$digest)"; \
+	digest=$$(shasum -a 256 $(SHA256SUMS) | awk '{print $$1}'); \
+	echo "==> fetching the attestation of $(SHA256SUMS) (sha256:$$digest)"; \
 	curl -fsSL --proto '=https' --tlsv1.2 \
 	  "$(ATTESTATION_API)/sha256:$$digest" \
 	  | jq -c '.attestations[].bundle' > "$$bundle"; \
-	files=$$(awk '{print $$2}' $(SHA256SUMS) | sed 's|^\./||'); \
-	for f in $$files; do \
-	  echo "==> verifying $$f"; \
-	  GH_TOKEN= GITHUB_TOKEN= gh attestation verify "$$f" \
-	    -R $(LINUX_WASM_REPO) \
-	    --bundle "$$bundle" \
-	    --signer-workflow $(LINUX_WASM_WORKFLOW) \
-	    --source-ref refs/tags/$(LINUX_WASM_VERSION) \
-	    --deny-self-hosted-runners > /dev/null; \
-	done; \
-	echo "==> every file is a subject of the $(LINUX_WASM_VERSION) attestation"
+	GH_TOKEN= GITHUB_TOKEN= gh attestation verify $(SHA256SUMS) \
+	  -R $(LINUX_WASM_REPO) \
+	  --bundle "$$bundle" \
+	  --signer-workflow $(LINUX_WASM_WORKFLOW) \
+	  --source-ref refs/tags/$(LINUX_WASM_VERSION) \
+	  --deny-self-hosted-runners > /dev/null; \
+	echo "==> $(SHA256SUMS) is a subject of the $(LINUX_WASM_VERSION) attestation"
 
 ## build: sanity-build every package. The bundle is generated code, so a
 ## successful `go build` confirms the tarball extracted into a working

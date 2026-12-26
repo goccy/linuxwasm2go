@@ -90,6 +90,8 @@ func init() {
 	(UnkernelImports)(nil).Wasm_snapshot_point(nil, 0, 0, 0, 0)
 	(UnkernelImports)(nil).Wasm_stack_drop(nil, 0)
 	(UnkernelImports)(nil).Wasm_switch_to(nil, 0, 0, 0, 0)
+	(UnkernelImports)(nil).Wasm_sync_begin(nil)
+	(UnkernelImports)(nil).Wasm_sync_end(nil)
 	(Wasi_snapshot_preview1Imports)(nil).Args_get(nil, 0, 0)
 	(Wasi_snapshot_preview1Imports)(nil).Args_sizes_get(nil, 0, 0)
 	(Wasi_snapshot_preview1Imports)(nil).Clock_time_get(nil, 0, 0, 0)

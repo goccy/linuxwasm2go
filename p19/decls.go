@@ -14,17 +14,11 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn10084(m *base.Module, l0 int64, l1 int32, l2 int64) (r0 int64)
-func Fn17080(m *base.Module, l0 int64, l1 int32)
-func Fn17168(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
-func Fn2644(m *base.Module, l0 int64, l1 int64)
-func Fn3358(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int32)
-func Fn5571(m *base.Module, l0 int64) (r0 int32)
-func Fn5652(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int64) (r0 int64)
-func Fn6122(m *base.Module, l0 int64, l1 int64, l2 int32) (r0 int32)
-func Fn6651(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int64)
-func Fn8426(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int64)
-func Fn8569(m *base.Module, l0 int64, l1 int64, l2 int32, l3 int32, l4 int64) (r0 int32)
+func Fn15805(m *base.Module, l0 int64, l1 int64)
+func Fn16003(m *base.Module, l0 int64) (r0 int32)
+func Fn17790(m *base.Module, l0 int64, l1 int64, l2 int32)
+func Fn3142(m *base.Module, l0 int64, l1 int64)
+func Fn6215(m *base.Module, l0 int64, l1 int64, l2 int64) (r0 int64)
 //go:linkname gcasmLNgcasmH0 github.com/goccy/linuxwasm2go/base.StepsOut
 func gcasmLNgcasmH0(a0 *base.Module, a1 int64) int64
 
@@ -32,31 +26,31 @@ func gcasmH0(a0 *base.Module, a1 int64) int64 {
 	return gcasmLNgcasmH0(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH1 github.com/goccy/linuxwasm2go/base.MemoryFill64
-func gcasmLNgcasmH1(a0 *base.Module, a1 int64, a2 int32, a3 int64)
+//go:linkname gcasmLNgcasmH1 github.com/goccy/linuxwasm2go/base.Wasm_trap_unreachable
+func gcasmLNgcasmH1()
 
-func gcasmH1(a0 *base.Module, a1 int64, a2 int32, a3 int64) {
-	gcasmLNgcasmH1(a0, a1, a2, a3)
+func gcasmH1() {
+	gcasmLNgcasmH1()
 }
 
-//go:linkname gcasmLNgcasmH2 github.com/goccy/linuxwasm2go/base.MemoryCopy64
-func gcasmLNgcasmH2(a0 *base.Module, a1 int64, a2 int64, a3 int64)
+//go:linkname gcasmLNgcasmH2 github.com/goccy/linuxwasm2go/base.I64_div_u_s
+func gcasmLNgcasmH2(a0 int64, a1 int64) int64
 
-func gcasmH2(a0 *base.Module, a1 int64, a2 int64, a3 int64) {
-	gcasmLNgcasmH2(a0, a1, a2, a3)
+func gcasmH2(a0 int64, a1 int64) int64 {
+	return gcasmLNgcasmH2(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH3 github.com/goccy/linuxwasm2go/base.AtomicRmwAddLane
-func gcasmLNgcasmH3(a0 *base.Module, a1 uint32, a2 uint32) uint32
+//go:linkname gcasmLNgcasmH3 github.com/goccy/linuxwasm2go/base.I32_div_u_s
+func gcasmLNgcasmH3(a0 int32, a1 int32) int32
 
-func gcasmH3(a0 *base.Module, a1 uint32, a2 uint32) uint32 {
-	return gcasmLNgcasmH3(a0, a1, a2)
+func gcasmH3(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH3(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH4 github.com/goccy/linuxwasm2go/base.I64_div_u_s
-func gcasmLNgcasmH4(a0 int64, a1 int64) int64
+//go:linkname gcasmLNgcasmH4 github.com/goccy/linuxwasm2go/base.I32_rem_u_s
+func gcasmLNgcasmH4(a0 int32, a1 int32) int32
 
-func gcasmH4(a0 int64, a1 int64) int64 {
+func gcasmH4(a0 int32, a1 int32) int32 {
 	return gcasmLNgcasmH4(a0, a1)
 }
 
@@ -67,41 +61,46 @@ func gcasmH5() {
 	gcasmLNgcasmH5()
 }
 
-//go:linkname gcasmLNgcasmH6 github.com/goccy/linuxwasm2go/base.Wasm_trap_unreachable
-func gcasmLNgcasmH6()
+//go:linkname gcasmLNgcasmH6 github.com/goccy/linuxwasm2go/base.MemoryFill64
+func gcasmLNgcasmH6(a0 *base.Module, a1 int64, a2 int32, a3 int64)
 
-func gcasmH6() {
-	gcasmLNgcasmH6()
+func gcasmH6(a0 *base.Module, a1 int64, a2 int32, a3 int64) {
+	gcasmLNgcasmH6(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH7 github.com/goccy/linuxwasm2go/base.I64_div_s
-func gcasmLNgcasmH7(a0 int64, a1 int64) int64
+//go:linkname gcasmLNgcasmH7 github.com/goccy/linuxwasm2go/base.MemoryCopy64
+func gcasmLNgcasmH7(a0 *base.Module, a1 int64, a2 int64, a3 int64)
 
-func gcasmH7(a0 int64, a1 int64) int64 {
-	return gcasmLNgcasmH7(a0, a1)
+func gcasmH7(a0 *base.Module, a1 int64, a2 int64, a3 int64) {
+	gcasmLNgcasmH7(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH8 github.com/goccy/linuxwasm2go/base.I32_div_s
-func gcasmLNgcasmH8(a0 int32, a1 int32) int32
+//go:linkname gcasmLNgcasmH8 github.com/goccy/linuxwasm2go/base.AtomicRmwAddLane
+func gcasmLNgcasmH8(a0 *base.Module, a1 uint32, a2 uint32) uint32
 
-func gcasmH8(a0 int32, a1 int32) int32 {
-	return gcasmLNgcasmH8(a0, a1)
+func gcasmH8(a0 *base.Module, a1 uint32, a2 uint32) uint32 {
+	return gcasmLNgcasmH8(a0, a1, a2)
+}
+
+//go:linkname gcasmLNgcasmH9 github.com/goccy/linuxwasm2go/base.I64_rem_u_s
+func gcasmLNgcasmH9(a0 int64, a1 int64) int64
+
+func gcasmH9(a0 int64, a1 int64) int64 {
+	return gcasmLNgcasmH9(a0, a1)
 }
 
 func gcasmTypePtr(v any) uintptr {
 	return *(*uintptr)(unsafe.Pointer(&v))
 }
 
-var gcasmType0 = gcasmTypePtr((func(*base.Module, int64) int32)(nil))
+var gcasmType0 = gcasmTypePtr((func(*base.Module, int64, int64) int32)(nil))
 var gcasmType1 = gcasmTypePtr((interface {})(nil))
-var gcasmType2 = gcasmTypePtr((func(*base.Module) int32)(nil))
-var gcasmType3 = gcasmTypePtr((func(*base.Module, int64, int64))(nil))
-var gcasmType4 = gcasmTypePtr((func(*base.Module, int64))(nil))
-var gcasmType5 = gcasmTypePtr((func(*base.Module, int64, int64, int32, int32, int32) int32)(nil))
-var gcasmType6 = gcasmTypePtr((func(*base.Module, int64, int64) int64)(nil))
-var gcasmType7 = gcasmTypePtr((func(*base.Module, int64, int64) int32)(nil))
-var gcasmType8 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int32, int64))(nil))
-var gcasmType9 = gcasmTypePtr((func(*base.Module, int64, int64, int64, int64, int32, int64) int64)(nil))
+var gcasmType2 = gcasmTypePtr((func(*base.Module, int64))(nil))
+var gcasmType3 = gcasmTypePtr((func(*base.Module, int64) int64)(nil))
+var gcasmType4 = gcasmTypePtr((func(*base.Module, int64, int32, int32))(nil))
+var gcasmType5 = gcasmTypePtr((func(*base.Module, int64) int32)(nil))
+var gcasmType6 = gcasmTypePtr((func(*base.Module, int64, int64, int32, int64, int64) int32)(nil))
+var gcasmType7 = gcasmTypePtr((func(*base.Module, int64, int32) int32)(nil))
 //go:noinline
 func gcasmTrapMemoryOOB() { base.Wasm_trap_memory_oob() }
 

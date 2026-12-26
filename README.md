@@ -29,7 +29,7 @@ make verify
 - `verify-release` — every file the manifest lists matches its digest.
 - `verify-complete` — the tracked files are the manifest's and the
   repository's own, and nothing else.
-- `verify-attestation` — every file is a subject of the SLSA build-provenance
+- `verify-attestation` — the manifest is a subject of the SLSA build-provenance
   attestation of the release, signed by linux-wasm's `release.yml` for the tag
   `LINUX_WASM_VERSION` on a GitHub-hosted runner, checked offline with
   `gh attestation verify --bundle`.
